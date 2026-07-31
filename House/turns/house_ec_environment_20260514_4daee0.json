@@ -1,0 +1,541 @@
+{
+ "key": "house_ec_environment_20260514_4daee0",
+ "title": "Environment Subcommittee Markup",
+ "chamber": "house",
+ "committee": "energycommerce/environment",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 14,
+ "n_turns": 44,
+ "n_speakers": 10,
+ "unknown_word_share": 0.176,
+ "roster": {
+  "people": [
+   {
+    "name": "Gary Palmer",
+    "label": "REP. PALMER",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Environment",
+    "affiliation": "Alabama, Republican",
+    "evidence": "\"So thank you, Chairman Palmer, for this markup today\" / \"The committee will come to order. The chair recognizes himself for an opening statement.\""
+   },
+   {
+    "name": "Paul Tonko",
+    "label": "REP. TONKO",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Environment",
+    "affiliation": "New York, Democrat",
+    "evidence": "\"I now recognize the gentleman from New York's 20th District, the ranking member of the subcommittee, Representative Tonko\""
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "REP. GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "Kentucky, Republican",
+    "evidence": "\"I now recognize the gentleman from Kentucky Second District, the chairman of the full committee, Representative Guthrie\""
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "New Jersey, Democrat",
+    "evidence": "\"Since I partnered with the late Republican Representative Paul Gilmore of Ohio over 20 years ago to write the Brownfields Law\" and Guthrie's \"So thank you and I will go back to you, Mr. Ranking Member.\""
+   },
+   {
+    "name": "Raul Ruiz",
+    "label": "REP. RUIZ",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "California, Democrat",
+    "evidence": "\"The gentleman from California, Mr. Ruiz, is recognized for five minutes.\""
+   },
+   {
+    "name": "Darren Soto",
+    "label": "REP. SOTO",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "Florida, Democrat",
+    "evidence": "\"Gentlemen from Florida, Ms. Soto is recognized for five minutes to speak on the bill.\""
+   },
+   {
+    "name": "Mariannette Miller-Meeks",
+    "label": "REP. MILLER-MEEKS",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "Iowa, Republican",
+    "evidence": "\"As a representative from Iowa... That's why I've introduced the Recycling Infrastructure and Accessibility Act\" (bill \"introduced by Representative Miller Meeks of Iowa\")"
+   },
+   {
+    "name": "Troy Carter",
+    "label": "REP. CARTER",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "Louisiana, Democrat",
+    "evidence": "\"Mr. Carter from Louisiana is recognized for five minutes to speak on the bill.\""
+   },
+   {
+    "name": "Gabe Evans",
+    "label": "REP. EVANS",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "Colorado, Republican",
+    "evidence": "\"Amendment to 2145 offered by Mr. Evans of Colorado.\""
+   },
+   {
+    "name": "Committee Clerk",
+    "label": "CLERK",
+    "role": "staff",
+    "title": "Clerk of the Subcommittee",
+    "affiliation": "",
+    "evidence": "\"H.R. 8739, a bill to amend the Comprehensive Environmental Response, Compensation, and Liability Act of 1980...\" read after \"asks the Clerk to report\""
+   }
+  ],
+  "presiding": "REP. PALMER",
+  "notes": "Three additional members spoke but were never named in the transcript, so they are omitted: (1) a congresswoman recognized as \"the gentlelady from California\" who described a Brownfields cleanup in Carson, California; (2) \"the gentleman from Georgia\" who moved to strike the last word on H.R. 8739 and thanked Chairman Guthrie; and (3) \"the gentleman from New Jersey\" who spoke about Elizabeth, New Jersey and Mayor Bollwage. Rep. Pallone is identified by inference (full committee ranking member, New Jersey resident, co-author of the Brownfields law with Paul Gillmor, addressed as \"Mr. Ranking Member\") rather than by an explicit surname in the audio."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "UNASSIGNED",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Single pre-gavel fragment of room chatter ('Okay. you How are you?') with no identifying content."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. PALMER",
+    "confidence": "high",
+    "evidence": "Presiding chair: 'The committee will come to order. The chair recognizes himself for an opening statement,' 'Without objection... so ordered,' recognizes members, calls votes, adjourns; many short turns across whole markup."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "REP. TONKO",
+    "confidence": "medium",
+    "evidence": "'Thank you, Mr. Chair' followed by the minority overview of all three bills right after the chair's opening \u2014 the subcommittee ranking member's opening statement slot."
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. GUTHRIE",
+    "confidence": "high",
+    "evidence": "'So thank you, Chairman Palmer, for this markup today and members of the subcommittee'; speaks 'in favor of my bill, the Brownfields Revitalization for a Better Tomorrow Act' and responds to the ranking member on authorization levels \u2014 full committee chairman."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "'Since I partnered with the late Republican Representative Paul Gilmore of Ohio over 20 years ago to write the Brownfields Law'; addresses 'Chairman Guthrie' on authorization vs. appropriation levels."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "One ~3-minute Democratic opening statement criticizing Brownfields cuts; likely the 'gentlelady from California recognized for three minutes' who is not on the roster."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "CLERK",
+    "confidence": "high",
+    "evidence": "Reads bill titles and amendment designations ('H.R. 8739, a bill to amend the Comprehensive Environmental Response...', 'Amendment to 2145 offered by Mr. Evans of Colorado') in very short turns."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "'Mr. Chairman, I move to strike the last word' then a Republican statement supporting the Brownfields bill; corresponds to the chair's 'gentlelady seeks recognition,' a member not on the roster."
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "REP. RUIZ",
+    "confidence": "high",
+    "evidence": "'As a physician, I can tell you...' and 'In my district alone, there are 14 known Brownfield sites... from Brawley to 29 Palms' \u2014 Ruiz's California district."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Speaks about Brownfields work 'in New Jersey' but is distinct from the Pallone cluster; an unlisted New Jersey Democrat."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "REP. SOTO",
+    "confidence": "high",
+    "evidence": "Describes World War II training sites and brownfields 'throughout central Florida' \u2014 Soto's Orlando-area district."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. MILLER-MEEKS",
+    "confidence": "high",
+    "evidence": "'Thank you Chairman Palmer... As a representative from Iowa' with Iowa recycling access statistics; sponsor of H.R. 2145."
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "REP. CARTER",
+    "confidence": "high",
+    "evidence": "'I'm proud to co-sponsor H.R. 2145... rural and underserved communities in Louisiana' \u2014 Louisiana member."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. EVANS",
+    "confidence": "high",
+    "evidence": "'I have an amendment at the desk RIAA underscore 01' and explains it, matching the clerk's 'Amendment to 2145 offered by Mr. Evans of Colorado.'"
+   }
+  ],
+  "notes": "SPEAKER_07 (Guthrie) contains a short interjection by Chairman Palmer ('I was born in Hayleyville') inside the birthday exchange \u2014 a diarization bleed, not a second speaker to name. SPEAKER_01, SPEAKER_02 and SPEAKER_08 appear to be three distinct members not on the provided roster (a California gentlelady, another gentlelady speaking for the Brownfields bill, and a New Jersey Democrat other than Pallone); left UNKNOWN rather than guessed."
+ },
+ "turns": [
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 820.429,
+   "end": 871.953,
+   "text": "Okay. you How are you?"
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 895.728,
+   "end": 1150.532,
+   "text": "The committee will come to order. The chair recognizes himself for an opening statement. Welcome to today's markup before the House Energy and Commerce Committee's Subcommittee on Environment. Today, we will consider three pieces of legislation, starting with the Brownfields Revitalization for a Better Tomorrow Act. This legislation reauthorizes the Environmental Protection Agency's Brownfields Grants Program and the State Response Program. Policy updates in the bill incorporate input from two subcommittee hearings, which included testimony from local government officials, state environmental agencies, nonprofit organizations, and the private sector. The subcommittee considered opportunities such as the value of reusing existing infrastructure at brownfield sites, as well as challenges such as the difficulties rural communities face in putting together competitive grant applications. Policy improvements in the Brownfields Revitalization Act for a Better Tomorrow reflect bipartisan negotiations and feedback from the Environmental Protection Agency. This reauthorization bill includes enhancements to existing tools, such as increased grant award amounts, a waiver of cost-share requirements for small or disadvantaged communities, and additional oversight of the revolving loan funds. It also incorporates some new ideas to facilitate the timely remediation of these sites and ultimately their return to productive reuse. For example, this legislation would support use of Brownfields grant funding to help local communities clean up and redevelop former military installations and locate the building of critical infrastructure at Brownfield sites. It also builds on existing requirements for states receiving funding under the state response programs, directing states to publish an inventory of sites on which this funding was utilized. Our bill also requires EPA to issue guidance to assist federal agencies to more efficiently utilize site-specific information and previous environmental reviews in considering redevelopment on brownfield sites. This legislation reauthorizes these programs consistent with the most recently enacted appropriations legislation. While my colleagues on the other side of the aisle would like to see higher authorization levels, we cannot ignore historical regular appropriations levels. We plan to continue discussions with our minority and Senate colleagues on authorization funding levels. I hope we can work together to get this bill across the finish line rather than allowing the authorization for this important program to continue to lapse. We will also consider H.R. 2145, the Recycling Infrastructure and Accessibility Act introduced by Representative Miller Meeks of Iowa. This bipartisan legislation directs the EPA to establish a pilot program to award grants to states, tribes, local governments, and public-private partnerships for projects to increase access to recycling systems, particularly in underserved communities. Increasing recycling rates provides us with an opportunity to recover and reuse more discarded material. In turn, we can keep more of these products in our domestic supply chains, enhancing our economic and national security. This legislation will also reduce the cost of implementing recycling programs in underserved communities. Finally, we will also consider H.R. 4109, the Recycling and Compost Accountability Act. This legislation, which also enjoys bipartisan support, to ask EPA, with collecting data and information, to assess national recycling and composting rates. I plan to take up this legislation as an amendment to the Recycling Infrastructure and Accessibility Act. With this markup, we hope to further our goal of maximizing the value of our federal dollars and channeling them towards programs that improve the quality of life in communities across our country. I look forward to hopefully advancing these bills and to our continued discussion today. I now recognize the gentleman from New York's 20th District, the ranking member of the subcommittee, Representative Tonko, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 1151.22,
+   "end": 1372.34,
+   "text": "Thank you, Mr. Chair. Today, the Environment Subcommittee will consider three bills to address pressing environmental and economic challenges facing our nation. H.R. 2145, the Recycling Infrastructure and Accessibility Act, led by Congresswoman Miller-Meeks, and H.R. 4109, the Recycling and Composting Accountability Act, led by Congressman Neguse, are bipartisan bills to improve recycling systems in our United States. The RIAA would establish a pilot program at the EPA to award grants to improve recycling accessibility in underserved and rural communities. And the RCAA would improve data collection on our nation's recycling systems and explore the potential of a national composting strategy. The legislation would require EPA to collect and publish data on recycling and composting rates to provide an accurate reflection of performance both nationwide and at the state level. Both bills are supported by a diverse coalition of stakeholders and have been passed by the Senate several times over the past three Congresses. While these bills will not fix all of the issues with our nation's recycling and waste systems, I believe they are an important first step to addressing some of the most obvious shortcomings. I do look forward to these bills finally getting over the finish line and enacted this year. Unfortunately, I have concerns with the third bill before us today, H.R. 8739, the Brownfields Revitalization for a Better Tomorrow Act. EPA's Brownfields program has a long history of bipartisan support. It does provide critical resources to state and local governments to support the remediation of blighted properties, which increases property values and local tax revenue, preserves green fields, and creates jobs. And there are aspects of the bill before us today that would improve the program and align with priorities identified during our legislative hearing back in March. This includes increasing the maximum award limit to $1 million and waiving cost share requirements for awards to disadvantaged and small communities. These reforms will allow more communities to be able to access the program and enable them to tackle more complex and costly sites. I sincerely appreciate that the majority has worked with us on these and other aspects of the bill. But unfortunately, the bill also includes significant funding cuts to the program's authorization levels, which I cannot support. H.R. 8739 would reduce the authorization level of EPA's grant program from $200 million to $123.5 million annually. Similarly, it would reduce the state response program authorization from $50 million to $46.25 million annually. Not only are these funding levels lower than the bipartisan agreement that has already been advanced by our counterparts in the Senate, they are also below what the majority had proposed in their discussion draft from our March legislative hearing. it is hard to understand why such a cut would be warranted. Everyone agrees this program is effective and every hearing witness testified that the program should have more funding not less especially as state and local governments prepare to tackle more complex sites with higher award amounts. This program has always been bipartisan and I hope we can work together before full committee to restore this funding. With that I thank you Mr. Chair and I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1373.635,
+   "end": 1380.198,
+   "text": "I now recognize the gentleman from Kentucky Second District, the chairman of the full committee, Representative Guthrie, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1380.938,
+   "end": 1398.846,
+   "text": "Thank you, Mr. Chairman. First of all, I think some numbers of years ago in Huckleburg, Alabama, you were born this day, right? So happy birthday. Were you born in Huckleburg? I was born in Hayleyville. Hayleyville, Robert, Winston County, Robert Adderhole's sister. Well, happy birthday to you, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1399.627,
+   "end": 1400.407,
+   "text": "Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1403.784,
+   "end": 1547.391,
+   "text": "Most people don't know where Huckleburg is, but you and I may be the only two. So thank you, Chairman Palmer, for this markup today and members of the subcommittee for all the hard work and all the bipartisan hard work. I know there's still some areas that be negotiated, but we certainly appreciate the hard work together. So HR 8739, the Brownfields Revitalization for Better Tomorrow Act is a compromise measure reauthorized EPA's Brownfields Grants Program, which has enjoyed bipartisan support since first enacted more than 20 years ago. This bill was negotiated between the majority and minority and includes several bipartisan policy reforms to improve the operation effectiveness and accountability of EPA's Brownfields program. While the reauthorization funding levels may not be as high as my friends across the aisle would like, they are based on the current appropriation levels enacted by Congress as this program's authorization expired in 2023. Through the regular appropriations process, Congress has not historically funded the E.P. Brownfields grants at full authorized levels. We will continue to work with our friends in the minority and our colleagues in the Senate to resolve the funding issue for the Brownfield grants. But I'm glad that on substance, we are able to consider a strong bill with important bipartisan program updates today. The second bill we would take up is H.R. 2145, the Recycling Infrastructure Accountability Act, sponsored by Representative Miller Meeks. This bipartisan proposal would establish a pilot program at EPA to help build out waste collection and recycling infrastructure in areas that currently lack household recycling, helping to address plastic and other waste streams, and support recovery of critical materials. Finally, we also plan to consider the Bipartisan Recycling and Composting Act Accountability Act as an amendment to H.R. 2145. These two measures were previously combined in 2024 end-of-the-year package, which fell through. But most importantly, during this Congress, the Senate combined these two measures into a single bill, S351, known as the Stewart Act, which passed the Senate by unanimous consent at the end of 2025. Combining the bills today will again unify them into a single measure, increasing the opportunity for getting this bill signed into law. I appreciate the work on both sides of the aisle to prepare for this markup. I again wish the chairman a happy birthday, and I yield back."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1557.077,
+   "end": 1796.287,
+   "text": "Thank you, Mr. Chairman. Today, the Subcommittee is marking up three bills, two recycling bills, and a bill to reauthorize the Brownfields program. Unfortunately, for the first time in the Brownfields program's history, we are marking up a partisan Brownfields bill that cuts crucial funds from the program. Since I partnered with the late Republican Representative Paul Gilmore of Ohio over 20 years ago to write the Brownfields Law, The program has consistently enjoyed bipartisan support. The Brownsfield program is an economic engine and an environmental tool for cleaning up former toxic sites, representing a win-win for economic growth and environmental stewardship. Since it was first created, I have worked to ensure the program maintains robust funding This bill falls far too short of that goal. In fact, the version we are marking up includes dramatic funding cuts to the Republicans' own draft bill that was included in the legislative hearing. A diverse group of stakeholders and all witnesses at every Brownfields hearing agree that robust funding is necessary to continue the work of the program. Frankly, we should increase funding for Brownfields to ensure it continues its record of success. And communities need this funding to get toxic contamination out of their land and water and bring areas back to productive use, which is far more important than funding ballrooms or illegal wars. There are good pieces of this bill that we were able to come to a bipartisan agreement on. We worked across the aisle to raise overall grant levels to keep pace with the increasing complexity of brownfield sites, but the bill removes cost-sharing requirements for small and disadvantaged communities and some of the more contentious language on data centers from early address. Basically, Mr. Chairman, I am urging my Republican colleagues to restore critical funding to ensure this program continues the work of revitalization in districts and communities across the country. We are also considering two bipartisan recycling bills that are steps in the right direction on bolstering our domestic recycling and composting. H.R. 4109, the Recycling Composting Accountability Act, works to address data gaps and standardize metrics on recycling and composting practices across the nation, which is essential to inform effective policymakers to improve waste management practices nationwide. And I appreciate the leadership of Representative Neguse for spearheading this effort. In H.R. 2145, the Recycling Infrastructure and Accessibility Act directs EPA to establish a pilot program to increase access to recycling services in underserved communities struggling to keep up with increasing waste management demands. Both of these bills seek to boost important components of our recycling and composting systems and that's data collection and accessibility. So this is important because our nation's overall recycling and composting rate is only about 32 percent. So these bills are positive steps in the right direction, but there's more work to be done. The plastic pollution crisis for one is polluting our environment and harming public health by creeping into our waterways, breaking down into harmful, breaking down harmful microplastics, creating massive challenges for municipal solid waste management recycling programs. And this is something I hear about a lot at home. particularly on the Jersey Shore where I live, as micro plastics are polluting the Atlantic and impacting marine life. So we have to explore solutions that match the severity of this crisis, meaning the plastics crisis. So I look forward to sending the recycling bills to the full committee. But my hope, Mr. Chairman, is that my Republican colleagues will address the inadequate levels of funding in the Brownfields bill, when we get to full committees, so it can be a bipartisan success. It's always been bipartisan in the past, and I would like, obviously, to see that happen again. And I yield back the balance of my time."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1796.427,
+   "end": 1810.099,
+   "text": "The chair reminds members that, pursuant to the committee rules, all members' opening statements will be made part of the record. Are there further opening statements? The gentlelady from California is recognized for three minutes."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "low",
+   "start": 1811.039,
+   "end": 1969.914,
+   "text": "Mr. Chairman, What a disappointment. Families across the country are still living near contaminated sites that need to be cleaned up. We should not compromise on deep cuts to the Brownfields program. Brownfields is one of the few programs in Washington that has support from both parties because it works. It helps communities clean up contaminated land, protect public health, and turn abandoned properties into places people can use again. At a time when communities across the country are asking for more help, not less, Republicans want to cut this program in almost half. Apparently, there's always enough money for another billionaire tax break or another Trump vanity project like a ballroom or a war with Iran. When it comes to cleaning up toxic sites in American communities, suddenly Republicans say we can't afford it? That makes no sense to the families who live near these contaminated properties every day. In my district, the Brownfields program secured a $1.8 million cleanup effort in Carson, California. The funding is helping clean up the former Fletcher Oil and Refining Company site. It's a 36-acre property contaminated by oil in the soil and groundwater after decades of industrial activity. Because of this investment, the land can finally be put to productive use again. This site will become part of the Pure Water Southern California Project, one of the largest recycled water projects in the world. That means local jobs and more reliable clean water supply for our communities. Communities in Republican states depend on this program, too. In Maysville, Kentucky, Brownfields funding is helping turn an abandoned hospital site into housing. In Ranson, West Virginia, Brownfields funding is helping clean up all manufacturing sites so it can be turned into housing, shops, and jobs. This is what the Brownfields program does. It takes polluted land that has been sitting unused for years and it turns it into something that benefits the community. Cutting this program in almost half will not help working families. It will slow down cleanups. It's gonna delay projects, and it's gonna leave communities behind. We should be investing more in the Brownsville program, not less. Let's show the American people where our values are, which is in community. I urge my colleagues to reject this deproposed cut, and I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1971.254,
+   "end": 1986.176,
+   "text": "Are there further opening statements? Seeing none. Chair calls up H.R. 8739 and asks the Clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 1986.196,
+   "end": 2000.581,
+   "text": "H.R. 8739, a bill to amend the Comprehensive Environmental Response, Compensation, and Liability Act of 1980 with respect to the Brownfields revitalization funding and for other purposes."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2000.941,
+   "end": 2013.497,
+   "text": "Without objection, the first reading of the bill is dispensed with. The bill will be open for amendment at any point so ordered. Does anyone seek to be recognized on the bill? For what purpose does the gentleman from Georgia seek recognition?"
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_02",
+   "confidence": "low",
+   "start": 2013.657,
+   "end": 2015.521,
+   "text": "Mr. Chairman, I move to strike the last word."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2016.222,
+   "end": 2018.606,
+   "text": "The gentleman is recognized for five minutes to speak on the bill."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_02",
+   "confidence": "low",
+   "start": 2018.976,
+   "end": 2112.997,
+   "text": "Thank you, Mr. Chairman. Mr. Chairman, the Brownfields Revitalization for a Better Tomorrow Act is a critical piece of legislation that will bolster the program's previous successes while incorporating updates to address the nearly 450,000 brownfield sites still remaining across the country. 450,000. This legislation will ensure that we continue the progress we have made with the brownfields program while ensuring proper oversight and accountability. For example, it institutes a biannual requirement for the Inspector General to conduct reviews of audits of grants made under Section 104K and Section 128A of the Comprehensive Environmental Response, Compensation, and Liability Act. Brownfields are sites that often have pre-existing infrastructure that allows them to be easily transformed into facilities to produce energy-critical resources and much more. This bill requires EPA to develop and periodically upgrade guidance to assist other federal agencies in more efficiently issuing authorizations and conducting environmental reviews for projects on brownfield sites. It also updates the ranking criteria EPA uses to evaluate grant applications to facilitate the reuse of brownfield sites for critical infrastructure and the redevelopment of formerly military, of former military installations. I want to thank Chairman Guthrie for his leadership on this issue, and I urge my colleagues to support this bill. Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2114.998,
+   "end": 2119.46,
+   "text": "The gentleman from California, Mr. Ruiz, is recognized for five minutes."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 2119.76,
+   "end": 2326.792,
+   "text": "Mr. Chairman, thank you. I move to strike the last word. Brownfield sites, abandoned industrial facilities, old gas stations, dry cleaners, landfills are not just environmental hazards, they are economic wounds. And as a physician, I can tell you, you do not heal wounds by ignoring them. You clean them. You treat them. In my district alone, there are 14 known Brownfield sites. Together, they have received over $581,000 in EPA Brownfield funding, touching communities from Brawley to 29 Palms, from El Centro to tribal lands in Riverside County. And that investment goes further than the dollar figure suggests. Nationally, every dollar Brownfields funding has leveraged more than $42 billion in cleanup and redevelopment and generated over 220,000 jobs. Communities see roughly 10.6 jobs created per $100,000 spent. Applied to California's 25th district, our $581,000 could represent over $11 million in leveraged economic activity and more than 60 local jobs. That is federal seed money that multiplies into real opportunity for working families. We've already seen what that looks like. The La Sica property in Brawley, a long vacant contaminated site, was remediated and transformed into a thriving local car repair business. good paying jobs, renewed economic activity, restored community dignity, which brings me to what is happening right now. We know these sites cluster in economically distressed communities, places with higher poverty rates, higher unemployment, lower median incomes. That is a legacy of decades of industrial sitting decisions that consistently placed the heaviest burdens on the communities, less equipped to bear them. When we choose to cut funding from this program, we're making a choice about which communities matter. On March 4th, this very committee considered a Republican draft bill, the ones we're considering right now, the Brownfields Revitalization for a Better Tomorrow Act, that actually funded this program at $200 million. Only 10 weeks later, we are voting on a version of this same bill that cuts the Brownfields program by over $75 million. Same committee, same program, same people. My Republican colleagues found $1.5 trillion for defense and named a resolution, the Investing in Rural America Act. But today they can't find $75 million for a program that creates real jobs in real rural communities? This is not a budget decision. This is a values decision. If you stand for rural America, you fund rural America. You don't put its name on a bill one week and cut its lifeline to next. This has always been a bipartisan program, and this committee has always treated it this way. In its entire history, the Energy and Commerce Committee has never cut authorization funds for the Brownsfields until today. It is extremely disappointing that House Republicans are breaking that tradition and that the communities who will pay the price are the ones that can least afford it. And I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2329.789,
+   "end": 2337.536,
+   "text": "The Chair recognizes the gentleman from Kentucky, the Chairman of the full committee, for five minutes to speak on the bill."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 2337.856,
+   "end": 2417.33,
+   "text": "Thank you, Mr. Chairman. I would like to speak in favor of my bill, the Brownsville Revitalization Act for Better Tomorrow. The Environment Subcommittee has undertaken a deliberate process to develop the legislation we're considering today, including multiple hearings, meeting one-on-one with EPA states, local communities, and other stakeholders, and receiving feedback on a series of discussion drafts released earlier this year. This bill includes many bipartisan reforms, including identifying and prioritizing use of brownfield sites for needed infrastructure projects, increasing the dollar amounts for individual grant awards, updating how these funds can be used to better support cleanup and reuse of sites, and increasing oversight by the EPA Inspector General and the Government Accountability Office. While more work does remain ahead on authorization levels, to be clear, this bill does not cut the actual funding for the Brownfields program. The authorization levels, including in this legislation, reflect the most recent level of appropriations enacted by Congress, about $170 million in total. We will spend the authorization as what we are currently spending. The reforms in the bill are long overdue, and I appreciate the work that has gone into getting us this far, and I urge my colleagues to support this bill, and I yield back."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2426.291,
+   "end": 2617.596,
+   "text": "Thank you and let me say in all due respect to Chairman Guthrie, I understand that you're bringing the authorization levels down to the appropriations levels, but that is not what we should be doing. I mean, first of all, I don't believe we should defer to the appropriators. Oftentimes, they appropriate inadequately relative to the authorization levels that we set. But that shouldn't be the basis for our action. Our action should be based on what we think should be authorized and then we try, or at least I try, to get the appropriators to move as much as possible towards those authorization levels. So, you know, I don't want to be dictated by the appropriators, particularly when they're cutting the funding significantly below what I think we should be authorizing. The Brownfields program, as I said, is an economic lifeline for communities looking to clean up contamination and revitalize their neighborhoods. Since its inception, more than 42,000 Brownfield sites have been revitalized and made ready for development around the nation. These projects leverage nearly 230,000 jobs and more than $44 billion in economic development. Working together with the majority, we were able to increase grant amounts across the board tackle harder-to-reach sites, eliminate the cost-share requirements that made it difficult for small and disadvantaged communities to apply for grants, and broaden the scope of how you could use the grants to allow more flexibility for grantees as they tackle these complex sites. We even found common ground on a new program for small community technical assistance, increasing audits and reporting expanding the State Brownfields' inventories and making them public. But the problem is that those gains now take a back seat because of the funding cuts that were suddenly included in their bill, cuts from what Chairman Guthrie actually proposed in the initial bill. So this amount was not in the legislative dress, not in the bipartisan Senate bill, and not part of any negotiation or stakeholder agreements the over 75 billion dollar cuts and I understand they're cuts in authorization but that's what we deal with they run counter to on the broad understanding of the value of the program and its ability to spur economic development because everything about the Brownfields cuts is frankly disappointing. I just want to remind my colleagues that every dollar the federal government invests in the Brownfields program we get roughly twenty dollars back in economic return and showcasing the win-win scenario that the program produces. I just hope we can all agree that this program was more than worth every dollar we put into it, even though the bill today does not demonstrate that. I would urge the Chairman and my colleagues to come back to the table and fully fund this program at the levels necessary to get the work done. I can't support a bill that cuts a critical lifeline. for our districts so they can have access to the funds to remediate and redevelop former toxic sites and bring them back to economic use. And until that funding is restored, I'd urge my colleagues to oppose the bill. I yield back."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 2617.656,
+   "end": 2618.417,
+   "text": "Will the gentleman yield?"
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2618.597,
+   "end": 2619.177,
+   "text": "Yeah, of course."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 2619.397,
+   "end": 2688.917,
+   "text": "So I want to thank you for your remarks and for your support of the underlying policy of the bill. I understand our differences in the the authorization levels, but I do appreciate the hard work that you've done, our staff has done, and just wanna point out that we agree, I don't wanna put words in your mouth, we agree on the underlying policy, it's in the bill, the difference is the authorization levels, and this does reflect current House appropriations and intended to, that's House protocol, and reasonable minds can differ on what the appropriation authorization could be in this bill. We've heard repeatedly that the program is oversubscribed with significant interest with more quality of the applications that can be satisfied. We understand that. I would also note that the Senate is working on reauthorizing this program and is in fact considering a higher authorizational level than we're voting on today. So I know that we'll continue to work. We'll also work with the Senate and I look forward to working with you and our colleagues in the House and the Senate and we'll develop a bipartisan bicameral compromise that I believe in the end we can all support. So thank you and I will go back to you, Mr. Ranking Member."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2689.418,
+   "end": 2691.621,
+   "text": "I appreciate that. Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2691.661,
+   "end": 2702.095,
+   "text": "I yield back. Does anyone else wish to speak on the bill? A gentleman from New Jersey is recognized to speak on the bill for five minutes."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_08",
+   "confidence": "low",
+   "start": 2703.524,
+   "end": 2883.268,
+   "text": "Thank you, Chairman. EPA Brownfields is historically a bipartisan program that helps local leaders in New Jersey do incredible work to revitalize our communities and improve quality of life for working families. Brownfields funding helps turn landfills into community parks. It helps turn abandoned, contaminated industrial sites into affordable housing, new businesses, or even solar farms that provide our communities with cheap, clean energy. So I'm incredibly disappointed that at the 11th hour, Republicans have decided to cut the funding authorization for this program in half. They are tearing their backs on this program and the communities that need it to thrive, despite the fact that many local leaders and expert witnesses have told this committee that the program desperately needs additional resources, not less. Let me read some testimony from Mayor Bolage of Elizabeth, New Jersey, which I have the privilege of representing. When Mayor Bullock came before this committee in 2025, he called the Brownfield program, quote, a community game changer. But he also told this committee that, quote, the only downside is the majority of grant applications are not funded due to a lack of resources. And yet, for the first time in history of this successful bipartisan and popular program, Republicans are choosing to mark up a partisan bill and cut its funding. This is on top of other funding cuts that they've made in this Congress, cutting a trillion dollars from healthcare for Americans. And let's talk about what Republicans are willing to fund at historic levels. Republicans voted to create a $170 billion slush fund for ICE and immigration enforcement, which is being used to terrorize our communities and tear families apart. And apparently that was still not enough for House Republicans because just two weeks ago they voted to greenlight another $70 billion in funding for immigration enforcement. Republicans on this committee are also fine with writing a blank check for the Trump administration's war in Iran that was not authorized by Congress, a war that some estimates say has already cost $80 billion. And more recently, they've had nothing to say about whether taxpayers should foot the bill for the president's ballroom. or about a no-bid contract to pay the Lincoln Memorial's reflecting pool bright blue. That's just how disconnected House Republicans are from the priorities of the American people. So while I am glad to see many welcome reforms in this bill, including increased grant caps that will help our communities take on more ambitious projects and remediate more contaminated sites, I am also glad to see that Republicans threw out many of the worst ideas from their original discussion draft And I am a strong supporter of this program. As I said in March, I would be thrilled to work with my Republican colleagues on a bipartisan bill. Unfortunately, I cannot support unprecedented cuts to this program, cuts that will mean fewer affordable homes, fewer community parks, and less investment in communities like Elizabeth. House Democrats are going to continue to push for priorities that uplift communities across the country, that uplift the American people. But we're just waiting for our Republicans to come to the table and do the same. With that, I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2884.25,
+   "end": 2891.013,
+   "text": "Gentlemen, does anyone else wish to speak on the bill? Gentlemen from Florida, Ms. Soto is recognized for five minutes to speak on the bill."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2891.674,
+   "end": 3011.308,
+   "text": "Thank you, Chairman. You know, a lot of people may not realize in the training up until and through World War II, we had tens of thousands of soldiers come to Central Florida to train on their way to Europe to defend democracy and defeat the Nazis. Places like Pine Castle Bombing Range and Army Airfield hosted thousands of these soldiers over the years. And in the wake of this huge victory for our country and for the world, we saw brownfields throughout central Florida. These areas have become theme parks. Our airport and local neighborhoods and have flourished. But it took a lot of incentives to help move this along. When you're investing private dollars, it's a high risk going into a piece of land that might have been polluted. And when you get the environmental surveys, it's really uncertain what you might be facing. And so it's so important, this partnership between the government and with the local businesses to help incentivize reusing these brownfields. And the grant levels are low in this current bill. I do applaud the use of cost sharing for small towns. We've seen in central Florida that urban suburban areas have leveraged brownfield funds far more successfully than the rural areas because of the bar to entry. And so this pilot program also for rural communities will be helpful. We can do better. A $75 million cut when we were in the process of talking about a $250 million increase to the Brownfields Revitalization Program is something that we have to do better on. This is a great potential jobs bill if done right. And we're the authorizers. We're not subservient to the appropriators. We need to do what we think is right. Unemployment is rising, so is inflation, and so this is an opportunity for us to turn the corner and invest in our communities, especially to help revitalize communities that have been left behind. And with that, I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3014.135,
+   "end": 3049.511,
+   "text": "Anyone else wish to speak on the bill? I will recognize myself for five minutes. For clarity and accuracy's sake, there are no cuts in spending. What the bill does is match authorization to appropriated spending. We will continue to spend what we've been spending. I yield back. Are there any amendments? Seeing none, the question now occurs on adopting H.R. 8739. All those in favor say aye. Aye. Those opposed, no."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 3049.631,
+   "end": 3050.231,
+   "text": "No."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3050.931,
+   "end": 3063.377,
+   "text": "The ayes have it and the bill is adopted and forwarded to the full committee. Chair calls up H.R. 2145 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 3065.294,
+   "end": 3073.561,
+   "text": "H.R. 2145, a bill to establish a pilot grant program to improve recycling accessibility and for other purposes."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3074.561,
+   "end": 3090.334,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point so ordered. Does anyone seek to be recognized on the bill? For what purpose does the gentlelady seek recognition? Move to strike the last word. The gentlelady is recognized."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 3091.619,
+   "end": 3213.011,
+   "text": "Thank you Chairman Palmer for bringing up this important bill to mark up. As a representative from Iowa, I know firsthand the challenges rural communities face in accessing recycling services. Over 36 percent of Iowa households lack access to recycling, and that's over 450,000 families. This is an economic and a national security imperative. Iowa's manufacturing sector depends on recycled materials as feedstocks, yet we're watching China and other competitors purchase our scrap at above-market prices while our own factories struggle to source domestic materials. The data shows we're landfilling millions of tons of valuable manufacturing materials every year, materials that should be creating jobs and strengthening supply chains right here in America. In Iowa alone, we're capturing less than half of our aluminum cans and only 15% of our steel cans. And for information, 90% of American steel and aluminum is from recycled material. So that's not just waste, it's lost economic opportunity for our manufacturers and increased dependence on foreign suppliers. This challenge extends beyond traditional materials. We recycle and keep critical materials and critical minerals in American hands, not ship them overseas. That's why I've introduced the Recycling Infrastructure and Accessibility Act. Our IAA would establish a pilot grant program specifically targeting communities, like many in my district, those without a recycling facility within 75 miles. This bipartisan legislation has earned endorsements from industry leaders here today, environmental groups, and manufacturers who understand that recycling infrastructure is manufacturing infrastructure and that domestic material supply is economic security. I urge my colleagues on this committee to support our IAA and advance it to the full committee. Our rural communities, our manufacturers, and our economy cannot wait any longer for the infrastructure they need to keep American materials in American supply chains. Thank you, and I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3214.039,
+   "end": 3221.221,
+   "text": "If the gentlelady yells, does anyone else seek recognition? Mr. Carter from Louisiana is recognized for five minutes to speak on the bill."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3222.502,
+   "end": 3340.765,
+   "text": "Thank you, Mr. Chairman. I'm proud to co-sponsor H.R. 2145, the Recycling Infrastructure and Accessibility Act of 2025. This bill makes targeted common sense investments in the recycling programs that rural and underserved communities in Louisiana across this country desperately need. We know that recycling works when communities have access to it. But right now, too many of our communities have little to no curbside recycling, no drop-off facilities, and no path forward without federal support. This bill can change that. A recent study by the Recycling Partnership found that Louisiana and the Gulf Coast region are among the best in the country for end market for recycling and markets for recycling materials. We have large fiber mills as well as aluminum glass and plastic producers ready and waiting to buy what other communities collect. The demand and market are here right in our communities. What's missing is the infrastructure to get materials from our neighborhoods to those facilities. This bill will help close that gap. By investing in recycling infrastructure programs in rural and underserved areas, this bill fuels economic growth while serving our environment. It can put recyclable materials back in Louisiana's manufacturing, supply chain, creating jobs, and economic opportunity. Louisiana is ready. The market is ready. And it's time for Congress to make the investment in our communities, that we need to fuel this economic growth and build a cleaner, stronger community, cleaner, stronger environment. And I urge my colleagues to support this common-sense, well-needed bill. I yield."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3340.785,
+   "end": 3353.512,
+   "text": "The gentleman yields. Does anyone else seek recognition to speak on the bill? Are there any amendments? The gentleman from Colorado, Mr. Evans, is recognized."
+  },
+  {
+   "speaker": "REP. EVANS",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3354.011,
+   "end": 3358.294,
+   "text": "Mr. Chairman, I have an amendment at the desk RIAA underscore 01."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3359.635,
+   "end": 3361.116,
+   "text": "Clerk will report the amendment."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 3362.777,
+   "end": 3366.3,
+   "text": "Amendment to 2145 offered by Mr. Evans of Colorado."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3367.34,
+   "end": 3372.564,
+   "text": "Without objection the reading the amendment is dispensed with and the gentleman is recognized for five minutes in support of the amendment."
+  },
+  {
+   "speaker": "REP. EVANS",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3373.394,
+   "end": 3482.888,
+   "text": "Thank you, Mr. Chairman. This amendment to H.R. 2145, the Recycling Infrastructure and Accessibility Act, would add bipartisan provisions to harmonize the bill with legislation that's previously passed in the United States Senate. The amendment directs the EPA to coordinate with state, local, and tribal governments to collect data related to composting and recycling in the United States and to compile a nationwide inventory of materials recovery facilities every four years. Additionally, my amendment allows the EPA to develop a standardized estimated rate of recyclable materials that have been brought to recycling or composting facilities as well as an estimated annual national recycling rate. The intention is to arm the EPA with the data and authorization it needs to collaborate with states, cities, and tribes across America to help improve composting and recycling rates. By strengthening recycling systems and improving information collection on recyclable materials and composting, Congress can not only reduce reliance on landfills, but we can also enhance domestic manufacturing supply chains. In 2024, Colorado recycled just 15 percent of its municipal waste, lagging severely behind other states due to factors like mismanagement at the state level and isolated pockets of communities across our geographically diverse state. Policies like this can help address the lackluster recycling rate, create jobs, and improve the circular economy. As this subcommittee works to advance commonsense legislation to support the expansion of advanced recycling, I'm proud to offer this amendment to build on the great work my colleague from Iowa has done. I urge bipartisan support and yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3492.501,
+   "end": 3545.81,
+   "text": "There's no further discussion. The vote on the amendment occurs. All those in favor will signify by saying aye. All those opposed, nay. The ayes have it, and the amendment is agreed to. Are there further amendments? The question now occurs on adopting H.R. 2145 as amended. All those in favor say aye. Those opposed, no. The ayes have it. The bill is adopted and forwarded to the full committee. The staff has authority to make all conforming and technical changes. Committee stands adjourned."
+  }
+ ]
+}

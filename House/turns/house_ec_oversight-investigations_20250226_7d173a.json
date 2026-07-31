@@ -1,0 +1,2135 @@
+{
+ "key": "house_ec_oversight-investigations_20250226_7d173a",
+ "title": "Oversight & Investigations Subcommittee: \"Examining the Biden Administration\u2019s Energy and Environment Spending Push\"",
+ "chamber": "house",
+ "committee": "energycommerce/oversight-investigations",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 21,
+ "n_turns": 227,
+ "n_speakers": 21,
+ "unknown_word_share": 0.0,
+ "roster": {
+  "people": [
+   {
+    "name": "Gary Palmer",
+    "label": "REP. PALMER",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Oversight and Investigations",
+    "affiliation": "R-AL",
+    "evidence": "Thank you, Chairman Palmer, for bringing us together on this important hearing."
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "REP. GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "R-KY",
+    "evidence": "the chair of the full committee, the gentleman from Kentucky, Chairman Guthrie, for five minutes for an opening statement"
+   },
+   {
+    "name": "Yvette Clarke",
+    "label": "REP. CLARKE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Oversight and Investigations",
+    "affiliation": "D-NY",
+    "evidence": "The chair now recognizes the distinguished ranking member from New York, Ms. Clark, for five minutes for her questions."
+   },
+   {
+    "name": "Troy Balderson",
+    "label": "REP. BALDERSON",
+    "role": "member",
+    "title": "Vice Chairman of the subcommittee",
+    "affiliation": "R-OH",
+    "evidence": "the chair recognizes the vice chairman of the committee, the gentleman from Ohio, Mr. Balsam, for five minutes"
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "D-NJ",
+    "evidence": "the ranking member of the full committee, the gentleman from New Jersey, Mr. Pallone, for five minutes"
+   },
+   {
+    "name": "Nicole Murley",
+    "label": "MS. MURLEY",
+    "role": "witness",
+    "title": "Acting Inspector General",
+    "affiliation": "U.S. Environmental Protection Agency",
+    "evidence": "I'm Nicole Murley, the Acting Inspector General of the Environmental Protection Agency"
+   },
+   {
+    "name": "J. Alfredo Gomez",
+    "label": "MR. GOMEZ",
+    "role": "witness",
+    "title": "Director, Natural Resources and Environment Team",
+    "affiliation": "U.S. Government Accountability Office",
+    "evidence": "Mr. J. Alfredo Gomez, Director of Natural Resources and Environment Team in the U.S. Government Accountability Office"
+   },
+   {
+    "name": "Jonathan Black",
+    "label": "MR. BLACK",
+    "role": "witness",
+    "title": "Chief Advisor to the Inspector General, Office of Inspector General",
+    "affiliation": "U.S. Department of Energy",
+    "evidence": "my name is Jonathan Black. I currently serve as the Chief Advisor to the Inspector General of the Department of Energy's Office of Inspector General."
+   },
+   {
+    "name": "Frank Rusco",
+    "label": "MR. RUSCO",
+    "role": "witness",
+    "title": "Director, Natural Resources and Environment Team",
+    "affiliation": "U.S. Government Accountability Office",
+    "evidence": "Mr. Frank Rusco, Director at the National Resource Environment Team in the U.S. Government Accountability Office"
+   },
+   {
+    "name": "Morgan Griffith",
+    "label": "REP. GRIFFITH",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-VA",
+    "evidence": "Chair now recognizes gentlemen from Virginia. Mr. Griffith for five minutes for his questions."
+   },
+   {
+    "name": "Lizzie Fletcher",
+    "label": "REP. FLETCHER",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-TX",
+    "evidence": "The chair now recognizes the gentlewoman from Texas, Ms. Fletcher, for five minutes for her questions."
+   },
+   {
+    "name": "Randy Weber",
+    "label": "REP. WEBER",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-TX",
+    "evidence": "The chair recognizes the gentleman from Texas, Mr. Weber, for five minutes for his questions."
+   },
+   {
+    "name": "Paul Tonko",
+    "label": "REP. TONKO",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-NY",
+    "evidence": "The chair now recognizes the gentleman from New York, my friend Mr. Tonko, for five minutes for his questions."
+   },
+   {
+    "name": "Rick Allen",
+    "label": "REP. ALLEN",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-GA",
+    "evidence": "Chair now recognizes the gentleman from Georgia, Mr. Allen, for five minutes for his questions."
+   },
+   {
+    "name": "Lori Trahan",
+    "label": "REP. TRAHAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-MA",
+    "evidence": "Chair now recognizes the gentlewoman from Massachusetts, Ms. Trahan, for five minutes for her questions."
+   },
+   {
+    "name": "Russ Fulcher",
+    "label": "REP. FULCHER",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-ID",
+    "evidence": "The Chair now recognizes the gentleman from Idaho, Mr. Fulcher, for his questions."
+   },
+   {
+    "name": "Jennifer McClellan",
+    "label": "REP. MCCLELLAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-VA",
+    "evidence": "The Chair now recognizes the gentlelady from Virginia, Ms. McClellan, for five minutes."
+   },
+   {
+    "name": "Diana DeGette",
+    "label": "REP. DEGETTE",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-CO",
+    "evidence": "The chair now recognizes the gentlewoman from Colorado, Ms. DeGette, for five minutes for her question."
+   },
+   {
+    "name": "Buddy Carter",
+    "label": "REP. CARTER",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-GA",
+    "evidence": "Chair now recognizes the gentleman from Georgia, Mr. Carter, for his five minutes for his question."
+   },
+   {
+    "name": "Debbie Dingell",
+    "label": "REP. DINGELL",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-MI",
+    "evidence": "The chair now recognizes the gentlewoman from Michigan, Ms. Dingell, for five minutes for her questions."
+   },
+   {
+    "name": "Kathy Castor",
+    "label": "REP. CASTOR",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-FL",
+    "evidence": "the chair now recognizes the gentlewoman from Florida, Ms. Castor, for five minutes for her questions"
+   }
+  ],
+  "presiding": "REP. PALMER",
+  "notes": "The Ohio vice chairman's name is rendered variously as 'Mr. Balsam' and 'Vice Chairman Paulson' by the transcription; evidence best supports Rep. Balderson of Ohio. Ranking member 'Ms. Clark' of New York is Rep. Yvette Clarke. The hearing transcript begins mid-way through the subcommittee ranking member's opening statement, so the chair's own opening statement is not captured."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. CLARKE",
+    "confidence": "medium",
+    "evidence": "Opens the hearing sequence (turn ends at 0:00 just before Chairman Palmer recognizes Chairman Guthrie at 0:33), speaking as a Democratic ranking member ('Committee Democrats are standing up...', 'With that, Mr. Chairman, I yield back'), then takes a question round addressing Mr. Black and Ms. Murley about OIG staffing losses \u2014 the subcommittee ranking member's slot."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. PALMER",
+    "confidence": "high",
+    "evidence": "Presiding chair: 'Chairman now recognizes the chair of the full committee, the gentleman from Kentucky, Chairman Guthrie', 'I will now recognize myself for five minutes', many short procedural turns across the whole hearing."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. GUTHRIE",
+    "confidence": "high",
+    "evidence": "Speaks immediately after Palmer recognizes the full committee chair: 'Thank you, Chairman Palmer, for bringing us together on this important hearing... I look forward to working with this subcommittee as we work through this Congress', then questions Mr. Gomez about the greenhouse gas reduction fund."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. BALDERSON",
+    "confidence": "medium",
+    "evidence": "Begins 'Thank you for your time, Chairman Guthrie. I'd also like to thank you and Chairman Palmer for holding this hearing' \u2014 takes Guthrie's yielded time and later an early question round on DOE loan risk mitigation, consistent with the vice chairman."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "REP. PALLONE",
+    "confidence": "medium",
+    "evidence": "Fourth opening statement (after Palmer, Clarke, Guthrie/Balderson) as a Democratic leader attacking the hearing premise; Rep. Griffith later refers to 'my good friend, Mr. Pallone's hearing' remarks, matching this cluster's opening; also takes a full question round of all witnesses."
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "MS. MURLEY",
+    "confidence": "high",
+    "evidence": "'I'm Nicole Murley, the Acting Inspector General of the Environmental Protection Agency and the Chemical Safety and Hazard Investigation Board.'"
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "MR. GOMEZ",
+    "confidence": "high",
+    "evidence": "Witness opening on GAO work on EPA's $100 billion in IIJA/IRA funds, water infrastructure, EPA grants management workforce; addressed as GAO's EPA expert ('as you said, Congressman Tonko')."
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "MR. BLACK",
+    "confidence": "high",
+    "evidence": "'my name is Jonathan Black. I currently serve as the Chief Advisor to the Inspector General of the Department of Energy's Office of Inspector General.'"
+   },
+   {
+    "cluster": "SPEAKER_19",
+    "speaker": "MR. RUSCO",
+    "confidence": "high",
+    "evidence": "Witness opening on DOE's IRA/IIJA spending, Office of Clean Energy Demonstrations and Loan Programs Office; addressed as 'Mr. Rusco' by members asking about OCED recommendations."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. GRIFFITH",
+    "confidence": "high",
+    "evidence": "'in my district'... 'I'm proud of the work that this subcommittee did last Congress' (prior O&I chair), and refers to 'my good friend, Mr. Pallone'; first member question slot after the chair and ranking member."
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "REP. FLETCHER",
+    "confidence": "medium",
+    "evidence": "'thank you so much, Chairman Palmer. I'm glad to work with you and everyone here on this important subcommittee in this Congress' \u2014 Democratic member in the question slot right after Griffith, pressing on conflicts of interest and EPA staffing."
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "REP. WEBER",
+    "confidence": "high",
+    "evidence": "'Texas is leading the way to unleash American energy'... X-Energy/Dow facility 'on the Texas Gulf Coast just south of my district' \u2014 Republican from Texas."
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. TONKO",
+    "confidence": "high",
+    "evidence": "Focus on drinking water infrastructure and NNSA firings; witness Gomez responds 'as you said, Congressman Tonko, a big infusion of funds to the state revolving funds.'"
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. ALLEN",
+    "confidence": "medium",
+    "evidence": "'Thank you Chair Palmer for holding this important oversight hearing' \u2014 Republican pressing on EPA environmental justice grant audits and the $36 trillion debt; occupies the question slot corresponding to Mr. Allen."
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "REP. TRAHAN",
+    "confidence": "medium",
+    "evidence": "Democratic member referencing her remarks 'At a Commerce, Manufacturing, and Trade subcommittee hearing earlier this month' and questioning Mr. Rusco on GAO's OCED recommendations; fits the Trahan slot in the question order."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. FULCHER",
+    "confidence": "high",
+    "evidence": "'in my state as is not uncommon in the West... the federal footprint is so large two-thirds of our landmass' and DEQ references \u2014 Idaho; Gomez had cited Idaho/Region 10 in answering him."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. MCCLELLAN",
+    "confidence": "high",
+    "evidence": "'over 300,000 federal employees in Virginia, where I represent' \u2014 Democratic member from Virginia."
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "REP. DEGETTE",
+    "confidence": "high",
+    "evidence": "'Mr. Carter and I, he's the chair, and I'm the ranking member of the health subcommittee' and funding 'frozen in Denver, which is my district.'"
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "REP. CARTER",
+    "confidence": "high",
+    "evidence": "'I appreciate you giving me the opportunity to wave on'... 'In my own state, the state of Georgia, the Biden EPA handed out $2 billion... to the Stacey Abrams-backed group Power Forward Communities.'"
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. DINGELL",
+    "confidence": "medium",
+    "evidence": "Single long Democratic turn immediately following the Georgia Republican: 'I love my colleague from Georgia. He and I are working on many things together' \u2014 matches the Dingell slot in the question order."
+   },
+   {
+    "cluster": "SPEAKER_20",
+    "speaker": "REP. CASTOR",
+    "confidence": "medium",
+    "evidence": "Final Democratic questioner pressing Murley and Black on the 'illegally fired 19 inspectors general' and illegally withheld grant funds; corresponds to the last member slot (Ms. Castor)."
+   }
+  ],
+  "notes": "Clarke (SPEAKER_00) vs. Pallone (SPEAKER_11) is inferred from opening-statement order (Palmer, subcommittee ranking member, full committee chair Guthrie, full committee ranking member Pallone); both are Democratic leadership voices with an opening plus a question round, so the pair could in principle be swapped. SPEAKER_08 ends with 'I yield back Mr. Chairman. Chair recognizes' \u2014 a short bleed of Chairman Palmer's next words into that cluster. Similarly, several member clusters include brief witness replies (e.g., SPEAKER_18 and SPEAKER_03 quote answers) from crosstalk over the microphone."
+ },
+ "turns": [
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 0.111,
+   "end": 31.77,
+   "text": "the Constitution and to our constituents. Committee Democrats are standing up for both by demanding that the will of Congress be followed and that programs benefiting our communities be implemented. Donald Trump and Elon Musk must be accountable for the suffering they are inflicting on American workers and working families, and we cannot let them stand in the way of the better future that DOE and EPA programs are set to deliver. With that, Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 33.11,
+   "end": 40.635,
+   "text": "Chairman now recognizes the chair of the full committee, the gentleman from Kentucky, Chairman Guthrie, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 40.855,
+   "end": 174.126,
+   "text": "Thank you, Chairman Palmer, for bringing us together on this important hearing. I look forward to working with this subcommittee as we work through this Congress. Last Congress, the committee and government watchdogs highlighted alarming developments as the EPA and DOE began rolling out new and expanded programs in distributing funding. One program that encapsulates a lot of our concerns with this new program is EPA's greenhouse gas reduction fund. In April 2024, The Biden administration announced the awarding of $5 billion to the Coalition for Green Capital. Yes, that's $5 billion. According to IRS tax forms, this organization had revenue of less than $3.5 million in 2023. Providing such large infusion of capital, more than 1,400 times the organization's revenue in 2023, raises concerns and the ability of the organization to properly manage the volume of funding is something we are going to look into. I hope President Trump looks into it. I'm sure he will. I hope Elon Musk looks into it. I will guarantee you this committee will investigate this. This is just one example where a large amount of funding went into an organization based on the facts before us does not have a demonstrated history of managing such large amounts of money. The committee has highlighted some of the funding recipients are led by political allies of the Biden administration, raising questions over whether they were rewarded funds because they were the most deserving applicant or if funding decisions were driven by other factors. Despite these concerns in the final months of the Biden administration, there is a push to get money out the door as fast as possible, potentially at the expense of proper due diligence without the right safeguards in place. Today's hearing continue our efforts to ensure that the people's money is sound and we're not funding our foreign adversaries that we're safeguarding safeguarding taxpayer dollars from self self-dealing collision and fraud. I will tell you, I do hope the Trump administration, I hope Doge looks into this, and like I said, I will guarantee you this is the beginning of us looking into it. And I will yield to the Vice Chairman for the remainder of my time."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 176.027,
+   "end": 266.381,
+   "text": "Thank you for your time, Chairman Guthrie. I'd also like to thank you and Chairman Palmer for holding this hearing today. It's vitally important that this subcommittee conduct proper oversight of the billions of dollars spent on the Democrats' Green New Deal policies over the last four years. The infrastructure bill and the IRA provided approximately $100 billion in supplemental funding to the EPA. That's more than 10 times the funding level for the EPA's annual budget. And just a month before President Trump took office, the Office of the Inspector General for the Department of Energy reported that the department's loan program office was administering more than $385 billion in new loan authority without an effective system in place to manage organizational conflicts of interest. In fact, the OIG even recommended the Department of Energy pause all of its loan and loan guarantee reviews. We've all seen the lengths of the Biden administration went in order to hand out cash to far-left activist groups. They even went so far as to give $2 billion to a group called Powered Forward Communities. This organization reported just $100 in revenue for the entirety of 2023, but President Biden's EPA thought they were worthy of $2 billion in taxpayer dollars. I'm grateful the Trump administration has taken action to ensure we're properly reviewing the funding and loan programs and root out waste, fraud, and abuse at the Department of Energy and EPA. I'd also like to thank all of you for being here today, and I look forward to hearing what you're doing to shine a light on the spending spree. Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 268.483,
+   "end": 273.466,
+   "text": "The chair now recognizes the ranking member of the full committee, the gentleman from New Jersey, Mr. Pallone, for five minutes."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 274.247,
+   "end": 513.947,
+   "text": "Thank you, Mr. Chairman. I have to say I'm genuinely shocked that we're having this hearing today. It was talked about self-dealing. When I go home, the only self-dealing I hear about is from my constituents is the self-dealing by Elon Musk. If they were going to hear about self-dealing, we certainly should hear about what he does and his self-dealing. I mean, Congress is often accused of being out of touch and out of step with the American people, but this hearing is a perfect example of that. At a time when President Trump and Elon Musk are stealing funds approved by Congress for the American people and indiscriminately firing inspector generals and hundreds of thousands of public servants, Republicans are holding a hearing today examining former President Biden's energy and environment investments. Now, the Republicans invited the offices of inspector general for both the Department of Energy and the Environmental Protection Agency, but the seats before us today would traditionally be filed by the inspector generals of the two agencies. After all, these are the Senate-confirmed officials charged with ferreting out waste, fraud, and abuse in these agencies, but they both cannot testify today because they were fired by President Trump at the end of his first week in office. So Trump's purge of these inspector generals was illegal. The law requires that Congress be notified before an Inspector General is terminated and that a justification be provided to Congress in writing. The message from Trump's firing of these two Inspector Generals and many others is clear. It's not that he didn't like that particular people responsible for looking for waste, fraud, and abuse because he filed all the IGs. It's simply that he doesn't think anyone should be permitted to oversee the federal government while he is the President of the United States. And my Republican colleagues apparently agree. There's silence in the face of the termination of so many inspectors' general and key federal workforce speaks volumes. Earlier this month, we urged Republicans to hold a hearing on President Trump's sweeping purge of IGs throughout the federal government. but to date they've refused and yesterday committee republicans opposed an amendment to the committee's oversight plan to ensure the independence of inspector general so they can continue to fulfill their legal responsibility to conduct nonpartisan and objective oversight And all this Republican inaction demonstrates that committee Republicans are simply paying lip service to investigating waste, fraud, and abuse. They would rather play politics and actually conduct productive oversight. In fact, Republicans have wasted two years and held over 20 hearings looking for any excuse to gut investments in American manufacturing and workers. Today's hearing is Republicans' latest attempt to smear programs that help American workers and working families after they fail to find any evidence of waste, fraud, and abuse. Now, while Republicans are playing politics, Democrats are fighting to protect the historic investments we made through the bipartisan infrastructure law and the Inflation Reduction Act. These investments are creating new good-paying jobs, lowering costs for American families, and improving our energy security. They'll improve our ability to out-compete China, build our American manufacturing, and reduce our reliance on supply chains controlled by America's adversaries. This hearing is not about oversight or accountability. Instead, it's another effort by Republicans that justifies stealing investments from American communities in order to pay for tax cuts for billionaires and big corporations. They're also pushing ahead with their attempts to strip health care away from millions of Americans by cutting at least $880 billion from Medicaid. I firmly believe that this committee has an obligation to conduct robust oversight of the agencies within its jurisdiction. But with all the fires and chaos that Trump and Musk are intentionally starting in these agencies, it's ridiculous that this is what Republicans are choosing to conduct oversight on today. So they remain complicit with their silence, and we'll keep calling it out. But with that, Mr. Chairman, I yield back the balance of my time."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 514.961,
+   "end": 628.538,
+   "text": "We now conclude with the member opening statements. The chair would like to remind members that pursuant to the committee rules, all members opening statements will be made part of the record. We want to thank all our witnesses for being here today and taking time to testify before the subcommittee. Each witness will have the opportunity to give an opening statement followed by a round of questions from the members. Our witnesses for today are Ms. Nicole Murley, Acting Inspector General at the U.S. Environmental Protection Agency, Mr. J. Alfredo Gomez, Director of Natural Resources and Environment Team in the U.S. Government Accountability Office, Mr. Jonathan Black, Chief Advisor for Strategic Planning Program Oversight, Office of the Inspector General at the U.S. Department of Energy, and Mr. Frank Rusco, Director at the National Resource Environment Team in the U.S. Government Accountability Office. You are aware that the committee is holding an investigative hearing, and when doing so, has had the practice of taking testimony under oath. Do you have any objection to testifying under oath? The chair then advises that you are under the rules of the house and the rules of the committee and you're entitled to be accompanied by counsel. Do you desire to be accompanied by counsel during your testimony today? In that case, if you would please rise and raise your right hand, I will swear you in. Do you swear that the testimony you're about to give is the truth, the whole truth, and nothing but the truth? You're now under oath and subject to the penalties set forth in Title 18, Section 1001 of the United States Code. Let me get to the right page. With that, we will now recognize Ms. Murley for five minutes to give an opening statement."
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 631.448,
+   "end": 919.678,
+   "text": "Good morning, Chairman Guthrie, Chairman Palmer, Ranking Members Palone and Clark, and members of the subcommittee. I'm Nicole Murley, the Acting Inspector General of the Environmental Protection Agency and the Chemical Safety and Hazard Investigation Board. Thank you for the opportunity to testify today. I appreciate your long-standing support of the EPA Office of Inspector General as we work to prevent and detect waste, fraud, and abuse in EPA and CSB programs and operations, and drive improvements in efficiency and effectiveness. In line with that mission today, I will discuss our concerns regarding oversight of more than $40 billion that EPA received under the Inflation Reduction Act. While the EPA OIG has not received dedicated funding to oversee these programs, we have observed trends in our ongoing oversight of the EPA's Infrastructure Investment and Jobs Act operations, as well as our broader oversight work for which we forecast risks for IRA funding. The EPA OIG has repeatedly flagged systemic issues regarding the agency's internal controls, particularly data quality and the management and oversight of federal funding recipients, such as grantees. Two years ago, we warned that these issues could undermine the EPA's IIJA operations, and as I sit before you today, those warnings have come to pass. For example, last fall, Our office found that the EPA did not take reasonable measures to verify the state-submitted data it used to allot billions of IIJA dollars to states for lead service line replacement. For two states alone, we identified nearly $1 billion in questioned costs and funds put to better use. In another example, we found that the EPA did not adequately monitor the deployment status and the use of over $836 million of rebates for its 2022 Clean School Bus Rebate Program. Furthermore, although the deadline for completing the projects was October 2024, as of February 2025, only 43% of the buses funded by those rebates have been delivered to schools. Reviews of these programs yielded nearly $2 billion in monetary impact. With our unique authority, our independence, and our expertise, we are confident that we could bring the same level of impact and oversight to the agency's IRA programs. And we believe the issues that we've observed in our IIJ oversight are red flags for problems that could be lurking in IRA programs, where from an oversight perspective, These risks are magnified. The IRA created a paradigm of new funding, new recipients, new initiatives, and a more complex financial transaction stream. In addition, most IRA funds have very tight expiration dates. The agency's push to meet those statutory deadlines creates concerns regarding whether proper internal controls have been employed to vet funding recipients and project proposals and to monitor recipient use and management of those funds. The risks are heightened by the fact that unlike the IIJA, the IRA does not include funding for EPA OIG oversight. We have already received reports of waste, fraud, and abuse related to IRA programs, as well as allegations of retaliation from whistleblowers coming forward to report these issues. While we are tapping into our core budgetary resources to investigate these complaints, without dedicated resources, we are limited in our ability to conduct a more robust oversight. I deeply appreciate the ongoing efforts of both the House and the Senate to secure dedicated resources for this crucial work. In the meantime, we will strive to provide oversight within our existing budget. Early on, we focus on prevention to help the agency consider safeguards from the outset, rather than scrambling to recover mismanaged or misused money after the fact. We briefed more than 1,000 EPA employees and stakeholders on fraud prevention and mitigation strategies. We also raised questions for the agency to consider regarding due diligence reviews, monitoring of grantees and subgrantees, and screening for potential conflicts of interest. With roughly 93% of the EPA's IRA funds obligated, our focus is now detection. In addition to ongoing investigative work, we will leverage data analytics to proactively detect potential fraud. We've initiated an audit to determine whether an EPA contractor that received $147 million in IRA and IIJA funded contracts has complied with federal and contract requirements. And our team is prioritizing additional IRA oversight work focused on grantee and subrecipient capacity and the EPA's vetting process for awards. The examples I've shared today are a cautionary tale of systemic issues reaching across EPA programs that we have noted for years. With a vital mission to protect human health and the environment and more than 1 billion taxpayer dollars at stake, it's essential to learn from the past. We are confident that with the continued support of Congress and the administrator's commitment to tackling waste, fraud, and abuse, we can help the EPA make meaningful improvements. Thank you, and I look forward to answering your questions today."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 920.69,
+   "end": 924.992,
+   "text": "Chair recognizes Mr. Gomez for his testimony."
+  },
+  {
+   "speaker": "MR. GOMEZ",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 925.913,
+   "end": 1227.144,
+   "text": "Chairman Palmer, Chairman Guthrie, Ranking Member Clark, Ranking Member Pallone, and members of the subcommittee, good morning. Thank you for the opportunity to discuss our work on how the EPA is using over $100 billion provided by the Infrastructure Investment and Jobs Act and the Inflation Reduction Act. The IIJA included over $60 billion for EPA, We have been focused on the $50 billion that went to water infrastructure and other investments. The IRA included about $41.5 billion in funding for greenhouse gas reduction and other programs. This new funding is a significant increase for EPA's average annual budget of about $8.8 billion per year. My statement today is based on several issued reports and on observations from our ongoing work on how EPA is using and overseeing the IRA funds. Specifically, my statement discusses the status of EPA's IIJA water-related funds and the IRA funds. The IIJA provided EPA with over $43 billion for state revolving funds and an additional $7 billion for other water-related investment. This funding is being allocated to the states using formulas that are set in law, and this is the same process that EPA uses to award baseline funds for the Clean Water and Drinking Water State Revolving Fund programs. Through these programs, states can make loans for wastewater and drinking water infrastructure projects. In our prior work, we have identified the need for better financial indicators that show the growth of these programs and ensure the sustainability of the funds. Last year, we also recommended that Congress consider revising the formula for the Clean Water State Revolving Fund program. The formula has not been significantly updated since 1987, when it was first put into place. A revised formula would better align with the program's goals, and a panel of experts we convened recommended a formula that is based on states' clean water needs, as well as population, and poverty would be better. Now switching gears, the IRA provided EPA with about $41.5 billion for grants and other investments to reduce greenhouse gas emissions and enhance climate resilience. Our analysis of provisional EPA data shows that the agency obligated nearly all of the funds and about half was expended. The IRA directed EPA to establish several new grant programs and support other efforts. The largest amount was $27 billion for the greenhouse gas reduction fund. To implement the fund, EPA created a new program office and established three subprograms. The first subprogram is a $14 billion national clean investment fund awarded these grants to three recipients to establish financial institutions that provide financing for low and zero emissions technology projects. Now the second subprogram is the $6 billion Clean Communities Investor Accelerator, which awarded grants to five recipients, provided funding and technical assistance to community lenders in low-income and disadvantaged communities for financing low-emission projects. EPA officials stated that nearly all of the $20 billion for these two subprograms has been obligated and expended by depositing the funds with a commercial bank. This bank is acting as EPA's financial agent and is to provide commercial banking and financial services for the awardees. While financial agents have been used in other parts of the federal government, this differs from EPA's customary funding model. EPA also determined that it would need 74 full-time equivalents to oversee the new program, and at this juncture, it has 38 total staff that oversee the grantees, EPA also has 20 grant specialists that help support this and other programs. Now, similar to other grants, the agency's oversight of these grant recipients includes several reporting requirements, for example, reporting progress on outputs and outcomes. In summary, we have reported that there are risks involved with major new programs, especially when funding is awarded on a compressed schedule. At this point, EPA has stood up programs and issued awards, and now their emphasis turns to monitoring and overseeing those awards. Monitoring existing awards may require different skills and expertise than evaluating award applications. Our ongoing work will assess EPA's process for making spending decisions and its oversight of these monies. Chairman Palmer, Ranking Member Clark, and members of the subcommittee, this completes my statement. I'd be happy to answer questions."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1228.444,
+   "end": 1231.365,
+   "text": "Chair, I recognize Mr. Black for his testimony."
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 1234.506,
+   "end": 1551.314,
+   "text": "Okay, I think I've got a red light. Chairman Palmer, Vice Chairman Paulson, Ranking Member Clark, and members of the subcommittee, my name is Jonathan Black. I currently serve as the Chief Advisor to the Inspector General of the Department of Energy's Office of Inspector General. My portfolio of work involves oversight over the Infrastructure Investment and Jobs Act and the Inflation Reduction Act and the various programs that the Department of Energy has stood up for those acts. Thank you for inviting me to testify today in the oversight work that the Department of Energy's Office of Inspector General is performing regarding the Department's Loan Programs Office. In July 2022, the OIG warned in a special report about the risks for potential conflicts of interest and undue influence in the LPO. Also, we raised concerns with fast-moving funds before this very subcommittee in March of 2023. By my accounting, the Infrastructure Investment and Jobs Act, the Inflation Reduction Act, and the 2023 Consolidated Appropriations Act authorized an estimated $385 billion of expanded loan authority in the LPO. I appear before you today to report that the OIG now observes potential problems regarding, one, conflicts of interest, two, accelerated loan closures, and three, concerns identified in our loan file reviews. One, the OIG reported that the LPO has not implemented controls sufficient to properly manage organizational conflicts of interest. This poses a significant risk for fraud, waste, and abuse. The LPO contracts with more than 300 personnel to assist with loan due diligence with expertise in legal, engineering and technical, market analysis, and finance and credit. Also, prospective borrowers provide the LPO with third-party expert reports covering the same subject areas. In the OIG's December 2024 report, we found that the LPO does not ensure that contracting officers identify and evaluate potential conflicts of interest for the third-party experts. Proper management of conflicts of interest requires identifying all parties involved in the process on both sides of the transactions. Federal stewards have an affirmative obligation to do so, but this was not done. Also, the LPO did not ensure that the contracting officers adequately track conflict of interest disclosures and waiver requests and did not share and cross-check that information with appropriate parties across multiple divisions of the LPO. Accordingly, the LPO appears to have functionally abandoned any responsibility for neutralizing or mitigating conflicts of interest. LPO's support service contractor was unable to show the OIG records to indicate that it had provided training to its due diligence experts as to what constitutes a conflict of interest, what disclosures, what mitigation steps, and what other measures may be needed. How can these outside experts know what constitutes a conflict of interest if they were not even trained on these requirements? To their credit, the current department leadership acknowledges the risks associated with these issues that we have identified and has paused all new loan closures and has developed and begun to implement corrective action plans to address the weaknesses identified in our December 2024 report. Two, fast-moving funds. Between November 2024 and the first three weeks of January 2025, the Department has accelerated the approval of its loans, as shown in my written statement. To be clear, during December and January, LPO completed $46 billion of new loans. The increase in pace underscores our concerns about whether it is possible to conduct robust due diligence to protect the tax dollars under such time pressures. Three, the OIG has hired outside experts to help us review two recently completed loan agreements. For both of these projects, LPO had hired its own outside experts to identify and articulate serious red flags that they identified before the loans were closed, including multiple major risks that call into question the project's financial and performance viability. Also, LPO employs certain risk mitigation strategy for these major loans. One mitigation measure involves structuring in guaranteed sales agreements in order to assure revenue for the project. Other mitigation measures involve structuring in construction contract terms and commitments that are written in a way to help minimize the risk for cost overruns. For the two projects we examined, LPO's own expert advisors duly identified and called out the loan applicant's mitigation measures as being insufficient that may pose risks to the viability of the financial side of the project, and these often covered only 25 percent or less of the needed revenue protection or cost control. Further, the mitigation measures were largely arranged with related parties, oftentimes relying upon shaky financial positions. In looking through the Credit Review Board meeting minutes, they indicate a willingness to approve loans despite these risks. Also, we observed that the LPO did not update some of their data and analysis for evolving market conditions and changes in the political landscape that may inform the long-term prospects for repayment of these loans. In closing, I would like to recognize the bipartisan efforts of this subcommittee to provide oversight for the Department's Loan Program Office. Thank you for your continued support for the independent oversight that the OIG does to advance transparency and to prevent and detect fraud, waste, and abuse. I appreciate the opportunity to testify, and I look forward to your questions."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1552.395,
+   "end": 1555.635,
+   "text": "Chair now recognizes Mr. Rusco for his testimony."
+  },
+  {
+   "speaker": "MR. RUSCO",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 1557.896,
+   "end": 1841.19,
+   "text": "Thank you, Chairman Palmer, Ranking Member Clark, and members of the subcommittee. Thank you for the opportunity to speak about our work on DOE's IRA and IIJA spending. My testimony today focuses on two DOE offices that each received a lot of money from the IIJA and IRA. DOE's Office of Clean Energy Demonstration, or OSED, was created in 2021 and manages demonstration projects in eight different areas, including hydrogen hubs, carbon capture and sequestration, and advanced nuclear projects. The money funding these projects came from the IIJA, about $22 billion, and the IRA, about $5 billion. Through September 2024, OSED had awarded almost $19 billion. Most of this went to four areas, including $10 billion for industrial decarbonization and carbon capture projects, $8 billion for regional hydrogen hubs, and $1 billion for advanced nuclear projects. Since October 2024, OSED approved another $6.6 billion, mostly to hydrogen hubs and industrial decarbonization processes. Only a small amount of the committed money has actually gone out the door. And the remainder will depend on projects meeting milestones, including passing independent cost reviews. The private sector companies receiving these awards have a lot at stake in ensuring their success because OSED money is matched by private sector partners. When we audited OSED in 2023 and 2024, we found that the office had adhered to a number of recommendations we had made regarding past DOE carbon capture and advanced nuclear demonstration projects. OSED also brought in a large number of new employees and contractors from the private sector to build the expertise to evaluate applications for awards. However, we also found that OSED could improve its procedures by better defining its goals and developing metrics to measure progress and by developing a strategic workforce plan to ensure it maintains the right number of employees with the right skills going forward. DOE's Loan Programs Office, or LPO, oversees loans and loan guarantees across five different programs, including auto manufacturing, nuclear power, biofuels, and renewable power. LPO first issued a loan in 2009 using money from the Recovery Act. More recently, LPO received about $370 billion in loan making authority, most of it from the IRA. $290 billion of that authority expires in 2026, and another $60 billion expires in 2028. In total, to this date, LPO has made loans or loan guarantees equal to about $67.5 billion. Of that amount, $24.4 billion was awarded in the last quarter of 2024, and about $25 billion was awarded in January 2025 alone. We will be conducting future work looking at the LPO's overall processes, but I can say today that my biggest concern for the LPO is the rapid and increasing pace of loans that were issued in the last four months. As we have testified before to this committee, we get concerned when agencies have a lot of money to spend and a short amount of time to spend it. We will continue to monitor both OSED and LPO going forward. It is important to note that for both OSED and LPO awards, the money typically goes out in tranches as projects successfully pass milestones and meet financial viability conditions set in the terms of awards. To make sure future money is spent wisely, it is essential that both programs have staff with the right skills to evaluate the milestones and financial viability of projects that have already received awards. Often this will require contracting out for expertise that the agencies do not possess in the right quantities to handle all the work. In recent weeks, both offices have lost staff and the services of contractors as a result of resignations, dismissals, and spending freezes. As we perform our ongoing oversight, we will be evaluating how the offices respond to these and other changes to ensure that further money to awardees is spent wisely. Thank you. I'll be happy to answer any questions the subcommittee has."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1842.557,
+   "end": 1853.221,
+   "text": "Thank you for your testimony, and we will now move into the question and answer portion of the hearing that the chair recognizes the vice chairman of the committee, the gentleman from Ohio, Mr. Balsam, for five minutes."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 1854.682,
+   "end": 1986.591,
+   "text": "Thank you, Mr. Chairman. Thank you all for being here today. It's clear that the Biden administration was trying to get as much money out the door as possible before President Trump's inauguration. For example, a senior Biden administrator official was quoted saying in early December of twenty twenty four that the administration was on track to exceed its goal of obligating over 80% of available IRA grant funding by the end of Biden's term. Moreover, former Secretary Jennifer Granholm was quoted in October 2024 as saying that she is racing to commit funding and get contracts signed. Many of us are also familiar with the video in which a special advisor for implementation within the Biden administration's EPA was caught on camera saying that It's truly like we're on the Titanic. We're throwing gold bars off the edge. The special advisor also said that they were trying to get this money out as fast as possible before they come in and stop it all. It is clear from the video that the individual was referring to the Trump administration. Given these remarks, comments, excuse me, I want to focus my questions on how the desire to push money out quickly extended to DOE's Loan Programs Office. My questions will be directed to you, Mr. Black. Your testimony notes that between November 2024 and January 2025, the Department appears to have accelerated its processing and approving of loan guarantees that were under review. Specifically, as you stated, that between December 2024 and January 2025, the DOE Loan Programs Office completed loans worth more than $46 billion. Your testimony also has a chart that shows from March 2022 to August 2024, there were five loans closed as compared to 20 loans closed in the last five months of the Biden administration. Your testimony notes that the increase in pace underscores concerns about whether it's possible to conduct robust due diligence to protect taxpayer dollars under such time pressures. Can you elaborate on that statement?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 1988.152,
+   "end": 2025.015,
+   "text": "Certainly. Yes, the numbers of loans closed, as represented in the written statement, do indeed indicate that there was an accelerated attempt to close those deals that were under review by the LPO. The limited work that the Office of Inspector General did on the two file reviews that we went to so far in depth seemed to indicate that there was a tolerance that the LPO leadership had for accepting risk that may not be fully protective of the taxpayer interests."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 2028.493,
+   "end": 2055.138,
+   "text": "Thank you. You also mentioned in your written testimony that your office was looking into some of the risk mitigation measures, or lack thereof, we've touched on that, regarding two recently completed loans. I understand you cannot discuss the specifics cases under review, but can you elaborate more on some of these risk mitigation strategies and explain how pressure to expedite a loan or loan guarantee could impact having the appropriate risk mitigation measures in place?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 2055.998,
+   "end": 2126.23,
+   "text": "Certainly. One of the common things that the large capital financing energy construction project industry has is to try to write in guaranteed sales agreements, they call them off-take contracts, to assure that the project that is borrowing a billion dollars or more has guaranteed accounts receivable, guaranteed sales, so as to finance and service the loan going forward. The more you can lock down as far as revenue is concerned, the safer the project financial viability is and the safer the taxpayer is protected from risk of default. Similarly, they have these risk mitigation measures structured on the cost side where they have construction contacts, terms and conditions that seem to lock down and guarantee that cost overruns don't occur during construction. And so this indeed was engaged in, these kind of strategies were engaged in by the LPO, but for the two files that we reviewed, we found that there was very minimal guaranteed sales agreements and very minimal cost controls on the construction side to control costs."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 2127.911,
+   "end": 2139.753,
+   "text": "Thank you. A follow-up to that, and you've answered some of this, but are there any other stages of loan approval or negotiation processes that can be impacted by the pressure to close loans quickly? And you have about 15 seconds."
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 2141.333,
+   "end": 2159.461,
+   "text": "The due diligence process that the LPO goes through is rather extensive and they have some world-class experts commenting to and helping the LPO with this decision-making process and our overriding concern is that the LPO may not have given appropriate consideration to those results."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 2159.902,
+   "end": 2163.003,
+   "text": "Thank you very much. I yield back Mr. Chairman. Chair recognizes"
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 2170.092,
+   "end": 2176.737,
+   "text": "The chair now recognizes the distinguished ranking member from New York, Ms. Clark, for five minutes for her questions."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 2176.937,
+   "end": 2253.534,
+   "text": "Thank you very much, Chairman, and I thank our panel of experts for appearing here today. In calling this hearing to criticize EPA and DOE programs, Republicans are ignoring the extreme actions that this administration has already taken to sabotage these programs and prevent President Trump from being held accountable. We should be hearing from the Senate-confirmed Inspector General for DOE and EPA, but we are not, because last month, Donald Trump fired them. In the middle of the night and after less than a week in office, Trump fired at least 19 Inspector Generals without providing any notice or justification to Congress, as the law requires. Trump had even handpicked the DOE and EPA Inspector General before. excuse me, during his first administration, making their removal even more absurd. My first question is for Mr. Black. I understand that the deputy inspector general who would normally step in as the acting IG also left DOE OIG last week. And I've been told that your last day with DOE OIG is this Friday. Is that correct?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 2253.755,
+   "end": 2254.255,
+   "text": "That's correct."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 2255.732,
+   "end": 2295.437,
+   "text": "I've also learned that 39 DOE OIG staff chose to take this deferred resignation program that was pressed on them. This represents 13 percent of DOE OIG staff, including five senior executive staff. Is that also correct? Yes, your numbers are accurate. Thank you. Ms. Murley, obviously the former Inspector General Sean O'Donnell was unceremoniously fired by Donald Trump, but has your office also experienced departures of personnel and hiring challenges recently?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 2297.164,
+   "end": 2318.43,
+   "text": "We have not experienced departure of personnel, however, we had, I have the number, I think it's 32 individuals in various stages of the hiring that were frozen as part of the hiring action, and a total of 32 individuals, or 23 individuals who responded to the deferred resignation program, and we're still evaluating the impact of that on our ongoing work."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 2319.23,
+   "end": 2383.042,
+   "text": "Thank you. It is simply outrageous that the committee Republicans have called today's hearing to attack programs. They have thoroughly investigated for years without finding any evidence of wrongdoing, yet remained silent about the immense risks being created by the Trump administration's all-out assault on agency OIGs. Inspector generals are taxpayers' watchdogs, rooting out waste, fraud, and abuse at the agencies they oversee. It is stunning and disgraceful to see Republicans turn a blind eye to the fact simply because Donald Trump is the president. Mr. Gomez, Mr. Rusco, GAO has previously raised concerns about DOE's and EPA's workforce and whether there are enough people to effectively manage programs at those agencies. Do you think that the workforce reductions that are being reported threaten DOE and EPA's ability to effectively manage programs and ensure accountability. Mr. Resco."
+  },
+  {
+   "speaker": "MR. RUSCO",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 2385.76,
+   "end": 2410.827,
+   "text": "I do think that the agencies will have a challenge to restructure how they do their work in order to monitor the money that's out the door that they need to follow to make sure that additional tranches of funding are issued in a wise manner. So I do think they're gonna have a challenge there. Mr. Gomez."
+  },
+  {
+   "speaker": "MR. GOMEZ",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2412.021,
+   "end": 2438.152,
+   "text": "Yes, so we've done a lot of work looking at grants management workforce. And as you know, EPA's about half of its budget goes to the states and tribes in the form of grants. And so it's really important to have the workforce, right, that you need with the right skill set to oversee those grants. And especially now with a large infusion of funds at EPA and new programs and expanded programs, having the workforce that you need to do the oversight is most important."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 2438.826,
+   "end": 2483.626,
+   "text": "Thank you. The Trump administration is picking the pockets of millions of Americans in Democratic and Republican districts. Every day that goes by where the administration ignores court orders by withholding award funds is another day that America's progress is delayed. Handing out tax breaks to billionaires at the expense of American workers hurts our constituents and hurts our country. Republicans need to stop sitting on the sidelines, stand up for their constituents, and hold Elon Musk and Donald Trump accountable. Regardless of what my colleagues on the other side decide to do, I will always stand up for my constituents and fight to hold this administration accountable. With that, Mr. Chairman, thank you and I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 2484.447,
+   "end": 2490.151,
+   "text": "The chair now recognizes the chairman of the full committee, Mr. Guthrie, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2490.391,
+   "end": 2615.71,
+   "text": "Thank you. I can assure the committee that we are going to investigate and look at waste, fraud, and abuse. This is just a beginning hearing. I'll tell you that. Think about this. So you had the greenhouse reduction fund, $27 billion. There is the Coalition for Green Capital. that we said the year before this had $3.5 million is what we could find in their income. They get a $5 billion grant. That's facts, that's not making anything up. And if you don't think we should look into a $3.5 million company getting a $5 billion worth of income. And then, so they announced on January the 22nd, it was providing 200 million of its 5 billion to a company called Greenery. Based on the state of Vermont's records, an organization with this name was recently incorporated in October 2024, only a few months after EPA selected the Coalition for Green Capital to receive its award. According to Greeny Rhee's website, one of the organizations initially behind his formation was the Coalition for Green Capital. So, Coalition for Green Capital is a $3.5 million company, gets $5 billion. Green E. Re is incorporated in October of 2024. And they have on the website that one of their, initially behind their, is the Coalition for Green Capital is behind their organization. I'm concerned about what this brings, what this sell is. I'm just describing raises, the process I just described raises questions about how EPA has been monitoring their programs. So, Ms. Murley, your written testimony notes that effective monitoring of grant or loan recipients and sub-recipients is critical internal control for grantmaking agencies like EPA. Based on examples like the one I just provided, your knowledge of recipient and subrecipient relationships and EPA's grant management practice, what are EPA's, OIG's concerns with the recipient's ability to monitor subrecipients, particularly when the subrecipients have a relationship with the recipient?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 2621.237,
+   "end": 2650.596,
+   "text": "Our concern is, and it's been a continuing concern of grants management and looking at the capacity of the recipients and the sub-recipients to handle the money that they've been given. And I think what you're talking about is due diligence and conflicts of interest in grants or other programs, which is certainly something that we are interested in looking into. I'm not sure I understand the question about the sub-recipients."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2650.816,
+   "end": 2657.16,
+   "text": "Well, the sub-recipients, if it is a creature of the recipient and the sub-recipient, is there, you have concerns with that?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 2659.081,
+   "end": 2673.85,
+   "text": "Under that fact, that would be something we would look at for due diligence checks from the agency and how they were, how the recipients of the money was vetted and also the controls that were put into place before the vetting went out. What rules were put into place? What parameters? What guidelines? That would definitely be something."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2673.87,
+   "end": 2682.485,
+   "text": "Would you be concerned that in October of last fall a company was incorporated and all of a sudden they're getting 200? million dollar grant, would that be something that would flag?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 2683.346,
+   "end": 2687.689,
+   "text": "If that was the evidence that was presented, that would be a concern, that would be a risk."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2688.609,
+   "end": 2718.045,
+   "text": "So let me go to Mr. Gomez. Relatedly, I'm also concerned about the oversight conducted of recipients and sub-recipients to ensure they're meeting performance goals. Your written statement noted that EPA officials said they had not yet developed program level performance goals and measures for the three sub-programs of the greenhouse gas reduction fund and they need one to two years before doing so. With no program level, so in your experience, evaluating Grant and other financial assistance programs, is it typical for a program to not have performance goals or measures for years?"
+  },
+  {
+   "speaker": "MR. GOMEZ",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2719.459,
+   "end": 2755.127,
+   "text": "No, it's not typical. I mean, generally, with new programs, they're trying to figure out, first of all, what they're going to accomplish, what the goals are for it. And so they take sometimes a little while to set up those performance goals and measures, but those are important. I mean, our job, obviously, is to follow the money, right? So we want to make sure that the money's accountable, whether it's going to the grantees or sub-grantees or at the end. At the end, maybe the beneficiary, so understanding what that process is, looking at what controls are in place, what reporting requirements, to make sure that you're safeguarding, I guess."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2755.227,
+   "end": 2769.25,
+   "text": "Would you be extra concerned if an entity had a $3.5 million revenue, got a $5 billion grant, a company was created that had a, I forget, I think it was a, just created in October of 24 and then got a $200 million grant that was a subrecipient of that company?"
+  },
+  {
+   "speaker": "MR. GOMEZ",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2769.424,
+   "end": 2789.893,
+   "text": "I mean, I think it would raise the flag for us, because we'd want to assure that that company now that has a large infusion of funds, is it structured, right? Does it have the people to carry out the work? And is it going to be able to carry out the terms and conditions, for example, of that grant or that award? So those would be things that we would be looking at in our reviews, right?"
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2790.153,
+   "end": 2795.195,
+   "text": "Appreciate it. We are going to be, and my time has expired, but we will be looking at it, so thank you for that. I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 2796.238,
+   "end": 2802.343,
+   "text": "Thank you, gentlemen. The chair now recognizes the ranking member of the full committee, Mr. Pallone, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 2802.864,
+   "end": 2865.777,
+   "text": "Thank you, Chairman. In less than two months, we've watched Elon Musk and President Trump brazenly try to circumvent any check on executive power and eliminate independent oversight, and congressional Republicans have been silent. At the Department of Energy, as many as 2,000 career staff were suddenly fired without warning, including staff responsible for our nuclear stockpile and others from offices that were responsible for managing loan and grant programs. And the same scene played out at EPA with hundreds of staff suddenly fired or put on leave, including career staff with decades of experience monitoring EPA programs. And then over the weekend, federal workers received the latest in a series of abusive mass emails from Elon Musk, this one directing recipients to respond with a list of what they did last week by Monday at midnight, otherwise they'd be terminated. And that, of course, sparked further confusion. I ask unanimous consent, Mr. Chairman, to enter an article from the Washington Post about this latest Musk email, if I could. I'll give you a copy of it."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 2865.797,
+   "end": 2867.058,
+   "text": "Without objection, so ordered."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 2867.37,
+   "end": 2882.787,
+   "text": "Thank you. So I want to ask each of the witnesses a simple question. Could the broad and sudden termination of so many career officials risk impairing EPA or DOE's ability to effectively oversee awards and loans? Ms. Murley?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 2886.612,
+   "end": 2901.458,
+   "text": "The Grants capacity of the agency to Oversee its grants and management. We actually have a report that will be coming out talking about the agency's capacity to manage its grants and so Yes, that would be a concern."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 2902.158,
+   "end": 2912.742,
+   "text": "Thank you. And mr. Black. Let me I know it's your last week. And so I want to thank you for your service but if I could issue that same question you want me to repeat it or you're"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 2913.247,
+   "end": 2937.647,
+   "text": "no no i understand the question i think that reductions of that magnitude would certainly have some impact on the program's ability to effectively conduct its work and it'll perhaps slow work down in order to do a quality job thank you and mister gomez yes or our past work on that subject shows that you need the right staff for the right skill set in the right places thank you mister rusko"
+  },
+  {
+   "speaker": "MR. RUSCO",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 2939.483,
+   "end": 2979.218,
+   "text": "Yes, I can give you a specific example in the Office of Clean Energy Development. Among the things that happened in the last few weeks was a funding freeze coincided with a renewal of a contract with a key private sector company that was going to do independent cost analysis for ongoing projects. If those don't happen in a timely fashion, then either money goes out the door that didn't have that review or projects that private sector spent a lot of money on could be delayed or canceled. So it is troubling."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 2979.774,
+   "end": 3018.837,
+   "text": "Thank you. And Mr. Black, let me go back to you. DOE OIG has specifically highlighted the workforce concerns that DOE's Office of the Inspector General previously identified at the Loan Program Office that could hinder the Office's ability to move from a posture of evaluating applications and closing loans to one focused on post-closure monitoring of finalized loans. Earlier this month, 45 staff at the Loans Program Office were suddenly terminated. Are you concerned that these terminations could negatively impact oversight and management of portfolio loans and loan guarantees? And what would even greater losses in the workforce mean for oversight and accountability, if you will?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3020.078,
+   "end": 3032.763,
+   "text": "Certainly, reductions of staff at the LPO would absolutely have some impact on their ability to process loan applications and would certainly have some impact on the ability to monitor those loans over time."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 3033.358,
+   "end": 3100.465,
+   "text": "And then lastly, the administration's arbitrary and senseless cuts to our federal workforce are making it harder for DOE and EPA to oversee the grants and loans Republicans pretend to be so concerned about. If Republicans were serious about protecting taxpayers and fighting waste, fraud, and abuse in grant programs, they would be holding the administration accountable by doing real oversight work instead of smearing award recipients who are just trying to build a better future for this country. That's my opinion. I don't have another question. But I just, again, as I said, I can't believe the focus of this hearing today. It's not what I'm hearing at home. When I go home, everyone's worried about freezing of funds, termination and firing of people, tariffs. I mean, people are generally concerned that these Trump policies are going to lead to a recession. That's what they're telling me. The market is going up and down. Retail sales are down at an all-time low. I'm just afraid and this is what I'm hearing. We're headed towards a recession with these Trump Republican pause I hate to say that because that's not what I want to see I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3100.485,
+   "end": 3105.866,
+   "text": "Mr. Chairman Chair now recognizes gentlemen from Virginia. Mr. Griffith for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3106.427,
+   "end": 3155.374,
+   "text": "Thank you very much. Mr Chairman I just have to say that in my district people have been concerned for decades about Money being spent in Washington DC that they don't understand why it's being spent They don't understand how it costs so much money to do the things that they probably could do themselves a lot cheaper So I'm hearing different things than my good friend, Mr. Polona's hearing. Now, let me start off on this hearing and say that I'm proud of the work that this subcommittee did last Congress to oversee the implementation of the Clean School Bus Rebate Program. Additionally, I will say electric buses work for some schools, but this program was set up in a haphazard way. And in some cases, school districts have not received all the buses they paid for. Ms. Murley, as your office has since completed additional work on the program, can you provide any updates on EPA's efforts to appropriately monitor recipients' use of rebate funds."
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3156.98,
+   "end": 3176.724,
+   "text": "Yes, as a result of our 2022, our report on the 2022 rebate program, when they did do a second round of rebates, they put in more internal controls on the recipient's use of those funds compared to what they had done in 2022, which has not put any controls on the recipient's use of those funds."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3177.144,
+   "end": 3187.903,
+   "text": "And what happens when you don't put any controls on the recipient's use of funds? A lot of it gets frittered. I won't use waste, fraud, and abuse because my colleagues on the other side hate that term, It gets frittered away, does it not?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3188.464,
+   "end": 3189.325,
+   "text": "The risk is there."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3190.186,
+   "end": 3191.287,
+   "text": "Substantial, wouldn't you agree?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3192.147,
+   "end": 3199.955,
+   "text": "It's a risk situation when you have no restrictions on the funds and they sit in accounts for a while or they're commingled."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3199.995,
+   "end": 3202.537,
+   "text": "You can say they're substantial risk. Come on, you can say it."
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3202.857,
+   "end": 3204.199,
+   "text": "They're substantial risk. All right."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3205.22,
+   "end": 3210.905,
+   "text": "And is your office specifically aware of the line electric case where the electric bus manufacturer is now bankrupt?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3211.819,
+   "end": 3222.463,
+   "text": "And we have seen the news reports and share the concerns reported, but we don't comment. We have a longstanding policy of not commenting or confirming on investigations. Thank you."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3223.023,
+   "end": 3248.648,
+   "text": "I appreciate that. I mean, that tells me there's an investigation. I'm pleased. From an auditing methodology standpoint, can you help me understand how the use of rebates, and maybe it's different when you have substantial controls, but how the use of rebates makes organizations, agencies, et cetera, more vulnerable to having problems similar to the line electric situation."
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3249.769,
+   "end": 3274.751,
+   "text": "So the use of rebates is different, obviously, from putting out a grant. And grants are longstanding vehicles for getting money to recipients. So they have more controls in place. There's rules. They're written up front. They're standard. The rebate program was new, a new way of getting out funding for the clean school bus program. And so it increased the risks because it doesn't have the same level of internal controls that a grant would have."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3276.452,
+   "end": 3345.074,
+   "text": "All right. I appreciate that. In your testimony talking about the Clean School Bus Rebate Program, you state, quote, although the deadline for completing projects was October 2024, as of February 2025, only 43% of the buses funded by the 2022 Clean School Bus Rebate Program have been delivered to the schools, end quote. Is your office aware of any other issues that have contributed to so many of the buses not yet being delivered and recipients missing the deadline? Don't have that information today, but I'd be happy to submit it for the record I do know that we have continuing audit work related to the clean school bus program and oversight of the grant programs established there Now I know you can't talk about ongoing investigations But do you have any idea or any information you can share and I'll open it up somebody else has information To share on what happens to the school systems that we're using line electric fortunately none of those are in my district but that we're using the line electric because now they can't get serviced, can't get parts, and they basically have useless hulls, as I understand it from media reports. Do you have any additional information?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3345.294,
+   "end": 3345.735,
+   "text": "I do not."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3346.155,
+   "end": 3361.54,
+   "text": "All right. Does anybody else on the panel have any information on that particular subject matter? All right. Well, this is why we have these hearings, so we can identify problems, and we'll probably come back and ask additional questions at a later date. At this moment, Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3363.329,
+   "end": 3369.893,
+   "text": "Thanks, gentlemen. The chair now recognizes the gentlewoman from Texas, Ms. Fletcher, for five minutes for her questions."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 3370.073,
+   "end": 3518.498,
+   "text": "Well, thank you so much, Chairman Palmer. I'm glad to work with you and everyone here on this important subcommittee in this Congress. And I think the testimony this morning has been useful and important. And certainly we are addressing things of great concern to all of us. I think I think all of us are concerned about ensuring that our government functions efficiently, effectively, and ethically. And that's why we appreciate the work that the Office of Inspectors General do in each of our agencies and departments, and the work that you do to ensure that efficiency from the Government Accountability Office as well. Certainly, I want to associate myself with the comments of our chairwoman. and of our ranking member on my side of the aisle and with our ranking member of the full committee, Mr. Pallone, about the concerns that I'm hearing at home in my district from my constituents about recent actions that have not demonstrated either efficiency or effectiveness or ethical and responsible governance and that there is a great deal of concern and so I want to ask a few questions about that and kind of go go straight to them I want to start with you Ms. Murley recently at the at the direction at the behest of President Trump and Elon Musk the EPA in region six which is my region decided to place every NEPA permit reviewer on administrative leave so for Texas, Arkansas, Louisiana, New Mexico, and Oklahoma, there are no EPA employees to do NEPA reviews at this time. As I think everyone knows, this is a hub for energy and infrastructure projects in this office. With those states and 66 tribal nations, Do you expect that this will impact EPA's ability to carry out its statutory responsibilities under NEPA if we have no people who can review NEPA permit applications, perform NEPA reviews?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3520.792,
+   "end": 3534.5,
+   "text": "I think that's a question better directed to the agency, but I will say that we have concerns about the workforce planning and the amount of people available to do the work of the agency."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 3535.28,
+   "end": 3572.062,
+   "text": "Thank you for that. I think that ties into something, Mr. Gomez, that you talked about in your testimony, in your written testimony. You talk about several GAO recommendations to address workforce challenges at EPA, specifically in EPA grants management. And they included persistent staffing level declines and burnout that was causing high turnover. And so I think that sounds consistent with what I'm hearing from Ms. Murley about staffing concerns at EPA. Would you agree with me that arbitrary firings will negatively impact EPA's ability to implement those GAO recommendations?"
+  },
+  {
+   "speaker": "MR. GOMEZ",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3574.757,
+   "end": 3605.292,
+   "text": "I think we would look at where those firings are taking place and what the roles of those people are and whether they are sort of in the front line of implementing recommendations. So if it's across the board, then it's having impacts in various programs. And so, yes, if it's in those areas where people need to take action, then we may be waiting for folks to take that action."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 3605.932,
+   "end": 3631.078,
+   "text": "Well, and I guess maybe more broadly, my question would be, certainly you would agree with me if you were concerned about employee retention, employee morale, that arbitrary firings, threats to employees, abusive treatment of employees are problematic for employee retention and carrying out the efficient administration of the agency's responsibilities."
+  },
+  {
+   "speaker": "MR. GOMEZ",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3632.283,
+   "end": 3633.544,
+   "text": "I would agree, yes."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 3633.944,
+   "end": 3663.504,
+   "text": "And I want to talk about one other thing with the time I have left. Mr. Black, you spent a lot of time in your testimony talking about conflicts of interest, and I think it's really important that you raise that. And I'm going to ask you for the record to explain generally kind of why conflicts of interest are problematic and of concern to you. For our purposes here, would you agree with me that federal conflicts of interest statutes and financial disclosure requirements are important?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3664.164,
+   "end": 3664.925,
+   "text": "Yes, absolutely."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 3665.305,
+   "end": 3670.69,
+   "text": "And federal officers are prohibited from participating in government matters that affect their financial interests, correct?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3672.381,
+   "end": 3673.442,
+   "text": "That is my understanding, yes."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 3673.722,
+   "end": 3683.688,
+   "text": "And senior federal officers are also required to publicly disclose their assets, liabilities, income, other financial information so that the public can know whether they're complying with those conflict of interest rules?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3684.028,
+   "end": 3684.489,
+   "text": "That's correct."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 3684.829,
+   "end": 3700.899,
+   "text": "Okay. And so I'm out of time here and I'll just say that certainly my constituents are deeply concerned about the kinds of things that we are seeing and the conflicts of interest that are emerging and quite clear in the Department of Government Efficiency. So with that, I will yield back. Thank you."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3701.852,
+   "end": 3705.394,
+   "text": "The chair recognizes the gentleman from Texas, Mr. Weber, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 3705.554,
+   "end": 3754.553,
+   "text": "Thank you, Mr. Chairman. Texas is leading the way to unleash American energy by accelerating the deployment of new nuclear energy. X-Energy, one of the Department of Energy's Advanced Reactor Demonstration Programs, ARDP awardees, which was created by the Trump administration, has partnered with Dow Chemical to supply heat and electricity for their facility on the Texas Gulf Coast just south of my district. wasteful spending at the Department of Energy could go towards innovative American nuclear projects like this one that actually give taxpayers a return on their investment. Mr. Black, I am coming to you. How will the administration's Department of Energy support programs like the ADRP to ensure that they are successful in advancing the next wave of nuclear energy? I know you are leaving, but----"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3758.017,
+   "end": 3768.221,
+   "text": "Advanced nuclear energy program rather my statement was prepared for the loan programs office, okay I don't have any particular details to share with you about anything about the advanced nuclear Miss Murley."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 3768.241,
+   "end": 3770.862,
+   "text": "Do you have any details on that?"
+  },
+  {
+   "speaker": "MR. GOMEZ",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3771.242,
+   "end": 3780.185,
+   "text": "Gomez mr. Gomez I Would defer to our director on energy Frank Frank you're up Thank you"
+  },
+  {
+   "speaker": "MR. RUSCO",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 3781.435,
+   "end": 3807.569,
+   "text": "Well, Congress does appropriate money to the Office of Nuclear Energy, and also there is some money in the Office of Clean Energy Development for nuclear projects. So I guess, yes, it would be incumbent on Congress to appropriate money specifically to support new nuclear technologies, and I think that would be well warranted."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 3808.59,
+   "end": 3855.703,
+   "text": "Taxpayers are helping fund these innovative projects, but it's unfortunate that with the Biden deal, we need pay one hand has not apparently the left hand has not been talking to the right hand. I guess that's an appropriate political term, is it not? And so these projects depend on access to carbon storage infrastructure and the ability to acquire an EPA class six permit in a timely fashion. Keyword, they're timely. Meanwhile, as the EPA was all hands on deck shoveling billions of wasteful green spending out the door, they neglected to do their actual job here. The Trump administration has now inherited a backlog, are you ready for this, of over 160 permits. Did you all know that? Did you know that, Ms. Merlyn?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3857.64,
+   "end": 3869.73,
+   "text": "I knew there was a, we have ongoing work in the Class 6 Wells Program looking at the EPA's ability to meet its timelines and goals in getting permits for those wells."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 3870.51,
+   "end": 3874.574,
+   "text": "Mr. Gomez, were you aware of that? I was not aware of that number, no. Mr. Black?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3875.274,
+   "end": 3878.237,
+   "text": "No sir, that is not information that I've done oversight work on."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 3878.477,
+   "end": 3885.463,
+   "text": "Frank? No. Is it Risco or Rusco, Risco? Risco. Yeah, okay, he kinda outed you."
+  },
+  {
+   "speaker": "MR. GOMEZ",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3888.267,
+   "end": 3905.351,
+   "text": "Is that a concern mr. Gomez that all the backlog of these permits Yes, I think as we were talking earlier right is that the backlogs can have an impact right and you know Frank was providing earlier an example of how Not getting the reviews done can have impacts down the line."
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3905.531,
+   "end": 3918.699,
+   "text": "So Mr. Black impact Yeah, we we have not done oversight work on NEPA applications and at all, lately, so I can't."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 3918.899,
+   "end": 3923.2,
+   "text": "Can you define lately for me? Last six weeks, six months, six years?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3923.88,
+   "end": 3943.806,
+   "text": "That I'm aware of is, yeah. Let me be clear. So I don't represent the OIG as a whole. I came here prepared to talk about the oversight work that the DOE OIG does with regard to Inflation Reduction Act and IIJ Act. I can say that in my purview, in my portfolio work, we have no ongoing work on NEPA applications in siting."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 3944.066,
+   "end": 3944.726,
+   "text": "Mr. Ruska?"
+  },
+  {
+   "speaker": "MR. RUSCO",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 3946.287,
+   "end": 3960.14,
+   "text": "We don't have ongoing work in that. We have recognized for years and years that permitting is a huge challenge, and so being able to do NEPA analysis in a timely fashion is important."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 3962.222,
+   "end": 3978.687,
+   "text": "Let me come back to you, Mr. Black, and see, do you agree that the official review if this was in your purview, do you agree that the official review of Class X permits is critical for getting carbon management projects like those funded by DOE off the ground, with the goal in mind that taxpayer dollars aren't being wasted?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3979.207,
+   "end": 3982.328,
+   "text": "That would certainly seem to be a reasonable statement, absolutely."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 3982.456,
+   "end": 3998.579,
+   "text": "And could we add to the end of that statement the fact that we want those businesses to be successful, get up and running off the ground, as it were, and to be able to actually capture more carbon and store it underground. Would that be a good go?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3999.439,
+   "end": 4001.28,
+   "text": "I personally would find no fault with that statement."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 4001.78,
+   "end": 4004.741,
+   "text": "I don't understand why that hasn't been a priority, Mr. Chairman. I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4005.941,
+   "end": 4012.002,
+   "text": "Thank the gentleman. The chair now recognizes the gentleman from New York, my friend Mr. Tonko, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4022.569,
+   "end": 4122.737,
+   "text": "We have never seen a president encourage lawlessness or inflict pointless suffering on Americans at the scale we are seeing today. Nor have committee Republicans failed more egregiously at holding the president accountable than they are doing right now. That failure threatens Americans' access to safe drinking water, and even our national security. Every American deserves safe drinking water. That is why Democrats made historic investments in our water systems. Right now, that money is being used to bolster drinking water, wastewater and stormwater infrastructure across our great country. In my district, this funding is helping to replace thousands of lead pipes that pose a tremendous risk to people's drinking water. I've always enjoyed that working relationship with the Fed EPA and the state DEC. Even as some funds begin to flow again, Donald Trump's chaotic funding freeze and mixed messages from EPA have created pointless uncertainty, uncertainty for states and for families. Last year, GAO published a report on its priority recommendations to EPA that had not yet been addressed. Many of these recommendations focused on EPA's efforts to make certain that Americans have access to safe drinking water. Since Donald Trump took office, there have been dozens of reports about mass terminations of federal employees on short notice. including the staff at EPA. So based on GAO's past work, would drastic workforce reductions impact EPA's ability to manage drinking water and wastewater system? Anybody?"
+  },
+  {
+   "speaker": "MR. GOMEZ",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4125.418,
+   "end": 4180.975,
+   "text": "I'm going to start this answer and perhaps I'll turn it over to the IG from EPA. So yes, as you said, Congressman Tonko, a big infusion of funds to the state revolving funds. There's been a demonstrated need across the country for funds for utilities to make sure that they're upgrading their systems and their systems are in working order. So those monies go to the states that EPA provides, and the states themselves revolve the monies down to the water utilities to make sure that those are working well. So yes, our work has found that it's important. for those State revolving funds to be working and that the folks that work to provide that are there. But it is really then the States and the local utilities that are doing the work, right, for all of us to ensure that we have clean drinking water."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4182.255,
+   "end": 4200.093,
+   "text": "But getting those dollars out in an effective and efficient way. Is important. With the States, is important. Yes. And lesser people means longer time in getting that work done. as the situation continues to exist, or a number of communities require that assistance from EPA. Ms. Murphy, were you going to say something?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4200.953,
+   "end": 4214.843,
+   "text": "Yes, that's correct. And it is the Office of Inspector General, it's our responsibility to make sure the taxpayer dollars are being used as Congress intended, that they're going to the people that need the money and the money is getting out."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4215.713,
+   "end": 4224.899,
+   "text": "Well, could abruptly firing hundreds of EPA staff, as we have seen in past weeks, made it more difficult for EPA to conduct the data verification audits that GAO recommends?"
+  },
+  {
+   "speaker": "MR. GOMEZ",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4228.342,
+   "end": 4235.787,
+   "text": "I mean, yes, I do agree with that statement, right? If these are the people that are supposed to do the job, and if they're not there, the job, that job isn't being done."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4236.067,
+   "end": 4308.859,
+   "text": "These are answers that I tried to get by going to EPA, but not a welcome wagon there. It's not just EPA or our drinking water infrastructure that is at risk with these pointless firings. Two weeks ago, Elon Musk, empowered as he is, fired more than 300 people from the National Nuclear Security Administration. The NNSA is responsible for safeguarding our nuclear weapons stockpile, but Elon Musk still thought it made sense to fire 16% of its staff overnight. We don't know what the calculus was, what the awareness was. We've got inspectors general that can advise, Yes, they're being let go too. So even though administration officials quietly scaled back the purge, NNSA's importance to our national security is not something we can afford for someone to learn about through trial and error. This whole episode is even more concerning because NNSA has long been included on GAO's high-risk list, and GAO reports have identified workforce recruitment and retention as a significant challenge that the agency faces. So Mr. Rusco, can NNSA effectively address any of the challenges GAO has identified by sowing chaos and confusion in its workforce?"
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4309.66,
+   "end": 4313.983,
+   "text": "The gentleman's time has almost expired. Mr. Rusco, you may answer the question."
+  },
+  {
+   "speaker": "MR. RUSCO",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4314.782,
+   "end": 4326.172,
+   "text": "I can't speak directly to NNSA, but it is important to strategically look at your workforce. And if you're going to fire people or hire people, hire and fire the right people."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4326.732,
+   "end": 4333.238,
+   "text": "That sounds what efficiency is all about. So I hope we do finally get to efficiency as a model here. Thank you. And with that, I yield."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4334.099,
+   "end": 4337.802,
+   "text": "Chair now recognizes the gentleman from Georgia, Mr. Allen, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 4340.067,
+   "end": 4427.805,
+   "text": "Thank you Chair Palmer for holding this important oversight hearing today and I appreciate the witnesses for testifying. This body has a duty to conduct oversight. All the money sent out through the Infrastructure Investment and Jobs Act and so-called Inflation Reduction Act is imperative that we do our due diligence to see just where that money went. It's also important to understand, you know, what people, their job roles, what they're doing and actually what they're producing. which seems to get lost in all this. These laws added to our out-of-control government spending and as we have seen in prior hearings, some of this funding went to special interest groups. With billions of dollars being given out rapidly, it is critical that we see where American taxpayer dollars are going and that they are properly vetted. There are a lot of questions surrounding EPA's $27 billion greenhouse gas reduction fund program, particularly its decision to use a financial intermediary. to hold program funding, how that differs from other award mechanisms, how EPA will monitor these funds, and whether Americans will be able to see what these organizations receiving billions of dollars are using their money for. Mr. Governor, as to your knowledge, has the Government Accountability Office ever seen a structure where a financial intermediary has been used for grant making within EPA or any federal agency?"
+  },
+  {
+   "speaker": "MR. GOMEZ",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4429.127,
+   "end": 4448.353,
+   "text": "So within EPA, we're not aware of that. The federal government has used these financial agents for a variety of different activities. In fact, GAO did a report on it a number of years ago. But I believe for EPA, and I know that the IG is here, she can confirm, I believe that that's a new funding model at EPA."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 4450.974,
+   "end": 4467.188,
+   "text": "Yes, that's correct. Yes. Ms. Murley, when the EPA Office of Inspector General became aware of EPA's plan to use a financial intermediary to hold program funds, what concerns did your office raise and what rationale did EPA provide?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4468.94,
+   "end": 4493.57,
+   "text": "It was at a meeting that we had where we were introduced to the program and we asked questions about the due diligence process that would be put into place, the vetting, and because it was new to the EPA, it was new to us as an oversight agency, so we had questions about the whole process. We're still looking into that and the questions that we had."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 4493.911,
+   "end": 4500.835,
+   "text": "So it's not been conclusive as to whether this is the right way to do things here?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4501.416,
+   "end": 4506.899,
+   "text": "It was for us, how do we conduct oversight of such a new program and something that we were not familiar with."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 4506.939,
+   "end": 4510.722,
+   "text": "Did they give you a reason why they're doing this?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4511.022,
+   "end": 4511.642,
+   "text": "I don't have that."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 4513.659,
+   "end": 4556.94,
+   "text": "It wouldn't be that they have something to hide or anything like that or they don't want you to know what's going on or anything like that. Okay. You know, the committee has been examining the risk associated with EPA's environmental justice grant programs on October 16, 2024. Your office announced it was conducting an audit of EPA's fiscal year 2021 Environmental Justice Collaborative Program Solving Cooperative Agreement Program, in which 34 recipients were awarded funding. Under the 23 program, however, EPA selected 98 recipients to receive funding. That's almost three times the number of awards made in 2021. Smirnley, are you concerned about EPA's ability to monitor so many different recipients and awards?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4560.978,
+   "end": 4582.965,
+   "text": "I'm not familiar with the additional program, but we always are concerned that there's risks when you have, there's been systematic challenges that I raise with data, but also with grants management on both the getting out the grants and then the proper monitoring of grant recipients. So that's continued, that's a theme for us in our oversight work of the EPA."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 4583.675,
+   "end": 4622.415,
+   "text": "Yeah, and you know, just like each one of you, if you've seen these dollars go out rapidly to these grant programs, I mean, what are your concerns? And I'll start earlier with you. I've got about 44 seconds. I mean, this is unprecedented as far as we know. particularly with the end of one administration, the beginning of another administration. Obviously, we're $36 trillion in debt. And of course, my friends on the other side are questioning, you know, what are y'all doing? Well, we're trying to solve this issue. So what concerns do you have about what you've seen?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4624.027,
+   "end": 4643.818,
+   "text": "Our concerns when you have such a large volume of money getting out the door with such tight statutory deadlines are what processes and internal controls were in place for that money going out. Were the processes followed? What structures were in place? And so that's always what we would call a situation of risk, right? Where there's risk involved when those factors are in play."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 4644.238,
+   "end": 4655.359,
+   "text": "I'm out of time, but if you would, y'all all would respond. I mean, you know, I'd like to know if y'all follow where the money actually goes. In other words, how the money goes and where it ends up."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4655.379,
+   "end": 4656.7,
+   "text": "The gentleman's time has expired."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 4657.12,
+   "end": 4657.68,
+   "text": "I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4658.521,
+   "end": 4662.963,
+   "text": "Chair now recognizes the gentlewoman from Massachusetts, Ms. Trahan, for five minutes for her questions."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_12",
+   "confidence": "medium",
+   "start": 4663.8,
+   "end": 4811.308,
+   "text": "Thank you, Mr. Chairman, and thank you to our witnesses here today. At a Commerce, Manufacturing, and Trade subcommittee hearing earlier this month, I spoke about how important it is for the government to be a stable and reliable partner in our public-private partnerships. Businesses that partner with the federal government need to be able to trust that the government will follow through on their side of the deal. But the Trump administration is not delivering stability or reliability for the American people. They're only providing confusion and chaos. One day federal workers are fired, the next day the Trump administration is desperately trying to rehire some subset of the people that they just fired. One day my district has the funds to address stormwater overflows, the next day those funds are suspended. And it's not just Democratic districts that are hurt by unilateral funding freezes. People in districts that my Republican colleagues represent are also being harmed. Unfortunately, we just aren't hearing Republicans reflect the concern and outrage voiced by their constituents. For example, there's a bipartisan infrastructure law funded cleanup of the toxic Peachtree Orchard Road groundwater plume in Augusta, Georgia. The government made a commitment to help fund this cleanup and improve the lives of the people living in that community. But arbitrarily freezing the bipartisan infrastructure law and IRA funding makes it harder for Americans to actually trust that the government will follow through on its commitments and not abandon these important projects. When Americans can trust the government to keep its word, we can create powerful public-private partnerships and good-paying jobs. In my district, a factory that's being built with bipartisan infrastructure law funding that will produce low-cost green hydrogen, a project that improves our energy security, helps address rising energy costs, and creates family sustaining jobs. If Republicans truly believed in an all of the above approach to America's energy future, then this is exactly the kind of project that they should support. Investments in clean energy production can help cut costs for consumers and keep America competitive and resilient. I think it's important to recognize just how much time and effort it takes to build new factories and bring them online. Mr. Rusco, how important it is for the government to be a consistent and reliable partner in attracting private investment?"
+  },
+  {
+   "speaker": "MR. RUSCO",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4817.13,
+   "end": 4827.238,
+   "text": "It is important from the perspective of the private sector when they enter a contract that the terms of that contract remain the same throughout the process."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_12",
+   "confidence": "medium",
+   "start": 4827.738,
+   "end": 4836.985,
+   "text": "And when private partners are worried that the government might be inconsistent or unreliable, what effect does that have on projects and taxpayer investments?"
+  },
+  {
+   "speaker": "MR. RUSCO",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4838.567,
+   "end": 4848.896,
+   "text": "Well, once an award has been made for a public-private partnership, for example, if there are delays that can threaten the project."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_12",
+   "confidence": "medium",
+   "start": 4849.917,
+   "end": 4895.542,
+   "text": "And cause rising costs. Last year, the GAO published a report on the Department of Energy's Office of Clean Energy Demonstrations. This office does the important work of partnering with the private sector to deliver clean energy projects at scale. We're talking about major projects like clean hydrogen and advanced nuclear reactors, including in rural communities where the energy and the infrastructure it's delivered through just costs more. Mr. Rusco, in that report, GAO made two recommendations to improve OSED's approach to workforce planning and program management. Both recommendations remain open. Do you think that the massive layoffs we've seen at DOE will improve the agency's ability to address either of those recommendations?"
+  },
+  {
+   "speaker": "MR. RUSCO",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4898.89,
+   "end": 4930.618,
+   "text": "OSED spent over a year trying to build the workforce in order to make the awards that it did. And now that a lot of that money is out the door, it is time to invest in the monitoring staff. They were already on that path. And I do know that in some cases, some of the recent events that had cost a contract that was designed explicitly to monitor awards that had gone out the door."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_12",
+   "confidence": "medium",
+   "start": 4931.158,
+   "end": 4963.551,
+   "text": "Thank you. If the federal government is unwilling to invest in America's future, if there is a fear that a so-called pause will continue indefinitely or recur, why would businesses ever take the risk? to invest alongside the government. For decades, the federal government has been a reliable partner, but this administration is proving that it cannot be counted on. If the government cannot be trusted to keep its word, it will lead to missed opportunities, a slowing economy with fewer jobs, and wasted tax dollars. Thank you, I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4964.031,
+   "end": 4969.252,
+   "text": "The Chair now recognizes the gentleman from Idaho, Mr. Fulcher, for his questions."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4969.738,
+   "end": 5041.333,
+   "text": "Thank you, Mr. Chairman. Thank you for the hearing today. This is going to go to Mr. Gomez and Mr. Rusco, and it has to do with reporting. And if I understand correctly, at least from the written testimony, Inspector Generals from both DOE and the EPA are citing lack of data. as being problematic, lack of data from potential recipients, sub-recipients under IIJA. And it looks like that has led to complications when it comes to the funding component. And first of all, I want you to tell me, am I reading this right? And if so, some of the reporting is pretty complex. for some of these small municipalities and so on, especially in the arena of water and whatnot, water purity. Am I reading that right? And if so, talk to me about the reporting and what can be done potentially to improve that or maybe identify the specific data that's needed."
+  },
+  {
+   "speaker": "MR. GOMEZ",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5042.341,
+   "end": 5089.129,
+   "text": "Sure, and thank you for that question. So generally what we found is that like for small utilities across the country, rural utilities, they usually lack the technical expertise, the financial support, and so they're usually looking for ways to simplify, right? Sometimes we have duplicative reporting, which we've said needs to be done away with, and they're trying to improve that, right? So that You know, yeah, they have to do engineering reports, for example, but there's usually different, there's duplicative reporting or applications to apply for different water programs, for example. So that is an area that we see where communities across the country could benefit if there is not duplicative reporting or if they have the technical support to help them."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5089.649,
+   "end": 5094.791,
+   "text": "Ms. Rusco, your comments and if that's in line with your thoughts, what do we do?"
+  },
+  {
+   "speaker": "MR. RUSCO",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 5098.851,
+   "end": 5114.165,
+   "text": "Sorry, is that on yeah, I would defer to Alfredo on on on that Pacific specific thing obviously for monitoring you need quality information from recipients and you also need The appropriate staff to evaluate that in a timely fashion."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5114.586,
+   "end": 5176.716,
+   "text": "So so to that end we did follow up my staff help we follow up with some of our municipalities and The feedback we get is it's not the monitoring or the reporting as long as they can get the data, the specifics. It's not the monitoring that they're unwilling to do or inconsistent with their objectives because they have to worry about lawsuits and all of that type of thing too. But it's who they're interacting with sometimes and where that data is going and who's responding to them. And DEQ, for example, Department of Environmental Quality in our state is a much preferred channel to interact with for especially the smaller municipalities. Once again, I'd like to get input from Mr. Gomez, Mr. Rusco. How can we improve that relationship so that perhaps the local is more involved as opposed to EPA?"
+  },
+  {
+   "speaker": "MR. GOMEZ",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5178.36,
+   "end": 5233.384,
+   "text": "Sure. So again, in the water sector, usually it is those EPA regional offices, right? Like, for example, Idaho I believe belongs to Region 10, is that right? In Washington. So it is those regional EPA staff that are working with the State of Idaho, that department, for example, but also reach out to the small utilities and those towns. There's also a group called Circuit Writers that actually help these small communities get the data that they need, put together engineering reports. So it's just making sure those communication channels perhaps are open between the regional people at EPA, the state people, and then coming down to the local staff. I mean, we go out and talk to these This these water districts ourselves to learn from them and to find out what is it that they're struggling with? What do they need help in?"
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5233.544,
+   "end": 5250.641,
+   "text": "Okay, mr Rusco I'd like your take with with this one added comment in my state as is not uncommon in the West The scope is so much bigger because the the federal Footprint is so large two-thirds of our landmass. For example your cots your thoughts and we've only got about 20 seconds left. I apologize"
+  },
+  {
+   "speaker": "MR. RUSCO",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 5251.72,
+   "end": 5272.744,
+   "text": "Well, my expertise is on the energy side for energy awards, federal energy awards. Typically, the recipients are private sector companies. They don't have trouble coming up with the information as long as the contract's clear sort of what information is required. It's not so much funds going out to communities as it is in the water situation."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5273.485,
+   "end": 5275.245,
+   "text": "Thank you, Mr. Rusco. Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5276.914,
+   "end": 5281.577,
+   "text": "The Chair now recognizes the gentlelady from Virginia, Ms. McClellan, for five minutes."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 5282.638,
+   "end": 5378.868,
+   "text": "Thank you, Mr. Chairman, and I thank you for holding this very important hearing. I want to thank the witnesses for being here this morning. Your work, as we have discussed, is very critical to making sure we ensure the transparency and integrity of our government, and so thank you for your work. And some of my questions may have already been touched on, But these are very important issues of concern and I want to make sure that I have a chance to put on the record because my constituents have raised a lot of concerns about what's been happening over the past month or I had a town hall meeting with double the number of folks participating as usual. And I was deeply concerned when the President fired Inspector Generals from across 17 agencies, including the EPA. As we've discussed today, the job of an Inspector General is to be an independent, nonpartisan watchdog, and it is a vital role in investigating ethics violations, exposing corruption, and protecting taxpayer dollars. And the decision to remove the EPA inspector general is particularly troubling since EPA regulators settled multiple lawsuits with Tesla over violations of the Clear Air Act and hazardous waste laws. And so, Ms. Murley and Mr. Black, I wonder if you could further elaborate on the role your offices play in ensuring that government programs are free from corruption and conflicts of interest."
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5382.082,
+   "end": 5401.68,
+   "text": "Our office has a staff of dedicated oversight professionals that are committed to the mandate that Congress gave us, which is to prevent and detect waste, fraud, and abuse, and to promote economies and efficiencies at the EPA programs. And we are very cognizant that that's our mission, and that's what we show up to work to do every day."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 5401.98,
+   "end": 5404.362,
+   "text": "Thank you. And I thank you for that. Mr. Black, do you want to add anything?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5404.664,
+   "end": 5463.341,
+   "text": "Yes, certainly. The role of the OIG is to identify gaps and opportunities for improvement and changes to the internal control structure of the department, its programs, and its operations, and to, by doing so, to improve and prevent fraud, waste, and abuse. And if I may, I know there's a lot of buzz in the media and in the Congress about, you know, what risk there is to having had the inspector generals removed. I want to add some assurance that the Department of Energy's Office of Inspector General has a deep and well-trained and experienced staff of professionals who will continue to do the appropriate oversight to make sure that the risk for fraud, waste, and abuse is continued to be covered, continued to be addressed, and I can offer some assurance that We are continuing to do our duties as written in the IG Act. And with or without a head, we've still got a deep and experienced cadre of leaders who are going to make sure that this mission continues to be addressed."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 5464.744,
+   "end": 5592.426,
+   "text": "And I'm glad to hear that, and that's true of so many of our federal agencies and so many of our civilian federal workforce, our military federal workforce who are dedicated to upholding their oath of office and helping us uphold ours to preserve, protect, and defend the Constitution of the United States. And yet, including over 300,000 federal employees in Virginia, where I represent, and yet ever since President Trump and Elon Musk started taking a chainsaw to our federal agencies, again constituents have flooded my office with thousands of calls. about the consequences of these reckless actions including the wholesale firing of the federal workforce even in cases where the people firing them had no clue what they did like protect our nuclear stockpile. And these are professionals who have served faithfully under both Democratic and Republican administrations, just like those in your department, but now an unelected billionaire and his doge bros who have no idea what many of these agencies or what many of these employees, including probably you, do, are making decisions and forcing employees to justify their very existence, firing probationary employees, That doesn't just gut our federal workforce, it helps to destroy our entire talent pipeline. And as you just said, you have a cadre of professionals, probably some of them are probationary, or once were probationary, and having them summarily fired makes it very difficult to keep that talent pipeline going. And so, Ms. Murley and Mr. Black, have your offices found any evidence that the mass firing of civil servants at any agency like EPA or the DOE have actually benefited our country in the past month? And we may not have time for you to answer here, so I'll ask you to submit your answer on the record afterwards, please. Can I yield? We'll be happy to do so."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5593.346,
+   "end": 5600.489,
+   "text": "The gentlelady's time has expired. The chair now recognizes the gentlewoman from Colorado, Ms. DeGette, for five minutes for her question."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5601.727,
+   "end": 5682.825,
+   "text": "Thank you very much, Mr. Chairman, and I apologize that we haven't been able to be here for the entire hearing. Mr. Carter and I, he's the ranking, he's the chair, and I'm the ranking member of the health subcommittee. We're in the middle of a hearing downstairs. but we've been following what's been happening and we appreciate all of you coming today. I particularly want to thank Mr. Black and Ms. Murley for coming today from the offices of Inspectors General at DOE and the EPA. because it's your offices that hold our agencies accountable to prevent waste, fraud, and abuse. I think it's a shame that former EPA Inspector General O'Donnell and former DOE Inspector General Donaldson can't add to this conversation, since they were unceremoniously fired by President Trump. And I'm glad, Mr. Black, to hear you say that the law is still going to be enforced by the people who are left. I want to talk about waste, fraud, and abuse, though, however. because I want to talk about that. Now, Mr. Black, did any point in the last Congress when we had 20 oversight and investigations hearings, did any point did the former DOE inspector general presented this committee guidance of waste, fraud, or abuse as it relates to the grants?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5688.133,
+   "end": 5712.561,
+   "text": "We have been performing a great deal of oversight work on grant activities funded by the IIJA and the IRA and we've certainly identified some internal control gaps that weren't some improvement and We do in fact have some Investigations, so let me ask let me ask the question again did the Inspector General"
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5713.845,
+   "end": 5720.951,
+   "text": "present any evidence of waste, fraud, or abuse in these grants to this committee last Congress, yes or no?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5723.113,
+   "end": 5727.417,
+   "text": "I do not believe that the written statements included specific instances."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5727.638,
+   "end": 5739.688,
+   "text": "Thank you. Now, Ms. Murley, did the former EPA Inspector General present any evidence of waste, fraud, or abuse to this committee as it relates to these grants?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5742.097,
+   "end": 5746.14,
+   "text": "I would have to submit for the record his past testimonies. I don't have them."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5746.78,
+   "end": 5747.821,
+   "text": "Are you aware of any?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5748.701,
+   "end": 5763.04,
+   "text": "I have in the reports that I cite in my testimony that there are instances that we've found waste or funds that could be put to better use in some of the reports that we've done."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5763.36,
+   "end": 5835.734,
+   "text": "Okay, do you know that, and you don't know whether that was presented to this committee. Is that what you're saying? I don't, but I can follow up on that. Okay, I would appreciate if you supplement your answer. Now, over 262 million dollars in funding from this clean school bus program, airport infrastructure grants, energy efficiency upgrades, and other grants have been frozen in Denver, which is my district. The projects in jeopardy were announced and put in motion between 2022 and the first half of 2024, well before the election and despite the claim that the Biden administration, quote, was throwing gold bars off the Titanic. So I want to talk for a minute about this in the context of waste, fraud, and abuse. One month into the Trump administration, all of these grants were frozen. I would call that abuse. because all the grants have been frozen and taxpayer money is just not being used. So, Ms. Murley, I want to ask you a question. Could defying legal court orders to release the funds already obligated and allocated constitute an abuse of power?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5840.616,
+   "end": 5846.416,
+   "text": "I think that's a question better directed to the agency. and I can speak to..."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5846.656,
+   "end": 5884.254,
+   "text": "So if they already gave the funds and then the funds were blocked and then a court said release them and they didn't, wouldn't that be an abuse of power? I think that's a question for the agency. Okay. I guess I can understand why you wouldn't want to answer it. Now, since EPA, Zeldin was confirmed, over 1,000 EPA employees have also been fired or placed on leave. Ms. Murley, isn't this reduction in workforce antithetical to your office's own 2022 report recommending that EPA should enhance its grants oversight workforce?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5886.688,
+   "end": 5896.693,
+   "text": "Our reports have recommended that EPA enhance its grants workforce, as has our top management challenges identified that as a problem for the agency. Great, thanks. I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5898.474,
+   "end": 5903.057,
+   "text": "Chair now recognizes the gentleman from Georgia, Mr. Carter, for his five minutes for his question."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 5903.635,
+   "end": 5980.012,
+   "text": "Thank you, Mr. Chairman. I appreciate you giving me the opportunity to wave on, and I thank all of our witnesses for joining us today as we look to examine the Biden administration's energy and environment spending. A series of decisions that drastically increase waste, fraud, and abuse in our already bloated bureaucracy In my own state, the state of Georgia, the Biden EPA handed out $2 billion, that's B, billion dollars, to the Stacey Abrams-backed group Power Forward Communities in April of 2024. Power Forward Communities received this money even though it was founded only a couple of months earlier, in late 2023, and it never managed anywhere, anywhere near the grants dollar figure. It reported, in fact, Listen to this now, just $100, $100 in total revenue during its first three months in operation, went from $100 to $2 billion. If that's not waste, fraud, and abuse, I don't know what is. But nevertheless, Ms. Murley, let me ask you, if a concern about conflict of interest or ethics was brought before the EPA Office of Inspector General, how would your office handle that?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5981.831,
+   "end": 6009.087,
+   "text": "It would depend on the circumstances involving the complaint that was brought to our office, but we would look at if we were talking about the conflict of interest involved with EPA employees, we would look at the ethics agreements involved, the financial disclosures of those individuals, and then if we're talking about the \u2013 So you do look at the financial disclosures? Yes."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6009.407,
+   "end": 6011.91,
+   "text": "Of the group or the individuals? Or both?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 6012.191,
+   "end": 6027.667,
+   "text": "In that situation I was talking about the individuals. There are two different scenarios. There are the employees working on a program. conflicts of the recipients of the federal fund."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6027.687,
+   "end": 6040.274,
+   "text": "Okay, would it would it would it stroke your interest if you saw where a group had only had a hundred dollars in revenue for the first three months and then all of a sudden was being given a grant of two billion dollars?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 6041.755,
+   "end": 6043.416,
+   "text": "That would be something that we would be interested in."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6043.736,
+   "end": 6043.956,
+   "text": "Sure."
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 6044.036,
+   "end": 6044.516,
+   "text": "Looking at."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6044.716,
+   "end": 6053.061,
+   "text": "Okay. Have you heard of this grant that was given to powerful word communities and before have you heard about this? I'm sure you have."
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 6053.812,
+   "end": 6059.673,
+   "text": "I have, not specifically that one, but I don't recall."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6060.313,
+   "end": 6062.134,
+   "text": "You don't recall? Okay."
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 6062.974,
+   "end": 6063.594,
+   "text": "There's been a lot."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6063.834,
+   "end": 6079.677,
+   "text": "There has been a lot, but in the state of Georgia, this is, as you can imagine, of interest to us. So, can I just ask you, would you commit here that you will ensure that these funds were properly allocated? In other words, will you please look at what happened with Power Forward?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 6082.118,
+   "end": 6098.594,
+   "text": "Yep. Yes, we are initiating work in the IRA space at this point in time to look at the EPA's... You are a little hesitant, I mean, is that a yes? Yes."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6098.834,
+   "end": 6118.906,
+   "text": "Yes, thank you, thank you. All right, let me ask you this. How can EPA be sure that programs are spending money wisely and not giving their friends at these organizations free reign over American tax dollars? I assume this is what we're speaking to earlier when you say you're looking at the disclosures of the EPA officials as well as the group itself?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 6120.426,
+   "end": 6130.048,
+   "text": "You look at all of it. When we conduct audits or evaluations, we look at how the program was set up, the internal controls in place, what checks that they have."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6132.274,
+   "end": 6139.958,
+   "text": "Did you look at this, do you not? Before this money went out, did you all look at it?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 6141.799,
+   "end": 6144.161,
+   "text": "I don't know off the top. I would have to get that for the record."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6144.181,
+   "end": 6167.159,
+   "text": "Can you get that for me, for the record? What was looked at and what concerns were expressed, if any? Yes. Thank you, I appreciate that. Mr. Black, let me ask you this. In your opening statement, you mentioned the fast nature in which funds moved at the Department of Energy and $46 billion in loans completed between December of 2024 and January of 2025."
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6167.2,
+   "end": 6184.047,
+   "text": "That's gotta be a record. Wow. Yes, that is incredibly fast. For example, 15 years ago during the American Recovery and Reinvestment Act, the Department of Energy loan program office issued about $40 million. Don't call me the number approximately over five years. So it's over five years."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6184.248,
+   "end": 6188.829,
+   "text": "And yet one month we had $46 billion. Did that raise any?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6189.29,
+   "end": 6197.213,
+   "text": "Yeah, that is of concern to us. And we are definitely looking into the facts and circumstances surrounding the pace with which those loans have been signed."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6198.245,
+   "end": 6217.115,
+   "text": "Mr. Chairman, I really do appreciate this hearing. Thank you for holding this. Come on. We need help here. Ms. Murley, we really do need help. I look forward to your answers to my questions. Thank you, Mr. Chairman. I appreciate your opportunity to wave on and I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6217.715,
+   "end": 6222.358,
+   "text": "Thanks, gentlemen. The chair now recognizes the gentlewoman from Michigan, Ms. Dingell, for five minutes for her questions."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_14",
+   "confidence": "medium",
+   "start": 6222.693,
+   "end": 6545.87,
+   "text": "Thank you, Mr. Chairman. And I love my colleague from Georgia. He and I are working on many things together. I hope you have that same standard of ethics. and a whole lot of other things that are going on right now, too, that we need to be looking at conflicts of interest. And I happen to be someone who thinks that this is a very important program and that we need to be spending the money wisely. And importantly, not one penny should be misappropriated in any way, and I'll join my colleague. I think that should be a standard across the government. We have a moral obligation to invest in clean energy. Clean energy investments do not just help us meet our energy needs while protecting the environment. They also represent a great economic opportunity. Unfortunately, Republicans seem too busy attacking clean energy investments to notice the jobs that those investments are creating for American workers and, even more importantly, how they are lowering the costs for working families. our new EPA administrator has also attacked the Greenhouse Gas Reduction Fund. And I want to make sure people are getting the right facts, that they are not getting misinformation. So I want to set the record straight. again. The Greenhouse Cash Reduction Fund was established by the Inflation Reduction Act and based on original bipartisan legislation with Republicans and Democrats. I admit I was one of them, but it was a bipartisan group. The Greenhouse Gas Reduction Fund was on track to invest $27 billion to make clean energy financing more accessible for working class communities. The same communities that have borne the brunt of environmental pollution, robbing them of their health and economic opportunities. I've long been a vocal supporter of creating a clean energy accelerator because of its potential to make and manage investments in ambitious clean energy that benefits working families. The Greenhouse Gas Reduction Fund represents the culmination of these efforts, empowering us to attack the climate crisis head on. The fund is even designed to leverage private capital by uniting the public and private sector around the shared goals of decarbonizing our country and creating jobs for American workers, American workers, all while lowering energy costs for families. The EPA was laser focused on making sure every dollar is reached, that products would not have otherwise been built, but now it seems as if they're only focused on making it impossible for the greenhouse gas and reduction fund to succeed. It doesn't have to be this way. I know Republicans spent the last two years investigating EPA's implementation of the IRA, including the agency's rigorous process of selecting, vetting, and issuing final awards to the greenhouse gas fund's recipients. If you had found anything, I am certain that you would have shared it with us. instead of waiting for President Biden to leave office. So I'm just questioning how we seem to have found money that was never missing, especially given intense scrutiny that began as soon as the IRA was signed into law, not when President Trump became president. I know everybody wants the Greenhouse Gas Reduction Fund to fail on the Republican side, and that makes me sad. It would be terrible for American workers and working families. The Greenhouse Gas Reduction Fund's Solar for All program was on track to support residential solar deployment efforts in every state that can save families 20 percent or more on their energy bills. Meanwhile, the National Clean Investment Fund and Clean Communities Investment Accelerator were designed to work together to leverage private investments supporting clean energy projects while ensuring the benefit of those investments go directly to communities where investments are made. Instead of working to make sure that the Greenhouse Gas Reduction Fund succeeds, you all just want to keep betting against it. And it looks like this administration's doing the same thing. The Greenhouse Gas Reduction Fund, by design, is intended to reach red and blue states and their districts. We cannot let the promised benefits of the greenhouse gas reduction fund slip away because some would rather play some political games than support investments in all communities and get us energy security and reduce consumers working, those hardworking people who say they want to pay less in their bills. So let's stop trying to make sure that it is going to fail. I am almost out of time, so I didn't get to ask you all any questions. But I think this greenhouse gas reduction fund makes a difference, it lowers costs, and I would ask my colleagues here, I think it's simply too important to let it fail. And I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6546.67,
+   "end": 6552.092,
+   "text": "John, the chair now recognizes the gentlewoman from Florida, Ms. Castor, for five minutes for her questions."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 6552.85,
+   "end": 6603.372,
+   "text": "Thank you, Mr. Chairman, and thank you all for being here today. Just a couple of days into this new administration, the President illegally fired 19 inspectors general, including the IG from the EPA and the Department of Energy. These are vital public servants. They're the cops on the beat that help us root out waste, fraud, and abuse and make nonpartisan recommendations to Congress to act upon. I'd like to know, Ms. Murley, has the illegal firing of the EPA IG delayed your oversight responsibilities in your office? It has not has it complicated it has it taken time and energy away from tasks at hand"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 6604.718,
+   "end": 6625.716,
+   "text": "Any change in any organization brings a period of time where things have to settle. Go ahead. But I will say, and I'll echo my colleague's point, we have a dedicated staff of professional oversight professionals who are committed to the mission of the OIG."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 6626.257,
+   "end": 6634.3,
+   "text": "And I appreciate them. How many people have been fired or left out of the EPA IG's office?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 6635.06,
+   "end": 6656.985,
+   "text": "We have not had any firings or people leave. We did have about 32, I believe, individuals, I need to get that exact number, who were in the process of being hired that are caught up in the hiring freeze. And we had about 23 individuals take the deferred resignation program."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 6657.95,
+   "end": 6671.86,
+   "text": "They, okay, and for Mr. Black, same questions. Has the firing of the Inspector General taken time away? As Ms. Murley said, sometimes it takes time to settle when there are changes."
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6672.28,
+   "end": 6694.67,
+   "text": "Yeah, so I work in the front office and I worked directly with and for the Inspector General as her Chief Advisor and there was certainly some disruption when Terry Donaldson was removed. However, like I said in a previous line of questioning, there's a cadre of professionals of 300 plus IG accountants, auditors, inspectors, lawyers that continue to serve the taxpayer by preventing fraud, waste, and abuse, and we will continue to do so."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 6694.83,
+   "end": 6700.673,
+   "text": "And then what's been the change in personnel from the beginning of the year to today?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6701.972,
+   "end": 6714.615,
+   "text": "We have, the organization had 39 people accept the deferred resignation program, including myself, so my last day is gonna be close of business Friday this week, and that's the only number that I have come here prepared with."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 6714.635,
+   "end": 6717.135,
+   "text": "How long have you worked at the IG's office?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6717.155,
+   "end": 6717.575,
+   "text": "33 years."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 6717.595,
+   "end": 6757.14,
+   "text": "33 years, okay. You know, the other illegal activity has been at the outset of this administration, the shutdown, and, or freeze on funding, has the EPA IG's office, are you keeping track of, you know, especially now that federal courts have ruled that those freezes on grants and loans are illegal, are you keeping track of how much money now is being illegally withheld that should be, you know, part of the course of doing business?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 6759.203,
+   "end": 6760.724,
+   "text": "I don't know if that's a number we're tracking."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 6761.804,
+   "end": 6767.346,
+   "text": "Okay. And do you have any information on that account?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 6767.767,
+   "end": 6771.288,
+   "text": "I do not, and I think those questions would be better directed at the agency."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 6771.388,
+   "end": 6772.189,
+   "text": "Okay. Mr. Black?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6772.969,
+   "end": 6795.544,
+   "text": "So two days ago I met with the top leadership of the Department's Loan Programs Office, and they clarified that although new loan closures are paused, the disbursements for those loans that have been closed that are active Disbursements are being made after leadership reviews, individual transactions, and disbursements are being made."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 6795.684,
+   "end": 6800.468,
+   "text": "What grants and loans are being frozen right now?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6801.049,
+   "end": 6825.259,
+   "text": "That's a question best asked to the department, but I'm aware, and there's literally hundreds of grant programs and five loan programs. But so that's a complex question with a lot of moving parts. But I'm informed by department leadership that there is a process in place to make disbursements for programs on a case-by-case basis as situations."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 6825.379,
+   "end": 6846.086,
+   "text": "But I think the federal courts have ruled that they don't have the authority to make it. They don't, but that's an illegal action to withhold the grants and loans that are So you're saying that the agency has told you they're still freezing. They're still holding back funds."
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6846.307,
+   "end": 6854.052,
+   "text": "That's not what I'm saying at all. I'm informed by Department leadership that disbursements are being made after leadership review."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 6855.312,
+   "end": 6855.633,
+   "text": "Thank you."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6858.04,
+   "end": 6914.106,
+   "text": "Thank the gentlelady. I will now recognize myself for five minutes for my questions. And I want to point out that we're holding this hearing to address concerns about hundreds of billions of dollars in fraud and improper payments that are now about $240 billion per year. That is why a freeze would be appropriate to do the needed investigations to attempt to stop the abuse of of American taxpayers. First of all, Mr. Black, thank you for your service. The ranking member claimed that my majority colleagues and I wasted time conducting oversight to these programs concerning that we're sending out $240 billion during improper payments. Would you all agree that oversight of hundreds of billions of dollars in federal funding under these programs is a waste of time? Just a yes or no? Ms. Murley? Is this a waste of time? How about you, Mr. Gomez? No. How about you, Mr. Black?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6914.286,
+   "end": 6916.087,
+   "text": "Absolutely not. The more oversight, the better."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6916.467,
+   "end": 6960.436,
+   "text": "How about you, Mr. Roscoe? No. Roscoe, I should say, not Roscoe. Also, Mr. Guthrie, Chairman Guthrie, and Mr. Carter both raised this question about these grants that went to relatively small entities. In particular, the one Mr. Carter mentioned had $100. In revenue and then suddenly got two billion dollars doesn't that raise some serious questions about capacity of I mean aside for any? allegations or suspicions or considerations about The the possible possibility of fraud or miss misuse of the funds wouldn't that be a major capacity issue mr.. Black"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6961.865,
+   "end": 6975.709,
+   "text": "capacity as a concern and the capacity to appropriately manage the vast funds from the IIJA and the IRA has been identified as a risk by the OIG in the past and it remains one of our concerns."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6975.769,
+   "end": 7016.775,
+   "text": "Shouldn't we be looking at where the money went because if you go from a hundred dollars to two billion dollars that should raise some serious questions about the capacity of the organization to handle that amount of money and maybe raise some questions about pass-throughs, these entities being set up as pass-through vehicles, which I think we will look into at a later date. Ms. Murley, my colleagues also expressed concern about staffing at the EPA Office of Inspector General, but they were not as concerned when they decided not to provide any funding for its oversight work in the IRA. Did that pose any challenges for your organization when you had this massive amount of money flowing into"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 7017.395,
+   "end": 7055.928,
+   "text": "It does pose challenges because of resource constraints with our staffing. We did receive funding for IIJ oversight and I think the work that we've done there demonstrates the good work that we can do and our ability to provide results when we're given the funds to do sufficient oversight. With the IRA, we are constrained to our core budget, and about 40% of our audit work is mandatory, so that's what's done by what we have to do by statute. So we are constrained in the ability to do a more robust oversight of the IRA. That said, we are looking at our core resources and doing the best we can in that area."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7056.088,
+   "end": 7101.261,
+   "text": "Okay, Mr. Black, in December, your office reported that the DOE LPO is administrating more than $385 billion in new loan authority without ensuring a regulatory and contractually compliant and effective system to manage the organizational conflicts of interest. In the interim findings report, the IG stated that the loan program office seems to be asserting that as long as it does not compile, track, update or reconcile relationships, it maintains a 100% compliance rate across the loan program's office, also referring to it as trust but don't verify. Can you explain the concerns stemming from this lack of systemic management of organizational conflicts of interest?"
+  },
+  {
+   "speaker": "MR. BLACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7101.752,
+   "end": 7156.508,
+   "text": "Certainly. So the finding that we have identified and issued in that report concerned the lack of appropriate controls to document and do the cross-checking and make sure that the all known parties on both sides of the transaction are properly identified and disclosures are made with regard to who's representing who, who has relations to who, and stuff like that. The department responded, the prior administration responded by disagreeing with the the severity, the impact, the magnitude of the lack of these conflict of interest controls. And they, as part of their defense, noted that there have been no published findings of serious conflicts of interest. And our response was that the the notion that you hadn't identified these things was simply because, was primarily because you didn't have the mechanisms in place, the controls in place, to have those comparisons and identifications of related parties identified."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7156.528,
+   "end": 7221.894,
+   "text": "You said something in your testimony that I took note of, and there was something also said by the Inspector General that I took note of, that the Inspector General referred to it as they treat it like monopoly money. But you said something in your testimony about a tolerance for risk. And I think that's why we're holding this hearing, why we're going to continue to dig into this, and I fully anticipate that we'll be inviting people back in to meet with us again. With that, I will yield back. I would like to thank all the witnesses for being here today. Members may have additional written questions for all of you. I'll remind members that they have 10 business days to submit additional questions for the record and ask that the witnesses do their best to submit responses within 10 business days upon receipt of the questions. Mr. Black, since Friday's your last day, you should have time to answer them if anyone submits them. I ask unanimous consent to insert in the record the documents included on the staff hearing documents lesson without objection that will be the order Without objection the subcommittee is adjourned"
+  }
+ ]
+}

@@ -1,0 +1,1657 @@
+{
+ "key": "house_ec_environment_20260624_cf207f",
+ "title": "Environment Hearing: Trash to Treasure: Examining Legislation to Support Domestic Critical Mineral Recovery and Recycling",
+ "chamber": "house",
+ "committee": "energycommerce/environment",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 20,
+ "n_turns": 172,
+ "n_speakers": 17,
+ "unknown_word_share": 0.061,
+ "roster": {
+  "people": [
+   {
+    "name": "Gary Palmer",
+    "label": "REP. PALMER",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Environment",
+    "affiliation": "Alabama (R)",
+    "evidence": "Thank you, Chairman Palmer, and thank you for holding this hearing."
+   },
+   {
+    "name": "Paul Tonko",
+    "label": "REP. TONKO",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Environment",
+    "affiliation": "New York (D)",
+    "evidence": "I now recognize the ranking member of the subcommittee, Mr. Tonko, the gentleman from New York"
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "REP. GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "Kentucky (R)",
+    "evidence": "I now recognize the Chairman of the full Committee, the gentleman from Kentucky, Mr. Guthrie"
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "New Jersey (D)",
+    "evidence": "Chairman Palmer, Ranking Member Tonko, Chairman Guthrie, Ranking Member Pallone ... The gentleman now from New Jersey is recognized for five minutes."
+   },
+   {
+    "name": "Bob Latta",
+    "label": "REP. LATTA",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio (R)",
+    "evidence": "the Chair now recognizes the gentleman from Ohio, Mr. Latta, for five minutes for his questions"
+   },
+   {
+    "name": "Dan Crenshaw",
+    "label": "REP. CRENSHAW",
+    "role": "member",
+    "title": "Vice Chair, Subcommittee on Environment",
+    "affiliation": "Texas (R)",
+    "evidence": "Chairman Palmer, Vice Chair Crenshaw, Ranking Member Tonko, and distinguished members of the committee"
+   },
+   {
+    "name": "John Joyce",
+    "label": "REP. JOYCE",
+    "role": "member",
+    "title": "",
+    "affiliation": "Pennsylvania (R)",
+    "evidence": "The chair now recognizes the gentleman from Pennsylvania, Dr. Joyce."
+   },
+   {
+    "name": "Scott Peters",
+    "label": "REP. PETERS",
+    "role": "member",
+    "title": "",
+    "affiliation": "California (D)",
+    "evidence": "The chair now recognizes the gentleman from California, Mr. Peters, for five minutes"
+   },
+   {
+    "name": "Mariannette Miller-Meeks",
+    "label": "REP. MILLER-MEEKS",
+    "role": "member",
+    "title": "",
+    "affiliation": "Iowa (R)",
+    "evidence": "The Chair now recognizes the gentlelady from Iowa, Dr. Miller-Meeks"
+   },
+   {
+    "name": "Nanette Barragan",
+    "label": "REP. BARRAGAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "California (D)",
+    "evidence": "The Chair now recognizes the gentlelady from California, Ms. Barragan"
+   },
+   {
+    "name": "Darren Soto",
+    "label": "REP. SOTO",
+    "role": "member",
+    "title": "",
+    "affiliation": "Florida (D)",
+    "evidence": "The Chair now recognizes the Chairman from Florida, Mr. Soto, for five minutes"
+   },
+   {
+    "name": "Rob Menendez",
+    "label": "REP. MENENDEZ",
+    "role": "member",
+    "title": "",
+    "affiliation": "New Jersey (D)",
+    "evidence": "The Chair now recognizes the gentleman from New Jersey, Mr. Menendez, for five minutes"
+   },
+   {
+    "name": "Greg Landsman",
+    "label": "REP. LANDSMAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio (D)",
+    "evidence": "The chair now recognizes someone from Ohio, Mr. Landsman, for five minutes for his questions."
+   },
+   {
+    "name": "David Klanecky",
+    "label": "MR. KLANECKY",
+    "role": "witness",
+    "title": "President and Chief Executive Officer",
+    "affiliation": "Cirba Solutions",
+    "evidence": "My name is David Kloneski, President and CEO of Cerba Solutions, North America's premier battery recycling and materials management company."
+   },
+   {
+    "name": "Greyson Buckingham",
+    "label": "MR. BUCKINGHAM",
+    "role": "witness",
+    "title": "Co-Founder, President and CEO",
+    "affiliation": "DISA Technologies",
+    "evidence": "My name is Grayson Buckingham. I am the co-founder, president, and CEO of DISA Technologies"
+   },
+   {
+    "name": "Jessica Dunn",
+    "label": "DR. DUNN",
+    "role": "witness",
+    "title": "Scientist, Clean Transportation",
+    "affiliation": "Union of Concerned Scientists",
+    "evidence": "My name is Jessica Dunn, and I'm a scientist at UCS."
+   },
+   {
+    "name": "Aaron H. Goldberg",
+    "label": "MR. GOLDBERG",
+    "role": "witness",
+    "title": "Principal",
+    "affiliation": "Beveridge & Diamond, P.C.",
+    "evidence": "My name is Aaron Goldberg. I'm an environmental attorney with Beverage & Diamond."
+   }
+  ],
+  "presiding": "REP. PALMER",
+  "notes": "Chairman Palmer gaveled in and presided for most of the hearing; a second Republican member presided during the middle portion (recognizing Guthrie, Pallone, himself, and the California physician). That presiding member is identified only indirectly: witnesses greeted 'Vice Chair Crenshaw' in their openings, and Buckingham addressed him once as 'Representative Vint' (likely an ASR garble), so the Crenshaw identification is probable but not certain. Two other speakers could not be named from the transcript and were therefore omitted: (1) a physician member from California who described the Coachella Valley/Salton Sea 'Lithium Valley' (recognized only as 'the doctor from California'), and (2) a member from Western New York/the Southern Tier who questioned Klanecky and Goldberg late in the hearing and was never named on the record."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "UNASSIGNED",
+    "speaker": "UNKNOWN",
+    "confidence": "high",
+    "evidence": "Single 6-second fragment ('The Southern Journal.') before the gavel \u2014 room noise/crosstalk, no identifying content."
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "REP. PALMER",
+    "confidence": "high",
+    "evidence": "'The Subcommittee on Environment will now come to order. I will now recognize myself for an opening statement.' Later 'the chair now recognizes himself for five minutes' and closes the record \u2014 presiding subcommittee chair."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. TONKO",
+    "confidence": "high",
+    "evidence": "Second speaker, delivers minority opening ('Democrats on this subcommittee have long recognized...'); witnesses answer him with 'Thank you, Representative Tonko' and 'Thank you, Mr. Tonko.'"
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "REP. GUTHRIE",
+    "confidence": "medium",
+    "evidence": "Speaks third after chair and ranking member ('Thank you, Chairman Palmer, and thank you for holding this hearing'), and later opens a question round with 'Thank you, Mr. Chairman, for the recognition' immediately after the presiding member recognizes 'the chairman for the committee, Mr. Guthrie.'"
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "REP. PALLONE",
+    "confidence": "medium",
+    "evidence": "Fourth opening statement, full-committee minority tone (clean energy, environmental standards), and returns for a second block right after the chair recognizes 'the gentleman now from New Jersey ... for five minutes'; ends 'Mr. Chairman, I yield back.'"
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "MR. KLANECKY",
+    "confidence": "high",
+    "evidence": "'My name is David Kloneski, President and CEO of Cerba Solutions' \u2014 witness opening statement plus long answers on black mass and EPR."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "MR. BUCKINGHAM",
+    "confidence": "high",
+    "evidence": "'My name is Grayson Buckingham. I am the co-founder, president, and CEO of DISA Technologies' \u2014 answers on uranium mine waste and NRC."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "DR. DUNN",
+    "confidence": "high",
+    "evidence": "'My name is Jessica Dunn, and I'm a scientist at UCS' \u2014 answers on EV battery recycling policy."
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "MR. GOLDBERG",
+    "confidence": "high",
+    "evidence": "'My name is Aaron Goldberg. I'm an environmental attorney with Beverage & Diamond' \u2014 RCRA/solid waste definition answers."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. LATTA",
+    "confidence": "low",
+    "evidence": "First rank-and-file majority questioner after the chair and ranking member; five-minute block on contaminated sites and regulatory burdens, closing 'my time has expired. Mr. Chairman, I'll submit my other questions ... in writing.' Identity inferred from position in the questioning order only."
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "REP. CRENSHAW",
+    "confidence": "medium",
+    "evidence": "Acts as presiding officer mid-hearing ('The chair recognizes himself for five minutes', recognizes Mr. Guthrie and later the gentleman from New Jersey) \u2014 the vice chair of the subcommittee, who witnesses greeted as 'Vice Chair Crenshaw.'"
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "UNKNOWN",
+    "confidence": "medium",
+    "evidence": "Physician representing the Coachella Valley/Salton Sea 'Lithium Valley' district in California; recognized as 'the doctor from California.' Does not match any roster member (Barragan is not a physician and is not from Coachella)."
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "REP. JOYCE",
+    "confidence": "low",
+    "evidence": "Majority member ('Thank you, Chairman Palmer, and thank you for holding this important hearing') speaking just before Peters, matching Joyce's slot in the recognition order; supports CHARM Act and BRACE Act. Inferred from order, not self-identified."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "REP. PETERS",
+    "confidence": "high",
+    "evidence": "Speaks immediately before Miller-Meeks, who then refers to 'your answer to the last question from Representative Peters' about the number of agencies."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "REP. MILLER-MEEKS",
+    "confidence": "high",
+    "evidence": "'In Iowa, the Ames National Laboratory...' and 'my Recycling Infrastructure and Accessibility Act' \u2014 the gentlelady from Iowa."
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. BARRAGAN",
+    "confidence": "low",
+    "evidence": "Minority member's five-minute round focused on worker and community safety benefits; fits Barragan's slot between Miller-Meeks and Soto in the recognition order. No self-identifying detail."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "UNKNOWN",
+    "confidence": "medium",
+    "evidence": "'New York may not have the large critical mineral mines found in other parts of the country' \u2014 a New York member, but distinct from Tonko (SPEAKER_02), who already had his own opening and question round; no matching roster label."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. SOTO",
+    "confidence": "high",
+    "evidence": "'When I look at my home state of Florida, 20% of vehicles last year were either EV or hybrids' \u2014 the gentleman from Florida."
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. MENENDEZ",
+    "confidence": "high",
+    "evidence": "'In 2024, New Jersey passed a first of its kind EPR law for electric vehicle batteries' and returns to 'New Jersey's leadership in battery EPR.'"
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. LANDSMAN",
+    "confidence": "low",
+    "evidence": "Last minority questioner (125:23), Democratic framing on One Big Beautiful Bill clean-energy cuts; occupies Landsman's slot after Menendez in the recognition order."
+   }
+  ],
+  "notes": "SPEAKER_03 is almost certainly Rep. Raul Ruiz (physician, Coachella Valley/Salton Sea 'Lithium Valley'), who is not on the supplied roster; the presiding member introduces him as 'the doctor from California.' SPEAKER_08 is a second New York member (not Tonko) who is also absent from the roster. Republican assignments for SPEAKER_01 (Latta), SPEAKER_18 (Crenshaw, presiding) and SPEAKER_06 (Joyce) rest on the recognition order rather than self-identification; if the order is off, SPEAKER_18 and SPEAKER_06 could be swapped. No clusters appear to be splits of a single speaker."
+ },
+ "turns": [
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "high",
+   "start": 778.322,
+   "end": 781.624,
+   "text": "The Southern Journal."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 810.175,
+   "end": 1102.935,
+   "text": "The Subcommittee on Environment will now come to order. I will now recognize myself for an opening statement. Good morning. Welcome to today's hearing on the Subcommittee on Environment. A little over two months ago, this subcommittee held a hearing to analyze the impact of some of our major environmental laws on access to critical minerals and minerals that form the products essential to our health care, defense, transportation, energy, and telecommunications sectors. The title of that hearing was Help or Henderance? The Impact of U.S. Environmental Laws on Critical Mineral Supply Chains, National Security, and Economic Growth. In particular, we discussed some of the challenges associated with the Environmental Protection Agencies, or EPA's interpretation of the Resource Conservation and Recovery Act, RICRA. While some of our witnesses explained that RCRA had been a hindrance largely due to lack of regulatory clarity, there are also opportunities for it to be a help. Even as early as 1976, when RCRA was enacted to amend the Solid Waste Disposal Act, Congress included in that law its findings that methods are available to separate usable materials from solid waste, and the recovery and conservation of such materials can reduce the dependence of the United States on foreign resources. EPA has developed unique knowledge that should be leveraged to shore up domestic supply chains and identify opportunities to facilitate recovery of domestic material from discarded materials. This experience is not limited to solid waste management. EPA also coordinates the remediation of the nation's most contaminated sites. In recent years, EPA has explored opportunities to use innovative technologies to recover valuable materials by cleaning up these contaminated sites. EPA currently manages a program called the Environmental Monitoring and Remediation Technology Assessment, or MTIE, to identify and recover critical minerals, and waste materials at legacy mining sites. According to the United States Geological Survey, the United States is entirely reliant on the imports for 13 of the 60 mineral commodities on its 2025 list of critical materials, and it is reliant on imports for over half of its consumption of another 20 minerals. Removing regulatory barriers to a more robust domestic recycling industry could allow us to recover more of these minerals from products already in the United States. Deliberate federal coordination has never been more important, with adversaries such as China demonstrating that they are willing and able to weaponize their control of crucial supply chains. Securing our fragile supply chains requires coordination across the entire federal government, and it is important for EPA to have a seat at the table. To that end, we plan to discuss seven bills to eliminate unnecessary barriers to the growth of a strong domestic recycling industry, establish EPA as a leader of interagency efforts to recover critical minerals, and support the remediation of contaminated sites while identifying new domestic sources of valuable materials. I hope we can continue working together with our colleagues on the other side of the aisle to reach bipartisan agreement on these discussion drafts. I'm encouraged by our initial conversations and I look forward to finalizing bills that can advance with bipartisan support. To help us in these efforts today, we welcome four witnesses. First, we have David Konecki. Chief Executive Officer of CERBA Solutions. CERBA Solutions is a leading battery recycling materials and management company. We're also joined by Dr. Jessica Dunn, Scientist, Clean Transportation at the Union of Concerned Scientists. Dr. Dunn specializes in lithium ion battery sustainability research. We also welcome Mr. Aaron Goldberg, a principal at Beverage & Diamond. An environmental attorney, Mr. Goldberg will call upon his decades of experience with the Resource Conservation Recovery Act. Finally, we will also hear from Mr. Grayson Buckingham, co-founder, chief executive officer, and president of DISHA Technologies. DISHA has developed innovative technologies to recover minerals from legacy mine sites. Thank all of our witnesses for their time today, and I look forward to today's discussion. I now recognize the ranking member of the subcommittee, Mr. Tonko, the gentleman from New York, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1103.399,
+   "end": 1348.732,
+   "text": "Thank you, Mr. Chair. Today, the subcommittee will examine seven bills and discussion drafts seeking to enhance our national capacity to recover and utilize alternative sources of critical minerals. While I do have serious concerns about a couple of these bills, including any codification of President Trump's executive orders, I also believe several of these proposals warrant our further attention. Democrats on this subcommittee have long recognized the potential of resource recovery and recycling to contribute to meeting our national critical mineral needs. Recycling can provide significant percentages of expected demand of key minerals needed for battery production, including lithium, cobalt, and nickel. This would provide us with a new untapped domestic supply, not only reducing our current over-reliance on foreign sources, but also creating more sustainable supply chains by alleviating some of the need for riskier environmental extractions. With that said, I recognize that turning a battery into its raw materials and then back into a battery is not an easy process. Batteries when not properly handled or disposed of do present some risk to workers, nearby communities, and yes, our environment. We know that has been the case with lead-acid batteries and it will remain true of lithium-ion batteries. So, while I am open to understanding better some of the regulatory barriers that are making it more difficult to add greater long-term circularity to our critical mineral supply chains, I do not believe this should come at the expense of fundamental environmental and worker protections. And I do hope we can begin to figure out that balance today. While the drafts under consideration today warrant discussions, I believe Congress can play a constructive role in moving us even further toward a shared goal of secure, domestic, critical mineral supply chains. Our environmental and safety regulations need not only be seen as a barrier to achieving our goals. States are already proving that smart regulations can push all stakeholders from manufacturers to recyclers to individual consumers to being part of the solution. I would again suggest that responsible end-of-life management of batteries through a national product stewardship program like extended producer responsibility can be an important step. Because once we have gone through the trouble of importing critical materials, sensible collection, reuse, and recycling requirements can ensure that those materials are recovered. That is how we can build for long-term sustainable management of our critical mineral supply chains. And this type of more comprehensive approach to responsible end-of-life management of batteries is not only possible, but preferable. It would guarantee valuable minerals are kept out of landfills, while also mitigating fire risks and enabling the repurposing of batteries when possible. I have been encouraged by the work happening at EPA under both the Biden and Trump administrations to examine this challenge. I do hope we can learn from that effort and determine what additional action from Congress may be necessary. Finally, while I have mostly focused on batteries this morning, I'm also encouraged by the Environmental Monitoring and Remediation Technology Assessment Initiative, If we can find opportunities for mineral recovery and legacy environmental remediation to work hand in hand, it could be a true win-win situation. We must be careful not to create loopholes in the law to exacerbate environmental harms at these sites, but exploring how EPA can support emerging remediation technologies has potential. And that work could be further expanded to support other valuable environmentally beneficial products, such as the mineralization of carbon dioxide. Again, I want to thank the Chair for today's discussion. There are some good opportunities to strengthen our domestic critical mineral supply if we are able to unlock that potential while maintaining appropriate environmental safeguards. With that, Mr. Chair, I thank you and yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 1349.132,
+   "end": 1356.053,
+   "text": "General Neils, I now recognize the Chairman of the full Committee, the gentleman from Kentucky, Mr. Guthrie, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 1356.073,
+   "end": 1525.846,
+   "text": "Thank you. Thank you, Chairman Palmer, and thank you for holding this hearing. I really appreciate all of our witnesses being here today. This Congress, our environment subcommittee, has explored creative solutions to identify sources of critical materials and critical minerals here at home so that we are less dependent on foreign adversaries like China. And I will say I've become far more acquainted in the last couple of years with this issue, but our chairman of this committee has been focused on this for years. It was absolutely correct that we have to deal with this and should have dealt with it sooner, but here we are. So, for example, in June of 25, the subcommittee held a hearing on the management of coal combustion residuals and evaluated the potential recovery of critical minerals from coal ash. In July of last year, the subcommittee met to assess state of our domestic recycling industry and opportunities to recover critical minerals from end-of-life electronics. This past April, we identified opportunities to modernize some of our major environmental laws to eliminate unnecessary barriers to stronger supply chains. Securing access to critical minerals is a daunting task, with geopolitical tensions, trade policy complexities, and economic rivalries complicating efforts to shore up our supply chain. This is why it's essential for all of our federal agencies to work together and harmonize their efforts to make sure we're all rowing in the same direction. The Environmental Protection Agency has unique expertise regarding recovery of valuable materials from waste streams and complexities of our domestic recycling infrastructure. Today, we will consider seven pieces of legislation to further the recovery of critical minerals from waste streams that are already located within our country and support the development of domestic material recycling, recovery, and refining industries. I hope this endeavor can be part of our committee's strong tradition of bipartisanship. One of today's bills introduced, HR 3717, the Legacy Mine Cleanup Act of 2025, already enjoys bipartisan support. And we will continue to work with our colleagues on the other side of the aisle to hopefully reach bipartisan agreement on the three discussion drafts as well. So thank you for being here. I thank all of my colleagues on this committee willingness to be open and work together for this absolutely critical part of our national security. This is one of those issues I always say that if people fully understood the issue before us, I think the country would, people ask me sometimes, what do you lose sleep over? And it's not having adequate critical minerals in our area and within our country and within our dependency on China. It's just something we absolutely have to solve in a bipartisan way, we will stop. So thank you, and I yield back."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_16",
+   "confidence": "medium",
+   "start": 1535.17,
+   "end": 1783.16,
+   "text": "Thank you, Mr. Chairman. Critical minerals are the building blocks of many modern technologies, from our cell phones to clean energy technologies like electric vehicles and solar panels. As the world continues to shift towards clean energy to reduce costs, the demand for these minerals will continue to increase. That is why it is vital that we work to bolster our domestic critical mineral supply chain. As we do that, we must also focus on critical mineral recycling and recovery that increases resource efficiency, reduces the need to mine new materials or new minerals, and reduces waste. This represents a true win-win for our environment and for our economy. For too long, we have allowed valuable critical minerals to go to landfills, never to be recovered, and that has to change if we want to remain globally competitive. Domestic recycling of still viable critical minerals also helps mitigate supply chain vulnerabilities. This is so important considering the U.S. is dangerously dependent on foreign adversaries, namely China, for critical mineral refining, processing, and even recycling, leaving our nation exposed to geopolitical supply chain risks. That is why domestic recycling of critical minerals can also help boost national security. We know it is possible to shore up our critical materials supply chains without compromising environmental and public health protections. Democrats support the responsible and sustainable build-out of our domestic critical materials supply chains. It is important for our economy and national security, and necessary for the transition to cleaner and cheaper energy. particularly at a time when the Trump administration and congressional Republicans have gone to war against clean energy. It's time Republicans join us in supporting clean energy rather than continually targeting it. Democrats secured important down payments in the bipartisan infrastructure law and the Inflation Reduction Act. The bipartisan infrastructure law included $7.9 billion for battery materials processing, manufacturing, and recycling. It also directed the EPA to develop battery collection best practices, voluntary battery labeling guidelines, and an extended producer responsibility framework for batteries to help grow our circular economy for critical minerals. The Inflation Reduction Act included tax credits for electric vehicles, critical minerals for batteries, and battery manufacturing to expand our nation's capacity and boost supply chain resiliency. And while none of my Republican colleagues supported these historic laws, I am encouraged by today's conversation to advance critical mineral recycling and recovery. The slated bills span the breadth of critical minerals recovery, ranging from bipartisan ideas we can continue to work on together. to some highly partisan ideas that Republicans pushed under previous Congress. To that end, the wholesale industry deregulation in H.R. 3059 and the codification of troubling Trump executive orders in H.R. 4370 are bills I simply cannot support. On the other hand, H.R. 3713, the Legacy Mine Cleanup Act, which creates A dedicated EPA program for cleaning up abandoned toxic mine sites is a welcome bipartisan effort. We will also consider three discussion drafts on battery recycling for critical minerals, a strategy for recovering critical minerals from discarded materials, and authorizing a program for reclaiming mining waste in search of critical minerals. These discussion drafts are not perfect, but I believe they are heading in a promising direction. I look forward to continuing conversations with the Republican majority to improve these discussion drafts so that we can secure bipartisan agreements. While critical mineral recycling and recovery is essential to bolstering our domestic supply chains, it is important that we do it responsibly and in a way that mitigates risks and protects the environment, public health, and worker safety. and we have to recognize and build off of the tremendous progress already underway at the state and local level. So with that, Mr. Chairman, I yield back the balance of my time. Thank you."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 1783.18,
+   "end": 1836.43,
+   "text": "The gentleman yields. We have concluded with member opening statements. I would like to remind members that, pursuant to the Committee rules, all members' opening statements will be made part of the record. We want to thank our witnesses for being here today and taking time to testify before the subcommittee. Witnesses will have the opportunity to give an opening statement followed by a round of questions from members. Our witnesses for today are David Klenecke, President and CEO of Service Solutions, Grayson Buckingham, Co-Founder, President and CEO DISA Technologies, Dr. Jessica Dunn, Scientist, Clean Transportation, Union of Concerned Scientists, and Erin H. Goldberg, Principal, Beverage & Diamond, P.C. We appreciate you all being here today. I now recognize Mr. Glanesky for five minutes to give an opening statement."
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1838.315,
+   "end": 2252.834,
+   "text": "Chairman Palmer, Vice Chair Crenshaw, Ranking Member Tonko, and distinguished members of the committee, thank you very much for the opportunity to testify today. My name is David Kloneski, President and CEO of Cerba Solutions, North America's premier battery recycling and materials management company. We were the first company in North America to process lithium-ion batteries at commercial scale, and today we recover over 90% of the critical minerals in these batteries that we process. I'm here today because the committee has an extraordinary opportunity. to take decisive action that will strengthen America's national security, reduce our dangerous dependence on China for critical minerals, and position the United States to lead the global energy economy. Let me offer a vivid perspective. Access to critical minerals is essential for our nation. The largest critical mineral mines operating today in America are not in the ground. They're actually operating on our roads and data centers and energy storage systems and our homes right now. All these batteries contain critical minerals that are recoverable. There's a remarkable opportunity for the United States to take control of our own destiny, but instead we're allowing these materials to be sent to China. Battery manufacturers are sourcing critical minerals from different parts of the world, like Chile, Australia, and Argentina, to build those batteries in the United States, only to have these materials shipped back to China when those batteries reach end of life or become manufacturing scrap. Those critical minerals then become controlled by China, And in essence, we're subsidizing China's critical mineral supply chain. China controls an estimated 70 to 90 percent of the global critical mineral processing in the world, including materials that power our defense applications, energy for the grid, and much more. It's just not an economical vulnerability. It's a national security crisis. Battery recycling and critical mineral recovery offer one of the most fastest and cost-effective ways to reduce that path of dependency. And at Service Solutions, we recover lithium, nickel, cobalt, and manganese from end-of-life batteries and Gigafactory scrap and make sure that we return them directly to the production of a new battery, enabling a closed-loop battery supply chain, which we all need. One of the most pressing obstacles facing our industry today is the export of end-of-life batteries and gigafactory scrap out of the United States to overseas processors, primarily in China. Large volumes of lithium-ion batteries and gigafactory scrap are being shipped abroad rather than processing here at home, and our own regulatory framework is allowing that to happen. The path of least resistance for these materials is to ship those materials abroad. It's more economical. To countries with far less stringent regulations, and state subsidized capacity like China. China has deliberately structured its industrial policy to attract exactly that material flow. And there are United States companies today actively shipping these critical minerals, end of life batteries, and gigafactory scrap to China. Meanwhile, domestic processors are operating under rigorous environmental standards like RECRA Part B, as well as stringent CapEx and OpEx disadvantages, which result in increased costs to process these batteries. These are hurdles that foreign competitors are not burdened with. Every battery that leaves America is a compounding loss, not only just in the mineral value, but the jobs, the processing infrastructure, and the manufacturing feedstock that could supply US's local battery production. Enhanced material tracking, targeted incentives for domestic recycling, and a level regulatory playing field for domestic recyclers can reverse this dynamic, keeping critical minerals, jobs, and processing capacity here in the United States. The second barrier is how the federal government classifies black mass. Black mass is a concentrated intermediate material produced when lithium ion batteries are shredded and processed at their end of life. It's rich in lithium, cobalt, nickel, and manganese, and to every buyer and seller in the marketplace, black mass is a very valuable product, actively purchased, trade, and sought by refiners and manufacturers worldwide. Yet under current US regulations, it's classified as a solid waste. This creates a cascade of real-world consequences, such as imposing compliance costs that make US recyclers less competitive. When policy treats a product like a waste, it creates waste-like economics instead of product economics that attract investment. We cannot afford to let this dynamic occur when we are trying to compete with China, who controls 80% of the black mass shredding capacity in the world. The BRACE Act must exclude black mass from the definition of solid waste and direct the EPA to implement universal waste standards specifically tailored for lithium-ion batteries that reflect the value of the critical minerals they contain. The practical benefits are significant. Easier domestic and transboundary movement, more competitive pricing, and a lower cost mean all more capital available for infrastructure and domestic processing capacity. and this translates into a much stronger competitive position against China. It also sends a clear and necessary market signal that battery recycling intermediates such as black mass are a strategic product that we value. Let me be clear, we're not asking for anything to be exempt from environmental regulations or laws that are there. We simply want the regulation to reflect the nature and the value of the products that we create and tailored enforcement across the industry. The volume of lithium-ion batteries reaching into life and Gigafactory scrap being created will grow dramatically over the next decade. The countries and companies that build a robust reef recycling infrastructure today will now control the critical mineral supply chains of tomorrow. The ones that wait will find themselves dependent on whoever did invest. And China has been and is investing aggressively at scale on recycling. A diversified domestic supply chain, one that draws recycled materials alongside a responsibly sourced primary material through mining, is the only long-term resilient path for international competitiveness. CERBA's solution proves every day that domestic battery recycling and critical mineral recovery at scale can be done and done commercially profitable. The critical minerals we need for our national security and economic competitiveness and for our energy future are already here. As I mentioned, they're out on the streets and in our pockets. Battery recycling is how we claim them for America. Thank you very much. I welcome your questions."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 2257.336,
+   "end": 2261.198,
+   "text": "The Chair now recognizes Mr. Buckingham for your opening statement."
+  },
+  {
+   "speaker": "MR. BUCKINGHAM",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2263.177,
+   "end": 2592.015,
+   "text": "Chairman Palmer, Ranking Member Tonko, Chairman Guthrie, Ranking Member Pallone, and distinguished members of the subcommittee, thank you for the opportunity to testify today. My name is Grayson Buckingham. I am the co-founder, president, and CEO of DISA Technologies, a veteran-led critical minerals and remediation company headquartered in Casper, Wyoming. DISA started with two Wyoming entrepreneurs and a conviction nearly everyone else had written off. My business partner John Lee and I met at the University of Wyoming, two Westerners raised with a deep appreciation for this land and the resources it holds and the belief that we owe it to both to take care of them. In 2018, we founded DISA on a simple conviction that America can meet its own energy and mineral needs and does not have to choose between cleaning up its land and putting it back to work. For the first two years, neither of us drew a salary. I served in the U.S. Army National Guard throughout with deployments to Kuwait and Iraq, and we took on a variety of jobs just to keep the business afloat. We kept going because we believed in the mission. Every ton of critical minerals and nuclear fuel we do not produce at home is a ton we buy from foreign sources, including Russia and China, and changing that is national security. Today, that conviction has earned DISA the backing of some of the most respected names in energy and industry, including Constellation, the largest U.S. nuclear power producer, BHP, the world's largest mining company, as well as Valor Equity Partners, Galvanize, Evoke Innovations, Veriden, and Halliburton Labs. We have raised more than $80 million in private capital, employ over 75 people, and hold the first and only U.S. Nuclear Regulatory Commission license ever issued to remediate and recycle abandoned uranium mine waste. Across the West, there are thousands of abandoned uranium mine sites. not mill tailings, but the uranium-bearing waste rock and soil left behind by the federal government's own Cold War weapons programs, most on federal land, many on tribal land, and nearly all without a responsible party to fund the cleanup. And for the past 40 to 75 years, these waste rock piles have sat exposed on the surface, posing a hazard to public health and the environment. On the Navajo Nation alone, there are 523 abandoned uranium mines. An estimated 85% of homes on the Navajo Nation have been contaminated with uranium. And generations of families have faced elevated risk for cancer and kidney disease. For decades, the only options were to do nothing, cap the material in place, or haul millions of tons of radioactive material away to disposal cells, each slow, costly, and leaving both the hazard and the resource behind. We are joined here today by the Navajo Nation EPA Executive Director, Steven Etsede, and the Navajo Nation Washington Office Deputy Director, Duane Crank, partners we have been privileged to work with for the last several years. Working with the Navajo Nation and other partners, this has built a different option. Our technology, high-pressure slurry ablation, is a mechanical process that uses water and particle-on-particle collisions to strip uranium, radium, and vanadium off the sand. In EPA's own study on the Navajo Nation, it cut contamination by more than 90%, eliminated leachability, and shrank the waste needing disposal by up to 83%, at 60 to 70% less cost than hauling and disposing the material. EPA and Idaho National Laboratory validated the technology, and the NRC licensed it just last year after a four-year-long process and a finding of no significant environmental impact. Our crews are trained radiation workers held to the same rigor used as Superfund sites. Protecting the people, land, and water is the foundation of what we do. That same waste also holds the potential to recover hundreds of millions of pounds of domestic uranium so we can clean up a legacy hazard and, in the same step, recover a critical mineral our country desperately needs for national security and energy production. While the technology is ready, the regulatory framework has not kept pace. Federal law is built to treat and dispose. It does not reward recovering minerals while cleaning up. The bills before you begin to fix that, and we especially support the Legacy Mine Cleanup Act the CHARM Act, and the MRTI Act. And we needn't start from scratch. EPA's Superfund Optimization Program already makes cleanups more effective and cheaper, and it should examine and prioritize proven recovery technologies like DISA's. Four principles matter most. One, recognize and where appropriate, credit the value of recovered minerals and cleanup decisions. Two, give a technology proven at one site a streamlined path to the next. Three, put one lead federal agency in charge of coordinating permitting. And four, distinguish legitimate remediation, recovery, and recycling from new mining so cleanup is not treated like a new mine. We are not asking you to choose between cleanup and recovery. With the right framework, America can do both. Protect public health, restore the land, and strengthen our mineral supply, all while saving taxpayers money. Thank you, and I look forward to your questions."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 2594.303,
+   "end": 2597.644,
+   "text": "I now recognize Dr. Dunn for your statement."
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 2600.926,
+   "end": 2887.165,
+   "text": "Chair Palmer, Ranking Member Tonko, and members of the subcommittee, thank you for the opportunity to appear before you today to discuss how we can increase safe domestic critical mineral recovery. My name is Jessica Dunn, and I'm a scientist at UCS. I use environmental engineering methods to assess the circularity of critical minerals and conduct research on electric vehicle battery recycling policy. My peer-reviewed research, along with the work of scientists at universities and national labs, have demonstrated that recycled materials could meet up to 50% of future demand for lithium, cobalt, and nickel for electric vehicles in the U.S. by 2050. For that reason, I appreciate the subcommittee's focus on this topic and agree that it is important to assess how federal policy can help us recover the maximum amount of minerals from waste and support our domestic economy. At the same time, it is important to ensure compliance with foundational environmental laws that are necessary to protect people and the resources we rely on. I urge this committee to consider approaches that build a robust recycling system while upholding critical environmental protections. My work is informed by years of in-depth discussion with industry lawyers and other researchers. These conversations have made clear there are key areas where policy can improve the system without lowering necessary health and safety standards. The CHARM Act takes a first step at this by coordinating recovery plans across the agencies, but much more can be done. The first issue is addressing to address increasing battery collection and ensuring they can reach recycling facilities safely. The dispersed nature of battery retirements across the nation leads to many instances where the cost of collection and recycling exceeds the revenue from recovery. This lowers battery collection and squeezes the recycling market. In Colorado, this issue was addressed by a recently enacted law requiring the recycling and recovery of battery of critical minerals from batteries in hybrids and electric vehicles. The Colorado legislation allows the collection and recycling market to continue operating but holds the producer responsible for batteries that would typically fall through the cracks. The bill was supported by automakers and other affected stakeholders because they know they can create an efficient and lower cost battery collection network that will increase feedstock to recyclers and increase the critical mineral supply for future manufacturing needs. Additionally, we need to make sure minerals are actually recovered from these batteries when they reach a recycling facility. Currently, minerals are covered at rates below the technologically available level due to low and fluctuating mineral market prices and outdated technology. By setting minimum recovery rates as done in the European Union and Colorado, more minerals will be recovered and added to U.S. production. This can also be achieved by setting minimum thresholds for recycled content in new products. Lastly, there is a lack of ability to determine the battery's health when it reaches retirement and is removed from a product. This is especially true for electric and hybrid vehicles. This prevents third parties from truly knowing if the battery is damaged or can be sent for repurposing. Requiring the sharing of this information would make shipping safer and the battery end of life more profitable and efficient. Unfortunately, the deregulation approaches in the Brace Act would make matters worse by introducing dangerous changes to the management of retired batteries. This draft legislation would undermine current laws covering transportation and storage. For example, excluding black mass from being considered solid waste removes the environmental oversight necessary to control heavy metals and other contaminants. Exempting recyclers from the requirement to be fully permitted under RCRA to allow them to store batteries for longer will remove important guardrails and mitigate risk. These guardrails include fire and spill controls, storage and disposal standards, air emission standards, and public notice requirements. Enacting policies to increase critical mineral recovery while also upholding key environmental regulations is of national importance. These recovered minerals are a domestic replacement for those that are newly mined and result in significantly less environmental impact. There are valuable steps Congress could take to achieve these goals without the dangerous backsliding in the BRACE Act that creates health and safety risks. Thank you for the opportunity to testify, and I'd be pleased to answer any questions you may have."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 2890.266,
+   "end": 2892.087,
+   "text": "Mr. Goldberg, you are now recognized."
+  },
+  {
+   "speaker": "MR. GOLDBERG",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 2895.049,
+   "end": 3202.959,
+   "text": "Chairman Palmer, Ranking Member Tonko, and members of the subcommittee, thank you for this opportunity to speak today. My name is Aaron Goldberg. I'm an environmental attorney with Beverage & Diamond. I've been working on hazardous-based issues under the Resource Conservation and Recovery Act since 1980. I'm here today in my personal capacity to highlight the need for legislation to promote recovery of critical minerals in the lithium-ion batteries used in consumer electronics, electric vehicles, and energy storage systems. The views I express today are my own. To start, it's important to note that virtually all the relevant RCRA regulations were issued in the 1980s and 1990s before lithium-ion batteries were widely used. The rules contain numerous provisions designed to facilitate recycling of other types of batteries, such as lead acid and nickel cadmium. However, the rules are essentially silent on lithium-ion batteries. As a result, they create obstacles that were never intended and that frustrate national goals. The fundamental problem is that the Ricker Rules generally classify lithium-ion batteries and related materials as wastes rather than the valuable resources that they are. That, in turn, results in a cascade of other problems. I'll highlight three examples. First, the rules compel battery recyclers to store the batteries off-site prior to processing. That serves no environmental purpose. It merely adds costs, complicates logistics, and increases transport and handling risks. Second, the rules classify critical mineral-rich black mass from shredding lithium-ion batteries as solid waste, even though lower value shredded circuit boards are generally viewed as non-waste. That makes domestic recovery harder, and it puts the US at a disadvantage to countries like China, which generally views black mass as a valuable commodity. Third, the rules restrict land disposal of non-hazardous residues from recycling lithium-ion batteries, even though similar residues from recycling other batteries are not subject to the same type of restrictions. That imposes extra burdens without a corresponding environmental benefit. EPA has announced its intent to revise some of the RCRA rules for lithium batteries, but the focus appears to be more on more stringent standards to address fire risks, not any of the issues that I've mentioned. Fire risks are real, but they are already addressed through fire codes, DOT transportation rules, and other targeted requirements. Moreover, EPA's authority to add new RCRA standards To address these risks is uncertain under the 1996 Rechargeable Battery Management Act. And even if EPA does act, a rulemaking would likely take years and would have to be followed by state adoption that could take several more years and might never be complete. For these reasons, congressional action is important. I appreciate the subcommittee's work on the draft BRACE Act. The bill is a useful start, but it needs important revisions. First, it addresses only the rule that pushes recyclers to store batteries off-site, and it does so in a way that paradoxically could leave on-site storage less regulated than off-site storage. Second, it does not address other barriers that I've discussed, including the regulation of black mass and non-hazardous recycling residues. Third, it would give EPA broad authority to issue new standards without requiring the agency to account for existing safety standards or the national goals for recovery of critical minerals. There are simple common sense solutions. For example, recyclers could be allowed to store batteries on site as long as they comply with the same requirements they are currently subject to at their separate facilities. Black mass like other partially reclaimed materials that are commodity-like, could be reclassified as non-waste. Non-hazardous residues from recycling lithium-ion batteries, like those from other types of batteries, could be deemed to be sufficiently treated to allow land disposal. I urge Congress to enact these and related changes nationwide to help support the domestic supply chain for critical minerals, while continuing to protect human health and the environment. Thank you for considering my testimony. I'm happy to answer any questions."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3204.38,
+   "end": 3213.566,
+   "text": "Thank you all for your testimony. We will now move to the question and answer portion of the hearing, and the Chair now recognizes the gentleman from Ohio, Mr. Latta, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_01",
+   "confidence": "low",
+   "start": 3213.886,
+   "end": 3260.273,
+   "text": "Well, thank you very much, Mr. Chairman, for today's hearing, and thanks to our witnesses for appearing today. Mr. Buckingham, you noted in your written testimony there's a lack of incentives for recovery of valuable materials during the remediation of contaminated sites. And I've been to several contaminated sites and usually what you see is they come in, move all the dirt out, it's taken to some other hazardous waste area and it might be put into a pit or some kind of a lined area and forgotten forever then on that end. But how should the EPA address and incentivize some kind of a process that we can go in and make sure that we're recovering these really critical minerals that's in that soil?"
+  },
+  {
+   "speaker": "MR. BUCKINGHAM",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3262.393,
+   "end": 3377.964,
+   "text": "Thank you, Representative, for the question. The U.S. EPA, for the purposes of uranium, estimates there's about 15,000 sites associated with abandoned uranium mine waste. Those sites have largely just been sitting on the surface for decades and without any meaningful incentives to remediate those sites because it's too costly. On average, the U.S. EPA estimates there's about 3 billion tons of overburdened material that's been sitting on the surface. And so when the EPA approaches these different types of cleanups, specifically in the Navajo Nation, they have to formulate what's called an engineering evaluation cost analysis report. And they list out the various options and how to address the cleanup of that particular site. And almost always, option one, which sounds silly, is do nothing because it's too expensive. The predominant option historically has been to bury the material on site, which takes no benefit of the resource and keeps those contaminants at that site and those caps over time do erode and that material can still leach into the water and pose an environmental hazard. And so a technology like ours where we can come in, we can treat that material, we effectively recover over 90% of the uranium and vanadium into just 20% of the original mass So we upgrade it to where, you know, in some cases it's economic to take that material and recycle it and put it to productive use, convert it to U308 and enter the nuclear fuel cycle. But when the U.S. EPA did the treatability study, based on the current regulatory framework, you know, they just looked at us compared to hauling offsite, which we were still 60 to 70 percent more economic and then capping that material in place. but there was no consideration given to the value of those minerals. And so the economics are a major driver in determining which options to pursue. And so if the U.S. EPA had that framework where they were able to value the minerals that could be recovered, that would drastically change the economics and how they approach cleanup decisions."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_01",
+   "confidence": "low",
+   "start": 3379.345,
+   "end": 3417.195,
+   "text": "Let me follow up with that, because again, one of the great things about serving on this committee You know, we're looking out over this dais to a lot, so many innovators and entrepreneurs that come in here with so many great ideas. And what you brought up again is on the regulatory side. And so if you just put in the regulation, I think you touched on this, it's on the economics issue. But what are they talking to the folks out there that are coming up with a new process, a new idea, saying, hey, we can do this? Or is it just always kind of like, no, it's much easier to just say that we're going to bury it?"
+  },
+  {
+   "speaker": "MR. BUCKINGHAM",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3418.878,
+   "end": 3527.377,
+   "text": "Yes, and it's been a long journey of perseverance on our end, especially overcoming the valley of death, that's what they call a lot of technologies when you're trying to commercialize that. And, you know, we're extremely grateful. And I think, you know, the AMARTI Act, you know, strongly helps advance this, for example. But we did our treatability study in the Navajo Nation in 2022. You know, they looked at how effective, economic, and could we use the technology in a wide variety of sites? And we answered yes to all of those questions. But, you know, with the current regulatory framework, it just kind of gets put on a shelf. And, you know, fortunately with, because there wasn't a funding mechanism to take it to the next step, And fortunately, with the leadership of the Navajo Nation, they said, we want to see this verified at commercial scale. You did a great job on the pilot scale, but we want to see this commercially validated. But there were appropriate mechanisms within the EPA regulatory framework to do that. So the Navajo Nation, using its own funds, is funding a Phase II verification study, where we'll be doing the first deployment of our technology for a cleanup this year on the Navajo Nation. And so it does come down to economics, to your point, Representative. And given the current regulatory framework that does not incentivize the value of recovered minerals, it's extremely difficult for new innovative technologies to even come on board to validate, to reiterate the technology, improve that at commercial scale. And so with those incentives aligned, I do believe that it will encourage a much more significant amount of innovation to take place in this space. And I love the title of this hearing from trash to treasure. I mean, that's been our slogan, you know, converting liabilities into assets since we founded the company. And I do believe there's massive opportunities that are sitting in these waste piles."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_01",
+   "confidence": "low",
+   "start": 3528.058,
+   "end": 3535.183,
+   "text": "Well, thank you very much. And my time has expired. Mr. Chairman, I'll submit my other questions to the witnesses in writing. Thank you very much. Thank you."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3535.543,
+   "end": 3542.14,
+   "text": "The gentleman yields. The chair now recognizes the ranking member, Mr. Tonko, from New York. Five minutes for his questions."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3542.26,
+   "end": 3574.192,
+   "text": "Thank you, Mr. Chair. I reiterate that I am open to examining potential barriers that are hindering the responsible recovery of critical minerals, but I also believe we would benefit from an overarching end-of-life management program to require the collection, assessing, and recycling of large formal batteries. So, Dr. Dunn, What do you think we can take as a next step to really improve the circularity of our critical mineral supply chains? And are there state-level policies that Congress can learn from?"
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 3576.473,
+   "end": 3648.096,
+   "text": "Thank you, Mr. Tonko. That is a great question. Yes, there are. Extended producer responsibility, as I mentioned before, is a program that really requires the recycling of these products by the producer. so ensuring that they make it to the recycling facility no matter the cost. In addition, ensuring that the minerals are actually recovered once they get to that facility is essential for building up our domestic feedstock of critical minerals. There are also additional measures that can be taken, such as recycled content standards, so requiring the production of batteries using recovered materials and therefore kind of building up that end-of-life market. In addition, there is labeling standards which really help increase the efficiency of the end-of-life market. So by telling the recyclers actually what is in that battery and those minerals and that worth. These are all policies that were enacted in Colorado this year. And they are also policies that are in the European Union since 2023. Thank you."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3648.876,
+   "end": 3655.817,
+   "text": "And why is this trend toward state level extended producer responsibility as a program so promising?"
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 3657.178,
+   "end": 3694.486,
+   "text": "This is extremely promising because it is answering a question that a lot of people have of what are we going to do with these big batteries and how can we get the minerals out of them. It's something that is supported by industry within the market, not only environmental orgs. So the dismantlers, the folks that are taking the batteries out of the cars and realize that they need help, along with the automakers who recognize that it is in their best interest to recycle the batteries, because this will create a more resilient, low impact in domestic supply."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3697.339,
+   "end": 3708.466,
+   "text": "Okay, if there are requirements that battery producers support the recycling of their products, might that result in batteries becoming designed and manufactured to be more recyclable?"
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 3710.688,
+   "end": 3754.807,
+   "text": "Yes, that is an extremely good point. Holding the producer responsible for recycling ensures that they are incorporating the cost of recycling, so that means the disassembly, the shredding, the black mask processing into the design of their batteries. This is important because the dismantling of the batteries is costly. All of the batteries from different cars to different manufacturers are designed differently, and that means that they have to take the batteries apart manually. This is an extensive and very risky situation, and if it is designed to be disassembled and to be recycled, it will increase the efficiency and decrease the cost."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3755.315,
+   "end": 3774.008,
+   "text": "Thank you. Mr. Klanesky, how might a national product stewardship program that requires producers to be responsible for end-of-life management and ensures the safe recycling, repurposing, or disposal of large formal batteries be beneficial to our shared goals of promoting critical mineral recovery?"
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3774.833,
+   "end": 3842.589,
+   "text": "Thank you, Representative Tonko. I appreciate the question. Yeah, that's the overarching goal, right, is we have these programs so we keep the critical minerals in the United States. And the extended producer responsibility programs enable that. They enable the collection of batteries. They enable that there's a certain supply chain that's set up to ensure that those batteries, when they reach end of life, do get recovered. And I think that helps recyclers, it helps the industry. It also creates a framework where we know where these batteries are going to end up. They're not going to be ending up back in China, for example. So I think one of the important things is just working with the states. Every state is kind of proposing different rules, but working with the states to ensure there's some consistency in how these rules are enforced as well as the fact that the entire supply chain needs to be profitable when they do these things, right? Ms. Dunn mentioned a few things about the economics. I think that's important as well with these programs that they are set up to ensure that not one part of the supply chain actually profits from everything and the other parts of the supply chain aren't able to build a business beyond that. But I think it definitely, in the end of the day, it reaches the overarching goal, which is keep the minerals here in the United States."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3843.464,
+   "end": 3852.11,
+   "text": "Well, thank you very much. I have exhausted my time, but I had another question that I'll get to the committee. But again, I thank the panel for their attendance today. Thank you."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 3852.13,
+   "end": 3856.312,
+   "text": "The gentleman yields back. Chairman, I recognize the chairman for the committee, Mr. Guthrie, for his five minutes."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 3856.552,
+   "end": 3920.782,
+   "text": "Thank you, Mr. Chairman, for the recognition. I appreciate you all being here. And as I said, this is critically important and it absolutely makes sense that we can take products that are going to be discarded and reclaim them and put them back in the stream of commerce instead of putting them in the earth to be buried for some future generations to discover we need to use them now. So I'm gonna ask Mr. Goldberg a series of questions and then Mr. Kalinske, after I get through, if you'll comment on some of the comments, I'd appreciate it. So Mr. Goldberg, in your written testimony, you note that the current RCRA regulations make domestic recovery of valuable materials from lithium on our batteries more difficult and puts us at a disadvantage to countries like China where the black mass that results from shredding lithium-ion ore batteries is treated as a valuable commodity. So my question is how does EPA go about deciding which material should be considered solid waste and therefore potentially hazardous waste and which should be exempted or excluded from definition of solid waste by its regulations? Did you get all that?"
+  },
+  {
+   "speaker": "MR. GOLDBERG",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 3921.682,
+   "end": 3923.664,
+   "text": "I believe so, thank you very much for the question."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 3925.966,
+   "end": 3932.992,
+   "text": "And then could increase coordination, communication between EPA and federal agencies help deal with this? See if you can fill that in as well."
+  },
+  {
+   "speaker": "MR. GOLDBERG",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 3933.332,
+   "end": 3980.817,
+   "text": "Okay, there you go. All right. EPA's definition of solid waste is very complicated. It's based largely on the nature of the material that's being processed as well as the manner in which it's going to be managed, in this case recycled. And with black mass in particular, since you were asking about that, generally, if it's black mass from a used product, it would be viewed as a spent material that is partially reclaimed. This is under EPA's regulations. And therefore, it would still be viewed as a waste by EPA. It would also then potentially be hazardous, depending upon the composition of the black mass."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 3982.913,
+   "end": 3992.181,
+   "text": "And so- So communication between the EPA if they communicated with other agencies, would that be helpful in trying to get to the bottom line of this?"
+  },
+  {
+   "speaker": "MR. GOLDBERG",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 3992.261,
+   "end": 4010.997,
+   "text": "I think that might be helpful. You mentioned in particular China. China takes the position that black mass is not a solid waste if it meets certain standards. And that creates a, as I indicated, a disadvantage to the US because they're viewing it as a non-waste that they can take in freely"
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 4011.688,
+   "end": 4023.172,
+   "text": "Whereas in the U.S., it would be\u2014 So how could a regulatory approach that treats black mass recovery from lithium-ion-or batteries as a valuable commodity encourage the growth of domestic battery recycling?"
+  },
+  {
+   "speaker": "MR. GOLDBERG",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 4024.912,
+   "end": 4052.592,
+   "text": "If black mass is viewed as a non-waste, then it can move without all the restrictions of the RCRA regulations. It can also then be processed without compliance with those regulations. They would still be subject to other regulatory regimes like the Clean Air Act and the Clean Water Act, but the stringent hazardous waste rules would not apply, as would be the case for other kinds of materials."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 4053.073,
+   "end": 4064.424,
+   "text": "So, Mr. Kloneski, if we treated the black mass recovery from lithium ion batteries as a viable commodity. Well, how does that encourage the growth or any other comments you'd like to make on this subject?"
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4064.644,
+   "end": 4103.208,
+   "text": "Yeah, no, I appreciate it. Thank you, Representative, for the question. I think when you look at black mass as a waste, I mentioned in my testimony, when you're classifying something as waste, it has waste economics as well that come along with it, and that there are certain burdens and restrictions that carry That definition, if you classify it as a product, which it is an intermediate product, it contains valuable critical minerals, that attracts different investment. It's a material that can be used further downstream in the entire process of the supply chain. There's other industries that have intermediates that aren't called waste as well when you're recycling plastics or other types of devices as well. They're not considered as a solid waste. They're considered as an intermediate product, which is what black mass is."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 4103.348,
+   "end": 4118.033,
+   "text": "Okay, thanks. I'll switch a little bit to Mr. Buckingham. So what type of contaminated sites are good candidates for recovery of critical members? And when EPA identifies contaminated sites for remediation, how does it coordinate with other local, other federal agencies?"
+  },
+  {
+   "speaker": "MR. BUCKINGHAM",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 4119.414,
+   "end": 4153.049,
+   "text": "Thank you, Chairman Guthrie. We're primarily focused on abandoned uranium mine waste, where you'll typically find large amounts of uranium and vanadium and radium located in those sites. But in addition, the technology can also be used for tailings recovery. So we've got strong partnerships with a group called Element USA as well as Regeneration that are focused on reprocessing tailings. So looking at copper, gold, primarily in those applications. With respect to the abandoned uranium mine situation, there are a lot of agencies that we have to deal with."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 4153.109,
+   "end": 4158.832,
+   "text": "Is the process sufficient now, or do we need to update the process between inter-agencies?"
+  },
+  {
+   "speaker": "MR. BUCKINGHAM",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 4159.092,
+   "end": 4171.059,
+   "text": "For superfund sites and EPA-led, I think the Legacy Mine Cleanup Act is a very strong step in helping a lead agency with the outfits of mountains, plains, and deserts. streamline coordination."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 4171.399,
+   "end": 4175.162,
+   "text": "Thank you. Well my time has expired and I will yield back what I don't time I don't have."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 4176.803,
+   "end": 4182.827,
+   "text": "Thank you for the time you don't have Mr. Chairman. The gentleman now from New Jersey is recognized for five minutes."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_16",
+   "confidence": "medium",
+   "start": 4183.268,
+   "end": 4222.683,
+   "text": "Thank you Mr. Chairman. I want to focus on the proposals we can work together on to ensure that we create a sustainable reliable and domestic supply of critical minerals while at the same time maintaining critical environmental standards. So along those lines the BRACE Act tackles battery recycling and offers a critical opportunity to reclaim critical minerals from discarded lithium-ion batteries. And so Dr. Dunn, my question, I have two questions. This is the first one. They're both of you. Would you please briefly explain how we currently recycle critical mineral resources found in batteries despite them being considered solid waste?"
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4224.98,
+   "end": 4285.892,
+   "text": "Yes, thank you for the question. Currently, batteries are first taken out of the product they're already in. So if it's an EV dismantled, from that EV shipped to a recycler, at that point, it's further broken down from the pack to the modular cell level. And then it is shredded or crushed. That is a very harsh process. It's exactly what you think, breaking that battery up into tiny pieces. At that, I mean, there's very, you can do that in an inert environment. You can do it in salt water, essentially. From there, the black mass is attempted to be separated from the rest of the battery. This can be through sifting or magnets. And then at that point, that material is sometimes heated, Not always. Then it goes to a hydrometallurgy facility where the constituent materials are removed."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_16",
+   "confidence": "medium",
+   "start": 4287.093,
+   "end": 4370.359,
+   "text": "All right, I appreciate it. And of course, my view is that we don't need to exempt the so-called black mass from solid waste protections to recycle batteries because, as you say, there are already examples of recyclers managing the solid waste designation appropriately while successfully moving forward with recycling batteries. I think it's clear that battery recyclers are already doing this work without the need for that exemption. But moving on to safety, my second question is the EPA started a rulemaking process to establish universal waste standards specifically tailored to lithium ion batteries to address potential fire risks. EPA made this announcement in response to a 2021 report on lithium ion battery fires in the waste management process. Yet, some suggest that an updated standard to address a fire and other safety risks associated with lithium ion batteries is not warranted. I think that we do need an updated standard. standards. So Dr. Dunn, the BRACE Act also directs EPA to revise its universal waste regulations to establish standards for lithium-ion batteries. Could you please explain why it's essential for EPA's rulemaking to reduce fire risk and improve other safety standards associated with the end-of-life treatment of lithium-ion batteries, if you would?"
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4371.519,
+   "end": 4424.129,
+   "text": "Yes, thank you for the question. I agree that it's essential to consider fire risk when we are handling these batteries. One battery that has a thermal runaway, so it heats up and creates a fire, when these are being shipped, there are a lot of batteries on the truck, and the fire in one will spread to the other fires, to the other batteries, and that is a huge risk, and something that can be mitigated and should be mitigated, and is essential to address in any kind of transportation standard. Additionally, there's fire risk with black mass if there's lithium or battery fragments in that. So, ensuring that fire risk is included in the transporting, handling, storing of these batteries is essential."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_16",
+   "confidence": "medium",
+   "start": 4424.609,
+   "end": 4451.951,
+   "text": "Well, I appreciate it. And again, I think that these batteries or lithium ion batteries that are handled or transported or disposed of improperly can pose significant safety risks. So that's why I think it's vital for any updated universal waste standard to adequately address these risks because battery safety is integral to whatever safe and sustainable recycling of these critical minerals that we seek. So thank you again and Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 4452.489,
+   "end": 4503.919,
+   "text": "The chair recognizes himself for five minutes. Mr. Buckham, I'm going to come to you. Thanks for being here today, by the way. Your testimony briefly touched on the geopolitical landscape and the favorable advantage China currently has in the global production and refining of critical minerals. While I'm encouraged about the ongoing conversations and the efforts of the Department of Energy and the EPA and the Environmental Protection Agency, rather, to reduce our reliance on critical minerals from foreign countries. Can you speak to how Environmental Monitoring and Remediation Technology Assessment Initiative, MRTA, so to speak, program would allow us to identify new or non-traditional sources of critical minerals and drive technological innovation, allowing us to further secure our domestic critical mineral supply chain. Can you speak to that?"
+  },
+  {
+   "speaker": "MR. BUCKINGHAM",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 4505.12,
+   "end": 4575.803,
+   "text": "Yes, thank you, Representative Vint. I think MRTI is a great first step in incentivizing how to recover these critical minerals and turn that trash into treasure. Idaho National Labs put out an amazing report a few months ago discussing the untapped resource we have in all these different tailings facilities. And, you know, speaking to our own personal experience, you know, the state of Wyoming had an investment through the Wyoming Energy Authority for $8.5 million that brought in $55 million in private capital within six months. So it's a signal to the private sector as well, you know, these types of policies that this is a major focus of the U.S. government and that there is potential in recovering significant minerals. When we started the company in 2018, no one was using the word critical minerals. There were not a lot of startups in our space. And just the focus that the US government has put on recovering these critical minerals, there are a significant amount of new entrants and capital flowing to this. And I believe in the American spirit and through innovation, we can win this race. We are far behind. But what this committee is doing, as well as other efforts, you know, is a very strong step and I think we're starting to see fast acceleration in this space."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 4576.583,
+   "end": 4581.067,
+   "text": "So you saw an opportunity that was going to be good for the country and you jumped on it."
+  },
+  {
+   "speaker": "MR. BUCKINGHAM",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 4582.848,
+   "end": 4595.893,
+   "text": "Yes, we did. You know, we're passionate about restoring lands and recovering critical minerals. We have 75 employees. We have 30 job openings right now and every single day those employees come to work passionate about restoring our lands. and recovering critical minerals for national security."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 4595.933,
+   "end": 4624.365,
+   "text": "Well, thank you for that. Mr. Goldberg, I'm going to come to you. Your testimony demonstrates the importance of creating uniformity in regulating the collection and recycling of lithium-ion batteries. However, you briefly touched on a potentially problematic proposed EPA rule that seeks to address the fire risk of these batteries. Can you describe what legitimate oversight the EPA has on addressing fire risks with respect to the transportation and collection of those batteries?"
+  },
+  {
+   "speaker": "MR. GOLDBERG",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 4626.645,
+   "end": 4735.849,
+   "text": "Thank you for your question. EPA has legitimate authority over fire risks. On the other hand, there are a large number of other regulatory regimes that already address fire risks, and I question whether EPA there's really a need for further EPA action here. There are currently fire codes that address these that are developed through the National Fire Protection Association. There's DOT transportation rules and a number of other rules under other programs as well. I also have some concern that if EPA that EPA rules here may not be desirable for certain reasons. For example, if you have a facility that is taking in batteries, both lithium-ion batteries and other types of batteries, are they now going to have to comply with two separate standards? Also, there's development of solid-state lithium-ion batteries that do not pose fire risks. So, if we have rules that are specific to lithium-ion batteries in general, are the non\u2014you know, the batteries, the solid-state batteries that don't as fire risks? Are those also going to be subject to the same standards? So, I think there are a lot of issues that I think that if EPA were to do anything in this area, they need to make sure that they're taking into account the existing rules that apply to fire risks. They take into account new developments of new battery chemistries, and they also take into account the the national goals of recovering of the critical minerals from lithium-ion batteries."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 4736.529,
+   "end": 4757.789,
+   "text": "Well, you're reading my mind. My next question was going to be, you know, how would that proposed rule mess up the entire facility and how would we work through that? I think you just outlined that. Thank you for your answer. I appreciate it. Chair is going to now recognize the gentleman from Massachusetts for five minutes. Or is it the doctor from California? I thought you were from Massachusetts, doctor. Chairman, the gentleman is recognized."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 4758.289,
+   "end": 4898.98,
+   "text": "You should know better. You know that. You know that. Thank you, Mr. Chairman. As a physician who has cared for patients across the Coachella Valley for decades, I've seen firsthand how environmental conditions affect the health and quality of life of the communities that I serve and why economic opportunity and public health must go hand in hand. My district is home to Lithium Valley and located in the Salton Sea region. that sits atop one of the largest known lithium deposits in the world. I can see many of you have heard of it already. I have said many times in this room, including at our last hearing on critical mineral supply chains, that we have an extraordinary opportunity right under our feet. The brine beneath the Salton Sea region could help strengthen our national security, anchor a domestic battery supply chain, and create good paying jobs in a region that has waited generations for economic investment and opportunities. But I've also said that every single time that this opportunity cannot come at the expense of the people who already live there. My district has some of the worst air quality in the whole country. Communities surrounding the Sultan Sea continues to face significant public health challenges, including elevated rates of asthma and respiratory illnesses. Children in North Shore, for example, and across Imperial County are seeing emergency room visits for asthma and nosebleeds at rates that should alarm all of us. That is why when we talk about unleashing domestic critical mineral productions, I want us to be honest that energy security and environmental and public health protections are not competing goals. In fact, I would argue they are inseparable. If we fail to protect the health of the communities hosting these projects, then we have not truly achieved energy security. We have simply shifted the cost onto the people least equipped to bear them. Dr. Dunn, would you agree that critical mineral development projects should leave host communities better off than they were before the projects arrived?"
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4902.495,
+   "end": 4911.121,
+   "text": "Yes sir, I agree. We need to consider both the public impacts to health and our environment as well as the recovery of these minerals."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 4911.181,
+   "end": 4927.692,
+   "text": "Do you also agree that they're not competing interests that we can actually create a win-win solution where we have energy development, renewable critical mineral development while at the same time protecting and advancing the public's health?"
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4928.772,
+   "end": 4936.001,
+   "text": "I do. There are routes of complying with the regulation and protecting the environment and also boosting the recycling system in the US."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 4936.702,
+   "end": 4947.716,
+   "text": "Thank you. And how can Congress ensure that efforts to streamline development do not come at the expense of transparency, accountability, or public health protections?"
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4948.755,
+   "end": 4953.899,
+   "text": "Upholding these bedrock environmental policies and regulations that we already have is is critical."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 4954.279,
+   "end": 4970.31,
+   "text": "So no fast-tracking NEPA or in California CEQA or or taking shortcuts that that allow for some of the Contaminations to occur Okay."
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4970.51,
+   "end": 4971.171,
+   "text": "No, sir. Yeah"
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 4972.077,
+   "end": 4982.926,
+   "text": "And would you agree that one of the greatest opportunities for domestic critical mineral development is demonstrating that economic growth and environmental stewardship can coexist?"
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4984.808,
+   "end": 4994.296,
+   "text": "Yes, and I think the policies that we've enacted in Colorado recently with EPR and recovery rates show that we can do both hand in hand while complying with regulations."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 4994.635,
+   "end": 5071.672,
+   "text": "Okay, I mean I want to make it very clear that we need our critical minerals and we need to have a domestic supply chain of critical minerals. I am a big proponent of making sure that the lithium valley gives America the boost its need for our national security to lower costs on technology. to create manufacturing the batteries that we need. We absolutely need it, and the people in my district need the job opportunities. And we can do both. We can invest in a community, we can protect their public health, and we can create a full regional supply chain manufacturing and recycling. You mentioned recycling, Dr. Dunn, as a way to be good environmental stewards. I agree with that. We don't have a robust battery manufacturing industry in our nation, but oftentimes in history the batteries are discarded near poor communities. We have environmental injustices happening like that where companies will take advantage of marginal poor communities that has happened in our nation and in my district multiple times. Tell me how that is a priority in our public health efforts to avoid that from happening again."
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 5074.08,
+   "end": 5085.802,
+   "text": "Yes, it is essential that the recycling of these batteries doesn't lead to increased public harms, and that's something we've seen in environmental justice committees, specifically in California with lead-acid batteries."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 5086.762,
+   "end": 5088.102,
+   "text": "Thank you. I yield back my time."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 5089.463,
+   "end": 5094.704,
+   "text": "The gentleman yields. The chair now recognizes the gentleman from Pennsylvania, Dr. Joyce. Five minutes for his questions."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_06",
+   "confidence": "low",
+   "start": 5095.864,
+   "end": 5192.652,
+   "text": "Thank you, Chairman Palmer, and thank you for holding this important hearing, and for our panel for being with us this morning to testify. The legislation under consideration today represents another step forward in this Committee's ongoing efforts to improve America's domestic critical mineral supply chain. While we work to onshore and scale up domestic mining and processing of these materials, legislation like this will help in our efforts to recover the materials that would otherwise be discarded. With the equipment used for advanced manufacturing and precision agriculture, both very important in Pennsylvania's 13th congressional district, we will continue to see more waste generated that contains valuable, critical materials. We need to develop both a strategy and the capacity to recover these materials rather than sending the waste for processing to China, who continues to dominate the supply chain. This is an economic and a national security imperative. We cannot afford to allow China to dictate the future of the global economy. These bills will improve our ability to recover our own critical materials and to help America back in control of these essential supply chains. Mr. Buckingham, how will treating certain supply waste as an opportunity for recovering value rather than simple material to be remediated and disposed of, how will that help to strengthen our critical mineral supply?"
+  },
+  {
+   "speaker": "MR. BUCKINGHAM",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5194.291,
+   "end": 5236.508,
+   "text": "Thank you, Representative, for the question. I think that's what guides us here at DISA. I think we can make a tremendous impact in strengthening our critical minerals supply chains by recovering minerals from these waste streams. And that's what guides us. Looking at uranium, for example, we import 97% of our uranium. We have an untapped resource sitting in these legacy sites that we can put to productive use. And Idaho National Labs put out a great report several months ago on this very topic. And when we look to bring on new mines, for example, that can take 10 to 15 years. Well, in these tailings and waste piles, it's already there. You don't need to mine it. You can quickly go and treat that material in a safe and sustainable manner and bring online a tremendous amount of critical minerals."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_06",
+   "confidence": "low",
+   "start": 5236.688,
+   "end": 5257.488,
+   "text": "In follow-up, Mr. Buckingham. Would you agree that directing EPA to develop a critical national mineral recovery strategy and coordinate federal efforts as outlined in the CHARM Act draft will help identify regulations that might need to be revised in order to allow and incentivize critical mineral recovery?"
+  },
+  {
+   "speaker": "MR. BUCKINGHAM",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5258.188,
+   "end": 5259.97,
+   "text": "Yes, Representative. I think that is imperative."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_06",
+   "confidence": "low",
+   "start": 5260.835,
+   "end": 5278.061,
+   "text": "Thank you. Mr. Konecki, in your testimony, you mentioned that the path of least resistance is to send waste abroad for processing rather than to attempt to navigate the regulatory framework right here in the United States. How does this reality impact domestic processors?"
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5279.57,
+   "end": 5290.277,
+   "text": "Yeah, I mean, that's why I mentioned some of the regulations create challenges for local producers, domestic producers, because the domestic, or sorry, the foreign producers don't have those rules. They don't have record regulations."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_06",
+   "confidence": "low",
+   "start": 5290.297,
+   "end": 5292.719,
+   "text": "They don't have- So it's not a level playing field is what you're telling us."
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5292.739,
+   "end": 5293.94,
+   "text": "Exactly, 100%."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_06",
+   "confidence": "low",
+   "start": 5294.76,
+   "end": 5308.83,
+   "text": "How will the BRACE Act improve your ability to receive, to store and process lithium ion batteries? And how will that in turn incentivize keeping the recovered critical minerals within our domestic supply chain?"
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5309.753,
+   "end": 5327.924,
+   "text": "It'll provide clarity on what those rules and regulations are, and then provide enforcement of those rules. I think that's the biggest thing is to level the playing field and ensure that the regulations that we all kind of operate under today, we have a record Part B permit in our site, and we operate under that permit, but everybody else doesn't. And this will help people enforce the rules."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_06",
+   "confidence": "low",
+   "start": 5328.124,
+   "end": 5333.167,
+   "text": "Will that clarity allow you to increase production, which you and I know is so important?"
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5333.768,
+   "end": 5337.05,
+   "text": "Absolutely, absolutely. That clarity allows us to get investment to be able to do that."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_06",
+   "confidence": "low",
+   "start": 5337.71,
+   "end": 5364.155,
+   "text": "The legislation that is under consideration today represents how seriously this Committee is working toward the goal of a more robust, domestic-critical material supply. And for both the state of our economic and our national security, as I stated earlier, I look forward to continue to work with this Committee to move these bills forward. Thank you, Mr. Chairman, and I yield the remaining time back to the Committee. Thank you."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 5364.863,
+   "end": 5369.706,
+   "text": "The gentleman yields. The chair now recognizes the gentleman from California, Mr. Peters, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 5370.706,
+   "end": 5518.79,
+   "text": "Thank you, Mr. Chairman. Thanks to the witnesses. We do need to shore up our critical mineral supply chains. America faces mounting pressure to modernize our grid to compete with China in AI, biotech, and manufacturing. And barriers like our outdated permit system, uncertain tariff policies, and stagnating scientific research are holding us back. First, we need to pass meaningful permit reform to make it easier and faster to source raw materials and recycled inputs. I also want to mention to the Chairman, this has been a concern of Chairman Palmer's. He has proposed some clean air amendments for permitting reform. As I promised him, we've spoken to the industry. I think we have language that the industry would be satisfied with and that Democrats could support. Chairman Guthrie also urged me to do that and look forward to continue to work on that. I didn't want to let that go by since we're here talking about critical minerals. Second, we need to be more thoughtful with our tariff policy. We can shore up domestic supply chains, but the U.S. doesn't have access to all the minerals we need. And in those cases, we should be smart about working with our global allies rather than imposing broad sweeping tariffs that ultimately raise prices for consumers and create bad blood. Third, we should be fostering innovation where permitting reform and fringe shoring still leaves gaps in our supply chain we need to turn to novel solutions to fill the void. And recent innovations should change how we view critical mineral supply chains. And as we've heard this morning, there are companies that can pull critical minerals from the tailing piles and ponds left behind in former industrial and mine sites and turn wasted, sometimes hazardous materials into valuable products. We should be proactive and we should incentivize the development of innovations like these. Meanwhile, we are still debating funding cuts that would make it harder to develop the solutions we have been discussing. This week we will consider the Energy and Water Appropriations Bill for the 2027 fiscal year. The bill proposes a 40% cut to the Department of Energy's Office of Critical Minerals and Energy Innovation Program. That goes beyond all the cuts we've seen at the National Science Foundation. This basic scientific research is fundamental to developing innovative solutions to problems like the supply chain issues we currently face. Mr. Buckingham, your company is the first of its kind to get a license to remove and recover uranium and other critical minerals from mining waste. Can you talk about how investments in technological innovations like yours can help us get the edge in our fight for critical minerals access?"
+  },
+  {
+   "speaker": "MR. BUCKINGHAM",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5520.515,
+   "end": 5617.443,
+   "text": "Thank you for the question representative and you know it was you know quite the journey with the NRC because we were being regulated under the 1954 Atomic Energy Act and they didn't foresee a technology coming like ours and so you know that took a lot of education Senator Lummis and Senator Kelly were paramount in helping the advocacy for know, the commission addressing this issue, which ultimately resulted in a unanimous vote from the Nuclear Regulatory Commission. And so, you know, once we received that license officially in September of last year, we were excited to get to work. But, you know, when you look at these abandoned uranium mine sites, 75 percent are on federal and public land. And so, you know, the regulatory framework hasn't caught up with innovations like ours. And so, you know, for example, where we've submitted license applications to remediate a site in western Colorado. Well, we had to go do our pre-mobilization notification with the NRC, which is a 90-day process. Then we have to do a plan of operations with the BLM since because we're recovering the critical minerals, it triggers 1872 mining laws, so we're effectively being treated as a new mine. And then we also have to work with the state DRMS in Colorado for a mine reclamation permit. And so there's a lot of redundancy. And in our NRC, the environmental assessment that was conducted, there was a finding of no significant impact. In fact, the NRC said we only make the environment better, but we're still having to, you know, and the staff have been amazing to work with in these different agencies, but the framework doesn't allow that. But even after getting our NRC license, you know, that was a huge, you know, we saw a lot of private investment that we were able to attract because, you know, we were showing the ability that we are able to economically and sustainably recover these critical minerals."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 5618.104,
+   "end": 5624.106,
+   "text": "In the bills we're sort of talking about today, are there particular provisions that you especially care about us passing?"
+  },
+  {
+   "speaker": "MR. BUCKINGHAM",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5625.715,
+   "end": 5638.569,
+   "text": "The CHARM Act, the Legacy Mine Cleanup Act, and MRTIE representative are the bills that we strongly support and that we believe for our particular purposes will help unlock additional innovation and private sector investment in this space."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 5638.889,
+   "end": 5642.814,
+   "text": "Is there anything you want to tell us is undone if we pass these bills?"
+  },
+  {
+   "speaker": "MR. BUCKINGHAM",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5644.268,
+   "end": 5653.953,
+   "text": "I think they are all very strong steps. I think hearings like this are a great discussion. There's much more to be done, but we believe they're very strong steps in the right direction."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 5654.454,
+   "end": 5662.138,
+   "text": "I think we all want to develop policies that will encourage that kind of thing, and I hope we can. It seems like a very constructive step forward. Thank you, Mr. Chairman. I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 5662.898,
+   "end": 5668.121,
+   "text": "The Chair now recognizes the gentlelady from Iowa, Dr. Miller-Meeks, for five minutes for her question."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5669.269,
+   "end": 5762.053,
+   "text": "Thank you so much, Chair Palmer and Ranking Member Tonko, for holding this important legislative hearing. Today's hearing is about something deceptively simple. We have the material, we have the technology, we have the need, and yet we are still shipping critical minerals overseas to be processed and sold back to us. The United States built a recycling system around one question. How do we safely dispose of this? That was the right question for its time. It's the wrong question for this moment. The materials flowing through our waste streams today are the same materials our defense sector, our grid, and our manufacturing base depend on. This is a question of energy security and industrial competitiveness. The market is already trying to solve this problem. Commercial actors are structuring contracts to recover and reuse these materials domestically. I passed a bill that allows the Ames Lab to be able to do that with hard drives from the DoD. Companies are investing in new technologies to unlock value from existing waste streams and building the processing facilities we need to keep that value here at home. but our permitting system was designed for a different era, one where speed and efficiency were not strategic imperatives. Every month of delay is a month China is pulling further ahead. Mr. Goldberg, we currently have a regulatory system designed, as I said, around the system of how do we safely dispose of this. The market is increasingly asking how do we recover value from this. As an expert on RCRA, how much of what we're struggling with today is simply that we've never updated the underlying assumption."
+  },
+  {
+   "speaker": "MR. GOLDBERG",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5764.305,
+   "end": 5799.793,
+   "text": "Thank you for your question. I think that a large part of the problem here is that the rules were developed back in the 1980s and 1990s before lithium ion batteries really existed. And as a result of that, the existing regulations, and mind you, for other types of batteries, there are many different provisions that are specific to other kinds of batteries, so it's to facilitate processing of those. But lithium-ion batteries didn't exist back when the rules were written, and they definitely need updating."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5801.74,
+   "end": 5834.186,
+   "text": "Thank you, Mr. Buckingham, the United States has some of the most advanced materials processing research in the world. In Iowa, the Ames National Laboratory has done groundbreaking work on critical mineral separation and processing. But there's a persistent and frustrating gap between what we can demonstrate at the bench scale and what actually gets built at commercial scale here at home. What's sitting in that gap? Is it capital, is it our regulatory system, or is it something more fundamental about how we translate American innovation into American industrial competitiveness."
+  },
+  {
+   "speaker": "MR. BUCKINGHAM",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5835.392,
+   "end": 5860.97,
+   "text": "Thank you representative and the response is all the above. The biggest enemy for an entrepreneur and innovator is time. And if you have to go through significantly redundant permitting hurdles, that time kills you. And the capital typically with these venture funds are backing new innovations. You've got two years of runway to get to the next milestone. And so if you're being slowed down by different permits, it's going to be very hard to attract that capital and overcome that valley of death."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5861.808,
+   "end": 5876.824,
+   "text": "Would you say, given your answer to the last question from Representative Peters about the numbers of agencies that you had to go through, having them done concurrently rather than sequentially would certainly reduce that time and also reduce the amount of capital?"
+  },
+  {
+   "speaker": "MR. BUCKINGHAM",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5877.345,
+   "end": 5883.972,
+   "text": "Streamlining would be huge. When we go clean up a site, we're dealing with at least three different agencies and it's pretty much the same information for each one."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5884.773,
+   "end": 5928.39,
+   "text": "Thank you. Mr. Goldberg, aluminum is one of the only materials designated as a critical across every federal agency, and recycled aluminum already makes up roughly 85% of U.S. production, but recovery rates for aluminum packaging remain well below their potential, representing an estimated $1 to $2 billion annual loss to the economy. Part of that is collection, which my Recycling Infrastructure and Accessibility Act aims to address, but part of it is that our material sorting technology has fallen far behind China and Europe. The material we do collect ends up being shipped overseas for processing. How might the CHARM Act and similar efforts incentivize the sorting and processing technology upgrades we need to actually capture the value of what we're collecting?"
+  },
+  {
+   "speaker": "MR. GOLDBERG",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5930.491,
+   "end": 5953.231,
+   "text": "Thank you again for your question. I personally don't work a lot on aluminum issues, but at the same time, I think that the CHARM Act in general provides a great framework for coordination of agencies to address the recovery of all types of critical minerals from materials that are currently viewed as waste."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5954.091,
+   "end": 5957.674,
+   "text": "Thank you very much. I have two questions I'll submit for the record, and with that, I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 5959.352,
+   "end": 5966.437,
+   "text": "The Chair now recognizes the gentlelady from California, Ms. Barragan, for five minutes for her questions."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_13",
+   "confidence": "low",
+   "start": 5966.457,
+   "end": 6014.071,
+   "text": "Thank you, Mr. Chairman. Critical minerals are essential to our economy, our energy system, and many of the products Americans use every day. As we look for ways to strengthen domestic supply chains and recover more of these materials here at home, we also have a responsibility to ensure that recycling and recovery efforts are done safely and deliver real benefits to workers and communities. So I look forward to hearing from the witnesses how we can advance both of these goals. Mr. Buckingham, I want to start with you. Some of the bills before us, particularly the Legacy Mine Cleanup Act and Emeriti, would support recovering critical minerals from contaminated sites and mining waste. What safeguards or accountability measures should Congress consider to ensure that these projects also deliver meaningful clean up benefits to communities?"
+  },
+  {
+   "speaker": "MR. BUCKINGHAM",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 6015.872,
+   "end": 6048.487,
+   "text": "Thank you representative for the question and you know I would add for those bills none of none of those bills change the cleanup standards or the safety precautions that must be taken for us when we approach these abandoned uranium mine sites. We have radiation safety officers, assistant radiation safety officers, There's a significant amount of sampling and containment that go into this and we use, you know, the most rigorous standards both at our NRC licensed sites as well as our Superfund sites to ensure that we are meeting those safety standards as well as those cleanup standards in those activities."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_13",
+   "confidence": "low",
+   "start": 6049.107,
+   "end": 6056.054,
+   "text": "Great. Mr. Kalanicki, the average person buying a car, a phone, or a computer, why should they care about battery recycling?"
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6057.487,
+   "end": 6082.202,
+   "text": "Well, they have a lot of value in the batteries that they carry. There's a lot of critical minerals that are important for the production of a new battery. And if we can recover those things in the end of the day, if you create a closed looped supply chain for these minerals, it will lower the cost of those devices, right? If we don't have to source things from Australia or from maybe China or Africa, other places like that, it's gonna lower the cost of the consumer for these devices, whether it's a vehicle, a phone, whatever it might be."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_13",
+   "confidence": "low",
+   "start": 6082.803,
+   "end": 6090.268,
+   "text": "So if a consumer has a phone and they do the recycling properly, prices down the line will go lower for them?"
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6090.549,
+   "end": 6090.869,
+   "text": "Absolutely."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_13",
+   "confidence": "low",
+   "start": 6090.889,
+   "end": 6093.291,
+   "text": "And if they don't, they're going to continue to go up?"
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6093.531,
+   "end": 6097.834,
+   "text": "They're going to continue to go up because we're going to depend on foreign sources for those materials to make those batteries."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_13",
+   "confidence": "low",
+   "start": 6098.194,
+   "end": 6124.07,
+   "text": "Great, thank you. Mr. Dunn, the BRACE Act is intended to make it easier to collect, store, and recycle lithium ion batteries, as Congress considers expanding, I'm sorry, Dr. Don, I think I mis-said that, as Congress considers expanding battery recycling, are there environmental safety or transparency measures that should accompany that growth to protect workers and nearby communities?"
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 6126.371,
+   "end": 6167.067,
+   "text": "Yes, thank you for the question. We must uphold these bedrock policies that we already have because there is a risk to human health from the transportation and the processing. But there are other additional measures that can be taken to ensure that we actually recover the minerals, specifically recovery rates requirements for lithium, nickel, and cobalt. We can prioritize recovery within the United States to boost up those recycling facilities. And in addition, we can continue doing research on the emissions from the facilities and look at contaminants such as PFAS that could contaminate surrounding communities."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_13",
+   "confidence": "low",
+   "start": 6167.527,
+   "end": 6196.128,
+   "text": "Great, thank you. Mr. Klenecke, industry surveys have found shortages of skilled workers across the battery supply chain, particularly technicians and manufacturing workers. DOE and the Department of Labor have worked to develop battery workforce standards and apprenticeship pathways, but much of that effort has focused on manufacturing. Are there unique workforce needs in battery recycling and materials recovery that aren't receiving enough attention, and what can Congress do to support them?"
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6197.361,
+   "end": 6251.468,
+   "text": "Thank you, Representative. That's a great question. I think it's an industry problem in whole, whether it's battery production itself or battery recycling. The technicians require just the people to build plants, right? We have to build assets to be able to recycle and recover these critical minerals and having electricians, pipe fitters, people like that that actually can do those trades as well as a real shortage in the United States. We're working obviously with the federal government on different training programs for battery recycling facilities. A lot of these facilities are chemical processing plants. It was mentioned earlier, hydrometallurgical processing. So we're competing with the chemical industry in some respects for those operators and that talent. But I think having programs that are really specifically focused on the training of operators for these facilities is absolutely critical going forward. And it starts in grade school. It doesn't start in college. We need to start back in grade school, high schools, and be able to attract and really teach people what battery recycling is and the value of their job."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_13",
+   "confidence": "low",
+   "start": 6252.657,
+   "end": 6259.042,
+   "text": "Well, I'd love to see that lesson for grade school on this, so thank you so much for your testimony and all our witnesses. I yield back."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 6264.628,
+   "end": 6337.684,
+   "text": "Thank you very much, Mr. Chairman. New York may not have the large critical mineral mines found in other parts of the country, but our manufacturers and advanced technology companies depend on these materials to make the products that power our economy and support our national security. And as demand for these materials continues to grow, it is important that we take in all of the above approach to strengthening domestic supply chains through mining and recycling, recovery, processing, and refining here in the United States. You know, several of the bills before us look beyond traditional mining and focus on recovering critical minerals from existing waste streams in legacy sites, and that is particularly relevant for Western New York and the Southern Tier, where a long history of manufacturing and industrial activity has left behind sites that may represent opportunities for cleanup and redevelopment and recovery of valuable materials. And if done responsibly, these efforts could help strengthen our domestic supply chains and create new economic opportunities for communities that I represent. Mr. Klenecke, if these waste streams in legacy sites contain materials that can help strengthen domestic supply chains. What are the biggest barriers preventing that recovery today?"
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6338.861,
+   "end": 6390.293,
+   "text": "I think a couple things, Representative. Thank you for the question. I think when you look at the supply chain that we have, the assets that we have, again, designing them to be able to do recovery of waste streams is something that's critical. There's a lot of technology out there that's been talked about today about recovering things like uranium. Same with nickel, cobalt, lithium. There's technologies out there to do that. I think one of the biggest hurdles is, again, the permitting process and ensuring that that is a very defined process. Timelines are defined. The objectives are defined. Once that's done, having the ability to have capital to do that, the government has done a tremendous job over the last five years in providing some grants, loans, things like that support for the industry. I think that needs to continue. If you step back and look at what China's done over the last 15 years, they've invested trillions, not billions, but trillions of dollars in the battery industry to build not only batteries, but also the recycling infrastructure to be able to recover those critical minerals."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 6390.693,
+   "end": 6424.444,
+   "text": "And every pound of material we can recover here at home is one less pound that we have to source overseas. And I think that's something that we have to be laser focused on. As we work to strengthen that domestic supply chain, we need to be looking at every opportunity to reduce our dependence on those foreign sources. Staying with you, sir, China dominates significant portions of the global critical mineral supply chain. If China were to significantly restrict exports of critical minerals or critical mineral processing capacity tomorrow, what would be the most immediate impact on the American economy?"
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6425.622,
+   "end": 6453.516,
+   "text": "It'd be a large impact, Representative. We import over 60% of the batteries today that we need in our country, 60. So that's a large number of batteries that are coming from other countries, including China. So it would significantly impact the defense industry, it would impact the automotive industry, it would impact our grid industry on how we store energy, as well as the big thing now, which is data centers. Data centers need batteries to continue to run. it would have a tremendous impact on our entire economy. That's deep trouble."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 6454.197,
+   "end": 6458.642,
+   "text": "How prepared is the United States today to respond to that kind of supply chain crisis?"
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6459.25,
+   "end": 6484.69,
+   "text": "Yeah, I think the U.S. is working hard. Obviously, the administration today is very focused on unleashing opportunities for companies to develop the critical mineral supply chain. I think we have a long ways to go. Again, China has had a 15-year plus head start on us for this, but I think you have a lot of entrepreneurs, you have a lot of companies, you have a lot of investment that's ready to be deployed to help build this infrastructure out, and we need to continue to support that."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 6485.62,
+   "end": 6508.705,
+   "text": "Well, thank you very much. Many of the opportunities discussed in these bills involve areas where EPA already has expertise, including environmental cleanup and remediation and waste management. Mr. Goldberg, what role could EPA play in helping to identify and recover critical minerals from waste streams, legacy sites, and contaminated land, and how could the EPA work with other federal agencies to support these efforts?"
+  },
+  {
+   "speaker": "MR. GOLDBERG",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 6511.926,
+   "end": 6540.834,
+   "text": "Thank you for your question. The regulations already contain a number of provisions that are designed specifically for recovery of materials from, of other types of materials from a variety of waste materials. And they have the opportunity here to do a similar kind of thing with respect to recovery of critical minerals from waste and secondary materials."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 6541.715,
+   "end": 6566.48,
+   "text": "Well, thank you very much. I mean, these issues are more than just about critical minerals. They're about supporting manufacturers, creating jobs, and ensuring that American businesses have access to the resources that they need to compete and to grow. And I look forward to working with my colleagues, hopefully on a very bipartisan basis, to advance these bills and strengthen America's critical mineral supply chains for the long haul. And I yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 6566.86,
+   "end": 6571.441,
+   "text": "The Chairman yields. The Chair now recognizes the Chairman from Florida, Mr. Soto, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6575.122,
+   "end": 6731.088,
+   "text": "Thank you, Chairman. You know, looking at the need for rare earth minerals, they're in just about everything and are critical to our way of life, whether it's cars or computers, cell phones, appliances, and other technology. And the demand is huge. When I look at my home state of Florida, 20% of vehicles last year were either EV or hybrids. Solar panels were a huge purchase last year, among others, although we do have to address the lapse of those tax credits, but people continue to buy these things. We know the demand is huge and we can mine it and we can recycle it. We only have one major rare earth mine site that does the processing, Eagle Pass in California. A lot of it comes from China and other countries. We're working on bipartisan efforts to increase our mining capacity, which is why I'm supportive of the, you know, making sure we clean up abandoned mines like the Legacy Mine Cleanup Act, which is a good start. But as we look at recycling today, we're going to be looking at used batteries at coal ash landfill recycling, among other things. But the one that's most ready for primetime right now is the recycling of batteries. So the BRACE Act, you know, we started talking about it today, establishes standards for used lithium-ion batteries, making sure that we establish how to store this sufficiently to protect public safety. Of course, how to get there is a really key issue. In Orlando, we do mostly drop-offs with Green Tech in the northern Orlando area. And then we see in Georgia and Covington, Ascent Elements, a major southeastern a commercial scale EV lithium battery recycling plant. We also see CHARM, where the EPA would develop national critical minerals recovery strategy. Obviously very important for all these things. But the key is how do we classify and treat used lithium-ion batteries? And I did want to hear from the panel on it of our esteemed experts. I'll start with Mr. Klenecke. Give me some of the basics that my constituents could really kind of sort through as far as how do you think we should treat and classify lithium-ion batteries to benefit improving recycling?"
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6732.16,
+   "end": 6791.161,
+   "text": "Yeah, I think Mr. Goldberg, I'm sorry Senator, thank you for the question. I think Mr. Goldberg mentioned a few things about some of the, there are transportation regulations, there are fire codes, there are OSHA regulations on how we actually handle lithium ion batteries. So there's a lot of infrastructure or a lot of framework in place today. on how we handle those materials and those batteries. Can it be improved? Absolutely, there's always opportunities to improve it. And we can't go a day where we don't see there's been some fire in a waste facility, right, where someone is improperly disposed of batteries. So addressing up front, like you were asking, the collection of batteries, how they're collected, how they're transported, how they're stored, things like that, is something I think we gotta be better with the public in educating on what needs to happen. You shouldn't throw a lithium ion battery or a phone in your trash, that's not where, that battery should go. We have a collection network across the country where we allow people to actually, they can buy a pail system and we'll have the battery shipped to our facility and properly processed. So there's opportunities there for that."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6791.742,
+   "end": 6796.023,
+   "text": "What parts of the brace act do you think improve the situation?"
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6797.222,
+   "end": 6812.625,
+   "text": "The brace act in my mind, it provides some very clear guidelines on how collection, how we should manage actually the transport lithium ion batteries. It actually also kind of helps you understand what the classification of lithium ion battery is versus a solid waste. So that's why we're kind of trying to ask for some of those exemptions."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6812.905,
+   "end": 6824.928,
+   "text": "Thank you. Dr. Dunn, where would you like to see improvements to the brace act? Just top lines on this. Microphone."
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 6826.41,
+   "end": 6877.558,
+   "text": "Thank you. Thank you for the question. The waste classification and permittings that already exist we believe should stay. They are there for a reason because there is a risk to human health from these products, and we can both abide by these regulations and also support our recycling facilities. At the moment, a lot of the issues they're seeing is a lack of feedstock, and we will see that increase around 2030 when most of the EVs that you're mentioning start to retire, and so that really uptick is essential to really boosting their profits. And as much as we can prioritize having batteries processed in the U.S. and have those minerals recovered, the better the industry will be supported. And we can do that without creating exemptions in bedrock environmental policy."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6877.919,
+   "end": 6879.7,
+   "text": "Thank you for both your perspectives, and I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 6882.787,
+   "end": 6887.551,
+   "text": "The Chair now recognizes the gentleman from New Jersey, Mr. Menendez, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6888.172,
+   "end": 6966.303,
+   "text": "Thank you, Chairman. I appreciate today's conversation centered around increasing critical mineral circularity through recycling and recovery. That goal is especially important for batteries, which power our daily lives and which rely on mineral resources that we must recover and reuse as much as possible. Extended producer responsibility or EPR is one policy approach to address battery disposal challenges. In 2024, New Jersey passed a first of its kind EPR law for electric vehicle batteries to incentivize the recycling and sustainable management. Because these batteries contain valuable critical minerals such as lithium, cobalt and nickel, collecting and recycling them can help us create a strong domestic supply of critical minerals while reducing human health and environmental harms. That is why the Infrastructure Investment Jobs Act directed the EPA to collaborate with the Department of Energy to develop an EPR framework for states that will address recycling goals, cost structures for mandatory recycling, reporting requirements, product design, collection models, and transportation of collected material. Dr. Dunn, it is my understanding that you have been engaged in conversations with the EPA and DOE on this effort. So let me ask you, how can EPR help boost EV battery recycling in the US and lower the risk of batteries being mishandled or landfilled?"
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 6968.244,
+   "end": 7003.054,
+   "text": "Thank you for the question. Yes, extended producer responsibility holds the producer responsible for ensuring those batteries are recycled and collected and those materials are recovered. And that's essential when the The recycling isn't always profitable. These batteries are dispersed through the nation, and they're also dangerous if they're not stored properly. So creating this kind of program really reduces the cost to public health and increases the mineral recovery. This will boost the recycling facilities, increase their feedstock, and also ensure a domestic supply."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7003.074,
+   "end": 7042.644,
+   "text": "I appreciate that. By ensuring that producers are responsible for managing EV batteries, EPR can help create a comprehensive and efficient system. Meanwhile, it can also increase, as you mentioned, critical feedstock for battery recyclers and ultimately bolster our domestic supply of critical minerals to meet our need for clean, affordable energy. Dr. Dunn, in your testimony, you mentioned the importance of high recovery rates in the lithium-ion battery recycling We're going to just keep going. Making sure that we capture as much critical mineral content as possible, how do minimum mineral recovery rates help maximize the environmental benefits of battery recycling?"
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7044.285,
+   "end": 7045.866,
+   "text": "Thank you. It's a tongue twister for me as well."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7045.886,
+   "end": 7047.086,
+   "text": "I appreciate it."
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7047.306,
+   "end": 7083.548,
+   "text": "Recovery rates are essential. It basically creates a minimum threshold of the lithium, nickel, manganese, cobalt that are in the batteries. That means that the recovery isn't dependent on market market volatility, which we are seeing in these critical minerals because of the extreme increase in demand and uncertain supply. This isn't a new idea. It was enacted in the European Union. They have 90% required recovery of nickel and cobalt, 50 and then 80% for lithium. And this is also something that's being taken up by Colorado."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7085.365,
+   "end": 7093.712,
+   "text": "And sort of building off of this, can minimum mineral recovery rates paired with EPR help shield recycling companies from the volatility of global mineral prices?"
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7095.554,
+   "end": 7099.998,
+   "text": "Yes, I believe so, because then the producer of the battery is paying for the recycling."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7100.598,
+   "end": 7126.187,
+   "text": "Right. And from a US perspective, this is probably the most efficient means of getting these critical minerals back into our system through recycling. Recycling, I'm just going, I don't know what's happening. But as opposed to sort of trying to restart American production, exploration, et cetera, right? So this is actually the most efficient means that we can explore, produce."
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7126.627,
+   "end": 7137.25,
+   "text": "Yes, it's extremely efficient. I mean, we have all these minerals within our economy that most of, and some of them that we've imported, and we can recover them and add them to our domestic production."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7138.753,
+   "end": 7151.761,
+   "text": "And finally, I want to return to my point about New Jersey's leadership in battery EPR and why we should continue to build on the progress that states are already making. Can you talk about preserving state leadership on this front, the importance of it?"
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7153.142,
+   "end": 7173.765,
+   "text": "Yes. Many states have recognized the need for this kind of policy. It started with consumer electronic batteries because of the fires in landfills and others, and now it's moving to the bigger batteries as these EVs come offline. The states are moving first, but it is something that the whole U.S. could benefit from."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7173.785,
+   "end": 7175.628,
+   "text": "Appreciate that. Thanks so much. I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 7176.509,
+   "end": 7270.419,
+   "text": "Thank the gentleman. The chair now recognizes himself for five minutes for questions. I want to raise some points that really haven't been raised thus far in regard to China's control of practically the entire process for rare earth elements and critical minerals. They've already controlled 90 percent of the world's processing for heavy rare earths, which allows them to basically control the costs and availability of critical elements for not just the United States, but the entire Western Hemisphere. So they control the mining, the separation, the processing. and recycling and refining on the final stage for critical minerals and rare earth elements that, like I said, the U.S. and the rest of the world depend. One of the things that I want to run by you, and particularly you, Mr. Klonecki, is extracting lithium and cobalt and neodymium is a very difficult process. China has developed technology to do this at scale, and my guess is they're not as concerned about environmental impact as we are. So we're not going to use the technology like China uses. We're going to do this better. But does the U.S. or any of our allies possess this ability to do this at scale currently?"
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 7271.087,
+   "end": 7293.177,
+   "text": "Yes, Representative Pollard, thank you for the question. Yes, we do possess that technology. We actually have it ready to go. The hydrometallurgical processing process is actually demonstrated in other countries as well. We haven't built one in the United States, but we've got the technology ready to be deployed. We actually have a grant that is being positioned to use for building a hydrometallurgical processing facility in South Carolina."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 7293.378,
+   "end": 7296.219,
+   "text": "And we can do this without harming the environment."
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 7296.739,
+   "end": 7298.04,
+   "text": "Absolutely, absolutely, 100%."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 7299.193,
+   "end": 7320.782,
+   "text": "Also, we've talked a lot about batteries, but if we can recycle magnets that are used in automobile manufacturing turbines, we could recover neodymium scrap alloys. We could recover gallium and germanium. Do we have the ability to do that? Mr. Klank."
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 7321.242,
+   "end": 7332.072,
+   "text": "Yes, sorry, we do have the capability to do that. There's a number of companies out there that have started to actually look at deploying capital in the United States to be able to recover the rare earth metals from magnets."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 7337.228,
+   "end": 7384.219,
+   "text": "It's the same topic, but my concern is that China is using front companies to buy up our e-waste, and particularly batteries, like dead car batteries, things like that, to an extent that I think it is, and it's been mentioned several times, I think, throughout this hearing, that it's a threat to our national security. It's a threat to our economic security, our national security as well. Do you, and this is a question for each of you, do you think we're at a point where we need to ban the export of recyclable e-waste and other materials containing critical minerals and rare earth elements to non-aligned nations?"
+  },
+  {
+   "speaker": "MR. KLANECKY",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 7385.185,
+   "end": 7414.777,
+   "text": "Absolutely. I think that's one of the number one priorities, is banning the export of these materials. Whether it's a battery or gigafactory scraps, we have lots of gigafactories in the United States that are producing batteries, ban the export of those waste materials as well. Because they are going outside the country today. China will pay a lot of money for those materials. And I think having a robust framework to ban the export of that would help our industry tremendously. And keep those minerals here. Like I mentioned in my testimony, we pay a lot of money for those minerals to bring them here to build a battery in the United States. And we just let them go."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 7415.979,
+   "end": 7428.7,
+   "text": "Well, it would also, keeping them here, would create a marketplace that I think would incentivize people to remove them from areas that are potentially harmful to people. Mr. Buckingham, what are your thoughts on it?"
+  },
+  {
+   "speaker": "MR. BUCKINGHAM",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 7430.818,
+   "end": 7452.826,
+   "text": "Thank you, Mr. Chairman. I think it is essential that we keep our minerals here. We don't have a problem of geology or supply here in the United States. We have issues with processing and getting those up to the level to compete with China in a streamlined and well-defined permitting process, and I think that's what we need to be able to unleash further production."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 7453.426,
+   "end": 7453.986,
+   "text": "Dr. Don."
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7460.134,
+   "end": 7473.978,
+   "text": "Thank you for your question. I do believe that we can invest in our infrastructure here and incentivize the recovery, and that will lead to a lot more domestic supply and really fill the gap of feedstock that is necessary."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 7474.678,
+   "end": 7476.178,
+   "text": "Thank you. Mr. Goldberg?"
+  },
+  {
+   "speaker": "MR. GOLDBERG",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 7477.779,
+   "end": 7509.625,
+   "text": "Thank you again for your question. There are already certain restrictions on export of hazardous waste from the United States, but I think that for example, with China, that they have taken the position that the black mass is not a waste at all if it meets certain standards, and so they're sort of opening the door to exports of the materials. So there are definitely more things that the U.S. could be doing to ensure that the critical minerals stay within the country."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 7511.525,
+   "end": 7523.099,
+   "text": "We already banned certain products from being exported to China, but they're going through non-aligned nations and front companies to purchase them. The chair now recognizes someone from Ohio, Mr. Landsman, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_04",
+   "confidence": "low",
+   "start": 7523.96,
+   "end": 7618.328,
+   "text": "Thank you, Mr. Chair. Thank you all for being here. It's clear from everyone's comments that there's agreement about the domestic recovery and recycling of critical minerals and how important it is for our economy, jobs, national security, and our energy security. With a few exceptions, most of these bills in front of us today proposed bipartisan ideas to expand critical minority recovery and recycling. And although many are, you know, works in progress and need additional guardrails, I appreciate my colleagues efforts to work with us to get these drafts to a better place. And along those lines, I wanted to focus on three areas with my questions. One is costs, what this work does to reduce costs for consumers and businesses, how to ensure we're doing that to the extent we can. The second is around investments and third is competition, particularly with China. The first question is for Dr. Dunn. The advancing critical mineral recycling recovery work does help to reduce the need to mine new minerals. It also helps us tap into important resources that would otherwise be wasted and end up in landfills. In the long run, how would increasing the amount of domestic recycled materials help bring down costs of critical minerals?"
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7620.189,
+   "end": 7641.057,
+   "text": "Thank you for the question. It really speaks to affordability. When we recover a lot of the minerals within our economy, we create a secondary supply and that will help keep prices low for these minerals and also prevent price spikes due to supply and demand changes or any geopolitical risk."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_04",
+   "confidence": "low",
+   "start": 7641.637,
+   "end": 7691.657,
+   "text": "Yeah, I think the latter is really important because everything's here already and that in and of itself makes such a huge difference. Many critical minerals are key components of batteries for cost-cutting clean energy technologies, such as energy storage, solar panels, and electric vehicles. As part of the One Big Beautiful bill, there were over $500 billion in cuts to key investments in clean energy work. These clean energy tax credits helped create strong domestic demand in the United States for critical minerals. which is essential to our critical mineral supply chain. Also to Dr. Dunn, how did these cuts hurt companies looking to invest in rebuilding American leadership in this area?"
+  },
+  {
+   "speaker": "DR. DUNN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7693.458,
+   "end": 7741.293,
+   "text": "Thank you for that question. Yeah, our reduced investment in electrification and the manufacturing in this country has really, it will result in probably less EVs on the road and therefore less end-of-life batteries going to recycling. In addition, the reduced investment in the manufacturing of these batteries in the U.S. means that that scrap is not going to these recycling facilities. As I said before, one of the big hurdles that recyclers have to get through is the lack of feedstock at the moment because a lot of the batteries have not retired yet. They're relying on a lot of manufacturing scrap and by slowing the the progress towards a clean economy and the manufacturing here in the US, it's hurting the recycling companies."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_04",
+   "confidence": "low",
+   "start": 7741.434,
+   "end": 7765.483,
+   "text": "Yeah, man, I suspect we're going to see a big dip in the number of batteries being recycled here. Mr. Buckingham, this one last one's for you. The an area where I think we can all agree is that reducing our reliance on China for critical mineral processing, refining, recycling reduce costs for Americans, how will these bills help increase our critical mineral independence?"
+  },
+  {
+   "speaker": "MR. BUCKINGHAM",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 7767.31,
+   "end": 7802.06,
+   "text": "Yes, thank you, Representative. And I think it's all about bringing down that total cost of production. And that's how we win is by being economically competitive. In the case of abandoned uranium mines, being able to recycle uranium that would otherwise be discarded and have that enter the fuel cycle is directly passed on to the consumers. And then in your typical mineral processing, we're competing, for example, with ball mills and rod mills, grinding technologies that have been around literally since the medieval ages. And so by new innovations, You're going to have massive savings in OpEx, CapEx, energy savings, and that's how we win the day is through innovation. These bills help just do that."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_04",
+   "confidence": "low",
+   "start": 7802.52,
+   "end": 7804.162,
+   "text": "Thank you. Mr. Chair, I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 7805.403,
+   "end": 7837.511,
+   "text": "The gentleman yields. I'd like to thank our witnesses for being here today, and you should note that members may have additional questions for you. I'll remind the members that they have 10 business days to submit additional questions for the record and ask the witnesses to do their best to submit responses within 10 business days upon receipt of the questions. I ask unanimous consent to insert in the record the documents included on the staff hearing documents list. Without objection, that will be the order. Without objection, the subcommittee is adjourned."
+  }
+ ]
+}

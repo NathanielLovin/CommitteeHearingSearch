@@ -1,0 +1,2253 @@
+{
+ "key": "house_ec_oversight-investigations_20260317_cef2b0",
+ "title": "O&I Subcommittee: Protecting Patients and Safeguarding Taxpayer Dollars: The Role of CMS in Combatting Medicare and Medicaid Fraud",
+ "chamber": "house",
+ "committee": "energycommerce/oversight-investigations",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 18,
+ "n_turns": 248,
+ "n_speakers": 17,
+ "unknown_word_share": 0.0,
+ "roster": {
+  "people": [
+   {
+    "name": "John Joyce",
+    "label": "REP. JOYCE",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Oversight and Investigations",
+    "affiliation": "Pennsylvania (R)",
+    "evidence": "Chairman Joyce, Chairman Guthrie, Ranking Member Clark, and Ranking Member Pallone"
+   },
+   {
+    "name": "Yvette Clarke",
+    "label": "REP. CLARKE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Oversight and Investigations",
+    "affiliation": "New York (D)",
+    "evidence": "I now recognize our ranking member of the subcommittee, Ms. Clark, for her opening statement."
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "REP. GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "Kentucky (R)",
+    "evidence": "The chair now recognizes the chairman of the full committee, Mr. Guthrie, for five minutes for an opening statement."
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "New Jersey (D)",
+    "evidence": "The chair now recognizes a ranking member of the full committee, Mr. Pallone, for five minutes for an opening statement."
+   },
+   {
+    "name": "Kimberly Brandt",
+    "label": "MS. BRANDT",
+    "role": "witness",
+    "title": "Deputy Administrator and Chief Operating Officer, Office of the Administrator",
+    "affiliation": "U.S. Centers for Medicare and Medicaid Services",
+    "evidence": "Our witness today is Kimberly Brandt, Deputy Administrator and Chief Operating Officer, Office of the Administrator, U.S. Centers for Medicare and Medicaid Services."
+   },
+   {
+    "name": "Randy Weber",
+    "label": "REP. WEBER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas (R)",
+    "evidence": "The chair now recognizes the gentleman from Texas, Mr. Weber, for his five minutes of questioning."
+   },
+   {
+    "name": "Lori Trahan",
+    "label": "REP. TRAHAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Massachusetts (D)",
+    "evidence": "The chair now recognizes the general lady from Massachusetts, Ms. Trahan, for her five minutes of questioning."
+   },
+   {
+    "name": "Rick Allen",
+    "label": "REP. ALLEN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Georgia (R)",
+    "evidence": "The Chair now recognizes the gentleman from Georgia, Mr. Allen, for his five minutes of questioning."
+   },
+   {
+    "name": "Kevin Mullin",
+    "label": "REP. MULLIN",
+    "role": "member",
+    "title": "",
+    "affiliation": "California (D)",
+    "evidence": "I am the other Mullen, the one from California, probably."
+   },
+   {
+    "name": "Diana Harshbarger",
+    "label": "REP. HARSHBARGER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Tennessee (R)",
+    "evidence": "The chair now recognizes a gentlelady from Tennessee, Dr. Harshberger, for her five minutes of questioning."
+   },
+   {
+    "name": "Paul Tonko",
+    "label": "REP. TONKO",
+    "role": "member",
+    "title": "",
+    "affiliation": "New York (D)",
+    "evidence": "The Chair now recognizes the gentleman from New York, Mr. Tonko, for his five minutes of questioning."
+   },
+   {
+    "name": "Russ Fulcher",
+    "label": "REP. FULCHER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Idaho (R)",
+    "evidence": "The chair now recognizes the gentleman from Idaho, Mr. Fulcher, for his five minutes of questioning."
+   },
+   {
+    "name": "Troy Balderson",
+    "label": "REP. BALDERSON",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio (R)",
+    "evidence": "The chair now recognizes the gentleman from Ohio, Mr. Balderson for his five minutes of questioning."
+   },
+   {
+    "name": "Lizzie Fletcher",
+    "label": "REP. FLETCHER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas (D)",
+    "evidence": "The chair now recognizes the general lady from Texas, Ms. Fletcher, for her five minutes of questioning."
+   },
+   {
+    "name": "Buddy Carter",
+    "label": "REP. CARTER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Georgia (R)",
+    "evidence": "the Chair now recognizes the gentleman from Georgia, Mr. Carter, for his five minutes of questioning."
+   },
+   {
+    "name": "Kim Schrier",
+    "label": "REP. SCHRIER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Washington (D)",
+    "evidence": "The chair now recognizes the gentlelady from Washington, Dr. Schrier, for five minutes of questioning."
+   },
+   {
+    "name": "Greg Landsman",
+    "label": "REP. LANDSMAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio (D)",
+    "evidence": "The chair now recognizes the gentleman from Ohio, Mr. Landsman, for five minutes of questioning."
+   }
+  ],
+  "presiding": "REP. JOYCE",
+  "notes": "A brief off-hand exchange at the reconvening ('Clark? I'll even share my pretzels with you') appears on a separate diarization cluster (SPEAKER_15) but duplicates the chair's line; no separate speaker could be identified for it. Rep. Mullin was mistakenly announced by the chair as 'the gentleman from Oklahoma' but corrected himself as the member from California. 'Ms. Clark' in the transcript is rendered without the final 'e' of Rep. Yvette Clarke's surname."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. JOYCE",
+    "confidence": "high",
+    "evidence": "Gavels the subcommittee to order, recognizes himself and other members, 'without objection, that is so ordered'; identifies as a doctor and recognizes 'the ranking member... Ms. Clark' \u2014 the presiding chair."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "REP. CLARKE",
+    "confidence": "high",
+    "evidence": "Second speaker, delivers minority opening statement ('Democrats expressed our deep concerns'), then questions Ms. Brandt on Minnesota deferrals \u2014 the subcommittee ranking member."
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "REP. GUTHRIE",
+    "confidence": "high",
+    "evidence": "Third speaker (23:05) with a full-committee-style statement urging bipartisanship on fraud; Pallone's cluster later says 'I heard my Chairman Guthrie say that he wanted us to be unified.'"
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "Fourth opening statement immediately after Guthrie, speaking for the minority of the full committee, criticizing Trump pardons and Dr. Oz; refers to 'my Chairman Guthrie.'"
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "MS. BRANDT",
+    "confidence": "high",
+    "evidence": "Longest speaker by far; opens 'Chairman Joyce, Chairman Guthrie, Ranking Member Clark, and Ranking Member Pallone... discuss CMS's work'; answers all member questions as CMS Deputy Administrator."
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. WEBER",
+    "confidence": "high",
+    "evidence": "'I owned an air conditioning company business for 35 years' and 'my own home state of Texas' \u2014 matches the Texas Republican Weber, first questioner after the chair and ranking member."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. ALLEN",
+    "confidence": "medium",
+    "evidence": "Male member thanking 'Chair George' (Joyce), praising the witness and asking about harm to beneficiaries and state Medicaid oversight; slot fits the Georgia Republican Allen in the questioning order."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. TRAHAN",
+    "confidence": "high",
+    "evidence": "Discusses 'the chairman's letter to Massachusetts regarding our MassHealth program' and HHS OIG independence \u2014 the Massachusetts Democrat."
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "REP. MULLIN",
+    "confidence": "high",
+    "evidence": "'I am the other Mullen, the one from California' and speaks of the CMS letter to 'my home state of California' and Medi-Cal."
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. HARSHBARGER",
+    "confidence": "medium",
+    "evidence": "Rapid-fire questions on prepayment holds, Van Nuys hospice cluster, and state best practices immediately after Mullin, matching the Tennessee Republican's slot in the recognition order."
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Single off-hand remark, 'Clark? I'll even share my pretzels with you' \u2014 likely an aside from the dais (Pennsylvania pretzel joke suggests the chair) but too little audio to attribute."
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "REP. TONKO",
+    "confidence": "medium",
+    "evidence": "Democratic member pressing on Vice President Vance's 'War on Fraud' role, thanking 'Ranking Member Clark'; occupies the New York Democrat's slot after Harshbarger."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. FULCHER",
+    "confidence": "high",
+    "evidence": "'It's home for me and for Idaho... a conviction of a physician... in the northern part of our state' \u2014 the Idaho Republican."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "REP. BALDERSON",
+    "confidence": "medium",
+    "evidence": "Male member questioning provider verification, fingerprinting and DME acquisitions immediately after the Idaho member, referencing 'which we just talked about previously'; matches Balderson's slot."
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "REP. FLETCHER",
+    "confidence": "medium",
+    "evidence": "Female Democrat thanking 'Chairman Joyce and Ranking Member Clark', focused on oversight of executive overreach and DOGE handling of Americans' data; fits the Texas Democrat Fletcher's slot."
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. CARTER",
+    "confidence": "medium",
+    "evidence": "'Professionally I'm a pharmacist... 32 years' with his own Skin Substitute Access and Payment Reform Act; Georgia Republican pharmacist, in the expected recognition slot."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. SCHRIER",
+    "confidence": "medium",
+    "evidence": "Female Democrat cataloguing pardoned fraudsters and the fired HHS IG; the next member (Landsman) says 'I'm sitting next to a pediatrician,' matching Dr. Schrier."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. LANDSMAN",
+    "confidence": "high",
+    "evidence": "Last questioner, discusses constituent 'Shane' and the EB wound-care bill, and notes 'I'm sitting next to a pediatrician' (Dr. Schrier) \u2014 the Ohio Democrat."
+   }
+  ],
+  "notes": "SPEAKER_15 is a single off-mic quip addressed to Ms. Clark; the pretzel reference hints at Chairman Joyce (SPEAKER_09) but it is too short to merge with confidence. The two pharmacist-adjacent clusters (SPEAKER_13 and SPEAKER_14) were separated by order: Harshbarger earlier, Carter later; if the recognition order deviated, those two labels could be swapped. SPEAKER_04's and SPEAKER_05's identifications rest mainly on turn order rather than self-identification."
+ },
+ "turns": [
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 796.098,
+   "end": 1067.764,
+   "text": "The Subcommittee on Oversight and Investigations will now come to order. The Chair now recognizes himself for five minutes for an opening statement. Good afternoon, and welcome to today's hearing titled, Protecting Patients and Safeguarding Taxpayer Dollars, the Role of CMS in Combating Medicare and Medicaid Fraud. Today, we are continuing the Subcommittee's ongoing examination of Medicare and Medicaid fraud. Kim Brant from the Centers for Medicare and Medicaid Services is here today to discuss that very real and very harmful issues that we know address both Medicare and Medicaid fraud that are occurring right now in the United States. And what CMS is doing to address this widespread fraud in Medicare sectors such as durable medical equipment, genetic testing, skin substitutes, home health and hospice are all experiencing high rates of fraud. In Medicaid, schemes are running rampant in a variety of programs, from non-emergency medical transportation to personal care services and substance use disorder treatment. These crimes are despicable, yet we are seeing them occur time and time again across this country. In Minnesota, it's Medicaid ABA services. In California, it's Medicare COSPA services. In Florida, it's Medicare durable medical equipment. Once cut, fraudsters might be stopped, but they're always looking for their next scheme. The tentacles of these criminal schemes are long and they reach into many different areas of healthcare. And many of these fraud schemes target vulnerable individuals, such as the elderly, individuals with disabilities, the homeless, and people struggling with substance use disorders. Moreover, taxpayers are being defrauded of outrageously large amounts of money. Pennsylvania's Governor Josh Shapiro, during his time as Pennsylvania's Attorney General, stated at a 2020 press conference, it's possible, no, likely, that Pennsylvania is losing $3 billion a year to fraud. And that's just one state. And that's just in one year. For too long, states have been permitted to run Medicaid programs with weak guardrails, making them easy targets for criminals to exploit. While states do have a duty to steward federal and state taxpayer dollars responsibly, it is federal oversight that is necessary to root out systemic fraud. As President Trump made clear during his recent State of the Union address and executive order establishing the anti-fraud task force, he is serious about the war on fraud. Under the leadership of Vice President and anti-fraud czar J.D. Vance and under the leadership of Dr. Mehmet Oz, this administration is taking bold steps to stop this fraud more than any other presidential administration before it. It is critical that fraud in government health care programs like Medicare and Medicaid are addressed to ensure that these funds, these adequate funds to maintain programs that are for those who are in need and not for fraudsters to steal. As this committee builds upon Medicaid program integrity efforts that we advanced last year in HR 1, it is important that we continue to identify ways to address fraud to secure the financial stability and the longevity of these programs. the elderly, individuals with disabilities, pregnant women and children all rely on these programs to receive the health care that they need and the health care that they deserve. We owe it to them to protect and preserve these programs rather than allowing it to serve as a gold mine for criminals. I want to thank Deputy Administrator Brandt for being here today. We are looking forward to hearing about the important work that you and your team are already doing at CMS under the leadership of Administrator Dr. Mehmet Oz to protect and to preserve Medicare and Medicaid. With that, I now recognize our ranking member of the subcommittee, Ms. Clark, for her opening statement."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 1069.535,
+   "end": 1378.657,
+   "text": "Thank you, Mr. Chairman, and good afternoon, everyone. At last month's hearing in this subcommittee, Democrats expressed our deep concerns with the reckless way the administration was using claims of fraud in health care programs to justify its violent immigration operation in Minneapolis, where two Americans exercising their First Amendment rights were killed by DHS officers. President Trump has weaponized the entire government to punish states and political leaders he does not like. and agency leaders are complying with his retaliatory agenda. Unfortunately, it includes the Centers for Medicare and Medicaid Services. In January, CMS notified the state of Minnesota that it was acting to withhold about $2 billion in funding for 14 Medicaid services over the next year. This threatened funding cut will affect home and community-based care for older Americans and the disabled. services for people with substance abuse use disorders, and services for children with autism. Minnesota health officials are pushing back on this threat, saying these cuts would be, quote, disastrous, end quote, for Medicaid beneficiaries in the state. One day after President Trump declared a war on fraud at the State of the Union, Vice President Vance and CMS Administrator Oz held a press conference to announce additional Medicaid funds would be held from Minnesota, which could result in as much as $1 billion in additional cuts. Taking billions of dollars from the state of Minnesota and treating the state like an enemy rather than a partner will not make its Medicaid program any less vulnerable to fraud. What it will do has hurt hundreds of thousands of Minnesota residents who rely on Medicaid services to live independent and healthy lives. And CMS has expanded its so-called investigations to more states, California, Maine, and my home state of New York. It is painfully obvious why these states in Minnesota have been targeted. They are all states led by Democratic governors that President Trump lost in the 2024 presidential election. And in the case of Minnesota, the governor was the Democratic nominee for vice president. He pointed out that the president and the people around him are weird. And now the president is taking away health care from his state's residents. These are the petty reasons why the entire Trump administration is going after certain states and why we can expect they will continue to follow the same playbook elsewhere around the country. In just minutes before the hearing started, the CMS inquiry has expanded to Florida. Politically motivated enforcement has real consequences for our constituents. Medicaid is a lifeline for more than 70 million people in this country. Patients pay the price when billions of dollars are withheld for entire categories of services rather than specific claims. CMS and congressional Republicans want us to believe that the cuts only hurt fraudsters, but in reality, They are intentionally tearing down the Medicaid program. These cuts to Medicaid funding are just the latest Republican efforts to reduce health care services. I don't want to see that happen in New York, Minnesota, and elsewhere in the country. Democrats want to improve access and affordability of health care for everyone and strengthen the federal health care system so it is efficient and sustainable. The abuse of taxpayer dollars is coming from the President of the United States, who is using government resources as his personal revenge fund to punish his political enemies. Congress should not sit by while CMS abuses congressionally appropriated funding to take vital services away from people. We don't need to choose between consistent funding for Medicaid and combating fraud. We can and must do both if we repair the damage being done by this administration and the congressional majority. To start, we need to restore the nearly $1 trillion Republicans cut from Medicaid in their reconciliation bill last summer. We want answers from the CMS Deputy Administrator about the attack on health care in Minnesota, any similar plans for other states, and the impact of these attacks on the health of Medicaid beneficiaries. Deputy Administrator Brandt, I hope that this is an opportunity for all of us to finally get some real transparency and specifics from an expert at CMS rather than the rudderless partisan attacks. that we have seen from Dr. Oz and Vice President Vance as friendly news programs or at press conferences. With that, Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1379.077,
+   "end": 1384.922,
+   "text": "Thank you. The chair now recognizes the chairman of the full committee, Mr. Guthrie, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 1385.482,
+   "end": 1547.057,
+   "text": "Thank you, Chairman. Thank you for the recognition. Thank you for being here. To our witness, and good afternoon to everybody. Gosh, the Center for Medicare and Medicaid Services, they safeguard our taxpayers. That's what you're here for. And you would think if anything could be bipartisan in this committee would be when people do fraud, to take away resources for people that really need them. I mean, people really need Medicaid. It is important that they have. And when, fraud just robs them of that. And there are people that set up these groups that aren't just overcharging or misbilling. which was brought up today, improper payments. We're talking people that set up fraudulent businesses to take money away from the people that need them the most. And not only money away from people that need them the most, taking them out of the pockets of hard-paying taxpayers. It is frustrating that this can't be bipartisan. And Florida is now, you just noticed Florida is under investigation. I just saw Governor DeSantis, he's not a Democrat, I can promise you that. The other, I know that I sent a letter to Nebraska So we're going to follow where the fraud is. And if the fraud is in Democrat governors, we're going to hold them accountable for it. If it's Republican governors, we're going to hold them accountable for it. Because the people that need this program the most are the ones who are most vulnerable. You think about who's vulnerable to fraud. We have behavioral analysis for children with autism. We have those kind of programs. Non-emergency medical transportation has been in fraud. Those programs, substance use disorder treatment, people who really need those programs are being robbed because people are robbing the hard paying tax dollars. For example, just last month, a Russian citizen was charged in an alleged $3.4 million fraud scheme involving Medicare claims for durable medical equipment. Today's hearing provides an opportunity to examine how much CMS has strengthened its efforts to detect fraud sooner, prevent fraudulent payments, and improve coordination with states and law enforcement agencies. It is also an opportunity to identify reforms that can further strengthen program integrity while protecting access to care for millions of Americans who rely on Medicaid and Medicare. And I look forward from hearing from you today how we're going to deal with it. And, gosh, if you think anything could be bipartisan, is when people defraud the taxpayers that work hard for the money, who generously, through the programs, give it to people who are the most vulnerable, and they're being taken advantage of. They're being taken advantage of when people don't take this seriously as well. And I will yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1549.419,
+   "end": 1555.822,
+   "text": "The gentleman yields. The chair now recognizes a ranking member of the full committee, Mr. Pallone, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1556.432,
+   "end": 1799.807,
+   "text": "Thank you, Mr. Chairman. The Trump administration and congressional Republicans are continuing their crusade of ripping health care away from the American people while they spend billions of dollars on an unnecessary war in Iran that is jacking up gasoline prices for an American public that cannot afford it. From the very beginning of this Trump administration, there's been a lot of big talk about fighting fraud. But in reality, President Trump has pardoned fraudsters and fired the very people in our federal agencies who fight fraud. Right out of the gate, President Trump fired HHS Inspector General Christy Grimm, who had overseen massive, successful investigations and prosecution of fraudsters. And federal prosecutors in Minnesota who have been working with the state to fight fraud resigned in protest of the Trump administration's lawless rampage in Minneapolis, which left two innocent Americans dead. Let me put this simply. Democrats want to fight fraud because we want to ensure every dollar is going to the people that need essential services. We believe that states and the federal government must be partners in fighting fraud. It's the only way to do it. It's time for Republicans to drop the pretense that this is all about fraud. It is not. Instead, it is about covering up for their terrible healthcare policies that are stripping healthcare away from millions and driving up costs that make health coverage out of reach for millions more. Their $1 trillion in healthcare costs will also shutter hospitals and nursing homes and make nursing homes less safe. by dramatically reducing staffing and safety standards. Now the Republican assault on health care will rip health care away from 15 million Americans and has already jacked up monthly health care premiums for 20 million Americans, in some instances either double or triple the prices that they were paying. Instead of spending billions of dollars on the Iran war, they should use the money to bring back the ACA enhanced premiums tax credits, which they let expire. Over the past two, I would say now over the past two months, the administration, the Trump administration has acted to withhold billions of dollars of federal Medicaid funding in Minnesota for services like the home health care services for the elderly and disabled people rely on, supports for autistic children, services that help people suffering from a substance use disorder recovery, and they're now preparing to go after more states for no other reason that they are run by Democrats. The Trump administration has sent letters teeing up similar actions in California, Maine, and the ranking member of the subcommittee mentioned now, Florida. Unfortunately, the Trump administration is not acting alone. Committee Republicans are now supporting these intimidation tactics by launching a scattered investigation of 11 states. Instead, we should be investigating war profiteering by the president's friends, the oil companies, who are making more money by jacking up oil prices. It does not matter that Minnesota has taken extensive efforts to crack down on the bad actors that perpetrate fraud. Instead of being a partner in anti-fraud efforts, The Trump administration's Centers for Medicare and Medicaid Services has refused to collaborate with the Minnesota and is continually moving the goalposts, threatening to cut off all the funding the state receives for 14 critical health services. Meanwhile, Dr. Oz is painting all Somali Americans as fraudsters in Minnesota and points to Armenian Americans in California with the same brush. And the hands, Dr. Aziz is basically taking data from CMS and sending it over to ICE so they can basically go over and continue their racist policies against Latino Americans. I mean, the list goes on and I don't even know where to begin. But the bottom line is the only fraud here is by the Trump administration and congressional Republicans who refuse to take care of people, refuse to lower healthcare costs, or improve people's lives, while they continue an irresponsible war and immigration policies that are simply wrong. That's the fraud. The fraud is on them. I yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1800.908,
+   "end": 1848.862,
+   "text": "The gentleman yields. That concludes members' opening statements. The chair would like to remind members that pursuant to the committee rules, all members' written opening statements will be made part of the record. We want to thank our witness for being here today and taking time to testify before the subcommittee. You will have the opportunity to give an opening statement followed by a round of questions from members. Our witness today is Kimberly Brandt, Deputy Administrator and Chief Operating Officer, Office of the Administrator, U.S. Centers for Medicare and Medicaid Services. We appreciate you being here today and I look forward to hearing from you. You are aware that the committee is holding an oversight hearing and when doing so has the practice of taking the testimony under oath. Do you have any objection to testifying under oath?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1849.642,
+   "end": 1849.823,
+   "text": "No."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1850.483,
+   "end": 1860.772,
+   "text": "Seeing no objection will proceed. The Chair advises that you are entitled to be advised by counsel pursuant to House rules. Do you desire to be advised by counsel during your testimony today?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1861.753,
+   "end": 1864.195,
+   "text": "I have my counsel with me, so."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1865.548,
+   "end": 1874.455,
+   "text": "We will then ask you to please rise, raise your right hand. Do you promise to tell the truth, the whole truth, and nothing but the truth, so help you God?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1874.895,
+   "end": 1875.055,
+   "text": "Yes."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1875.776,
+   "end": 1894.57,
+   "text": "Seeing that the witnesses had answered in the affirmative, you are now sworn in and under oath, subjected to the penalty set forth by Title 18, Section 1001 of the United States Code. And with that, we will now recognize Deputy Administrator Brant for five minutes to give your opening statement."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1895.33,
+   "end": 2230.395,
+   "text": "Thank you, Mr. Chairman. Chairman Joyce, Chairman Guthrie, Ranking Member Clark, and Ranking Member Pallone, as well as members of the subcommittee, I want to thank you for having the opportunity to discuss CMS's work to combat fraud, waste, and abuse in our programs. The Centers for Medicare and Medicaid Services is entrusted with overseeing programs that provide health coverage to more than 170 million Americans and accounts for nearly $1.8 trillion in annual federal spending. In fact, if CMS was a country, it would have the 16th largest GDP in the world. With that responsibility comes a clear moral mandate. Protect taxpayer dollars and protect the beneficiaries who rely on those programs. Fraud is not a victimless crime, and we have an ethical obligation to address it. It siphons resources from critical health services, it undermines trust in our programs, and most importantly, it puts patients at real risk. Just this past week, Dr. Oz and I were in Los Angeles continuing our efforts to look at hospice fraud there. As part of that visit, we visited residential homes, allegedly providing care for indigent seniors, including some who purportedly were providing hospice services. Sadly, these homes were not providing any of those services. And in fact, law enforcement had to raid one of those homes because the residents were malnourished and improperly cared for. The conditions were appalling. Unclean living conditions, moldy food, and most importantly, no caregivers present. Yet the owners of these homes were receiving $6,000 a month per resident, $36,000 total for six residents, for services that were clearly never rendered, and yet taxpayers were footing the bill. This is unacceptable and why CMS is so focused on stopping these egregious behaviors to ensure the health and safety of our beneficiaries. In addition to real, immediate harm experienced by patients, fraud can leave lasting damage. Fraudulent claims inserted into the medical record can make it so that people can have their future medical decisions influenced. It can have them denied insurance coverage, and it can impact the type of care they receive years later, sometimes in ways that are difficult to undo. In addition to putting patients at risk, fraud is deeply harmful to taxpayers. Every fraudulent claim diverts limited Medicare and Medicaid dollars away from people who genuinely need care. It drives up program costs and premiums, and it undermines public trust in the healthcare system. And that is why CMS is taking an aggressive, data-driven approach to crushing fraud before it starts and stopping it quickly when it occurs. Prevention is our first line of defense. However, based on my 20 years of experience working on fraud, waste, and abuse issues in government, the biggest impact we can make is building strong safeguards into both provider enrollment and beneficiary eligibility systems. This is a central part of CMS's efforts to move away from the pay and chase approach of the past to a more aggressive stop and cop approach. This starts immediately when a provider goes to enroll in Medicare. Using new algorithms, we can compare new enrollees with the characteristics of all the bad actors that we have previously terminated from the program. We then put these new high-risk providers on an enhanced watch list, monitoring their data and doing unannounced site visits. Recent efforts in California for 177 newly enrolled hospices resulted in 60 percent of those being revoked within six months and 35 percent of the remaining ones being subject to corrective action. These efforts help ensure that only qualified, legitimate providers can build a program. And at the same time, on the beneficiary side, we partner with states to strengthen eligibility checks for enrollees and data matching to make sure that we are protecting taxpayer dollars and preserving the benefits for those that truly qualify. The fraudsters and their tactics are becoming increasingly sophisticated, and CMS must constantly adapt to keep pace. We are investing in advanced analytics and predictive modeling to identify suspicious billing patterns in real time. These findings are used to target our oversight resources on areas where risk is highest and will have the greatest impact. It is these findings that helped us identify skin substitutes and other emerging scams. Imperative to our efforts are collaborations with law enforcement and other federal agencies. Through close coordination with our law enforcement partners, we're quickly able to identify credible allegations of fraud, support investigations with data analysis, and take swift administrative action when necessary. In just the last year, our fraud war room, or the Fraud Defense Operations Center, has resulted in stopping over $2.1 billion in Medicare payments across over 350 providers and suppliers. I want to thank Congress for their work to safeguard CMS programs and the people they serve. Under the Working Families Tax Cut Act included significant Medicaid eligibility and financing reforms, including changes which aim to ensure lawful enrollment and reduce financing loopholes. It also includes provisions to help CMS address concerns about concurrent enrollments and improper payments tied to deceased beneficiaries and providers. CMS looks forward to continuing our work with Congress and stakeholders to preview access to care for society's most vulnerable populations. When fraud diverts resources, it threatens the sustainability of those programs. When fraud compromises care, it threatens patient safety. We have a moral obligation to protect both. CMS remains committed to strengthening oversight and using every available tool to safeguard these programs. Crushing fraud is not simply about recovering funds after the fact. It's about preventing harm, preserving trust, and ensuring that these programs remain strong for current and future generations. Thank you, and I look forward to your questions."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2231.495,
+   "end": 2325.582,
+   "text": "I thank you for your testimony, and we will now move to questioning. I will begin and recognize myself for five minutes. Deputy Administrator Brandt, in January, we wrote a letter to HHS Inspector General March Bell expressing our concern about disturbing patterns in provider enrollment and suspected fraud in home health and hospice companies in LA County, California. In addition, a recent CBS News investigation of hospice fraud in Los Angeles County also found alarming patterns. I asked unanimous consent to enter CBS News article entitled, we visited ground zero for hospice fraud, Los Angeles, California dated March 10th, 2026 for the record. without objection for the so ordered. CBS found that 89 hospice organizations were registered to one single address in Van Nuys. In addition, 700 of the roughly 1,800 hospice agencies in LA County trigger multiple red flags for fraud as defined by the state of California. They also found that 42% of hospice companies having multiple red flag indicators are still in operation there. None of the hospices flagged by CBS News in California's Enforcement Actions Database. Deputy Administrator Brandt, what's CMS doing right now to address the very real concerns surrounding hospice fraud in Los Angeles?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2326.443,
+   "end": 2412.105,
+   "text": "We share your concerns, Chairman Joyce, and I appreciate you raising this. As I mentioned, Dr. Oz and I were just in Los Angeles the second visit this year, and we've taken a number of approaches. First, as I indicated in my oral testimony, we are becoming much more aggressive in our follow-up efforts with new enrolled hospices. We're doing site visits, we're doing data analysis, and we're striving to make sure to take them out if they are not performing as a legitimate hospice when they're enrolled. We're also looking at the buildings that you mentioned and the companies that you mentioned that are in these facilities where you can have up to 100 or maybe 300 of these hospices all enrolled at a single location. As a result, we are upping our enforcement efforts to suspend or potentially revoke the numbers for the people in those buildings and to be able to validate their legitimate services are being provided because we don't want to stop that, but we want to make sure that they are stopped when they aren't legitimate. Lastly, we have sent thousands of letters to people who have been enrolled in hospice to ask them to verify that they've actually been enrolled. The CBS News piece that you mentioned, had the example of a woman who was enrolled in hospice and didn't realize it until her physical therapy claims were denied. As a result, now she would get a letter and she would know that and be able to come back to us and say, hey, I'm not in the hospice. I'm a healthy pickleball player. So that's what we're attempting to do. And our hope is to take those 700 plus fraudulent hospices you're talking about down to zero before the end of the year."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2412.771,
+   "end": 2436.483,
+   "text": "I think you would agree with me that all fraud is egregious. But as a doctor, hospice fraud in particular is egregious and interrupts medical care and actually can cause a patient harm. As you have been out fighting fraud with Dr. Oz, can you talk about what you have learned about the harm specifically to Medicare beneficiaries that has resulted from that hospice fraud?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2437.103,
+   "end": 2474.397,
+   "text": "Certainly. We've heard several heartbreaking stories Several of them have involved people signed up for hospice or their loved ones signed up for hospice without their knowledge. We talked to one woman whose brother had had a stroke, was not entirely mentally capable, so was living in an assisted living type of situation. People came by and seemed nice to him, seemed like they wanted to befriend him, got him to sign up for hospice, gave him a 40-inch TV, and then he was signed up for hospice benefits, which when he then came out with a serious illness that required hospice several months later, threatened his ability to get signed up for appropriate hospice to actually treat the illness, which he was then diagnosed with terminally."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2475.778,
+   "end": 2490.028,
+   "text": "When a fraudulent claim is paid out, whether to a bad actor in a hospice or in home health or in durable medical equipment or any other sector, what is CMS recovery rate on those dollars that go out?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2490.509,
+   "end": 2497.247,
+   "text": "Unfortunately, it's very low. We don't have an exact estimate, but I would say probably 10%. which is why we need to shift our approach."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2497.327,
+   "end": 2511.153,
+   "text": "That's nominal compared to what it could be. If we stop that money from going out in the first place, since CMS has turned the spotlight on certain states, increasing the necessary oversight has fraudulent claims. Have you seen a decrease?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2512.333,
+   "end": 2526.118,
+   "text": "Well, as I mentioned, I can't speak to the specific states because most of those efforts are relatively new. But with our fraud detection operations center that I mentioned in my oral testimony, we have stopped over $2.1 billion from going out the door just since the end of March last year."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2527.199,
+   "end": 2544.331,
+   "text": "I thank you for your vigilance on behalf of the patients who are being frauded, on behalf of the taxpayers who are paying for this. We appreciate the efforts. We look forward to working with you. I now recognize the ranking member of this committee, Ms. Clark, for her five minutes of questioning."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2544.571,
+   "end": 2565.841,
+   "text": "Thank you very much, Mr. Chairman. In addition to the billions of dollars that CMS is threatening to cut off to Minnesota, the agency has initiated investigations in California, Maine, and most recently, New York. Ms. Brandt, which individuals at CMS were involved in the decision to select these particular states, and what was the process?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2566.902,
+   "end": 2572.684,
+   "text": "Thank you for your question, Ms. Clark. The answer is that it is an entire team of people within the Center for Program Integrity."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2572.844,
+   "end": 2576.145,
+   "text": "Hold on one moment. I asked which individuals, not the team."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2577.205,
+   "end": 2580.846,
+   "text": "That would be myself as well as the career heads of the team."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2584.767,
+   "end": 2585.987,
+   "text": "And what was the process?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2586.668,
+   "end": 2614.893,
+   "text": "The process is we use a data-driven approach. We are constantly using heat maps and data analysis to be able to look and see where we think the largest shifts are. For instance, in Minnesota, what we saw was an increase in the adult companion service providers by over 131 percent. with a corresponding increase in Medicaid payments of 234 percent, while the number of actual beneficiaries remained fairly stagnant at around an increase of just 24 percent during that period of time."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2615.233,
+   "end": 2624.461,
+   "text": "You mentioned that you were one of the individuals involved in the decision. Were you personally involved in drafting, reviewing, and approving the letters?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2625.658,
+   "end": 2627.238,
+   "text": "I was personally involved, yes."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2627.358,
+   "end": 2639.142,
+   "text": "Administrator Oz has indicated that other states will receive similar inquiries from CMS. Can you confirm Administrator Oz's public comments that other states should expect letters from CMS?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2639.622,
+   "end": 2642.583,
+   "text": "We continue to look at other states and just send a letter to Florida today."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2642.943,
+   "end": 2652.005,
+   "text": "And what data is CMS using to determine which state should be investigated and how many more does it intend to investigate?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2653.102,
+   "end": 2671.356,
+   "text": "We use the Medicaid data, the TM-SIS data, which is reported by the states, and we mine that data. It also recently has become publicly available so others can mine it as well, and that is the data that we use to be able to decide where to focus. I cannot give you an exact answer on the number of additional states because that will depend on what the data shows us."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2671.476,
+   "end": 2707.095,
+   "text": "Other states are understandably watching how CMS is treating Minnesota. In January, CMS notified the state of Minnesota that the corrective action plan to address healthcare fraud was insufficient, and the agency was prepared to withhold more than $500 million in quarterly Medicaid funding. The state requested a hearing on CMS's decision on January 9th. It is now March 17th, and the CMS has still not scheduled a hearing about these massive cuts. When will the hearing be, and why has it taken CMS this long to schedule it?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2708.431,
+   "end": 2717.056,
+   "text": "In answer to your question about when the hearing will be, we have been stayed from actually planning the hearing because of subsequent litigation that the state initiated against the agency."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2717.677,
+   "end": 2757.57,
+   "text": "While this process remains stalled, Vice President Vance and CMS Administrator Oz announced that Minnesota will be subject to an additional Medicaid funding deferral. of $260 million a quarter or up to $1 billion over the next year. The state also asserts that CMS has not provided specific details that would justify this deferral. Did CMS staff conduct a full audit of quarterly Medicaid claims from Minnesota before making the decision to defer nearly $260 million of reimbursements to Minnesota's state Medicaid agency?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2758.084,
+   "end": 2768.687,
+   "text": "Yes in fact that number was reached after a very thorough financial review of the CMS 64 forms which Minnesota provided to justify why they were entitled to those dollars."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2768.707,
+   "end": 2772.108,
+   "text": "How long did it take? How long was the audit? How long did it take to do that?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2772.588,
+   "end": 2775.109,
+   "text": "The audits can take anywhere from 30 to 60 days."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2775.769,
+   "end": 2779.01,
+   "text": "Okay so do you recall specifically Minnesota how long it took?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2780.307,
+   "end": 2783.569,
+   "text": "I don't recall exactly how long but it would have been between 30 to 60 days."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2783.869,
+   "end": 2791.854,
+   "text": "Why has CMS refused to fully explain and discuss the deficiencies you have found in the audited claims with the state of Minnesota?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2792.354,
+   "end": 2806.313,
+   "text": "That is incorrect because our team has been meeting with the state on a regular ongoing basis. We get weekly data feeds from the state and up until a week ago had been having weekly calls with the state. and in fact have sent teams to the state three different times to deal with them."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2806.333,
+   "end": 2811.356,
+   "text": "And there's been no negotiated settlement or improvement, if you will?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2811.637,
+   "end": 2818.201,
+   "text": "There has been ongoing discussions about their corrective actions, what they're doing, and the timeline by which they are going to complete those actions."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2818.241,
+   "end": 2831.69,
+   "text": "And so these further deferral actions on top of what has already been withheld, is it a motivational thing? Why is that required if you're in negotiation?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2832.15,
+   "end": 2858.004,
+   "text": "So, there are two separate actions, ma'am. The first is a financial audit based on claims submitted that they need to be able to look to show that there is financial justification and appropriate documentation for how it is that they are going to be able to show why the claims that they submitted need to be reimbursed at that level. The second is an ongoing discussion about program integrity actions, which is separate and distinct from the financial piece."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2858.604,
+   "end": 2860.145,
+   "text": "Thank you. I yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2860.465,
+   "end": 2866.808,
+   "text": "The ranking member yields. The chair now recognizes the chair of the entire committee, Mr. Guthrie, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 2867.588,
+   "end": 2927.148,
+   "text": "Thank you, Mr. Chair, and it just still amazes me. We're not all here unified, just amazed at the fraud that we're uncovering, and it just robs people who need Medicaid. And so Dr. Oz recently said that in South Florida, and I know you just sent a letter to Florida. I don't know if Florida was a state that President Trump won, if I'm correct, and the Republican there, whose friend of mine is governor, I mean, the governor's Republican, which they said they only do on Democrat governors. That's just not accurate. So Dr. Oz recently said that in South Florida, there is twice as many durable medical equipment companies as there are McDonald's. In LA County, California, 89 hospice companies are registered to a single address in Van Nuys. Are there patterns? I don't know why this doesn't offend everybody, but I don't know. It's just a different world, it appears here. Are there patterns in geographic concentration of Medicare fraud that CMS is seeking and tracking or seeing and tracking?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2927.628,
+   "end": 2982.212,
+   "text": "Absolutely. In fact, we see very much different geographic patterns and pockets across the country. South Florida has traditionally always been a hotbed or epicenter of fraud. One of the reasons that the McDonald's stat that Dr. Oz is so fond of remains accurate. The fact of the matter is there's always a high number of durable medical equipment suppliers in that area, largely because you have a beneficiary population that is not always as familiar with the benefit. English is not their first language. They are more easily taken advantage of by these fraudsters. And so as a result, we see a higher percentage of all types of fraud. Similarly, with Los Angeles, with Texas, particularly Harris County and other parts of southern Texas, we see the migratory patterns to many other areas of the country. Hospice, home health, and durable medical equipment are the top three areas that we typically see this happening. And when we shut it down in one area, it's like whack-a-mole, it pops up in another."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 2983.693,
+   "end": 3005.381,
+   "text": "Thank you. So, also, CMS has historically relied upon pay and chase model, processing claims first and pursuing fraudulent payments later. Given that recovering funds from bad actors is often costly, time-consuming, and or unsuccessful, can you walk us through what CMS is doing to shift resources towards prepayment review and front-end fraud detection?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3005.852,
+   "end": 3048.667,
+   "text": "Absolutely. We're using a variety of tools for this. And this is one of the things that I am personally most excited about having done this for several years and had to spend time chasing after that money. We can now stop it on the front end. And we're doing it not only through the war room that I described earlier, where we're looking at the most egregious of providers, at least five a day. And we've managed, as I mentioned before, to stop over $2 billion to date. We're also now using new algorithms that we can get using machine learning and artificial intelligence to be able to run edits to be able to stop payments from going out the door. Some of the new edits that we have used, we are able to see millions of dollars a week that we are able to stop before those claims even get paid. And that's where it's going to make a huge difference going forward."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3049.708,
+   "end": 3071.801,
+   "text": "So in the last hearing we had on this, the minority brought a witness that tried to define difference between fraud and improper payments. And saying these were improper payments, not necessarily fraud, that's what the witness was trying to bring forward. If you have 89 hospice companies registers to one address in Van Nuys, California, what is the probability that's not fraud?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3072.962,
+   "end": 3100.21,
+   "text": "It's a very low probability would be my estimate and what we've seen is when we go to validate that it ends up being that the majority of them are fraudulent. These are not improper payments. An improper payment is when you have a documentation error or when you have something that is billed incorrectly. Fraud is when you are deliberately and intentionally seeking to defraud the federal government and that's what we're seeing in these companies that have 80 plus in one building and where people are taking advantage of our most vulnerable citizens."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3100.23,
+   "end": 3106.033,
+   "text": "So that's what you're saying, when you defraud the federal government, you're defrauding the taxpayer and you're defrauding the people who receive these benefits."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3106.453,
+   "end": 3121.3,
+   "text": "You're hurting everyone. The more dollars that go away from our ability to take care of people like in the house that I described in Florida, or in California we saw last week, that's dollars that should be taking care of them, not dollars that should be going overseas or to fraudsters to buy houses on the beach."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3121.909,
+   "end": 3128.235,
+   "text": "Well, I know California does, I pointed out Florida does have a Democrat governor, but people should still be offended by this fraud, wouldn't you say?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3129.07,
+   "end": 3131.732,
+   "text": "As a taxpayer, everyone should be offended by this fraud."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3131.752,
+   "end": 3136.336,
+   "text": "So how's the Fraud Defense Operations Center work? I got 30, we got a half a minute to kind of explain."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3136.396,
+   "end": 3170.64,
+   "text": "Sure, the way it works is we get a mix of fraud investigators, lawyers, law enforcement, HHS, OAG, DOJ, medical professionals all together and we look at the data. Again, it's all data driven. We look at real-time Medicare claims data and determine where we see big spikes in the data. So for instance, on SkinSubs last year, one of the cases we saw, was an 89-year-old woman who had showed that she had had 5,029 claims for skin subs submitted on her behalf, and she was on hospice. So obviously, that's a pretty clear indicator of fraud."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3170.7,
+   "end": 3171.981,
+   "text": "Is that improper payment or fraud?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3172.061,
+   "end": 3208.166,
+   "text": "That would be fraud, and she would be mummified if that was actually the case. And so at the end of the day, what we're looking to do is to use the Fraud Defense Operations Center to go after these and to determine where we're seeing things like genetic testing, or other types of emerging frauds so that we can stop them before they become a bigger issue. Catheter fraud is a great example of that. You may recall that issue. CMS was actually able to stop over 90% of that before it even went out the door. And that was huge because that was billions of dollars that was being organized by deliberate groups that were seeking to defraud the government and send that money overseas."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3209.326,
+   "end": 3213.747,
+   "text": "Tough to defend the indefensible. My time has expired and I yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3214.033,
+   "end": 3220.629,
+   "text": "The gentleman yields. The chair now recognizes the ranking member of the entire committee, Mr. Pallone, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3221.317,
+   "end": 3354.37,
+   "text": "Thank you, Mr. Chairman. I heard my Chairman Guthrie say that he wanted us to be unified. But I have to tell you, that's very difficult with Dr. Oz at the head of CMS. I don't know why he isn't here today, to be honest. But in all honesty, I don't trust him. I don't think he acts in good faith. And I think he's just a grandstander who likes to go on TV but doesn't really do anything substantively that's meaningful to help a Medicare and Medicaid recipient. So I just want to lay that out. I'm being honest. I'm going to use Minnesota as an example of what I just said. CMS sent a letter to Minnesota on December 5, 2025, demanding that the state take certain steps, including submitting a corrective action plan by December 31, 2025. And then Minnesota discussed its plan corrective action plan with CMS on December 30th, which was New Year's Eve, and then submitted it on the following day, which was the deadline provided by CMS. Minnesota then met with CMS on January 6th, you know, about it. a few days later, and according to the state, CMS did not provide Minnesota any substantive feedback on the corrective action plan at that meeting. But later that day, Dr. Oz went on Fox News to announce that CMS would withhold $515 million in Medicaid funding per quarter, that's about 20% of the state's Medicaid funding, and called Minnesota's proposed corrective action plan, and I quote, completely insufficient, while complaining that it was sent to him on New Year's Eve. So Minnesota basically submits their corrective action plan on the deadline that CMS gives them. And then only two business days later, Dr. Oz trashes it, of course, by going on Fox News and grandstanding on TV. This is my point. This is what he does. Now, Ms. Brandt, who reviewed the corrective action plan in the two business days between December 31st and January 6th that I mentioned and determined that it was, as Dr. Oz said, completely insufficient, as he told Fox News? Who reviewed it in those two business days?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3354.87,
+   "end": 3359.633,
+   "text": "A team of program experts from the Center for Program Integrity and the Center for Medicaid and CHIP Services."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3360.23,
+   "end": 3378.677,
+   "text": "Okay, in those two business days between Minnesota submitting its corrective action plan and CMS issuing its non-compliance notice, did CMS provide any substantive feedback to Minnesota or give Minnesota any opportunities to amend it before withholding more than half a billion dollars in healthcare funding?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3380.138,
+   "end": 3423.72,
+   "text": "To be clear, no funds were actually withheld as a result of the corrective action plan until we had a chance to thoroughly review it The 259 million which was referenced by your colleague, the ranking member, is actually what the actual funds were that have been withheld. Dr. Oz said that CMS could take action to withhold up to the 500 million that you're referencing, but no actual action was taken at that time until we reviewed the corrective action plan in more detail. And then I personally sent an email back to the state about a week later, after January 6th, giving them detailed feedback the corrective action plan and then Dr. Oz and myself along with a couple of other people went and met with the state in person."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3423.74,
+   "end": 3483.53,
+   "text": "All right that was after the TV grandstanding. Now historically CMS is only with health funds as a last resort if a state is refusing to cooperate with the agency but it seems to me that Minnesota did a lot and you were still meeting with them as you said after Dr. Oz was on TV And then on the December 5th letter that you sent, you asked that Minnesota provide weekly updates to CMS, impose a six-month moratorium on high-risk providers, establish off-cycle revalidation for all provider enrollments, and submit a corrective action plan. It appears to me that Minnesota did all these things. My whole point is, he goes on TV, he says within two days that this plan is insufficient. OK, you met with him a few days later. But it wasn't long before the acts came down. And that's not what normally happens. So let me ask you, do you agree that Minnesota took all four steps that you requested in your December 5 letter?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3484.95,
+   "end": 3513.981,
+   "text": "As I mentioned to the ranking member, I would distinguish between the two actions. The corrective action plan and the program integrity actions that you were discussing that were the subject of the December 6th letter were focused on program integrity guardrails and the various issues that they needed to take to ensure that they were making appropriate payments. The CMS-64 financial audits which is based on actual deliberals and actual receipts provided by the state to CMS is what is the focus of the primary."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3514.121,
+   "end": 3529.024,
+   "text": "Yeah, I don't buy it. I think the CMS is not working in good faith with Minnesota, and I worry the CMS is going down the same path of weaponizing healthcare funding for states and governors that the president doesn't like or is feuding with. That's what's happening. But I yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3529.044,
+   "end": 3534.745,
+   "text": "The gentleman yields. The chair now recognizes the gentleman from Texas, Mr. Weber, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3535.005,
+   "end": 3539.33,
+   "text": "Thank you, sir. Deputy Administrator, we're glad that you're here. How long have you been in this role?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3539.851,
+   "end": 3542.094,
+   "text": "I have been in this role since January of last year."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3542.414,
+   "end": 3544.857,
+   "text": "And you were there in the Trump administration in a similar role."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3544.877,
+   "end": 3546.919,
+   "text": "This is my third tour at CMS."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3546.979,
+   "end": 3581.813,
+   "text": "Yeah, yeah. You seem very knowledgeable about this. I appreciate that. I want to talk about my own home state of Texas. In Texas, $65 million was paid in fraudulent Medicare claims related to genetic testing that was never even requested on behalf of the beneficiaries. It seems like you're aware of that. Have you observed with respect to their lab schemes that's involving fraudulent or unnecessary lab testing? How do you get to that? What's the process?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3582.342,
+   "end": 3611.583,
+   "text": "It's very difficult, sir, and we have observed it. In fact, as I mentioned to you with our fraud detection war room that we have, the 1.8 billion we stopped last year, 100 million plus of it was related to just those types of laboratory services. And unfortunately, what that means is then when those services get billed, even if they're not provided, they go on the patient's medical record and it precludes them from being able to get that type of testing in the future when they might need it for a cancer diagnosis or something more serious."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3611.993,
+   "end": 3617.395,
+   "text": "So our great citizens are the brunt of that, really, while the thieves are making way with the taxpayer dollars."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 3617.535,
+   "end": 3617.915,
+   "text": "Correct."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3617.995,
+   "end": 3640.865,
+   "text": "I appreciate what you all are doing. Programs like Medicare and Medicaid are designed, as we would say, for the most vulnerable populations in our country, such as the elderly. These populations are also the most given to healthcare scams, as you well know. Given the essential role CMS plays in our healthcare system, how do you educate some of those elderly population to stay away from those scams?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3641.69,
+   "end": 3694.757,
+   "text": "It's a great question, something we are continuing to work even more on. Right now, we have several different things. We've been doing various videos that Dr. Oz has been posting, telling people, if you see something, say something. Call 1-800-HHS-TIPS. Call 1-800-MEDICARE. Contact your senior Medicare patrol. The hospice fraud that we've been looking at in Los Angeles, a big part of how we've been able to really successfully go after it is because we are partnering with the state officials for the Senior Medicare Patrol and for the organizations that are protecting Medicare and Medicaid beneficiaries in LA and really using them to help us identify where this fraud is occurring and to then educate their members and the beneficiaries they serve about what to do. It's really important to us that seniors understand that they should not fall victim to these schemes or give their information out to people. It's when they do that these types of harms occur."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3695.46,
+   "end": 3736.49,
+   "text": "Well, your lips to God's ears. I appreciate you all doing it. Just to me, I'm just a simple guy. I owned an air conditioning company business for 35 years, but math I can do. Seems like you ought to go to the states and you ought to say which ones are the first you're going to look at. You look at the number of the population, look at the number of the Medicaid. I'm talking about the whole population in the state, the Medicaid recipients, the amount of federal and state tax dollars being spent, or Medicaid dollars, And then the method of recovering, if any, of the fraudulent dollars, CMS claims by state, so identify the first state, are you doing that or are you giving states priority to have the most amount of fraud in said state? How do you do that?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3736.951,
+   "end": 3765.451,
+   "text": "It's a combination of things, as we mentioned, or as I mentioned earlier, we really do use a data-driven approach. For instance, some of our recent actions which led to the letter to New York State was because in New York, what we found was that their spending for Medicaid beneficiaries was 36% higher than the national average, and we were trying to get a better sense of why that is, particularly because of the fact there were several particularly fraudulent types of services, such as adult daycares, which seemed to be funneling a lot of these dollars away from legitimate services."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3765.471,
+   "end": 3771.953,
+   "text": "Next thing you know, you'll have daycares in Minnesota that get paid millions and millions of dollars for keeping care of kids, and they don't. Did I say that out loud?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3771.993,
+   "end": 3782.625,
+   "text": "And they also have autism services where there were kickbacks of several thousand dollars paid to parents for bringing their children in to claim they had autism, and to seek those services which were never provided."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3783.506,
+   "end": 3788.15,
+   "text": "And so when you say New York was 36% higher than the other states?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3788.17,
+   "end": 3794.256,
+   "text": "Yeah, the average spending on each beneficiary for New York Medicaid is 36% higher than the national average."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3794.634,
+   "end": 3798.979,
+   "text": "Did they seem willing to work with you and to find out why that is?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3799.099,
+   "end": 3817.505,
+   "text": "Well, that is why we sent them a letter and we are hoping to get a response so that we can better understand using the information they provide why that's happening. I will say with Minnesota, we've been able to come to a much better understanding of what some of the issues were that drove that spike in spending. and we're working with the state to hopefully get better program integrity safeguards."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3817.685,
+   "end": 3822.147,
+   "text": "Yeah, well there's a lot of waste, fraud, and abuse out there, isn't it? There is."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3822.347,
+   "end": 3838.835,
+   "text": "It's not just out and out fraud. There's also a lot of waste. People billing for services at a higher level than necessary. There's also a lot of abuse in that people are just taking advantage and billing for things that just aren't necessary at all. And then that puts beneficiaries at harm too."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3839.063,
+   "end": 3843.672,
+   "text": "Well, thank you. Our most vulnerable Americans are paying that price, aren't they? Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3843.913,
+   "end": 3850.306,
+   "text": "The gentleman yields. The chair now recognizes the general lady from Massachusetts, Ms. Trahan, for her five minutes of questioning."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 3851.483,
+   "end": 3936.451,
+   "text": "Thank you, Mr. Chair. So rooting out fraud in Medicaid and Medicare is essential. It protects patients. It preserves the integrity of these programs and ensures taxpayer dollars are spent on the folks in our communities who actually need the help. That's something I think every member on this committee can agree on. And central to that mission is the HHS Office of Inspector General. The OIG identifies fraud, it investigates cases, and serves as a critical watchdog over these programs. It seems like a valuable position as we talk about fraud, waste, and abuse. That's why it remains so confusing to so many of us why Donald Trump unilaterally fired the HHS Inspector General immediately after taking office, contradicting his claim that combating fraud is a central goal of this administration. Not only did the president move the leading official for detecting fraud in Medicare and Medicaid, but he left the role unfilled for almost an entire year. to then fill it with a partisan loyalist. Ms. Brant, the HHS Officer Inspector General recovered roughly $30 billion for taxpayers since 2020 by identifying fraud, waste, and abuse in Medicare and Medicaid. If combating fraud is truly a priority for this administration, why remove the independent watchdog responsible for recovering those billions and replace them with a partisan loyalist?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3938.48,
+   "end": 3949.522,
+   "text": "I was not involved or responsible for that decision, so I cannot speak to that. But I can tell you that the HHS-OIG is a valued partner of us at CMS in our fight against healthcare fraud, and we work with them every day."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 3949.802,
+   "end": 4109.015,
+   "text": "And we sort of trust that those watchdogs are going to be independent. Now, I've seen the chairman's letter to Massachusetts regarding our MassHealth program, and I want to be clear. Fraud cases should absolutely be investigated and prosecuted. And here's the thing. The cases that are cited in that letter, we know about them precisely because Massachusetts has strong safeguards in place. Our system identifies fraud, we hold bad actors responsible, and we work to close the door on future abuse. That's a system that's working. That's what good oversight looks like. And if this committee is serious about fraud, and I hope it is, then consistency in enforcement matters. And that means we shouldn't just be targeting a handful of states that happen to have Democratic governors. We need to shine a light on the actions of this White House, too. Ms. Brandt, do you know who Lawrence Duran is? He did not. Well, Mr. Duran pleaded guilty to stealing $87 million from Medicare and was sentenced to 50 years in prison for his crimes. But in May of last year, Donald Trump commuted his sentence. Are you aware of that, Ms. Brandt? I am not. In fact, President Trump has pardoned or commuted the sentences of multiple individuals convicted of defrauding federal health care programs. Philip Esformes, who was convicted of orchestrating one of the largest Medicare and Medicaid fraud schemes in history, stealing approximately $1.3 billion from these programs, had his sentence computed by President Trump. President Trump also pardoned five individuals convicted of stealing roughly $35 million from Florida's Medicaid program, William Keough, Todd Farha, Thaddeus Baradei, Paul Behrens, and Peter Clay. These cases involved large-scale fraud against taxpayer-funded healthcare programs intended to serve seniors, people with disabilities, and low-income families. And the President of the United States freed every single perpetrator of those crimes. It's maddening. I will close with this. Protecting Medicare and Medicaid from waste, fraud, and abuse is one of the most important things this committee can do. If this committee is serious about that effort, we're here to work together on strong solutions like strengthening provider screening in Medicaid. addressing how some Medicare Advantage insurance gained this payment structure by over-diagnosing patients to inflate reimbursements and targeting the areas experts have flagged as the highest risk. Not what we're doing by targeting Democratic states. Thank you and I yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4109.235,
+   "end": 4115.4,
+   "text": "The General Lady yields. The Chair now recognizes the gentleman from Georgia, Mr. Allen, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4116.768,
+   "end": 4160.043,
+   "text": "Thank you, Chair George, for holding this important hearing. I want to thank the witnesses for testifying and your good, precise answers to these questions. Obviously, the rising cases of fraud within Medicare and Medicaid is causing significant burdens for millions of American patients and seniors. That's why I'm glad we're having this hearing to explore solutions to the cost of care for Americans, and I thank you for your a willingness to do such a great job of analyzing this. And I don't guess you made any of the recommendations to President Trump over those pardons, did you?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4160.083,
+   "end": 4161.004,
+   "text": "He did not consult me."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4161.024,
+   "end": 4185.276,
+   "text": "He didn't ask you? Okay. Deputy Brant, Administrator Brant, when we talk about Medicare and Medicaid fraud, can we get caught up in the sheer dollar amounts and forget about the real beneficiaries that harmed in many of these cases? Can you talk about the harm that fraud causes to those beneficiaries out there who truly deserve this, what Congress intended for Medicaid?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4187.377,
+   "end": 4190.358,
+   "text": "I'm sorry, can you repeat the question? They opened the door, it was a little loud."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4190.378,
+   "end": 4211.443,
+   "text": "Okay, sorry. Yeah, can you tell us who really has been adversely affected? by this fraud in Medicaid. In other words, those who deserve the care who have not gotten the care because someone is defrauding Medicaid. Absolutely."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4212.423,
+   "end": 4276.933,
+   "text": "Hundreds of thousands of beneficiaries are impacted by this every single day. We see this with people who are contacted about getting For instance, a motorized scooter when they might enjoy having a motorized scooter, but they don't meet the requirements for actually needing a scooter. And then they get it, but then when they actually need a true wheelchair that is needed for their medical condition, they have already used their limit of being able to get that type of device. Those are the types of things that we see all the time is that fraudsters take advantage of these people. Chairman Guthrie was asking about the genetic testing. A great example, a lot of these people will call beneficiaries, ask them for their Medicare number. Unfortunately, the beneficiaries give it to them. And then they send them a test that isn't even a real test. It's not even a COVID test, maybe. And then as a result, then it says on their medical record that they've received this genetic test. So when they need it to be able to determine if they have markers for cancer or other things, they no longer are able to get it. And we have to work to clean their record of that for them to get it. And that costs time, which can cost them harm for their program."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4277.256,
+   "end": 4290.325,
+   "text": "Well, our constituent services team in the 12th District of Georgia is well aware of that because we're getting tons of denials. And so, what you're saying is that's fraudulent denials in most cases."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4290.645,
+   "end": 4298.851,
+   "text": "In many cases, the denials are fraudulent or they're because there is an appropriate documentation to show that it's meeting the level of service that it's being billed for."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4299.992,
+   "end": 4315.598,
+   "text": "There are documented cases of state Medicaid officials failing to follow federal requirements to independently monitor their Medicaid program. What authorities do CMS have to address states that fail to follow federal statutory and regulatory requirements in the Medicaid program?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4316.499,
+   "end": 4323.741,
+   "text": "So, CMS is required to ensure that states and the providers that work with states follow all the requirements for those programs."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4326.054,
+   "end": 4334.783,
+   "text": "What tools does CMS currently have to ensure states are meeting program integrity requirements and oversight?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4335.243,
+   "end": 4378.785,
+   "text": "Yeah, that is an area where we continue to work with states. Traditionally, we've done audits of state billings, both at the provider letter bill and then we've done financial audits of the state submitted financials, which are the CMS 64 audits that I referenced earlier. But most importantly, we work with states to ensure that they're doing things like screening providers appropriately, making sure that they're doing their own audits and they're doing their own reviews to ensure that claims are paid properly. And then we're working to create, by the end of the year, a 50-state Medicaid program integrity playbook, which hopefully will have best practices from across all 50 states to help states be able to learn from each other about what's really working well in some states so that the states who don't have as great a resources can hopefully implement some of those ideas."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4379.758,
+   "end": 4391.803,
+   "text": "Well, thank you so much for your service to our country and to this agency and the great work that you're doing there. And I'm behind you 100%, so keep up the great work. Thank you. Thank you. I yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4392.003,
+   "end": 4397.946,
+   "text": "The gentleman yields. The chair recognizes the gentleman from Oklahoma, Mr. Mullen, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 4401.507,
+   "end": 4406.049,
+   "text": "I am the other Mullen, the one from California, probably."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4406.069,
+   "end": 4407.95,
+   "text": "You did look a little different, so yes."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 4408.878,
+   "end": 4466.062,
+   "text": "Thank you, Mr. Chair. Thank you, Deputy Administrator Brant, for appearing. We all want to combat fraud where it exists. Yet, CMS's unprecedented action in withholding up to $2 billion from Minnesota's Medicaid program is deeply troubling to me. Thousands of individuals within the state are at risk of losing access to essential services that the state cannot finance on its own. Your agency cut entire categories of services in Minnesota As I understand it, it didn't target specific providers. It didn't target specific claims. Most disturbingly, there's nothing that indicates your agency put thought toward how those cuts would impact the public itself. So before it moved to withhold up to $2 billion from Minnesota, did CMS complete any analysis of how many seniors, children, or people with disabilities would lose care if the funding was withheld?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4467.018,
+   "end": 4485.308,
+   "text": "So in fact, we did a detailed financial analysis of that through our Centers for Medicaid and CHIP Services and determined that there were adequate funds in Minnesota to be able to sustain the continuity of care if we were to withhold the entirety of the money. In fact, we only withheld the $260 million to date."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 4486.549,
+   "end": 4489.951,
+   "text": "And was that an internal analysis by the department?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4491.252,
+   "end": 4496.455,
+   "text": "It happens within the financial group, the financial management group within CMS and our Medicaid services."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 4496.909,
+   "end": 4499.17,
+   "text": "And would you be willing to share that information with the committee?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4499.19,
+   "end": 4500.81,
+   "text": "We can follow up with the committee."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 4501.89,
+   "end": 4576.774,
+   "text": "On January 27th of this year, CMS sent a letter to my home state of California, launching its investigation of Medi-Cal, the state's Medicaid program, using the same tactics used against Minnesota. CMS is targeting programs that provide critical services, including early childhood intervention for kids with autism and in-home care for the elderly and disabled. I'm extremely concerned that CMS is using the pretext of rooting out fraud to defund these essential services. For seniors in particular, these services are the difference between whether they can live and age at home instead of an institution. One senior in my district wrote to me saying, quote, for families like mine, these programs are not just a safety net, they are a lifeline. Given how CMS has handled Minnesota's Medicaid program, I'm worried that you're about to withhold billions of dollars of funding from California next without any real justification due process or an effort to protect vulnerable patients. So Ms. Brandt, before CMS issued its January 27th letter to California, which I have a copy of, did CMS conduct any assessment of how many Californians receive care through the programs that you deem as high risk for fraud and what the impact would be if you withhold funds?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4577.378,
+   "end": 4608.864,
+   "text": "We did an analysis of how many beneficiaries were receiving those in California, and what we determined was for the in-home supportive services or the IHSS services that we targeted in the letter, part of our concern was that over a 10-year period of time, California had experienced a 348 percent increase in spending for those services without a correlatively equal rise in the number of people receiving those services. which is what prompted our desire to send the letter."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 4610.465,
+   "end": 4619.693,
+   "text": "But you do believe that the impacts of withholding Medicaid funding, particularly when it comes to possibly limiting patients' access to services, should be considered before doing so?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4620.033,
+   "end": 4649.377,
+   "text": "A hundred percent. In fact, one of the things that I have stressed throughout my testimony today and that we continue to have as a guiding light at CMS is the whole goal of our fraud and abuse efforts is to make sure we are keeping money to be able to provide services for the seniors who need it. The example I gave in my oral of the people in California that we saw in the residential home where they were getting $36,000 per month from the Medi-Cal program for people to be living in squalid conditions, that's unacceptable. They deserve better and we as taxpayers deserve better."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 4649.918,
+   "end": 4668.599,
+   "text": "We are all against fraud. Let me be very clear about that. That's not what this is really about, I'm afraid. I will continue to stand against these extreme actions that are selectively targeting states with democratic leadership. My constituents deserve better than to have their life-saving health care used as a political pawn. With that, I yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4668.719,
+   "end": 4675.041,
+   "text": "The gentleman yields. The chair now recognizes a gentlelady from Tennessee, Dr. Harshberger, for her five minutes of questioning."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_13",
+   "confidence": "medium",
+   "start": 4675.621,
+   "end": 4689.564,
+   "text": "Thank you, Mr. Chairman, and thank you for being here today. What recourse does CMS have to stop or pause suspicious payments that are attributable to fraudulent claims before they're paid?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4690.508,
+   "end": 4722.531,
+   "text": "We actually have a great deal of authority in that regard, and we're exercising it more than ever. In fact, as I mentioned a couple of times, we've been using it through the fraud war room, but we're also now using it, for instance, for these types of entities that the chairman mentioned in his opening statement, where you have multiple entities existing within a single office building, or when you have areas with an extraordinarily high number potentially fraudulent entities. Our goal is to suspend payments until we can determine that those are legitimate services, and that's an important tool for us."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_13",
+   "confidence": "medium",
+   "start": 4722.551,
+   "end": 4733.483,
+   "text": "It's a huge red flag, huge red flag. So, what authorities does CMS have to direct states to recoup fraudulent Medicaid payments? Because I've talked to HHS about this."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4734.552,
+   "end": 4752.645,
+   "text": "Yeah, so we have a few authorities. Again, if we can determine that a state has had payments that have gone out for inappropriate payments. In fact, a couple of recent audits we had, we've found hundreds of those instances. We go to the state and we point it out to them and they have to recoup it either from the providers or pay it back directly."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_13",
+   "confidence": "medium",
+   "start": 4752.945,
+   "end": 4762.04,
+   "text": "What are the chances they're going to recoup any of that money, though? If you've got deceased patients, deceased providers, that they are fraudulently billing, how are you going to recoup that?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4762.2,
+   "end": 4784.003,
+   "text": "Well, that's why we're trying to go to stop and cop versus pay and chase, ma'am. That's the real focus of that. We want to use data analysis and more advanced analytics to really be able to look at that data. Our challenge on the Medicaid side is the data that we have is state reported Medicaid data. which is often three to four months old and doesn't allow us to be able to see it. That's exactly right. That's exactly right."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_13",
+   "confidence": "medium",
+   "start": 4784.884,
+   "end": 4798.607,
+   "text": "How does CMS coordinate with federal and state partners, including HHS Office Inspector General, the Department of Justice and state Medicaid fraud control units and other law enforcement entities when investigating those fraud schemes?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4799.011,
+   "end": 4819.574,
+   "text": "We operate lockstep. Part of the war room is that we have all those people in the same room talking with each other so that we can actually impose a payment suspension on the spot. If we see something in the data analysis that day, we can put a stop on immediately and then our law enforcement partners can possibly even start investigating it that day. And that's a huge shift from where we used to be."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_13",
+   "confidence": "medium",
+   "start": 4819.874,
+   "end": 4836.482,
+   "text": "Yeah. I mean, how do you have everybody in the same darn office building and following these claims? It's just, you know, it goes to my next question. How CMS working with law enforcement cracked down on transnational criminal perpetrators of Medicaid and Medicare fraud?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4836.722,
+   "end": 4870.065,
+   "text": "And that is one of the more tricky areas that we work on. As we've seen, unfortunately, there are foreign entities that have infiltrated the country by buying sham operations. Many of these buildings that we know of that have multiple entities in them that do not appear to be real entities are owned by various foreign national interests. And as a result, we've been working very closely with law enforcement to determine, are those legitimate or not? And then if so, to hopefully stop any payments from being made. Because once they go out the door, they get funneled back overseas, and it's nearly impossible for us to catch them."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_13",
+   "confidence": "medium",
+   "start": 4870.506,
+   "end": 4884.673,
+   "text": "Yeah, it's almost impossible to recoup anyway. Program integrity efforts vary significantly from state to state. Are there best practices from certain states that you can highlight that CMS believes should be adopted more broadly?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4885.204,
+   "end": 4912.255,
+   "text": "Absolutely. In fact, part of the goal of a lot of the letters that we've sent out and the reason we asked the questions we did is because we want to develop a 50 state playbook by the end of the year, which will highlight a lot of these best practices and help us understand which states are able to use things. The states where their data shows that there's high instances of fraud. What is it that's working? What is it that's not working? And how can we help them to learn from others? Or how can we help other states to be able to build better safeguards? That's the goal."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_13",
+   "confidence": "medium",
+   "start": 4912.695,
+   "end": 4936.865,
+   "text": "Yeah, you don't have to reinvest a wheel, just do it right. And you've got states that are doing it right. Let me make sure I've got time. Does CMS have the capability to use its data to flag anomalies such as 89 hospice companies registered to the same building? in Van Nuys, California, and if CMS has capability, what actions are taken to determine whether the companies registered in that billing are legitimate businesses?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4937.226,
+   "end": 4946.433,
+   "text": "So we do two things. We do data analysis to watch to see what types of billings are happening for those entities, and then secondly, we do on-site visits to determine if they're real."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_13",
+   "confidence": "medium",
+   "start": 4946.473,
+   "end": 4948.094,
+   "text": "Those on-site visits, they're pretty revealing."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4948.114,
+   "end": 4957.482,
+   "text": "And the on-site visits are highly intensive and require a lot of resources, but they pay dividends because what we've seen is where we do them, we have high rates of revocations."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_13",
+   "confidence": "medium",
+   "start": 4957.69,
+   "end": 4969.677,
+   "text": "Yeah, I don't tell people when I'm showing up to do something either, so it's better to keep it a secret. I've got 14 seconds. What Medicare provider and supplier categories are experiencing the most fraud today?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4970.357,
+   "end": 4980.082,
+   "text": "Well, it was until January skin subs. That was our biggest area that we had seen a huge growth, but now genetic testing, hospice, home health, and DME remain our big four."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_13",
+   "confidence": "medium",
+   "start": 4980.462,
+   "end": 4985.045,
+   "text": "Yeah, I got that, because I get complaints every day about that. So thank you, and I yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4985.753,
+   "end": 4994.851,
+   "text": "The gentlelady yields. Votes have been called. We will recess the hearing and reconvene 10 minutes after the last vote. The subcommittee stands in recess."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_15",
+   "confidence": "low",
+   "start": 8414.02,
+   "end": 8416.861,
+   "text": "Clark? I'll even share my pretzels with you."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8417.481,
+   "end": 8437.285,
+   "text": "I'll even share my pretzels with you. The committee will now reconvene. The Chair now recognizes the gentleman from New York, Mr. Tonko, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 8438.325,
+   "end": 8527.075,
+   "text": "Thank you, Mr. Chair, and thank you, Ranking Member Clark, Thank you, Ms. Brandt, for joining here. During his State of the Union address on February 24th, President Trump announced that Vice President J.D. Vance would be leading the so-called War on Fraud. The next day, CMS Administrator Oz appeared at a press conference alongside Vice President Vance and said, and I quote, the President announced last night that he is appointing our Vice President to lead the war on health care fraud, a wise choice. Minutes later, however, the President, Vice President announced that he was, quote, tightening the screws, unquote, on the state of Minnesota, a major action against the state Medicaid program. Since then, the administration has attempted to narrow the vice president's role. In a March 9, 2026 filing in federal district court, the Department of Justice stated that, and I quote, Vice President Vance holds no delegated Medicaid-related authority, unquote, and characterized his posturing as nothing more than political rhetoric. So on one hand, the administration told the federal district court that the vice president is just playing politics. On the other hand, President Trump and Administrator Oz said that Vice President Vance will be leading the administration's anti-fraud efforts. So, Mr. Brandt, given the contradiction here, I'm hoping you can clear this up for us. What role does Vice President Vance play in CMS's anti-fraud efforts?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8529.371,
+   "end": 8544.637,
+   "text": "Well for the regular fraud efforts are led by Dr. Oz as our administrator of CMS and then obviously the Vice President as the head executive within the Office of the President as designated by the President works very closely with Dr. Oz to coordinate those efforts."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 8545.017,
+   "end": 8552.54,
+   "text": "So with that being said what actual authority does Vice President Vance have in relation to CMS's anti-fraud work?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8553.68,
+   "end": 8560.908,
+   "text": "Well again working in the Executive Office of the President he helps work with all Senate confirmed political appointees, including Dr. Oz."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 8563.009,
+   "end": 8573.015,
+   "text": "Well, let me ask some specific questions here to try to get some clarity. Was Vice President Vance involved in deciding any of the actions that have been taken against Minnesota?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8574.896,
+   "end": 8579.539,
+   "text": "CMS has been directly involved in working with the state to advance those actions."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 8580.339,
+   "end": 8584.542,
+   "text": "But has Vice President Vance been involved in any of the efforts?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8585.264,
+   "end": 8591.286,
+   "text": "not in the day-to-day, but again in his advisory role from the White House. He remains involved in all of our anti-fraud efforts."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 8592.807,
+   "end": 8603.391,
+   "text": "So was Vice President Vance involved in selecting the states of California, New York, Maine, or Minnesota for the CMS inquiries that were sent over the past months?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8604.171,
+   "end": 8616.233,
+   "text": "As I stated earlier, those decisions were driven entirely by data analysis performed by CMS. based on the spending and the number of beneficiaries in those states and what we determined to be program integrity weaknesses."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 8617.213,
+   "end": 8641.703,
+   "text": "So how does he function within that whole framework then? Is he involved with some substantive assignment? I mean, some of these calls seem like, as you're indicating, they're made by CMS, by Dr. Oz, but So at what point does he enter in and what is his role? What is his responsibility?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8642.224,
+   "end": 8665.139,
+   "text": "He's been designated by the president to serve as the departmental wide, agency wide, government wide lead on anti-fraud efforts. And as such, our office, as well as all other offices across government are coordinating with him in the new office that he has been entitled to head. work on efforts to crush fraud across the whole agency, not just in health care."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 8665.159,
+   "end": 8672.125,
+   "text": "So can he challenge any of the decisions made by Dr. Oz if he's the agent of anti-fraud?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8673.326,
+   "end": 8684.674,
+   "text": "Many of our efforts have dated predated when the vice president was named to that role. As you said, that was just in the State of the Union three weeks ago. And a lot of our efforts have been ongoing since well into last year."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 8685.955,
+   "end": 8692.006,
+   "text": "So is that going to slide over to his? assignment area rather than Dr. Oz or are they going to be doing this together?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8692.026,
+   "end": 8709.56,
+   "text": "We will remain committed at CMS to doing health care fraud. The Vice President has been named to head fraud across all government entities and agencies of which CMS is obviously one of them. We will continue to do our part and our responsibility to safeguard the 170 million Americans and 1.8 trillion in CMS."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 8709.941,
+   "end": 8717.227,
+   "text": "Well does he have involvement then in selecting future states for CMS inquiries or investigations?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8718.297,
+   "end": 8733.568,
+   "text": "CMS will continue to be the one to make data-driven and fact-based determinations as to which states we will act upon, and we will notify the Vice President as part of his new responsibilities, but we will be the ones who will continue to drive that using our fact-based, data-driven approach."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 8734.829,
+   "end": 8746.537,
+   "text": "Well, I've had a number of other questions that I'll get to you via the subcommittee, but just trying to define his role here. So with that, I yield back, Mr. Chair."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8747.157,
+   "end": 8752.839,
+   "text": "The gentleman yields. The chair now recognizes the gentleman from Idaho, Mr. Fulcher, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 8752.939,
+   "end": 8790.931,
+   "text": "Thank you, Mr. Chairman. Mr. Brandt, thank you for your testimony today and just the overall information flow, which is very, very helpful. It's home for me and for Idaho. There was a significant, highly visible case in the northern part of our state where there was a conviction of a physician that was falsely billing for medical equipment, mainly for durable medical equipment. And as a function of that, just a couple of questions. When Medicare or Medicaid fraud is convicted or fraudster is convicted, does the DOJ claw back any of those proceeds?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8792.332,
+   "end": 8804.244,
+   "text": "Yes. In fact, the Department of Justice helps determine what type of restitution is needed in those cases. It can be up to what they call treble damages or three times the amount of what was stolen from the programs."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 8804.505,
+   "end": 8811.049,
+   "text": "So do you have any idea how much may have been collected over the last five years or whatever period of time you might be aware?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8812.129,
+   "end": 8827.019,
+   "text": "I can't speak to the totality of the five years, but I can tell you that each of the last years, the Department of Justice with the partners at OIG and then entities like CMS and the FBI have collected billions of dollars and each year the amount gets even greater."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 8827.399,
+   "end": 8828.1,
+   "text": "Billions with a B."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8828.705,
+   "end": 8829.526,
+   "text": "Billions with a B."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 8829.846,
+   "end": 8830.587,
+   "text": "All right, thank you."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8831.968,
+   "end": 8839.495,
+   "text": "I'm not sure that's \u2013 It's not a good number to have necessarily, but it's better than not having it recovered, but we'd rather not have it to begin with."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 8839.515,
+   "end": 8853.989,
+   "text": "Yeah, I understand. Let's talk about financial institutions for a second. Do you think that \u2013 do financial institutions, first of all, do they have an obligation to report any suspicious activity that could be linked to Medicare or Medicaid that you're aware of?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8854.788,
+   "end": 8882.852,
+   "text": "It's a great question, actually something where we have been recently working very closely with our colleagues at the Department of Treasury focused on just that, how we can help make it so that banks can let us know when they see suspiciously large deposits or when new accounts are open that have large dollars associated with them. It helps us to know that those might be the subject of healthcare fraud. and then we can monitor the payments to them. So, yes, banks have a responsibility, much like the average person. If they see something, they should say something."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 8882.932,
+   "end": 8888.995,
+   "text": "But there's not an obligation, but you're thinking that that might not be a bad idea to require."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8889.015,
+   "end": 8894.257,
+   "text": "I'm not aware of a direct obligation, but we have been working with them to ensure that there is certainly a moral obligation."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 8894.898,
+   "end": 8907.498,
+   "text": "Great. Okay. Thank you. Does CMS conduct greater scrutiny on providers who specialize in durable medical equipment? That's the issue that we had in my state, was primarily with that. like prosthetic devices, orthotics, that type of thing?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8908.739,
+   "end": 8929.483,
+   "text": "Well, durable medical equipment is consistently one of our highest areas of fraud. As I mentioned, just with the war room that we've had of the 1.8 billion we stopped last year, 1.5 of it was related to durable medical equipment. In general, durable medical equipment is one of our highest rates of improper payments in fraud of all the categories of payments that we have across CMS."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 8929.643,
+   "end": 8941.568,
+   "text": "You notice trends in different, Demographics, where you're catching into some of these major fraud activities. You need common themes for demographics."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8941.867,
+   "end": 8975.381,
+   "text": "Yes, there are. In fact, just again, as I mentioned, I've been doing this now for 20 years through three tours at CMS. And when I started, it was wheelchair fraud. Back in the day, everybody was getting a wheelchair. Everybody that saw an ad on TV called in, and they could get a wheelchair. And that was a multi-billion dollar fraud. More recently, we've seen frauds in durable medical equipment involving things like continuous glucose monitors. or CPAP machines or other types of durable medical equipment where they're either prescribed unnecessarily or given to people that don't actually need them."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 8976.602,
+   "end": 8982.783,
+   "text": "Well listen, thank you for your work and once again for your input and Mr. Chairman, I think that does it for me. I yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8984.824,
+   "end": 8990.565,
+   "text": "The gentleman yields. The chair now recognizes the gentleman from Ohio, Mr. Balderson for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 8991.386,
+   "end": 9010.38,
+   "text": "Thank you, Mr. Chairman. Thank you for being here, Deputy Administrator. Appreciate that. Deputy Administrator Brandt, are provider verification methods such as identify verification, fingerprinting, unannounced site visits, and background checks an effective tool to reduce the enrollment of fraudulent providers?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9011.121,
+   "end": 9022.723,
+   "text": "We have found them to be a very effective tool. And in particular, the onsite visits and doing the background checks, especially the fingerprinting, has helped us to be able to find unsavory characters participating in our programs."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 9023.367,
+   "end": 9028.431,
+   "text": "Thank you. Is CMS using technical tools to improve and streamline provider enrollment?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9029.451,
+   "end": 9068.41,
+   "text": "We are. In fact, as I mentioned in my beginning statement, we have a really cool series of algorithms that we're now using that operates like Netflix. So it'll say, Congressman Balderson, you really like to watch action movies. And as a result, this allows us to put all the bad actors that we have had that we've taken action against into this algorithm. And then as a new enrollee comes in, we run them against it. And much like Netflix tells you what movie to watch, it tells us these are high-risk people. You want to keep an eye on them. And as a result of that, we've been able to do more targeted site visits, more targeted follow-through along the types that you were mentioning. and be able to kick out an even higher percentage of people within the first six months of their participation."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 9069.571,
+   "end": 9075.615,
+   "text": "Thank you. I'll follow up to that. If so, do you have an estimate of cost savings that have resulted in CMS using these tools?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9076.715,
+   "end": 9090.904,
+   "text": "So far with our enhanced site visits, we've been able to assume at least $250 million just over the past couple of months for using these enhanced site visits to be able to keep out providers. And we hope eventually it will be in the billions."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 9091.585,
+   "end": 9140.482,
+   "text": "Thank you. Across many states, Medicaid providers have been found billing for services supposedly delivered to patients who were deceased, hospitalized, incarcerated, or confined to living abroad. For example, in Massachusetts, a transportation company billed for nearly 17,000 rides, including 100 for patients already confirmed dead. In Colorado, a defendant billed 165,000 for rides for a beneficiary who had passed. In New York, investigators identified 25 transportation companies billing for rides for patients confirmed deceased or hospitalized. What mechanisms does CMS currently have to cross-check active claims against death records, hospital admission records, and incarceration records before approving payment?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9141.102,
+   "end": 9179.719,
+   "text": "Well, I can speak primarily to the deceased individuals that you referenced, sir, in that we have a data matching agreement with SSA to be able to do a cross reference to something called the death master file. And into the death master file, all of the local localities report all deaths. And as a result, we are able to run both providers and beneficiaries against that to not only ensure that we aren't paying for dead people, but we aren't paying dead people. And that is what we do on the federal side. On the state side, it's more complicated because for states, they each have to do that on their own. So I can't speak to what each state would do, and that is responsible for several of the cases that you just referenced."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 9179.879,
+   "end": 9224.333,
+   "text": "Okay, thank you. Federal law enforcement has documented a pattern in which foreign organized crime networks deliberately seek out and purchase already enrolled legitimate Medicaid, Medicare, excuse me, provider businesses, such as durable medical equipment companies, which we just talked about previously, specifically because these businesses carry active billing credentials, clean payment histories, and establish relationships with Medicare. Because in these situations, fraud begins after acquisition rather than during enrollment. Standard provider screening does not detect it. What federal requirement currently exists, if any, that obligates revalidation of providers in the course of ownership changes, and is that requirement equivalent in regard to what is applied at initial enrollment?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9225.225,
+   "end": 9289.501,
+   "text": "It's a great question and one that we are working to continue to tighten up. Currently, there is a three or five-year revalidation requirement, meaning that any supplier or provider in the program has to revalidate their credentials on either a three or five-year basis, depending on the type of entity they are. If they have a change of ownership, they are required to report that to us, and they have to do that, I believe that's within six months. I am not recalling the exact timeframe, but there is a requirement that they have to give us the change of ownership notification And then from there, we follow up. One of the things that has been most challenging, though, is that many of these entities use shell corporations or shell entities. And even when we cross-reference them, they look like they're legitimate entities. So under our new CRUSH RFI, the Comprehensive Regulation for Uncovering Suspicious Healthcare, we're asking for comments until March 30th on just those types of things. Should we do higher surety bonds? Should we have more rigorous screening provisions? What should we do to make sure to further clamp down on change of ownership? So we welcome you and everyone to give us your comments on that."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 9290.041,
+   "end": 9292.242,
+   "text": "Thank you very much. Well done. Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 9292.842,
+   "end": 9298.845,
+   "text": "The gentleman yields. The chair now recognizes the general lady from Texas, Ms. Fletcher, for her five minutes of questioning."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_12",
+   "confidence": "medium",
+   "start": 9299.466,
+   "end": 9485.022,
+   "text": "Well, thank you, Chairman Joyce, and thanks to you and Ranking Member Clark for holding today's hearing. Thank you, Ms. Brant, for your time today. As I've said before, I think that this subcommittee in particular has an important job to protect our communities and the rights of our fellow citizens, including by making sure that the executive branch is doing what it should, is not overreaching, and is not violating the rights of Americans. And on that point, I have serious concerns around how Americans' personal information is currently being used or misused in the federal government. And we've seen a few lawsuits and some recent reporting on the issue of citizens data being used improperly by federal government employees, particularly in connection with the Doge effort and Elon Musk. And on March 6th of this year, the Social Security Administration's Inspector General notified some members of Congress that it's reviewing a whistleblower complaint related to the potential misuse of Social Security Administration data by a former Doge employee. The Washington Post reported that this investigation stemmed from a whistleblower complaint that a former Doge software engineer at the Social Security Administration claimed to have retained copies of sensitive databases filled with personal information on almost every living American. It is hard to describe. I don't know that I have the words to describe what an incredible abuse of power that is. But the unfettered access to American sensitive personal data that we have seen by officials in this administration, particularly by the Doge staff, is incredibly alarming. And the firewalls that I've understood to be in place between agencies and preventing access to information seem to have come down. So just last month, Doge decided to post a whole database of CMS's Medicaid provider spending without clear guardrails on its use or an explanation of its limitations, and the HHS Doge's Twitter slash X account, said that using this data set, it would have been possible to easily detect the large scale autism diagnosis fraud seen in Minnesota. That data set has since been pulled down with the website saying now that it's being updated. So Ms. Brandt, I wanna ask you about this in particular. Did you approve of this Medicaid data set being posted or assist Doge with collecting and posting this data in any way? are you referring specifically to the HHS data that you just referenced? Yes, to the data set of CMS Medicaid data that Doge posted, were you involved in that collection of data or approving that? No, I was not involved in the collection or the approval of the posting. Okay, and do you agree with their statement that large-scale fraud was easily, and they said easily detectable using the data set? And if you do agree with that, then why didn't CMS catch it?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9487.007,
+   "end": 9505.9,
+   "text": "I would agree that data can be used to be able to find those types of fraud. I can comment as to how easily that is available. I can say that our team used the same data sets to be able to drive a lot of our program integrity oversight that we have been doing. And we also discovered that there were issues with autism fraud both in Minnesota as well as elsewhere in the country."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_12",
+   "confidence": "medium",
+   "start": 9506.66,
+   "end": 9555.952,
+   "text": "And so in that process, If you didn't approve the Doge folks collection or use of this and it may be true that you can use data sets, of course, I think we would all agree with that, that data and having fact-based evidence and data is what we need to use to make decisions. Did anyone in the Doge effort at HHS consult, to your knowledge, ask about how this was used, or why safeguards to that data are so important? Because putting it out there on X seems like not what we should be doing with sensitive data without any guardrails? I mean, was there any awareness on your end that something like that was going to happen with their access to this data?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9556.353,
+   "end": 9570.49,
+   "text": "Again, I can't speak to what Doge knows or doesn't know or how their decision-making process works, but I can tell you that at CMS, we take very seriously our privacy responsibilities, and our responsibility to make sure that we are safeguarding people's data."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_12",
+   "confidence": "medium",
+   "start": 9571.011,
+   "end": 9599.546,
+   "text": "Well, and I appreciate that, and that is absolutely essential to your charge. Americans across the country are trusting that when they share this information, whether it's with CMS, whether it's with Social Security, whether it's with the IRS, that this data is protected. And I think you've answered my next question. You're not aware of what has been shared with Doge, but you agree with me that there are safeguards that exist to prevent it from misuse and this committee should make sure that those safeguards are followed."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9600.086,
+   "end": 9601.747,
+   "text": "We are always doing that at CMS."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_12",
+   "confidence": "medium",
+   "start": 9602.387,
+   "end": 9608.068,
+   "text": "Okay, well I have used up my time, so I thank you very much for your testimony and Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 9608.148,
+   "end": 9614.729,
+   "text": "The General Lady yields, the Chair now recognizes the gentleman from Georgia, Mr. Carter, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_14",
+   "confidence": "medium",
+   "start": 9614.909,
+   "end": 9702.643,
+   "text": "Thank you, Mr. Chairman, and thank you for being here, Deputy Administrator. Ms. Brandt, professionally I'm a pharmacist, so I've dealt extensively with Medicaid and Medicare, and particularly with reimbursement, having on my own business for so many years, 32 years, and I know that firsthand how important the dollars spent and making sure that they are appropriately spent to support legitimate care for the patients who truly need it. Unfortunately, we've seen a lot of fraud schemes, and They continue to evolve and they often target areas of a program where reimbursement is high or oversight may be more challenging. One area that's seen dramatic growth, dramatic growth in Medicare spending in recent years has been the use of skin substitute products. for wound care. It's very important. We need that. We need skin substitute products for wound care, but what we've seen has obviously been out of control. And I applaud the agency for addressing that. But these products do play an important role in treating chronic wounds, but the rapid spending growth, as I say, and the unusual billing patterns have raised concerns that some providers might be over utilizing these products or billing for services that may not be medically necessary. Can you answer me this? Medicare claims for skin substitutes, since they've grown so dramatically, what are the most common waste, fraud, and abuse indicators that CMS has identified in this area?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9703.392,
+   "end": 9723.049,
+   "text": "Well, what we've seen is an exorbitant rise in the number of claims submitted for those. I gave an example earlier, but in the fraud war room, we've actually seen numerous examples of beneficiaries who have had thousands of skin substitute claims submitted just for one beneficiary. which would mean that that was practically impossible. They would be covered in skin cells."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_14",
+   "confidence": "medium",
+   "start": 9723.069,
+   "end": 9725.15,
+   "text": "It's been pretty obvious is what you're telling me."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9725.53,
+   "end": 9725.83,
+   "text": "Correct."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_14",
+   "confidence": "medium",
+   "start": 9725.93,
+   "end": 9755.382,
+   "text": "And I would agree it has been. But again, we got to be careful because it is important. We don't want amputations, particularly in patients. As we all know, diabetic patients get a wound on a on their lower extremity, it's gonna be awful. And it's gonna result in a lot of times an amputation. But what kind of countermeasures is CMS implementing to reduce the wasteful and sometimes medically unnecessary use of the skin substitutes?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9755.893,
+   "end": 9812.745,
+   "text": "Well, there's a couple of different things that we've done because we agree with you. We want the people who need those services to be able to get them. I have family members who are diabetic who have had wounds that have required those. I know how vitally important they can be. However, what we've done is we changed the payment structure for skin subs, which starting January 1st, under the new payment rules, we've seen a 99% reduction in billing for skin subs. We have not seen a correlative rise in people coming to us and saying they don't have access. to skin subs. We've also done letters to hundreds of skin subs providers where we sent them letters saying, hey, Dr. Carter, did you know that your billings were 10 times more or four times more what those of your colleagues are? You should just be aware that we're keeping an eye out of it. As a result of those letters that we sent out, we had an over 60% rate of people just dropping out immediately and not billing for skin subs anymore. The remainder stopped billing for everything, stopped billing for skin subs but kept billing for everything else."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_14",
+   "confidence": "medium",
+   "start": 9813.407,
+   "end": 9828.718,
+   "text": "And that's great, and I applaud you for that. That's what you ought to be doing. That's what we're expecting you to do. Have we had any results in seeing more amputations? I mean, is there any way, how are we ever gonna quantify that?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9829.078,
+   "end": 9861.804,
+   "text": "So we have not seen a correlative rise in the number of people that need or are expecting to receive skin substitute as a result. And as I said, once we have changed the payment structure as of January 1st, we have received to my knowledge, no pushback from the beneficiary community saying that they don't have access to being able to get that care. We continue to work with and would obviously respond if those beneficiaries would come forward and could point to us where those problems were occurring, and then we would obviously revisit our approach, but as of right now, we're good."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_14",
+   "confidence": "medium",
+   "start": 9862.084,
+   "end": 9865.545,
+   "text": "Okay, well I know you find it hard to believe, but I got a bill that addresses this."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9865.965,
+   "end": 9866.825,
+   "text": "I'm shocked by that."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_14",
+   "confidence": "medium",
+   "start": 9866.865,
+   "end": 9925.843,
+   "text": "It is the Skin Substitute Access and Payment Reform Act, and it would modernize the payment system for skin substitute products. I'm just worried we swung the pendulum too far. I know it's gotta swing back, but I'm just scared we may have swung it too far. and that we're going to get adverse effects as a result of that. But my bill puts an end to runaway prices and inappropriate prescribing by implementing new program integrity reforms and ensuring that patients in need receive affordable, accessible, and high-quality care. So I invite all of my colleagues to sign on to it. I hope you all will look at it, and I know that the agency has been in touch with them and we're trying to address this. Just, I'm running out of time, but I wanna mention also, in my practice of pharmacy, I was very involved in hospice care, and I can tell you, I saw the proliferation of hospices as a result of over-billing and just the fact that there was a lot of problems in that area, so I appreciate your attention to that as well."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9926.364,
+   "end": 9928.805,
+   "text": "You're welcome. Thank you. It needs to be very bench-focused on."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_14",
+   "confidence": "medium",
+   "start": 9928.825,
+   "end": 9937.59,
+   "text": "Well, and please understand, I'm not criticizing you on the skin products, I'm just saying we gotta find a happy medium there, okay? Understood, thank you so much."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 9937.61,
+   "end": 9945.113,
+   "text": "Okay, thank you. I yield back. The gentleman yields. The chair now recognizes the gentlelady from Washington, Dr. Schrier, for five minutes of questioning."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_10",
+   "confidence": "medium",
+   "start": 9947.814,
+   "end": 10048.797,
+   "text": "Thank you, Chairman Joyce and Ranking Member Clark. And thank you to our witness for being here today to take our questions. I'm really glad that we're discussing fraud. It is an issue that we all want to crack down on. Fraud and abuse hurts patients, hurts honest providers, and of course, hurts taxpayers. And this is not a partisan issue. Fraudsters need to be prosecuted. But the reality is that right now, fraud is being weaponized by Republicans to mainly target states run by Democrats. And recently, the Energy and Commerce Republicans sent a letter to my state of Washington with questions about fraud in our Medicaid program, which, by the way, our state caught. Mr. Chairman, criminals should be prosecuted whether they're in blue states or red states. We need equal opportunity prosecution of fraud, and I am so ready to work with you to make sure we are rooting out fraud everywhere. But it turns out that other than when it's politically convenient, this administration has actually made it much harder to investigate fraud in Medicare and Medicaid. Just four days into his presidency, President Trump illegally fired 17 inspectors general the very people responsible for rooting out fraud and abuse in government programs. These are the watchdogs who protect taxpayers. He's also pardoned several criminals convicted of ripping off taxpayers and committing health care fraud. And here's just a few. Lawrence Duran pleaded guilty to stealing $87 million from Medicare. Ms. Brandt, does that sound like fraud to you?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 10050.677,
+   "end": 10052.198,
+   "text": "If he was convicted of fraud, yes."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_10",
+   "confidence": "medium",
+   "start": 10053.336,
+   "end": 10121.01,
+   "text": "He pleaded guilty. President Trump, who Republicans keep referring to in this committee hearing as the president who is waging the toughest ever crackdown on fraudsters, pardoned him. Philip Sformus was convicted of stealing $1.3 billion from Medicare and Medicaid. Does that sound like fraud to you? Again, if he was convicted. He was convicted indeed. Well, it turns out President Trump commuted his 20-year sentence. And then a whole group, William Cale, Todd Farhad, Thaddeus Baraday, Paul Behrens, and Peter Clay conspired to steal $35 million from Florida's Medicaid program, and they were convicted. Ms. Brandt, again, does this sound like fraud to you? Again, assuming they were convicted. And again, President Trump. pardon them. There is a definite pattern here, and so I'm wondering about this pattern, Ms. Brandt. What message does it send to fraudsters or would-be fraudsters when they see the President of the United States pardon people convicted of stealing money from taxpayers?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 10122.09,
+   "end": 10132.739,
+   "text": "I certainly can't speak to the President's actions because I'm not involved in those at all, but what I can say is that at CMS we have been focused from the very first day of the administration on going after healthcare fraud."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_10",
+   "confidence": "medium",
+   "start": 10132.779,
+   "end": 10151.948,
+   "text": "The question's a little different. What message does it send? This is not a comment about what the president did because we all just heard that he pardons fraudsters. What message does it send to other potential criminals or to other fraudsters or potential fraudsters when they see fellow fraudsters being pardoned by the president?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 10152.968,
+   "end": 10154.209,
+   "text": "I certainly can't speak to that."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_10",
+   "confidence": "medium",
+   "start": 10154.886,
+   "end": 10175.734,
+   "text": "OK, I think everybody listening could draw their own conclusions about what message that might send. And then, of course, what do you think about President Trump's decision to fire the nonpartisan HHS Inspector General and then wait a whole year to replace him with a partisan HHS Inspector General with his own history of ethics violations?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 10176.774,
+   "end": 10182.596,
+   "text": "Again, I can't speak to the president's actions, but I can say that we partner very closely with the HHS Inspector General's office."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_10",
+   "confidence": "medium",
+   "start": 10183.188,
+   "end": 10279.291,
+   "text": "I'm glad that you do. And thank you for making sure that you do that and making sure that you do that in a bipartisan manner and crack down on fraud in all states. I just want to say that when I think about this, this new inspector general, maybe he's doing his job, maybe he's doing it fairly. But I will tell you that as we are hearing about the so-called president who is cracking down on fraud, The stories that we are hearing about pardoning fraudsters sure does not sound like a president cracking down on fraud, it sounds like a president who sweeps fraud under the rug. I have 30 seconds left, so I'm just gonna mention the WISER program. This is a pilot program that CMS launched earlier this year that essentially is using AI to bring in prior authorization to traditional Medicare. It's been a disaster, by the way, in Medicare Advantage and has specifically been modeled to deny or delay coverage to seniors. And I am just going to express that AI can be used and dialed up for good or bad. And I am very concerned about bringing the WISER program into traditional Medicare because the incentive structure will be used to deny care because they're incentivized in terms of payment. to be paid according to how much they save or do not pay out or do not offer services to seniors. So please reconsider. And I have a letter to you asking for that very thing to not implement the WISER program. Thank you. Yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 10279.811,
+   "end": 10286.594,
+   "text": "General Lady yields. The chair now recognizes the gentleman from Ohio, Mr. Landsman, for five minutes of questioning."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 10286.634,
+   "end": 10316.523,
+   "text": "Thank you, Mr. Chair. And I'm going to ask about something totally different, not fraud. But I have a constituent and a very close friend who has EB. And he and I have been working on a bill that would ask for a study so that we can get the data back on ensuring that everyone who is, who has EB, it's a rare disease that affects the skin, and you're, you can't, you need to talk."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 10316.543,
+   "end": 10318.783,
+   "text": "I was going to ask what it was, because I wasn't familiar with it."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 10318.803,
+   "end": 10334.067,
+   "text": "Yeah, I apologize. No problem. It's oftentimes referred to as the worst disease you've never heard of, it's, or the butterfly disease where the skin just does not work right. I'm sitting next to a pediatrician, so I've, pardon my language, you know, or my,"
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_10",
+   "confidence": "medium",
+   "start": 10335.215,
+   "end": 10336.675,
+   "text": "Epidermal, esphalosa."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 10336.915,
+   "end": 10420.185,
+   "text": "Yes, but in terms of explaining it, it's a rare disease that affects the skin. In any event, the bandages are incredibly expensive and families spend a lot of money. Our bill, which is named after him, Shane, would help families pay for that entirely because it does, one, they need it, but two, it reduces infections and hospitalizations and ultimately saves Medicaid So CMS has focused a lot this year on waste, fraud, and abuse, especially in the wound care space. CMS even removed local coverage determination for skin substitutes to curb high spending. We talked a little bit about that, or you have. A patient like Shane requires the use of very expensive bandages just to keep him comfortable and has very few alternatives for care, really nothing else. Wound care alone for an EB patient can be millions of dollars per year, making it more difficult for EB patients to get the treatment they need. So our bill, again, would create a two year pilot program at HHS to study the cost of Medicaid, paying for wound care to reduce hospitalizations for EB patients. Just a couple of questions. One, do you know what the annual cost of these bandages would be for Medicaid to cover an EB patient?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 10420.819,
+   "end": 10429.344,
+   "text": "Well, first of all, I'm very sorry for your friend and the challenges he and his family have. I do not know the cost to that, sir, but I would be happy to follow up."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 10430.125,
+   "end": 10440.752,
+   "text": "We want to work together on this. Do you have a sense of what the challenges would be that come from providing hospital level care for a patient that has significant wound care needs?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 10441.472,
+   "end": 10451.658,
+   "text": "We certainly have seen at CMS several examples of people who have challenging needs that need additional coverage, and that's part of why we always try to factor that in when we're making coverage decisions."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 10452.958,
+   "end": 10459.982,
+   "text": "Would it be cost saving to provide the wound care needs to these patients rather than pay for the hospitalizations due to lack of care?"
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 10461.022,
+   "end": 10466.525,
+   "text": "I don't know the exact dollars, so I can't speak to it, but again, be happy to follow up with our team and talk to your staff."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 10467.813,
+   "end": 10477.835,
+   "text": "And then lastly, what would it take for CMS to launch a pilot program to study the impact of providing wound care to EB patients and preventing hospitalizations? And we have the bill, but I'm just curious."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 10478.455,
+   "end": 10483.456,
+   "text": "I think we would be happy to look at what that would take and follow up with your staff to provide any input that we could."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 10483.476,
+   "end": 10516.706,
+   "text": "Okay. Shane, there are lots of young people that have this, is an incredible human being, one of the smartest, bravest, people I've ever met in my entire life. And he's been an advocate for rare disease work and EB his entire life. He's had like 150 surgeries. I mean, he's been through everything and he's battling cancer probably for the last time. So this would be really important to try to get as much traction on this as we can. And so we'll follow up with your team."
+  },
+  {
+   "speaker": "MS. BRANDT",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 10517.006,
+   "end": 10520.889,
+   "text": "I'll make sure my team follows up with you. And again, best wishes for you and your friend."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 10521.109,
+   "end": 10561.167,
+   "text": "Thank you. I yield back. The gentleman yields. Seeing that there are no further members wishing to ask questions I would like to thank our witness again for being here today. I ask unanimous consent to insert in the record the documents included on the staff hearing documents list. Without objection, that is so ordered. Pursuant to committee rules, I remind members that they have 10 business days to submit additional questions for the record. I ask that the witness submit their response within 10 business days upon receipt of the questions. Members should submit their questions by close of business day on Tuesday, March 31st. Without objection, the subcommittee is adjourned."
+  }
+ ]
+}

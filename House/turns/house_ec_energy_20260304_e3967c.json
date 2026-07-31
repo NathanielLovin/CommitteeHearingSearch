@@ -1,0 +1,2435 @@
+{
+ "key": "house_ec_energy_20260304_e3967c",
+ "title": "Energy Subcommittee: America\u2019s Energy Infrastructure: Authorizing Pipeline Safety",
+ "chamber": "house",
+ "committee": "energycommerce/energy",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 27,
+ "n_turns": 271,
+ "n_speakers": 8,
+ "unknown_word_share": 0.338,
+ "roster": {
+  "people": [
+   {
+    "name": "Bob Latta",
+    "label": "CHAIRMAN LATTA",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Energy",
+    "affiliation": "R-Ohio",
+    "evidence": "\"Thank you, Chairman Latta.\" / \"The Subcommittee on Energy will now come to order.\""
+   },
+   {
+    "name": "Kathy Castor",
+    "label": "REP. CASTOR",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Energy",
+    "affiliation": "D-Florida (14th District)",
+    "evidence": "\"Chairman Latta, Ranking Member Caster, and members of the subcommittee\" / recognized as \"the gentlelady from Florida's 14th District, the ranking member of the subcommittee\""
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "CHAIRMAN GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "R-Kentucky",
+    "evidence": "\"The chair now recognizes the gentleman from Kentucky, the full committee chairman of the Energy and Commerce Committee\""
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "D-New Jersey",
+    "evidence": "\"the drop of enforcement that Mr. Pallone talked about\"; recognized as \"the gentleman from New Jersey, the ranking member of the full committee\""
+   },
+   {
+    "name": "Paul J. Roberti",
+    "label": "ADMIN. ROBERTI",
+    "role": "witness",
+    "title": "Administrator, Pipeline and Hazardous Materials Safety Administration (PHMSA)",
+    "affiliation": "U.S. Department of Transportation",
+    "evidence": "\"Our witness today is Administrator Paul J. Roberti, the Pipeline and Hazardous Materials Safety... Administration\""
+   },
+   {
+    "name": "Diana DeGette",
+    "label": "REP. DEGETTE",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-Colorado",
+    "evidence": "\"now I'll call on Ms. DeGette from Colorado for her line of questioning\""
+   },
+   {
+    "name": "Mariannette Miller-Meeks",
+    "label": "REP. MILLER-MEEKS",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-Iowa (1st District)",
+    "evidence": "\"Dr. Miller-Meeks.\" ... \"As a representative for Iowa's first congressional district\""
+   },
+   {
+    "name": "Doris Matsui",
+    "label": "REP. MATSUI",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-California",
+    "evidence": "\"Up next is Representative Matsui from California.\""
+   },
+   {
+    "name": "Russell Fry",
+    "label": "REP. FRY",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-South Carolina",
+    "evidence": "\"Next up is the gentleman from South Carolina, Mr. Frey.\""
+   },
+   {
+    "name": "Paul Tonko",
+    "label": "REP. TONKO",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-New York",
+    "evidence": "\"Up next is the gentleman from New York, Mr. Tomko.\""
+   }
+  ],
+  "presiding": "CHAIRMAN LATTA",
+  "notes": "Chairman Latta presided for most of the hearing; the gentleman from Georgia's 12th District and the gentleman from Ohio's 12th District each briefly chaired the questioning but were never named. Numerous other members questioned the witness but were identified only by state/district and never by surname, so they are omitted: Alabama's 6th, California's 50th, Georgia's 12th, New Jersey's 8th, Ohio's 12th, Virginia's 4th, Tennessee's 1st, Colorado's 8th, Washington's 8th, Texas' 11th, Texas' 7th, North Dakota at-large, Massachusetts' 4th, California's 15th, Texas' 33rd, and Pennsylvania's 13th."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "UNASSIGNED",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Single 0-second utterance ('you'); crosstalk or room noise before the gavel."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "CHAIRMAN LATTA",
+    "confidence": "high",
+    "evidence": "Opens with 'The Subcommittee on Energy will now come to order. The Chair recognized himself for five minutes'; many short procedural turns ('the gentleman's time has expired', 'I ask unanimous consent to insert in the record'); recognizes 'the gentlelady from Florida, the ranking member'."
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. CASTOR",
+    "confidence": "high",
+    "evidence": "Second speaker, delivers ranking-member opening ('welcome to Administrator Roberti... We passed the Pipes Act of 2020'); a later cluster refers to 'my good friend from Florida' who used the phrase this cluster used, and the chair recognizes the Florida ranking member for these questions."
+   },
+   {
+    "cluster": "SPEAKER_22",
+    "speaker": "CHAIRMAN GUTHRIE",
+    "confidence": "medium",
+    "evidence": "Speaks third, right after the subcommittee ranking member, referring to 'my good friend from Florida' and speaking for the majority about 'our discussion draft' and 'concerns... from the minority' \u2014 the posture of the full committee chairman."
+   },
+   {
+    "cluster": "SPEAKER_25",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "'Thank you, Chairman Latta. We are here today to discuss the Republican proposal to reauthorize...' \u2014 full committee ranking member opening, then questions on halved enforcement cases, which the chair later attributes to 'Mr. Pallone'."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "ADMIN. ROBERTI",
+    "confidence": "high",
+    "evidence": "'Chairman Latta, Ranking Member Caster, and members of the subcommittee, thank you for the invitation to testify...'; dominant speaker (64 min) answering all member questions about PHMSA operations."
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Republican member's five-minute block on UNFCCC withdrawal, idle-pipeline rulemaking and Keystone XL; says 'I'm from the South' but never names a state or district."
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Democratic member whose 'local utility, San Diego Gas and Electric' identifies a San Diego-area district; no such member on the provided roster."
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Republican member questioning on capped wells, affordability and special permits; the cluster also contains a presiding line ('The General Lady yields, and now I'll call on Ms. DeGette from Colorado'), suggesting an acting chair or a merged chair segment, but the member is never named."
+   },
+   {
+    "cluster": "SPEAKER_24",
+    "speaker": "REP. DEGETTE",
+    "confidence": "high",
+    "evidence": "Begins at 75:15, immediately after the presiding recognition of 'Ms. DeGette from Colorado'; pursues the 2020 Mississippi CO2 pipeline rupture and withdrawn CO2 rulemaking she says she raised last Congress."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Republican member focused on in-plant piping/OSHA jurisdiction and LNG standards; no self-identifying district or name."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Democratic member citing 'communities in Virginia'; no Virginia member appears on the roster."
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Republican member citing '9,000 incidents just in Tennessee alone' and 811/technical assistance grants; no Tennessee member on the roster."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Democratic member pressing on the September 2025 special-permit rule and Deputy Administrator Kochman's INGA ties; no district or name given (could be Rep. Matsui, but nothing confirms it)."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. MILLER-MEEKS",
+    "confidence": "high",
+    "evidence": "Cluster opens with the recognition 'Dr. Miller-Meeks' and then 'As a representative for Iowa's first congressional district'."
+   },
+   {
+    "cluster": "SPEAKER_21",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Democratic member focused on the Refugio oil spill and Sable Offshore restart in California; not identifiable as any roster member."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Republican member on pipeline sabotage/valve turning who jokes about 'the current occupant of the Chair position'; never named."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Democratic member on terminated CO2/hydrogen R&D grants at NDSU, Oklahoma, Texas A&M; no self-identification."
+   },
+   {
+    "cluster": "SPEAKER_23",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Republican member: 'over a decade as a cop... U.S. Army and Colorado Army National Guard' representing a Colorado energy region; not on the roster."
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Democratic member citing the BP Olympic Pipeline spill and SeaTac fuel shortages (Washington state); not on the roster."
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Republican member: 'In a state like Texas, we have almost a half a million miles of pipeline'; invites colleagues to 'my district'; not on the roster."
+   },
+   {
+    "cluster": "SPEAKER_19",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Single long turn: 'I have the privilege of representing the energy capital of the world in Houston'; no Houston member on the roster."
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Member recalling service as 'a very new commissioner at the North Dakota Public Service Commission'; not on the roster."
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "REP. TONKO",
+    "confidence": "low",
+    "evidence": "Democratic member with one question on the small R&D budget and methane leak detection, objecting that 'protections against methane leaks have been scaled back' \u2014 matches the New York member recognized in the transcript, but he never names himself; inference only."
+   },
+   {
+    "cluster": "SPEAKER_20",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Democratic member: 'a natural gas pipeline exploded in San Bruno, which is in my district' \u2014 a Bay Area member not on the roster (Rep. Matsui's district is Sacramento)."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Democratic member from 'the Fort Worth area' referencing last summer's budget hearing; not on the roster."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Republican member: 'Pennsylvania has an incredibly strong natural gas industry... under the feet of my constituents'; no Pennsylvania member on the roster."
+   }
+  ],
+  "notes": "SPEAKER_07's final excerpt is a presiding line ('now I'll call on Ms. DeGette from Colorado'), so either that Republican member briefly chaired (SPEAKER_00 also refers to 'the current occupant of the Chair'), or a chair segment was merged into this cluster; the chair's main cluster is SPEAKER_09. SPEAKER_01's excerpt likewise begins with the chair's recognition 'Dr. Miller-Meeks' merged into the member's block. Two roster members could not be tied to a cluster with any confidence: REP. FRY is most likely one of the unnamed Republican clusters (17, 07, 08 or 00), and REP. MATSUI is most likely one of the unnamed Democratic clusters (11 or 03); I left those UNKNOWN rather than guess. No two clusters looked like the same person."
+ },
+ "turns": [
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 788.532,
+   "end": 788.593,
+   "text": "you"
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 828.63,
+   "end": 1121.744,
+   "text": "The Subcommittee on Energy will now come to order. The Chair recognized himself for five minutes for an opening statement. Again, good morning and welcome to today's Energy Subcommittee hearing to discuss legislation authorizing the Pipeline and Hazardous Materials Safety Administration Pipeline Safety Program. We welcome our witness, the Honorable Paul Roberti, the Administrator of the Pipeline and Hazardous Materials Safety Administration, or PHMSA, and thank him for appearing before us today. Your perspective will inform our legislative effort and update us on the administration's priorities for maintaining the safety of America's pipeline infrastructure and enabling the safe expansion of it. It's good to have a Senate-confirmed administrator leading this vital safety agency after the record-long vacancy under the Biden-Harris administration. PHMSA is an agency under the U.S. Department of Transportation, DOT, that develops and enforces federal safety regulations for the nation's pipeline infrastructure and the transportation of hazardous materials. PHMSA works closely with industry and pipeline operators to ensure the safe delivery of the nation's most abundant energy resources from natural gas and crude oil to propane, jet fuel, gasoline, and other refined petroleum products. States also play an essential role in carrying out PHMSA's pipeline safety program, acting as boots on the ground to help inspect and oversee the safety of over 3.3 million miles of both liquid and gas pipelines in PHMSA's jurisdiction. In fact, states inspect and enforce the pipeline safety regulations for over 85% of the infrastructure in PHMSA's safety authority. Pipelines continue to be the safest and most efficient mode of transport for the energy of American families, and our economy depends on it. Reliable, affordable natural gas makes up almost half of our country's resource mix for power generation, and more than half of the American families run natural gas to heat their homes, cook their food, and power their lives. Pipeline infrastructure in this country is essential to ensure the safe delivery of energy to fuel our country. To advance PHMSA's mission to oversee the safety of our pipeline infrastructure, we will review the discussion draft before us today. And that draft legislation for us today focused on safety, exactly as Congress originally intended with PHMSA's mission. This discussion draft reauthorizes PHMSA's over five years in a visit to continue modernizing and enhancing its pipeline safety program. The draft would codify several important provisions to improve the efficiency and safety of the agency. For example, the bill would remove duplicative regulations that do not improve safety, Clarify that this is cost benefit analysis focuses on safety and not anti-energy agendas reduces red tape. So special permit programs can efficiently focus on pertinent safety requirements, strength and penalties for pipeline safety violations that impair pipeline operations. establish a voluntary information sharing program to advance good safety products among pipeline operators, and ensure state damage prevention programs adopt best practices to reduce their leading cause of pipeline damage incidents. The United States energy system is at a turning point. We're witnessing unprecedented energy demand not seen in decades and demand is only expected to increase over the next several years of which we've heard from almost probably every witness that we've had before saying that we need more energy. Safe, efficient deployment and oversight of our gas and liquid pipeline system is key to providing reliable energy and power to American families. For too long, sound pipeline safety policy has been hijacked by the environmental left intent on signing the pipeline expansion and limiting its massive benefits to our nation. I look forward to working with those pipeline operators and relevant stakeholders to make sure the pipeline safety program is efficient, predictable, and focused on safety priorities that promote confidence and enable the safe expansion of our pipeline system. I hope to work with my colleagues on both sides of the Iowa to Advance legislation that provides for durable and focused safety oversight and appropriate to the pipeline infrastructure. Again, we want to thank you, Administrator Verdi, for being with us today. And with that, I yield back. And the Chair now recognizes the gentlelady from Florida's 14th District, the ranking member of the subcommittee, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 1122.32,
+   "end": 1427.182,
+   "text": "Well, thank you, Mr. Chairman, and welcome to Administrator Roberti. Colleagues, pipeline safety should be a bipartisan priority for this committee. It should be easy to agree that pipeline safety requires adequate resources, it requires a robust professional workforce, and a regulator willing to do its job to keep Americans safe. Congress has proved that we can deliver on those goals, and we've done it in a bipartisan way. We passed the Pipes Act of 2020 to address methane pollution and improve safety standards for gas gathering lines and other pipeline segments. We followed that in 2021 with the Bipartisan Infrastructure Law, which allocated $1 billion over five years for grants to help replace leak-prone gas pipelines. Today's hearing should be about building on those successes. Unfortunately, as with so many bills our Republican colleagues have decided to bring through this committee, you're just not living up to your responsibility to our hardworking neighbors back home. Because it appears, based upon the work product from the Republican side of the aisle, that you are not serious about pipeline safety. You've allowed PIMSA's Office of Pipeline Safety Authorization to lapse for over two and a half years. Meanwhile, the Senate Commerce Committee passed a bipartisan PIMSA reauthorization bill. The House Transportation and Infrastructure Committee passed a bipartisan bill. But unfortunately, the Energy and Commerce Republicans have decided to write a bill without Democratic input, which only reflects the priorities of oil and gas polluters. This is not how we craft serious, durable policy. Colleagues, PIMSA needs reform. such as new authorities to regulate emerging technology like hydrogen and carbon dioxide pipelines. These are industries that Republicans say they support, but the bill is silent. It doesn't authorize any studies or rulemakings that would help us make these industries safer. PIMSA also needs resources, but this bill authorizes nearly $200 million per year less than the House Transportation and Infrastructure Committee has passed. PIMSA needs staff, which is why the House T&I bill authorizes an increase in the number of employees with certain subject matter expertise. The Energy and Commerce Committee bill does nothing for workforce development. It also is silent while the Trump administration has cut the number of employees at PIMSA by 14 percent, or they've declined anyway. Nearly all of PIMSA's senior career staff chose to leave rather than endorse the administration's actions. PIMSA also needs congressional oversight, particularly now. Pipeline safety enforcement was cut in half in 2025. PEMSA should hold dangerous actors accountable by increasing maximum penalties for breaking the law. But this bill does nothing to strengthen enforcement. Just last week, the President stood before Congress and claimed that he has rapidly ended high prices. That's not true, and our hardworking neighbors back home know this very well. Electricity prices are up. 13% on average, but much higher in many places. The average U.S. household paid $116 more on their electricity bills last year compared to the year before. Many are paying more. Since Trump took office, utilities have proposed rate hikes of at least $92 billion. His illegal tariffs have cost hard-working Americans thousands of dollars and amidst all this pain the administration is trying to gut energy assistance and disaster relief programs. And now, based upon the war in Iraq, the future is very uncertain for the cost of energy. It looks like, again, The average working American and businesses that rely on consistent energy are going to be paying more. All of that is going to continue this affordability squeeze that I know my folks back home can't afford. None of it lowers costs and none of this keeps Americans safe. Once again, the President is proving he has no solutions to real problems of hard-working families. If they're looking in the Energy and Commerce Committee, their time is probably better spent elsewhere. But hope springs eternal. I really encourage my Republican colleagues to work with us to develop a real pimps of reauthorization bill that protects the American people, not just oil and gas interests. Thanks, and I yield back my time."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1427.402,
+   "end": 1436.868,
+   "text": "Thank you to the gentleman who yields back. The chair now recognizes the gentleman from Kentucky, the full committee chairman of the Energy and Commerce Committee, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_22",
+   "confidence": "medium",
+   "start": 1436.908,
+   "end": 1610.119,
+   "text": "Thank you, Mr. Chair. Thanks for all this, Administrator Roberti, for being here, and my good friend from Florida used a term I was about to use, Hope Springs Eternal. This is a discussion draft. And so there's opportunities for us to do this in a bipartisan way. We hope that we can. I would note there are a couple of provisions that were not included in our discussion draft because there were some concerns about from the minority for them if they were included. So hopefully that's a signal that we want to do this in good faith and we want to work together and hope we can get to a solution. So I would say look to the Energy and Commerce Committee. Hopefully we can work together to find common ground, but it has to be common ground. It can't be, just one way or the other. So we appreciate that and hope does spring eternal, we can work together. And we're not marking up next week discussion draft, it's before us and hopefully the opportunity to come up with a bipartisan solution because I believe if we can do it, they're more stable, it gives people more certainty. So we'll work on, we'll continue to work that direction. So but Fences Pipeline Safety Program promotes safe delivery of more than two thirds of our nation's energy products to market. through its regulations and oversight in partnership with state safety programs. As we consider today's pipeline safety discussion draft and the work and priorities of PHMSA, we should not lose focus on the central role of pipelines. The energy supply through pipelines, the safest and most affordable form of fuel transport, is vital for keeping our lights on, for heating our homes, and for making many of the products of our modern society reliable. Pipeline infrastructure networks include about 2.4 million miles of natural gas lines serving 74 million American homes and businesses. And there are a half a million miles of oil and natural gas transmission lines in the related storage infrastructure which serves communities, manufacturers, refiners, and transportation sector. The recent winter storm, Fern, clearly demonstrated the benefits of this essential infrastructure. People had the gas they needed to heat their homes during one of the largest cold weather emergencies in years, and natural gas-fired power generation had the supplies to produce the power needed when demand reached its peak. This was life-saving performance made possible by the pipeline transmission and storage network that is designed to deliver the fuels Americans need when they need it. We need a regulatory system designed to serve the life-saving value of a safe and efficient pipeline infrastructure, and we need to expand capacity to expand the benefits of energy. More capacity means lower prices. The discussion of the draft today provides a great opportunity to meet what should be a bipartisan goal of expanding the safe delivery of affordable, reliable energy. I look forward to working with my colleagues to provide the tools and guidance this administration needs to get this done right. Thank you, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1612.065,
+   "end": 1622.36,
+   "text": "Thank you very much. The gentleman yields back. The chair now recognizes the gentleman from New Jersey, the ranking member of the full committee for five minutes for questions. I'm sorry for an opening statement."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_25",
+   "confidence": "high",
+   "start": 1623.156,
+   "end": 1903.83,
+   "text": "Thank you, Chairman Latta. We are here today to discuss the Republican proposal to reauthorize the Pipeline and Hazardous Materials Safety Administration's pipeline safety activities more than two years after the last authorization, the Pipes Act of 2020, expired. It is disappointing to me that Republicans are once again choosing to go it alone on this reauthorization because bipartisan cooperation is necessary to get any reauthorization across the finish line. That's exactly the approach that both the House Transportation Infrastructure Committee and the Senate Commerce Committee have taken, working together and producing bipartisan bills. It's also troubling that Republicans are choosing a partisan path when you look at how the Trump Administration has weakened and radically altered FIMSA's pipeline safety program over the last year. Enforcement activities have fallen off a cliff. The number of pipeline enforcement cases opened last year was roughly half of the average during the prior four years. And instead of focusing on safety in the first weeks of the Trump Administration, FIMSA withdrew two ready-to-be finalized safety rules required by law and has yet to reissue them. PHMSA staffing is also a major issue with a 14% reduction in nearly all of its senior career staff choosing to leave. So even if the Administration were to suddenly recognize the importance of keeping our pipeline safe, it's unclear to me if PHMSA has the resources and staff necessary to aggressively enforce our nation's pipeline safety laws. Administrator Robertchi, I was frankly hopeful that with your confirmation, the bleeding and disorder at PHMSA would stop, but unfortunately that has not been the case. In recent months, PHMSA has been engaged in a bogus audit of grants given to the Pipeline Safety Trust, the nation's only non-profit dedicated to pipeline safety. For months, PHMSA suspended reimbursements to the Pipeline Safety Trust and now is only allowing the resumption of the grant on the condition that it not be used to compensate the trust's executive director, who testified before this committee last year on pipeline safety. To me, this looks a lot like retaliation against the only organization working to shine a light on the Trump administration's dangerous PHMSA agenda, and it's unacceptable and cannot happen again. You also recently issued a memo indicating that PHMSA would waive enforcing pipeline safety rules for pipelines helping Trump's so-called energy dominance agenda. And Administrator Roberta Simpson does not have the authority to selectively enforce our nation's laws based on whether the President thinks the pipeline is important or not. Let me now turn to the discussion draft before us today. This draft represents a marked improvement over the version that Committee Republicans proposed last Congress. It no longer contains the number of provisions that Democrats had identified as poison pills and were completely unrelated to pipeline safety. However, any pipeline safety reauthorization must strengthen PHMSA's core safety and enforcement responsibilities, especially in light of an Administration that seems unwilling to do so. And on that count, this Republican bill falls short. The bill fails to reauthorize a few provisions from the PIPES Act, including tag grants and damage prevention programs that are vital to communities. It also fails to formally authorize the continuation of the successful a bipartisan infrastructure law program to replace aging, unsafe distribution pipelines across the nation. The draft bill attempts to roll back a requirement from the 2020 law that PHMSA consider environmental harms, and does nothing to push PHMSA to finalize safety rules for carbon dioxide pipelines and methane leak detection. And finally, the bill does nothing to enhance PHMSA's ability to fight back against companies flouting its safety rules and regulations. That's not to say the bill is all bad. I support the establishment of a voluntary information-sharing system, and I also think that pushing states to adopt best practices for their one-call excavation programs is a good idea. But the bad in this discussion draft outweighs the good. Committee Republicans should learn the lessons of the partisan approach they took last Congress and not repeat the same mistakes. There is ample time to negotiate and alter the bill before a markup, and I am hopeful we can get to a bipartisan product just like the other two committees have done. If we can't, then we risk further delaying reauthorization of FIMS's critical pipeline and safetying authorities. I don't think that's acceptable, and I don't believe Republicans do either. So, Chairman Latta, let's work in a bipartisan fashion so we can produce a bill that keeps the American people safe. I thank you and yield back the balance of my time, Mr. Chairman."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1904.03,
+   "end": 1965.218,
+   "text": "Thank you very much. The gentleman yields back. This now concludes member opening statements. The Chair reminds members that pursuant to the Committee rules, all members' opening statements will be made part of the record. We want to thank our witness for joining us today and taking the time to testify before the subcommittee. Our witness will have an opportunity to get an opening statement followed by a round of questions from our members. Our witness today is Administrator Paul J. Roberti, the Pipeline and Hazardous Materials Safety from the Safety Administration. And before I recognize you, just some quick housekeeping. If you'd pull that mic up to your close, we'd appreciate that. And also, with the lights, you'll have five minutes. It'll have four minutes. It'll be green, one minute with yellow. And at red, time's up. So we appreciate you being here today. And at this time, you are recognized for five minutes for an opening statement. Thank you. And if you make sure that button's on there, thank you."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 1965.872,
+   "end": 2260.048,
+   "text": "Chairman Latta, Ranking Member Caster, and members of the subcommittee, thank you for the invitation to testify on the reauthorization of the U.S. Department of Transportation's Pipeline and Hazardous Materials Safety Administration's Pipeline Safety Program. I appreciate the subcommittee's support for PHMSA's vital work for ensuring the safety of our nation's vast energy transportation network. Safety drives everything we do at DOT and PHMSA. Our goal is a zero-incident future for the nation's network of over 3.3 million miles of pipelines transporting oil, gas, and other energy products all across the country. A modern, safe, reliable transportation network is critical to ensuring American homes and businesses always have access to the energy needed to power daily life. PHMSA's Pipeline Safety Program has three key elements, updating or developing new regulations, policies, and guidance for operators, using our inspection enforcement process to hold pipeline operators accountable, and supporting research into new and promising technologies. Each of these three elements is critical to ensuring the safety and reliability of our pipeline network, which is more important than ever as the nation experiences an energy renaissance propelled by innovative production technologies and growing global demand for U.S. energy. Under Secretary Duffy's leadership, the PHMSA team has been hard at work, unleashing American energy and delivering on President Trump's America First agenda. PHMSA is operating more efficiently and effectively than ever before, initiating more pro-growth, pro-safety rulemakings in the first year of this administration than in the previous four years combined. Our regulatory agenda has been heavily focused on modernizing regulations and eliminating unnecessary and outdated requirements that do not advance safety. Many of FIMS's regulations have not been updated in decades, and last year we initiated several concurrent efforts to update key sections of our code to enhance safety and encourage continued industry innovation. At the same time, PHMSA has revamped its enforcement program to ensure the process is fair while continuing to hold operators accountable. PHMSA announced new inspection enforcement priorities for the agency last year, a first-of-its-kind effort that recently led to the issuance of the highest proposed civil administrative penalty in the agency's history. The agency is also deploying its investigators earlier and more often to ensure that we are on site when incidents occur. PHMSA remains laser focused on safety, which is why we have also redirected the agency's research and development program to focus on projects that will improve the safety of our existing infrastructure and to keep it operating safely for years to come. PHMSA's most recent pipeline safety authorization expired in 2023. While the agency has continued to operate since then, we appreciate the subcommittee's attention to extending our authorization using a streamlined approach. PHMSA is continuing to work to complete several outstanding mandates from past reauthorizations, and your bill will allow us to focus on advancing those priorities without adding to the agency's backlog. The Committee's proposed approach introduces important statutory reforms aligned with the Administration's efforts to modernize the agency, such as reforms to our Special Permit Program. I have been a public servant most of my career. and I am honored to return to PHMSA as administrator after four years in which the agency's top post was left vacant. Having served as both a state utility regulator and as PHMSA's chief counsel, I know how critical the agency's work is to ensuring public safety, and I am grateful that President Trump has prioritized returning the agency to its core safety mission. Today's PHMSA is more efficient, effective, and responsive than ever before. I am grateful to the dedicated PHMSA staff for their hard work keeping the American people safe and ensuring affordable domestic energy is available where it is needed. In closing, thank you again Chairman Latta, Ranking Member Caster, and members of the subcommittee for holding this hearing and for the opportunity to share my vision for a modern PHMSA. I look forward to your questions."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2262.445,
+   "end": 2279.419,
+   "text": "Well, thank you very much for your testimony. And we will now move into the question and answer portion of our hearing. And I'll begin the questioning and recognize myself for five minutes. Mr. Roberti, we often discuss affordability. Will increasing pipeline infrastructure help drive down energy prices?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2281.501,
+   "end": 2281.961,
+   "text": "I'm sorry."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2283.062,
+   "end": 2289.728,
+   "text": "We often discuss affordability. Will increasing pipeline infrastructure help drive down energy prices?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2290.827,
+   "end": 2329.626,
+   "text": "Absolutely, Chairman. The nation's pipeline network remains the envy of the world. The amount of energy moved safely to propel our economy and our way of life is really an incredible story. That infrastructure is critical. We're not a permitting agency, but to the extent that the nation will need more energy, and we know that to be the case, then the safest way to move that energy to homes and businesses and to power plants that support the electric grid is through pipelines."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2331.107,
+   "end": 2342.01,
+   "text": "As a regulator, you have a key role in enabling the safe expansion of the pipeline infrastructure. What are your priorities in terms of expanding our pipeline infrastructure in a safe manner?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2343.047,
+   "end": 2387.318,
+   "text": "So, our priorities are to breed trust in the safety of the transportation network. It's to be an effective, streamlined, respected regulator to ensure that the code, on the one hand, the regulations which are in this book here, are modernized, that they're clear, that they're up to date, that they take advantage of that they reflect the engineering and technologies of today and not from decades ago. And on the other hand, I think it would fall into three categories. Compliance, enforcement, and accountability. The industry needs to be held accountable to run their operations safely. And I am highly, highly committed to that."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2388.215,
+   "end": 2406.806,
+   "text": "You mentioned something, you talked about modernization of the regulations and also being clear. That word clear when you talk about the federal government can also be kind of muddy. So what do we need to do on those regulations to make sure they're clear for people across the country?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2407.718,
+   "end": 2486.139,
+   "text": "So that's a really good question. One of the efforts I bring and my entire leadership team are folks that have been in the federal government before. So we come back with an understanding of how the government works. When we write regulations, less words or more, we need to be very, very clear about what these regulations do so that we have transparency and a full understanding by the industry of what they need to do. So having clear, clear regulations is one piece of it. The other side of it is I think to make sure the industry knows where we are targeting our enforcement and our re-prioritization of our enforcement in the last year has sent a clear message to the industry of where we're going to target our enforcement so that they can focus on those areas of their system because we're going to be coming out and inspecting in areas such as integrity management programs, activities in high consequence areas. And especially if an incident or accident occurs, we are going to be there and we're going to investigate it and we're going to make sure that the code was complied with. Well, thank you."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2487.18,
+   "end": 2501.078,
+   "text": "PHMSA is responsible for not only developing the safety regulation but also enforcing, you mentioned that, Explain how you are prioritizing enforcement to ensure the most significant safety concerns are always addressed."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2502.238,
+   "end": 2557.655,
+   "text": "Yeah, so historically PHMSA inspectors went out and typically they would be, you know, citing everything and anything. And the reassessment of the enforcement program was to focus on areas where safety would be most impacted. So, again, as I mentioned, high consequence areas, control rooms and leak detection, knowing when a leak is occurring so that it can be addressed immediately. Accidents and incidents, avoiding accidents and incidents. excavation damage, which I know is the subject of this bill. Areas where we are seeing the greatest impacts to safety and impacts on the environment is where we're prioritizing enforcement. That sends a clear message to industry where they should devote their resources because that's where we're going to be looking."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2558.672,
+   "end": 2573.333,
+   "text": "Well, thank you. My time is almost expired and I will submit my other questions to written questions to you and I'll yield back. And at this time I recognize this is the gentlelady from Florida, the ranking member of the subcommittee for five minutes for questions."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 2574.143,
+   "end": 2646.889,
+   "text": "Thank you, Mr. Chairman. Welcome, Mr. Administrator. The Pipeline and Hazardous Materials Safety Administration's Pipeline Safety Program oversees the safety of 3.3 million miles of oil, gas, and other pipelines that stretch across the country. For most Americans, it's out of sight, out of mind, which means that the responsibility of your agency is particularly important to ensure the safety of the American public and our businesses. Over the last 10 years, there have been an average of over 620 pipeline safety incidents each year, resulting in an average of 43 injuries and 11 deaths. And these numbers, unfortunately, are climbing every year. Last April, a pipeline explosion in Missouri killed a 5-year-old child. Meanwhile, in January 2024, an explosion from a natural gas line in Fort Worth, Texas, injured 21 people. I heard you answer to the Chairman and I know you said in your Senate confirmation hearing that safety is going to be your top priority, is that right?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2647.67,
+   "end": 2650.453,
+   "text": "Yes, yes, absolutely. The mission of safety."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 2651.454,
+   "end": 2670.309,
+   "text": "Yet, it's very concerning that since 2024, the number of employees at PMSA has decreased by more than 14%. Aren't you concerned with the ability of your agency to keep folks safe when you're losing many of the experts that should be tasked to do that?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2670.909,
+   "end": 2712.017,
+   "text": "So, you're correct. We've lost some staff, but those If you look in a broader context, when I was chief counsel just a few years ago, the agency's budget and the staffing was, I mean, the budget was almost double. So where we are today, all of the administration's efforts to reduce workforce did not touch critical safety workers. So the inspection and enforcement divisions have seen not big reductions, and we're hiring, we're working to hire there."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 2712.037,
+   "end": 2770.086,
+   "text": "Mr. Administrator, I hear what you're saying, but we are also watching what you're doing, and we understand that pipeline safety enforcement was cut in half in 2025, so it's not computing there, so that's, you know, what the actual results rather than The rhetoric is what the Congress is focused on. Mr. Administrator, the bipartisan infrastructure law created PIMPSA's first ever infrastructure grant program designating $1 billion in grant funding to repair, rehabilitate, and replace gas distribution pipelines. The grants were wildly popular. Hundreds of communities across 29 states were able to take advantage of these grants, including one across the bay from where I am in Clearwater, Florida. Do you believe that the Congress should fully fund and authorize that important initiative?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2770.427,
+   "end": 2840.461,
+   "text": "Well, I know that free money is always wildly popular. And let me place that in context. The grant program focused on publicly owned gas systems. investor-owned gas systems were not part of the grant program. So I come from Rhode Island to serve my, as I said when I got confirmed, I came from Rhode Island to serve my nation. In my state with an investor-owned utility, we have made investments and efforts to replace cast iron, beer, steel, and high-risk infrastructure over the course of 20 years. So the big issue for Congress, and we will implement whatever program effectively that you decide to fund But the big issue is an equity issue. Should states that are paying for the replacement of aged and leak-prone pipelines, which they have an obligation to do, which we need regulators, economic regulators in those states to require capital programs to systematically replace aged infrastructure, should those states that are doing it now bail out states that haven't done it?"
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 2841.901,
+   "end": 2851.764,
+   "text": "Is your answer a no, you don't support reauthorization of that very popular grant program to repair, rehabilitate, and replace gas distribution pipelines?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2852.625,
+   "end": 2859.167,
+   "text": "I just raised the equity issue, but if the Congress and its wisdom decides to continue that program..."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 2859.267,
+   "end": 2867.45,
+   "text": "If safety is your overriding concern and you do not support, or would you support it with change, is that what you're saying?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2868.154,
+   "end": 2896.543,
+   "text": "I support the regulations require all operators to make investments and to address leak prone, high risk infrastructure and whether or not the taxpayers pay for or those utilities do what all other utilities are doing across the country, particularly in states where they don't have publicly owned gas systems. You get to the same place. It's just a question of who pays for it."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2898.558,
+   "end": 2907.685,
+   "text": "Thank you very much. The gentlemen, ladies, time has expired. The chair now recognizes the gentleman from Kentucky, the chair of the full committee for five minutes for questions."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_22",
+   "confidence": "medium",
+   "start": 2908.146,
+   "end": 2949.323,
+   "text": "Thank you, Mr. Chair, and thank you to Administrator Roberti for being here. I want to build off your comments and your testimony about operating more effectively than ever, initiating more pro-growth, pro-safety rulemakings. So our pipeline system, with its life-enhancing and life-saving energy delivery, is essential to a strong and safe society. So my questions are, how do you see your safety priorities enabling the safe expansion of pipelines and not unnecessarily limiting their benefits? And how should we incorporate that vision for not unnecessarily limiting benefits of pipelines into our discussion draft? We want to make sure we're safe, safe first and foremost, but also not limiting."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2949.875,
+   "end": 3042.868,
+   "text": "So, thank you Mr. Chairman for the question. We're not a permitting agency. Decisions about whether pipes get permitted are either with the federal government or if it's interstate and with the states. But the extent those pipelines exist, we're going to make sure that our rules in terms of the specifications for the design, the construction are clear, that they are enforced, that the pipelines are operated safely in accordance with our code, and to basically not be distracted One of the observations I've had and you look at prior reauthorizations is that there are so many reports and efforts that seem to become a distraction to the agency to focus on this core, on its core duty to inspect and enforce compliance with the code. So I think that in some sense, in my view as a federal agency, less is more instead of more mandates and more studies and more more looking for opportunities for fuel conversions that may be you know futuristic technologies we need to focus on what I think is the bread and butter of this agency which is compliance enforcement accountability modernizing the code and dealing with the outstanding congressional mandates that congress has. Do you have any examples of like"
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_22",
+   "confidence": "medium",
+   "start": 3044.419,
+   "end": 3051.143,
+   "text": "proposals or anything that might distract you from being able to do what you think is the core mission, which we think is ensuring that people have safe pipelines."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3051.323,
+   "end": 3113.426,
+   "text": "Well, one of the big giant differences from the last administration to this administration was not the distraction of converting the agency into more of an environmental regulator focused on long-term effects on climate change rather than focused on what is really the pure safety mission of maintaining and keeping the product in the pipe. So we're looking for, you know, real impacts on safety, real impacts on the environment, discharges of oil into rivers or fields. That's where the core safety mission lies. And so, When we tried to expand, when the last administration expanded the agency to do many of these things that really were outside the scope and more in the realm of an environmental regulator, I believe that it diluted and distracted the agency and its workforce from that core mission of safety."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_22",
+   "confidence": "medium",
+   "start": 3113.686,
+   "end": 3131.791,
+   "text": "Okay, thanks. Unfortunately, we have to have enforcement actions sometimes. It's good that you're there. So you talk about publishing your enforcement priorities. How does publishing enforcement priorities and related data help to deter unsafe operations?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3132.338,
+   "end": 3182.419,
+   "text": "Well, our hope is that by telling operators where we're going to be focusing, they're gonna be more diligent and put more resources into those efforts. Leak detection, main integrity management in high consequence areas, excavation damage prevention, which is predominantly done by our state partners. But those are key areas where we want to, and certainly avoiding incidents and accidents. You know, the number of incidents and accidents, that is always going to be a warning. We're trying to achieve a zero-incident future. Pipelines are by far the safest mode of transportation, but one fatality or one major accident is one too many, in my opinion."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_22",
+   "confidence": "medium",
+   "start": 3182.679,
+   "end": 3192.064,
+   "text": "Okay, thanks. So, you talk about state damage prevention programs, and what are your thoughts on the importance of those programs, and would this provision help remove the largest cause of pipeline incidents?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3193.408,
+   "end": 3237.64,
+   "text": "Yeah, so when you look at the number of incidents in 2025, when you look at the incidents, there were 25 fatalities. 80% of those lie within the jurisdiction of our state partners, where we don't have primary jurisdiction, but we use our state partners because those are the local gas companies. Of those, so 80% of the 25 were within states and local utilities. Of that, 30 to 40 percent are related to excavation damage. So one of the highest public safety impacts is in this area of excavation damage."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3237.98,
+   "end": 3242.002,
+   "text": "And I believe that these provisions... And I'm sorry, the gentleman's time has expired."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3242.102,
+   "end": 3244.282,
+   "text": "Thank you Mr. Chair, I'll yield back. Thank you very much."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3244.783,
+   "end": 3251.605,
+   "text": "The Chair now recognizes the gentleman from New Jersey, the ranking member of the full committee for five minutes for questions."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_25",
+   "confidence": "high",
+   "start": 3251.847,
+   "end": 3302.447,
+   "text": "Thank you, Chairman Latta. Administrator Roberti, as I mentioned in my opening statement, I am concerned about the reduction in pipeline safety enforcement activity at PHMSA last year. According to your own data, last year PHMSA opened roughly half as many enforcement cases than it did on average during the Biden Administration. As of Monday, PHMSA has only opened 10 enforcement cases this year. During your confirmation hearing and also today, You stated that you wanted to assure the public that pipelines are safety, but I think PHMSA's actions speak louder than your words, frankly. So let me ask you, why did enforcement decline so dramatically last year, and can you commit that the amount of enforcement cases PHMSA initiates will rebound to typical levels this year?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3303.13,
+   "end": 3353.706,
+   "text": "Yeah, so many of the numbers in the period of time that you're referring to were before I came on as administrator. I realize. I have, within this agency, if you ask anybody, they will, if you ask anybody in this agency what I talk about, They will know the three words that I talk about, compliance, enforcement, accountability. And I think in the last few months you've seen that the highest administrative penalty that we rendered at the close of the year for nine million dollars for an operator that spilled a significant amount of oil into the Gulf of Mexico, we took action. That was at my direction. And I expect that that will continue."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_25",
+   "confidence": "high",
+   "start": 3354.187,
+   "end": 3370.891,
+   "text": "I just want to be sure, and I'm not asking for a specific number, but I just want your commitment that PHMSA will rebound in terms of the number of enforcement cases in general, there'll be a rebound to typical levels, you know, that's all. Can you say yes or no?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3371.231,
+   "end": 3386.136,
+   "text": "Yes, I do expect that to rebound and I would note that for 2025, the level of fines actually was the highest in the history of the entire agency because of those late year activities."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_25",
+   "confidence": "high",
+   "start": 3386.796,
+   "end": 3423.994,
+   "text": "Alright, thanks. Now I also wanted to discuss a notice of limited enforcement discretion that PHMSA published in January and my concern is that this is essentially a blanket waiver of all safety rules gas and hazardous liquid pipelines in order to address what I consider the President's phony energy emergency. So let me ask you, why should Americans have trust in the safety of pipelines if you're announcing that pipelines that benefit the President politically won't be subject to safety standards? Because that's how I look at this notice of limited enforcement discretion."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3424.234,
+   "end": 3491.704,
+   "text": "No, I appreciate your question and your concern. That effort can only happen, an operator can only achieve enforcement discretion with a demonstration that safety will not be undermined. How do they do that? We will ensure, we will look at the circumstances in which the operator has stated that there is an emergency. Remember, we're talking about a situation where there may be an energy emergency where the ability to move product may mean the difference between whether a community is able to heat their homes at night. So there are corresponding safety and reliability issues that would be taken into consideration here. But if we're not satisfied that enforcement discretion or special permit is appropriate because it will undermine safety, that permit will not be issued. And any time we find that, we find evidence that we have a concern about safety, we'll revoke that."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_25",
+   "confidence": "high",
+   "start": 3491.844,
+   "end": 3502.776,
+   "text": "Alright, I appreciate it. Let me just ask you one more question. Has PHMSA done an analysis of the financial benefit pipeline operators will gain? from the waiver we just discussed?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3502.816,
+   "end": 3536.66,
+   "text": "From that waiver? No, I don't expect it to be used unless there are serious exigencies that warrant a strong public need to assist communities because of a deprivation of energy supply where we need to find ways. Similar to if there's a major storm or hurricane, we may, on the hazmat side, waive hours of service requirements in order to get product to to gas stations or to heating oil to homes. It's in that context."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_25",
+   "confidence": "high",
+   "start": 3536.68,
+   "end": 3555.275,
+   "text": "I mean, my concern, and I'm not going to issue anything more, my concern is that this waiver jeopardizes safety and essentially pays the profits of pipeline companies at a time when energy bills are skyrocketing. But I appreciate your response. Thank you. Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3555.934,
+   "end": 3563.618,
+   "text": "Thank you. The gentleman yields back and the chair now recognizes the gentleman from Alabama's sixth district for five minutes for questions."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3564.78,
+   "end": 3587.746,
+   "text": "Thank you, Mr. Chairman. Administrator Roberti, the U.S. officially initiated its departure from the United Nations framework, Convention on Climate Change, which helped drive the Biden administration's climate agenda. Does this reduce spending on enforcement in the climate area in this area that can be used more effectively for other priorities?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3590.166,
+   "end": 3592.707,
+   "text": "I missed the end of the question. I'm sorry."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3593.639,
+   "end": 3607.261,
+   "text": "I'll try to speak better English. I'm from the South. Does this reduce spending in that area, enforcement on the Biden climate agenda, does that free up funding that can be used more effectively for other priorities?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3608.165,
+   "end": 3616.008,
+   "text": "Yes, I do think that are the expansive focus on things beyond direct impact."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3616.028,
+   "end": 3623.81,
+   "text": "That doesn't mean that you're negating any responsibility for taking care of the environment and safety issues."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3623.83,
+   "end": 3625.491,
+   "text": "No, no, not at all."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3625.591,
+   "end": 3640.858,
+   "text": "Let me ask you something else. How important is private, investment for improving the nation's network of pipelines, and do we need new pipelines to replace old ones to meet the nation's energy needs?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3641.979,
+   "end": 3660.249,
+   "text": "Well, that's a great question. I mean, the beauty of the American system, of the network of pipelines that we rely on, for the most part, is funded by private capital because we have regulatory institutes."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3660.269,
+   "end": 3661.71,
+   "text": "Private investment is very important."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3662.591,
+   "end": 3665.193,
+   "text": "Extremely important. I think it's the best way."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3668.719,
+   "end": 3693.922,
+   "text": "We need additional pipelines. We're going to have to have a major increase in investment in energy and process refining, critical metals, rare earth elements. Are you concerned that the Keystone XL reversal signal to the private market that another pipeline project or another major project could be canceled as a political act even after years of work and major sunk costs?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3694.576,
+   "end": 3709.083,
+   "text": "Well, to the extent that the presidential permits, one administration can, there's a clause in each presidential permit that allows it to be rescinded. It's not good policy to do that."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3709.263,
+   "end": 3715.446,
+   "text": "Well, that should cause private investors to be concerned. It will increase the cost of pipeline because"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3716.343,
+   "end": 3717.665,
+   "text": "Absolutely. Yes, it will."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3717.725,
+   "end": 3728.804,
+   "text": "That's a risk. The risk mitigation that you would have to look into. Is PEMSA coordinating with other agencies to ensure reliable pipeline cybersecurity?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3730.02,
+   "end": 3748.469,
+   "text": "Yes, we do. We have a memorandum of agreement with the Department of Homeland Security and the Transportation Security Administration. We work closely with FERC. We'll engage with our DOE partners and get briefings from the FBI."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3748.889,
+   "end": 3752.731,
+   "text": "Do you have any jurisdictional conflicts at the federal or state level?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3752.892,
+   "end": 3773.725,
+   "text": "The jurisdiction really resides in CISA at the Homeland Security Department and in TSA, but being that we have so many inspectors that are out in the field and in control rooms, we try to coordinate with them so that we can help assist in achieving their ends."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3774.26,
+   "end": 3821.448,
+   "text": "Let me ask you, PINS has been mandated by Congress to complete the idle pipeline rulemaking as part of the 2020 reauthorization. Pipeline operators need regulatory certainty from PIMSA for situations where they suspend normal service on pipeline systems due to changes in market conditions in which the status of the pipelines is neither active nor abandoned. The current PIMSA Pipes Act 2020 chart, which tracks the progress of pipeline safety rulemakings, projects publication of a notice of proposed rulemaking on idle pipelines by February of 2027. Could you provide an update on implementation of the idle pipeline rulemaking?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3822.088,
+   "end": 3833.151,
+   "text": "Yes, so I'm very aware that's one of our mandates. Our teams are working on it. We hope to advance that to an NPRM by fall, and I think there are good reasons to do so."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3834.111,
+   "end": 3850.267,
+   "text": "It's going to be very important that we have this again because of the emerging energy needs that we need, and I think in terms of upgrading and expanding the network of pipelines across the country. So, Mr. Chairman, with that, I'll yield back."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3850.987,
+   "end": 3857.913,
+   "text": "Thank you very much. The gentleman yields back. The Chair now recognizes the gentleman from California's 50th District for five minutes for questions."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_06",
+   "confidence": "low",
+   "start": 3858.413,
+   "end": 4031.111,
+   "text": "Thank you, Mr. Chairman, for holding this important hearing on pipeline safety. My local utility, San Diego Gas and Electric, manages over 16,000 miles of natural gas pipelines. Those pipelines are a critical component of our energy infrastructure. They help keep the lights on for us and similarly for millions of Americans across the country. And every witness before the Energy Subcommittee has been clear this year, we need more of everything, whether it's transmission, pipelines, renewables, or gas. And that's why ensuring that this infrastructure is safe and appropriately regulated is critical, both for the safety of our communities and for the long-term competitiveness of the natural gas and pipeline industry. Unfortunately, the regulatory pendulum swing, especially when it comes to pipeline regulation, can stand in the way. And at the EPA, the Obama administration issued methane control rules, Trump repealed them, Biden put them back, and now Trump is repealing them again. And we're seeing that at PHMSA, specifically regarding standards for pipeline leakage and safety standards, we had the Bipartisan Pipes Act of 2020, which was signed into law by President Trump, It mandated that these rules be updated and finalized within a set amount of time. Unfortunately, the Biden administration delayed, they blew past that deadline, and they only issued rules on their way out the door. The Trump administration then promptly and without explanation declined to finalize them. So that enforcement ambiguity combined with the drop of enforcement that Mr. Pallone talked about is leaving industry and communities with some uncertainty. I introduced a bill with Representative Carter of Louisiana and Senator Lujan, which would codify the draft rule and modernize decades-old standards for gas pipeline leak detection and repair. The bill would not disallow future updates to the rule or discourage future innovation, but it provides regulatory certainty for industry to make sure there are durable rules that they can follow. Updated rules are estimated to deliver up to $1.5 billion in net benefits to industry and consumers while eliminating up to half a million metric tons of methane emissions. And I would just pause to say that with regard to methane emissions, it is a serious environmental concern, sure, but it's also a customer demand issue. The reason that so much innovation has happened around methane in the United States is not because of government regulation but because of consumer demand from places like Korea, Japan, and the EU that want clean gas and American gas is cleaner because of that consumer demand. We should be proud of that and we should be calling it out. But addressing the fugitive emissions from oil and gas operations is one of the most effective ways to protect public health while keeping America's energy sector globally competitive. So Mr. Roberti, does FEMSA intend to issue and finalize an updated leak detection and repair rule?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4032.807,
+   "end": 4057.674,
+   "text": "We do. That is on the list of mandates. When this administration came in, that was a proposed rule. It had not been submitted to the Federal Register. Across all departments of government, all of those rules were pulled back for further examination. We're examining that. I want to get these mandates done. I intend to. That is on our list."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_06",
+   "confidence": "low",
+   "start": 4057.694,
+   "end": 4060.015,
+   "text": "Do you have a sense of your timing for that?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4060.688,
+   "end": 4071.177,
+   "text": "That one, it is probably not this year but you know it is something we want to, we definitely want to address."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_06",
+   "confidence": "low",
+   "start": 4071.937,
+   "end": 4091.672,
+   "text": "So the majority's draft that we're discussing today would disallow the administration from considering the environmental benefits of issuing pipeline safety standards including leak detection and repair. Can you explain what environmental benefits PHMSA does consider when it updates standards and how do you balance between the economic safety and environmental benefits of rules?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4092.107,
+   "end": 4168.53,
+   "text": "Yeah, so you could, I mean, in the academia world, you could make all sorts of arguments on the nexus to the environment, the nexus to safety, but at some point, you draw limits about where is the proper nexus for the execution of the agency's mission, and our view is, yes, we don't want methane leaking out of any pipes, You know, containment of all products that are moving through pipes, it's essential that we have containment. But as we address how to implement the rule, we want to be sensitive to available technologies, what's cost effective. I would say at the top of it, leaks in high consequence areas are are critical that they not exist, that they be detected because public safety is at risk. Leaks of our liquid pipelines where there's a potential leak to a river or into the environment, those are high priority. But I think this administration's policies, it's much less, it's a tenuous link to the climate change."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_06",
+   "confidence": "low",
+   "start": 4168.61,
+   "end": 4177.736,
+   "text": "I'm gonna run out of time, but I would just say that Maintaining protection against leaks has environmental benefits. I hope that doesn't scare you off from doing it, and I yield that."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4178.156,
+   "end": 4184.841,
+   "text": "Thank you. The gentleman's time has expired. The Chair now recognizes the gentleman from Georgia's 12th District for five minutes for questions."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "low",
+   "start": 4185.361,
+   "end": 4302.868,
+   "text": "Thank you, Chair Lida, for holding this important hearing to discuss pipeline safety reauthorization legislation. This is not only a national security issue. It is a serious economic issue, for example. We've got wells capped because we have gas. We can't burn it off and we need to get in a pipeline. And plus, we've just had the coldest winter in recent memory that I can recall. And because of the past policies, the war on fossil fuel, everything was driven to electric generation. And now we have all this gas that is much more efficient. In fact, heat pumps don't work when it gets below 30 degrees, so you're sitting there using strip heat 90% of the time to heat your home. And that is not efficient at all, but we've got to get this done. And I want to thank you for your efforts in making sure that we move forward and dominate in this energy production. Building up our pipeline capacity is critical to delivering this affordable energy to our constituents across the country. And obviously pipeline safety is critical and we want to do everything we can to make sure that we do the right thing environmentally and otherwise. Like you said, there's this nexus like to what extremes do you go to and that sort of thing. and obviously safety is important. With this in mind, Administrator Roberta Brady, can you describe the important role of a cost benefit when considering these regulations that are imposed on you?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4303.509,
+   "end": 4370.125,
+   "text": "Thank you for the question. The cost benefit analysis, if you look at any regulation And all good public policy must look at technical considerations, economic considerations, and the benefits. There must be a cost-benefit analysis is what I think is fundamental. to good government, to good regulation. So these requirements stem all the way back. There are presidential executive orders still in place today from prior presidents. I think it's Executive Order 12886, I think is the number, which drives the use and the requirement that executive agencies use cost-benefit analyses. So they're good. Now there's an overlay in the Pipeline Safety Act. Either way, we're we're doing that as a, I think, an essential component of developing regulations that make an appropriate balance between the cost and the benefits. Right."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "low",
+   "start": 4370.245,
+   "end": 4416.655,
+   "text": "Well, there's a lot of concern about affordability, particularly since we had such, you know, if you were born after 1982, you never saw inflation in this country until the Biden administration took over. So, you know, affordability is critical to our people. The discussion draft would, and obviously, Congress has done a lot to deal with regulation and looking at everything, and like I said, cost-benefit, what is it doing, and how much does it cost? How much does it cost the American people? Would you agree good policy should de-emphasize non-U.S. benefits given they can result in extra costs without benefiting taxpayers?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4417.558,
+   "end": 4424.725,
+   "text": "Did you say non-U.S.? No, I wouldn't agree with that."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "low",
+   "start": 4425.305,
+   "end": 4440.897,
+   "text": "During a previous subcommittee hearing, I mentioned the need to reform the special permit program. How does this discussion draft modernize this process that we can expand pipeline infrastructure projects while maintaining safety and ensure the process is beneficial?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4441.398,
+   "end": 4508.1,
+   "text": "Well, I know that the last administration had tried to move the program forward but did so and required a NEPA analysis, the National Environmental Policy Act, and it was used as it basically complicated and I think it was really unnecessary. It completely bogged down that program and it never went anywhere. And NEPA is, I mean, I don't need to tell you that there's a role for NEPA, but when you're talking about existing infrastructure and you're talking about using innovative technologies to advance safety and move product, it's not something that I know that I would believe NEPA is triggered. And I've done my share of NEPA cases. I've argued them in the U.S. Courts of Appeal. So I know a little bit about this, but we have somewhat distorted the role of NEPA in our process. And I'm sorry that the gentleman's time has expired. I yield back. Thank you, sir."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4508.12,
+   "end": 4515.042,
+   "text": "Thank you very much. The Chair now recognizes the gentleman from New Jersey's 8th District for five minutes for questions."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 4515.462,
+   "end": 4576.932,
+   "text": "Thank you, Chairman. Pipelines are everywhere. They're buried under our schools, recreational areas, drinking water sources, and our neighborhoods. When pipeline incidences happen, they happen in our communities, where we live, where our kids go to school. And they have serious, sometimes fatal consequences in our communities. That's why pipeline safety is critical. Last Congress, I discussed the 2020 CO2 pipeline rupture in Mississippi, which resulted in mass carbon dioxide poisoning. 200 people were evacuated and at least 45 people were hospitalized. So the stakes of pipeline safety aren't hypothetical. They're very real. And it is the responsibility of the government to protect our communities and prevent another accident like this from happening again. Mr. Roberti, your testimony highlights that, quote, safety drives everything you do at the Pipeline Hazardous Materials Safety Administration's Pipeline Safety Program. and key elements of PHMSA's pipeline safety program include updating and developing regulations, enforcement to hold pipeline operators accountable. Is that correct? Just yes or no?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4577.172,
+   "end": 4577.392,
+   "text": "Yes."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 4577.672,
+   "end": 4606.362,
+   "text": "Thank you. In January of last year, PHMSA issued a notice of proposed rulemaking for CO2 pipelines in response to the 2020 accident we discussed earlier. This rule would have required emergency responders to be trained on hazards specific to CO2 expand PHMSA's jurisdiction to cover more pipelines carrying CO2 and address other safety issues that came out of the Mississippi accident. But Mr. Roberti, PHMSA withdrew this rule last year. Is that correct, yes or no?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4607.523,
+   "end": 4614.825,
+   "text": "It was not a rule. It was on the website. It never went to the Federal Register for whatever reason. So how would you describe it?"
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 4615.405,
+   "end": 4620.206,
+   "text": "So that was a- It was a safety precaution in response to the 2022 Mississippi accident that occurred."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4622.41,
+   "end": 4624.912,
+   "text": "The Satoshi incident was a very serious incident."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 4626.012,
+   "end": 4634.277,
+   "text": "And so what was the response to it that you were saying is not a rule? On the rule? You're saying it was not a rule, so I'm asking you how would you describe it?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4634.837,
+   "end": 4642.622,
+   "text": "How would I describe it? It was an effort to develop a rule. It was never an actual rule that got posted in the Federal Register and like every administration."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 4642.662,
+   "end": 4644.383,
+   "text": "That initiative is no longer being considered."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4644.803,
+   "end": 4664.173,
+   "text": "It is being considered because it's a mandate of Congress on the gaseous CO2 rules and I've committed to address all of the mandates of Congress. That's a priority while I'm here as administrator. But that rule went, the scope of that rule was far wider and greater. In fact, if you look at Satoshi,"
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 4664.513,
+   "end": 4690.555,
+   "text": "I want to have a long conversation, but I have to move on. Because I do believe it's important rulemaking, however you want to describe it, given the real life example that prompted PHMSA to initiate the rulemaking process, which was already required from a 2011 pipeline safety reauthorization is now 15 years overdue. Can you tell me what these plans are that you described to take up this rulemaking? Are we going to see something potentially in the next six months?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4691.844,
+   "end": 4701.329,
+   "text": "I don't know that we'll get to it in six months, but we are going to get to that because it is a mandate and I've instructed my staff that I want to get all the mandates done."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 4701.677,
+   "end": 4708.179,
+   "text": "Please push it forward, right? Because we've seen the consequences in places like Mississippi, which colleagues across the aisle represent. It's important to do."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4709.92,
+   "end": 4715.962,
+   "text": "That Satarsha incident, though, had that operator complied with existing regulations under Part 195."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 4716.022,
+   "end": 4755.396,
+   "text": "Right, but the rulemaking was about how we prepare when these accidents happen and making sure our emergency staff is prepared for the unique dynamics of CO2 accidents. So I understand what you're saying, but the response was about how do we train our first responders? which is critically important and should be supplemented. I have to move on. I'm sorry, I have to move on. Your testimony also highlighted that enforcement and holding pipeline operators accountable are also key to PHMSA's mission. Is that correct? Yes or no? I'm sorry. Yes, sure. In your testimony, it's highlighted that enforcement and holding pipeline operators accountable are also key to PHMSA's mission. Is that correct?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4755.457,
+   "end": 4756.337,
+   "text": "Absolutely."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 4756.537,
+   "end": 4823.21,
+   "text": "Because according to a political article from this January, the Trump administration has slashed pipeline enforcement in 2025, bringing about half the average number of cases as in previous year. PHMSA also announced it would cease enforcement against any pipeline operators who claimed that they had to violate safety standards to accommodate the President's claimed quote energy emergency. That doesn't sound like it's in line with FIMSA's commitment to holding pipeline operators accountable. It sounds like just another way for pipeline operators to circumvent safety regulations. All this is on top of a 14 percent decrease in staffing since President Trump took office. We've talked about that we need more pipelines. We have less staff to make sure that everything's done properly and safely. So an already under-resourced and understaffed agency experienced a 14 percent drop in safety and staffing levels. And the bill we're considering today provides an even deeper funding cut to this agency. These are the challenges that we have with our friends across the aisle. We know that this can be done in a bipartisan way. Our House TNI committee has shown that we can do it. We should follow their lead instead of making this a partisan pursuit and furtherance of the president's failed policies. I yield back. Thank you very much."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4823.25,
+   "end": 4830.512,
+   "text": "The gentleman's time has expired. Neil is back. The Chair now recognizes the gentleman from Ohio's 12th District for five minutes for questions."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_08",
+   "confidence": "low",
+   "start": 4831.213,
+   "end": 4839.515,
+   "text": "Thank you, Mr. Chairman. Administrator, thank you for being here. I will give you the opportunity if you would like to finish this discussion on the CO2 incident and finish that as you were explaining."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4840.215,
+   "end": 4911.182,
+   "text": "Well, you know the Satoshi incident I know is a very serious incident and we deployed investigators to that incident and it resulted in a 2.8 million dollar fine because of the failure of that operator to do what's already required in part 195 of our code which covers liquid CO2 pipelines and they failed to take into account the risks of storms, erosion, geohazards. They failed in the execution of their integrity management program responsibilities and also the communication with emergency responders and we held them accountable with that fine. So that's why we get into a debate how much do the regulations need to be How many more words do you need in this code for requiring conduct that's already clear? And that's why I believe enforcement and accountability is the absolute top priority for this agency, for me, for Secretary Duffy. And we are gonna hold operators accountable because had they followed the code, that incident should not have occurred."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_08",
+   "confidence": "low",
+   "start": 4912.107,
+   "end": 4954.878,
+   "text": "Thank you very much, appreciate that response. I'll move on with my question. The draft legislation we're discussing today includes language clarifying that in-plant piping system, which are part of a larger refining and production facility, are regulated by OSHA and VIMSA. Administrator, last July, your agency issued a notice of proposed rulemaking to exempt in-plant piping systems. In the notice, PHMSA reorganized that applying overlapping regulatory programs to in-plant piping system often results in uncertainty and compliance issues. Can you discuss how this overlap can make it more challenging for operators to maintain safe operations?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4956.248,
+   "end": 5010.058,
+   "text": "Yes, so we've moved that rule, we see that it's embedded in the draft bill here and we think it's a good thing and I'll tell you why. Because there was ambiguity over the course of decades who had jurisdiction. One thing I've always seen in government and to this day we still deal with this, you have multiple agencies, it's good government for agencies to know their swim lanes and have clarity for the industry who regulates. And so in plant piping OSHA for the most part does refineries and on-premise piping like that and we wanted to clarify kind of make it pretty clear that this would be an OSHA responsibility they would handle that and that way operators know who's responsible for regulating."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_08",
+   "confidence": "low",
+   "start": 5010.599,
+   "end": 5021.383,
+   "text": "All right, thank you. PHMSA's notice of proposed rulemaking noted that OSHA's regulatory programs provide an equivalent level of safety to PHMSA. Would you agree with that assessment?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5022.003,
+   "end": 5036.569,
+   "text": "I would. I've met with, I've had some high level meetings with OSHA to coordinate on their approach to some of their regulatory methodologies and they seem to be very good. Thank you."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_08",
+   "confidence": "low",
+   "start": 5036.949,
+   "end": 5043.179,
+   "text": "Lastly, can you provide an update on where the rulemaking stands and when PHMSA may issue a final rule?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5044.04,
+   "end": 5056.511,
+   "text": "On the implant piping? Yes. That is moving through, I don't know, as I sit here right now, the precise timing, but we can get you that information. I appreciate that."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_08",
+   "confidence": "low",
+   "start": 5056.531,
+   "end": 5089.682,
+   "text": "Be glad to follow up. Okay, thank you. And I appreciate your attention. We have a conscious of our time here. I appreciate your attention to supporting the safe expansion of America's LNG export capacity. At the direction of Congress last year, PHMSA issued an advanced notice of proposed rulemaking to modernize federal standards for LNG facilities. Following comments from the LNG industry and interested parties, do you believe there is room for PHMSA to better coordinate with FERC and the U.S. Coast Guard to prevent conflicting or unnecessary regulatory requirements? Absolutely."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5090.182,
+   "end": 5116.231,
+   "text": "As my prior example about having appropriate swim lanes, it makes no sense as the agency with safety jurisdiction to send inspectors out to inspect an LNG facility, only to find out that FERC, after granting a permit, has a whole team there doing the same thing for another week or two. So swim lanes are important."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_08",
+   "confidence": "low",
+   "start": 5117.372,
+   "end": 5124.493,
+   "text": "It's better government. All right, I'm only gonna leave you 15 seconds here. And is this an issue the National Center of Excellence for LNG Safety will focus on in the future?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5125.595,
+   "end": 5145.644,
+   "text": "That will be, I mean, that center which we're excited, we're going to be opening later this spring. We'll focus on knowledge management, best practices. We are working closely, we're going to work closely with FARC to figure out how we have a memorandum of agreement with FARC. I intend to meet with the chair."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5146.285,
+   "end": 5156.763,
+   "text": "the Chairman of FERC to- And I'm sorry, the gentleman's time has expired. The Chair now recognizes General Eady from Virginia's 4th District for five minutes for questions."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 5157.22,
+   "end": 5250.98,
+   "text": "Thank you Chairman Latta and Ranking Member Caster for this important hearing today. PMSA has the incredible responsibility of overseeing a 3.3 million mile long network of pipelines transporting oil, natural gas and hazardous chemicals such as ammonia and hydrocarbons. Maintaining strong oversight of these chemicals, highly volatile energy products, and the pipelines that transport them across the nation are an incredibly difficult but vital task. And that's why I'm disappointed in the current legislation as it stands. While the House Transportation and Infrastructure Committee and the Senate Commerce Committee have advanced bipartisan legislation geared towards maintaining strong pipeline oversight and providing funding to continue updating and maintaining aging pipeline infrastructure, this committee has proposed legislation, the Republicans on this committee have proposed legislation with no bipartisan input that underfunds and degrades PIMS's ability to carry out the important task of overseeing America's pipelines. Most notably, this legislation includes provisions that strip requirements for PEMSA to consider environmental impacts and its safety standards. And this comes at a time when pipeline safety enforcement has plummeted at an alarming level and was cut in half in 2025 alone. Administrator Roberti, do you believe that community engagement, support, and transparency are important in the long-term success of a pipeline project such as those your agency oversees?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5252.565,
+   "end": 5261.851,
+   "text": "We have our community liaisons. They are very important. They do a good job. We rely on them when an incident occurs. So yes, I do."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 5262.631,
+   "end": 5360.482,
+   "text": "Thank you. I agree that it is incredibly important. And yet this administration is cutting enforcement activity and the bill further attempts to strip PEMSA of its ability to consider environmental impacts in issuing safety standards. I fail to see how any pipeline project under this administration or the parameters of the bill would garner any meaningful support or trust from impacted communities. There is no accountability. There is no guarantee that their environmental and related safety concerns will be considered for these massive projects, and I suspect that it's our historically disadvantaged communities that will continue to suffer those consequences. We've seen that time and time again in Virginia where the same communities, mostly the ones that don't have the resources or have had the historical power to fight back against these projects, have been the ones that have been disproportionately impacted by these projects and their environmental and public health impacts. And I think that communities that have historically borne disproportionate environmental and public health burdens should not receive less oversight due to a lack of political access or fewer resources to manned attention. So, Administrator, does PEMSA track inspections, incidents, and enforcement outcomes in a manner that allows you to demonstrate with evidence that safety oversight is being applied consistently across communities, including those that have been historically overburdened by such programs and projects?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5361.035,
+   "end": 5441.438,
+   "text": "So, you raise an important area about transparency on what we do. When I came to this agency, I was chief counsel, but as I returned as administrator, one of the things I observed is that our website is not user-friendly. It actually does not show you the degree of work that our inspectors are doing out there. Every time a pipeline ruptures and we send out teams and we issue corrective action orders and there are remediation plans, you cannot easily see all of the activity we are doing on monitoring the remediation of these pipelines. And that's something that is a high priority. We're looking at our, we collect a lot of data, but when you go on the website, it is not user friendly. I may not be so IT literate on how to find things on a website. but I think we can achieve great improvements. I want the public, I want communities to know when there's a pipeline in their community and something goes wrong or they're interested in it, I want them to be able to track the progress or the situation and know exactly what PHMSA is doing on their behalf because right now it doesn't look like, it looks like a black hole."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 5441.898,
+   "end": 5463.705,
+   "text": "Well, I can tell you it definitely does look like a black hole, and I can tell you there are a significant number of communities in Virginia over the past year, now that they are aware of just how many pipeline assets are concentrated in their communities, they are very concerned about the safety and what the federal government, what your agency is doing to keep them safe. And with that, I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5463.985,
+   "end": 5472.494,
+   "text": "Thank you very much. The gentlelady yields back and the chair now recognizes the gentlelady from Tennessee's First District for five minutes for questions."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_14",
+   "confidence": "low",
+   "start": 5472.514,
+   "end": 5520.161,
+   "text": "Thank you, Mr. Chairman. Thank you for being here, Mr. Administrator. According to the Common Ground Alliance, 2024 saw more than 170,000 reported damages to underground infrastructure. That includes pipelines and water and electric utilities, and there were nearly 9,000 incidents just in Tennessee alone. And during that same year, more than 1 million calls were made to 811 to help locate underground infrastructure before an excavation. You know, 811 is one of our most critical tools for pipeline safety, so my question is, what specific steps is PHMSA taking to strengthen public awareness and compliance with 811 requirements nationwide and how can Congress ensure that states are given best practices for implementing their damage prevention programs?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5521.481,
+   "end": 5605.951,
+   "text": "Thank you for the question. Yes, the excavation damage is a heightened concern when you, and I talked about it earlier, when you look at the number of incidents and you cited them. We rely on our state partners. We, through the funds granted to us from Congress, We issue one call grants to our state partners and excavation prevention programs, but they're small dollars overall when you consider it. A lot of the jurisdiction still resides in states. We try to leverage the grant program as a way to achieve best or better practices from certain states. I've witnessed in my experience I think there it is a patchwork of there are leaders and there are laggards yeah and across the the country and that's why I think this provision the leading practices that are specified in in this draft bill that I think the time has come for bolstering a national standard because, again, the impacts to the public, the amount of activity out there in terms of construction and everything that's under the ground, we probably need to have more training and more supervision."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_14",
+   "confidence": "low",
+   "start": 5606.011,
+   "end": 5648.602,
+   "text": "Let's go right into my next question. You know, those PHMSA technical assistance grants were established to ensure communities stay informed and strengthen pipeline safety at a local level. Last year, approximately half of PHMSA's technical assistance grant funding went to an organization where a recent audit found significant deficiencies related to financial practices, and it's unclear whether that organization used taxpayer funds for prohibited lobbying activities due to poor record-keeping practices. As PHMSA evaluates future technical assistance grant awards, how will you ensure stronger financial oversight and accountability for the recipients?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5648.991,
+   "end": 5708.066,
+   "text": "Well, we were charged by the administration and the president issued a memorandum to look at funding and how funding was being used by NGOs. We did that. The audit was initiated before I came in as administrator, but the findings demonstrated that this particular organization, Congress chose to take most of our funding for technical assistance grants and give it to this organization. And we have a whole bunch of smaller organizations. It's a highly competitive process, and we don't have enough money over there. And for this organization, we found it was clear as day that they were engaged in activities like lobbying, advocacy, litigation, litigation against My agency, technical assistance, is not giving federal taxpayer dollars from my agency and have them come back and toss bricks at the work we're trying to do to advance safety."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_14",
+   "confidence": "low",
+   "start": 5708.106,
+   "end": 5721.613,
+   "text": "It's a little bit messed up. Will PHMSA prioritize awards to organizations that focus on educating contractors and businesses and localities about excavation safety, damage prevention, and 811 compliances?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5723.537,
+   "end": 5725.178,
+   "text": "I'm sorry, I missed the end of that."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_14",
+   "confidence": "low",
+   "start": 5725.939,
+   "end": 5731.963,
+   "text": "Will they prioritize awards to organizations that focus on educating these entities?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5732.103,
+   "end": 5773.693,
+   "text": "Yes, we want to see, you know, to help with community engagement. We want to use these dollars to increase awareness about pipelines, increase, help communities, help emergency responders. know what's out there, how to deal when we have an incident or an accident. That's good use of these grant dollars. And we're going to continue requiring that. In fact, all of our grants, we didn't just, there was an allegation that we picked on this particular grantee. This is our largest recipient. There were issues there. We've addressed them and we're gonna make sure that all grantees using federal taxpayer dollars do the same."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_14",
+   "confidence": "low",
+   "start": 5773.913,
+   "end": 5780.0,
+   "text": "Well, you should have looked at them. Yeah, that you're doing your job. So I've got a few more questions, but I yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "low",
+   "start": 5782.503,
+   "end": 5787.427,
+   "text": "The General Lady yields, and now I'll call on Ms. DeGette from Colorado for her line of questioning."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_11",
+   "confidence": "low",
+   "start": 5787.707,
+   "end": 5799.597,
+   "text": "Thank you, Mr. Chairman. Administrator Roberti, is it true that PHMSA published a rule to limit the types of conditions that can be included in special permits in September of 2025?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5801.598,
+   "end": 5806.302,
+   "text": "So we revamped our special permit program."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_11",
+   "confidence": "low",
+   "start": 5806.663,
+   "end": 5806.923,
+   "text": "Yeah."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5807.323,
+   "end": 5809.505,
+   "text": "One of the things we found was that the special..."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_11",
+   "confidence": "low",
+   "start": 5809.953,
+   "end": 5819.358,
+   "text": "I didn't ask you what you found. I asked you, is it true that you published a rule to limit the types of conditions that can be included in special permits, yes or no?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5819.638,
+   "end": 5820.779,
+   "text": "I'm not aware of that."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_11",
+   "confidence": "low",
+   "start": 5820.819,
+   "end": 5879.767,
+   "text": "You don't know. Okay, well, so the bill... Yeah, here it is. So, Mr. Chairman, I'd ask unanimous consent to put that rule into the record. Mr. Chairman? I'd ask unanimous consent to put the rule that PHMSA enacted in September 25 into the record. Thank you. So I guess I will educate you then that the bill that we are, the draft bill that we're considering today, the Pipeline Safety Authorization Act, would codify this rule. That's what the whole purpose of this is. So just to let you know, Now, in the Notice of Proposed Rulemaking, it specifically cites criticism from the Interstate Natural Gas Association of America, INGA, about PHMSA's practice of adopting numerous conditions and special permits. Is that correct?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5882.293,
+   "end": 5905.605,
+   "text": "I mean, there was a practice to add all sorts of extraneous, superfluous conditions that were intended to prevent innovation and prevent... Do you know whether it specifically cites that criticism from Inga about that practice? I'm not aware of that."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_11",
+   "confidence": "low",
+   "start": 5905.645,
+   "end": 5916.611,
+   "text": "Okay. Is it true that several of your current colleagues used to work at INGA, including your deputy administrator, Ben Kochman?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5917.612,
+   "end": 5919.613,
+   "text": "The deputy administrator did work there."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_11",
+   "confidence": "low",
+   "start": 5919.713,
+   "end": 5933.161,
+   "text": "At INGA. And so, would you agree with this statement? It's important to keep a strict bifurcation between regulators and their former employers so as not to create a conflict of interest?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5934.229,
+   "end": 5970.705,
+   "text": "Well, I think you're, I would view it differently. Mr. Kochman, like I, we both, all of us previously worked at PHMSA. We went out and did other jobs, but in terms of discharging the duties of these positions where you're dealing with complex regulations that that knowledge and experience is important. When you come into this agency and you work for me, you adhere to the highest ethical standards and if you don't have the safety mission at heart, then you're not on my team."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_11",
+   "confidence": "low",
+   "start": 5971.285,
+   "end": 5989.094,
+   "text": "I don't disagree with that, but of course that's not the question that I asked either, is when somebody leaves the agency, don't you think that there needs to be a bifurcation between the interest that they're now representing in their current position and the previous position that they held at the agency?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5989.446,
+   "end": 5990.907,
+   "text": "Yes, and they're all- Thank you."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_11",
+   "confidence": "low",
+   "start": 5990.927,
+   "end": 5992.548,
+   "text": "Okay, that's all I was trying to ask you."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5992.569,
+   "end": 5995.491,
+   "text": "But there are also ethical requirements."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_11",
+   "confidence": "low",
+   "start": 5995.871,
+   "end": 5997.072,
+   "text": "Right, absolutely."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5997.092,
+   "end": 6003.617,
+   "text": "And it's done by career officials. Great, okay, so- You wouldn't get away with doing anything unethical in the government."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_11",
+   "confidence": "low",
+   "start": 6003.837,
+   "end": 6016.387,
+   "text": "So I guess that's why we were concerned and dismayed that Deputy Administrator, is it Kochman?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6017.082,
+   "end": 6017.863,
+   "text": "Yes."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_11",
+   "confidence": "low",
+   "start": 6018.063,
+   "end": 6068.85,
+   "text": "Deputy Administrator Kochman recently published an advance notice of proposed rulemaking to get feedback on how to cut back repair requirements in which he cited comments provided from INGA, which he himself authored while serving as INGA's director of pipeline safety policy. And I liken that to if I put a suggestion box outside my congressional office, and stuffed it full of comment cards that I had written out. It looks like I'm interested in constructive feedback, but I don't have to institute any of the changes I didn't already plan on making. That's the way I see it. So I just want to ask you, do you see a deputy administrator citing his own comments previously made as a conflict of interest?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6071.868,
+   "end": 6076.111,
+   "text": "If there were a conflict of interest, it would not have happened. We are very, very careful."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_11",
+   "confidence": "low",
+   "start": 6076.231,
+   "end": 6084.756,
+   "text": "But if the Deputy Administrator cited his own comments as a reason for his decision, don't you think that's a conflict of interest?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6084.776,
+   "end": 6090.86,
+   "text": "The body of the document is worked up by career officials. It gets signed off by a non-career official."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_11",
+   "confidence": "low",
+   "start": 6095.056,
+   "end": 6098.939,
+   "text": "I know you don't want to answer this question, but I appreciate you trying."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6098.999,
+   "end": 6106.225,
+   "text": "That would mean that no one who had any engagement in the real world of pipelines could ever work in this."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_11",
+   "confidence": "low",
+   "start": 6106.465,
+   "end": 6112.21,
+   "text": "What it would mean is they can't base their decisions on the comments that they made. I yield back."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_08",
+   "confidence": "low",
+   "start": 6112.25,
+   "end": 6112.67,
+   "text": "Thank you."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6115.312,
+   "end": 6247.654,
+   "text": "Dr. Miller-Meeks. Thank you for recognizing me, Mr. Chair. I also thank our witness for testifying today. As a representative for Iowa's first congressional district, I know how much our communities depend on a safe and reliable energy network to power homes, farms, and businesses. And in fact, many of the communities within my district are asking more pipelines and natural gas, not less. Much of that energy does move through extensive network of pipelines that crosses our states, including rural areas and small towns that don't always make the headlines when something goes wrong. Recently, we saw a significant pipeline explosion in Washington County that thankfully did not result in injuries, but it was a stark reminder that one incident in a rural field can shake an entire community's confidence. Our constituents want to know that the rules and oversight in place today match the risk and technologies of today not of the world 40 years ago. VMSSA has laid out a goal of zero-incident future, and I agree that should be our aim. To get there, we need modern regulatory framework that encourages innovation and uses the best available tools while updating older regulations that may no longer fit current technology, equipment, and operations. This hearing is a chance for Congress to give clearer direction, streamline what isn't working, and reinforce what is. And I look forward to your answers to my questions on how this legislation can help us modernize pipeline safety in a way that protects Iowans, helps operators replace aging line and build new infrastructure, and keeps safety, not political philosophy, at the center of PHMSA's mission. Administrator Roberti, incidents like the one in Washington County can shake the public's confidence even when no one is heard. What role do you see for PHMSA in keeping the public informed after an incident regarding the cause, the fixes, and any longer-term safety changes so that people in rural areas feel they're not in the dark about the risk and the responses?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6249.438,
+   "end": 6285.252,
+   "text": "Thank you for the question. You know, every an incident like that, I'm aware of that incident. We deployed our investigators. They are there on site monitoring the remediation activities. There was, I believe, an ordered pressure reduction on that pipeline in order to make sure that it's safe. We have community liaisons that can be available to assist the community with any questions. My staff is certainly available to liaise with your staff and provide information and updates as you feel necessary."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6285.892,
+   "end": 6311.9,
+   "text": "Thank you. Older pipelines are what's being effective. A lot of PHMSA's core regulations were written for an earlier era of pipeline design and inspection. How are you making sure that new tools like advanced inline inspection, data analytics, and remote monitoring are recognized and encouraged in your regulation so that innovation is rewarded and not penalized?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6312.465,
+   "end": 6373.79,
+   "text": "Yes, I mean in the movement of technology to create better inline inspection tools that didn't exist decades ago are critical. And so we have an R&D forum that's coming up where we are trying to push commercialization of more technologies that are available to detect anomalies and defects in pipelines. We're gonna continue to do that in a situation like this. I've made it very clear that our oversight over a pipeline that has had an accident should require enhancements in a remediation plan. I would expect that there will be more more requirements on on inline inspection examination of the pipeline if it's going to continue to operate and certainly unless we're fully confident we're not going to allow it to revert to the original pressure."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6373.81,
+   "end": 6408.376,
+   "text": "So it seems like this is a big opportunity to update outdated FIMSA rules so that they better reflect today's technology without adding unnecessary red tape for operations. Does any federal agency currently require electric transmission companies to notify pipeline operators before beginning a re-conductoring or voltage upgrade project in a shared right-of-way? And if not, should PHMSA work with FERC and DOE to establish a clear, consistent notification and coordination process to protect both grid reliability and pipeline safety?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6409.064,
+   "end": 6438.818,
+   "text": "So that is definitely an emerging issue. I met with some trade organizations that were very concerned about this. There was a failure recently due to this. It caused the currents from the transmission line actually caused corrosion and a hole in the pipe. So we, I think there's great room for improvement on that, and we need to coordinate with our other federal partners and states inciting authorities to, I think, do more on that issue."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6438.879,
+   "end": 6440.62,
+   "text": "Thank you, my time's expired. I yield back."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6442.361,
+   "end": 6442.741,
+   "text": "Thank you."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_08",
+   "confidence": "low",
+   "start": 6443.522,
+   "end": 6446.044,
+   "text": "Up next is Representative Matsui from California."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_21",
+   "confidence": "low",
+   "start": 6446.684,
+   "end": 6524.598,
+   "text": "Thank you very much. Thank you, Mr. Roberti, for being here today. I think we can all agree that the safe operation of our nation's pipelines is of critical importance for all Americans. When something goes wrong, the consequences can be devastating, whether it's a deadly explosion or a toxic oil spill that contaminates our drinking water and causes ecological catastrophe. We rely upon our safety regulator, PHMSA, to have our backs to make sure that pipelines are properly maintained and pipeline operators are taking the necessary precautions. Unfortunately, I'm greatly concerned by some of the recent actions taken by PHMSA that undermine pipeline safety. In California, PHMSA is attempting to overrule state authorities and authorize the restart of the Sable Offshore Oil Pipeline, the same pipeline that caused the 2015 Refugio oil spill. That oil spill released more than 120,000 gallons of oil affecting 150 miles of California coastline, doing irreparable harm to ecosystems and forcing the closure of fisheries and beaches, costing local businesses and hundreds of millions of dollars. Mr. Roberti, yes or no, are you familiar with this pipeline and its history?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6525.538,
+   "end": 6527.819,
+   "text": "I am very well familiar with that pipeline."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_21",
+   "confidence": "low",
+   "start": 6528.059,
+   "end": 6531.6,
+   "text": "Okay. Are you familiar with the cause of the oil spill?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6532.618,
+   "end": 6560.992,
+   "text": "I am familiar with it. I was involved in enforcement action with eight federal agencies and the state of California that under my leadership led to one of the highest fines in the history, the highest fine in the history of the United States for a discharge of oil into Refugio State Beach, which I can tell you I have walked and even collected an oil-covered stone as a to remember what the impact of such a discharge would be."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_21",
+   "confidence": "low",
+   "start": 6561.372,
+   "end": 6605.791,
+   "text": "Now, you determined the pipeline rupture due to a defective and inadequate corrosion protection system. And due to this defect, the California state government required that the Sable Corporation take additional measures to detect and repair any corrosion before restarting the pipeline. The legal settlement following the refugia oil spill clearly requires California's approval for Sable to restart the pipeline. but Sable rejected the state's requirements, requesting that PHMSA intervene and overrule the state of California. In December, PHMSA asserted exclusive authority over the pipeline, and just six days later issued an emergency permit for the pipeline. Mr. Verdi, yes or no, did you prepare an environmental review for this decision?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6606.831,
+   "end": 6609.512,
+   "text": "I believe an environmental review is underway."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_21",
+   "confidence": "low",
+   "start": 6609.752,
+   "end": 6619.749,
+   "text": "Well, my understanding is that, okay, Did you issue a public notice or offer an opportunity for public comment as required under law?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6621.33,
+   "end": 6628.071,
+   "text": "The emergency special permit was issued. It has been resubmitted and noticed. I think it's available for public comment right now."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_21",
+   "confidence": "low",
+   "start": 6628.511,
+   "end": 6628.871,
+   "text": "Well, okay."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6628.891,
+   "end": 6631.372,
+   "text": "And I think an environmental review is being conducted."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_21",
+   "confidence": "low",
+   "start": 6631.412,
+   "end": 6639.014,
+   "text": "Are you aware that SABL is facing multiple criminal complaints regarding environmental violations for work conducted as part of this project?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6640.062,
+   "end": 6665.929,
+   "text": "I am not aware of that. I know there is a lot of, there is litigation. What our role was was the question of whether the operational characteristics would trigger interstate federal jurisdiction over the safety aspects of that pipeline and when that request was submitted, it was clear that it was interstate, so jurisdiction reverted to PHMSA."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_21",
+   "confidence": "low",
+   "start": 6666.169,
+   "end": 6694.653,
+   "text": "In 2016, following the Refugio oil spill, the PHMSA administrator at that time said, quote, this pipeline will not be allowed to operate until we are satisfied that all of the safety issues have been appropriately addressed. Can you seriously tell me that in just six days with no environmental review, with no public comment period, you determined that all the safety issues with this corroded defective pipeline have been appropriately addressed?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6696.274,
+   "end": 6735.994,
+   "text": "That's a very fair question. We deployed before we make any decision on a restart. under our regulations. We deployed a team of investigators. We did it collaboratively with the Office of the State Fire Marshal. They send inspectors too. And I specifically asked for this and I went over with my lead field administrator that oversees these activities a 12-page inspection report to review all aspects of that pipeline facility to make sure that it has satisfied all of the regulations in the event that it is going to restart."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_21",
+   "confidence": "low",
+   "start": 6736.314,
+   "end": 6746.985,
+   "text": "Well, the companies can self-certify, though. So, how does PHMSA plan to conduct oversight to ensure that pipeline operators aren't endangering public safety?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6747.287,
+   "end": 6777.378,
+   "text": "Yeah, like I said, the first thing is to send inspectors out there to inspect the integrity management protocols. And I specifically asked, I said, this can't just be pulling stuff off a shelf and dusting stuff that Plains All-American Pipeline System had. And they made it very clear that there have been serious efforts done to make sure that the pipe, the facilities, all of the activities are up to, I see that my time has expired. Your time has expired, thank you."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_08",
+   "confidence": "low",
+   "start": 6778.499,
+   "end": 6781.303,
+   "text": "Next up is the gentleman from South Carolina, Mr. Frey."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_00",
+   "confidence": "low",
+   "start": 6781.703,
+   "end": 6871.102,
+   "text": "Thank you, Mr. Chairman, Administrator. Thank you for being here. FIMSA, 3.3 million miles of pipelines. It's just kind of astronomical when you think about it. That's a lot of ground to cover, and Americans depend on that every day for safety, for reliability, affordable energy. With the agency's authorization expiring in 2023, I think we have an important opportunity for both stability and clarity. The broader goal, I think, should be to avoid layering on new congressional mandates. Obviously, you've testified that you're going through a backlog of old mandates now and dealing with those. And also to give the administration some running room to complete those outstanding requirements, modernize regulations, and implement safety priorities. The discussion draft reauthorizes programs, strengthens enforcement where needed, and streamlines the process so the agency can focus on advancing safety while enabling energy delivery. That should remain, I think, our guiding principle. Strong safety oversight without the unnecessary bureaucratic expansion and so I look forward to our discussion here. Pipeline safety rulemaking has been a long recurring issue in these debates. Can you talk about your backlog of rulemaking that you inherited and where you are in implementing those and does Congress adding more required rulemakings help your safety focused agenda?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6871.622,
+   "end": 6932.192,
+   "text": "So we had a backlog. We are moving. We finally achieved compliance with the class location rule which has been finalized. We are moving the LNG facilities rule. This deals with LNG export facilities and also stationary sources of LNG to support pressure support for distribution systems. That rule we hope to release an NPRM hopefully in the first half of this year. The idle pipe rule we're trying to address that mandate, and then I wanna get to, we've prioritized based on where the greatest impact of safety would be, where we need the regulatory certainty, and that still leaves a few of the mandates, like the leak detection rule, the carbon, the CO2 gaseous rule, those are areas that we're trying to get to, we're trying to get them all done."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_00",
+   "confidence": "low",
+   "start": 6932.55,
+   "end": 6993.866,
+   "text": "I'm going to shift focus for a little bit. In recent years, especially involving high-profile pipelines, there have been peaceful protests, right, with air quotes, that have provided opportunities for criminals to attack pipelines and pipeline infrastructure, posing dangers not only to the attackers themselves, but the communities, the safety of workers, certainly people in the surrounding area and the environment. The acts are dangerous, right, such as valve turning and other equipment, but don't necessarily result in physical damage to the pipeline, which I think poses a prosecutorial problem in how the law is interpreted to apply to only acts that cause physical damage. The discussion draft includes a provision to close that loophole. It would expand criminal penalties to actions that not only damage or destroy, but also impair the operation of pipelines and pipeline facilities. What are your thoughts on expanding that to cover such acts?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6994.167,
+   "end": 7044.101,
+   "text": "Well, you know, we all support and believe in the right for peaceful protests and the ability for communities to express their concerns about energy infrastructure. running through their communities. But where you have pipelines, tampering with a pipeline, an operating pipeline, is not just dangerous for the person who does it. It's dangerous to others. It's dangerous to workers. It could create extremely dangerous situation in putting aside supply disruption and what that would do to to downstream communities that rely on those energy sources. I think in this day it's unfortunate, but in this day and age probably the time has come to make sure that that specific conduct is held to a criminal standard."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_00",
+   "confidence": "low",
+   "start": 7044.301,
+   "end": 7058.952,
+   "text": "Yeah, the measure also covers damage to or destruction of facilities under construction. Do you think that modernizing that, I guess, or closing that loophole would be an effective deterrent for various physical acts that ultimately deprive the public of affordable energy?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 7059.432,
+   "end": 7077.32,
+   "text": "I think it would be an appropriate deterrent. But being vigilant both on the physical and cybersecurity side with all the threat factors are just continuously growing. And constant vigilance is in order as well."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_00",
+   "confidence": "low",
+   "start": 7078.0,
+   "end": 7089.689,
+   "text": "Thank you for that. I see my time has expired. Unfortunately, it always goes quick. I know that the Chair, including the current occupant of the Chair position, run a tight ship. With that, I yield back. Thank you."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_08",
+   "confidence": "low",
+   "start": 7091.469,
+   "end": 7094.95,
+   "text": "Thank you, Representative. Up next is the gentleman from New York, Mr. Tomko."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "low",
+   "start": 7096.531,
+   "end": 7134.749,
+   "text": "Thank you, Mr. Chair. I appreciate you and the ranking member hosting this hearing. In addition to being a safety regulator, PHMSA funds some research and development activities. That research can be critical in making well-informed regulatory decisions. I was surprised to see that in September, PHMSA terminated nine R&D grants primarily involving safety and corrosion issues for CO2 and hydrogen pipelines totaling $7 million. Administrator Roberti, do CO2 and hydrogen pipelines currently exist in the United States?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 7136.643,
+   "end": 7147.265,
+   "text": "I believe that there are about 5,600 miles of CO2 pipelines, much, much lower number of hydrogen pipelines exist today."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "low",
+   "start": 7147.525,
+   "end": 7156.167,
+   "text": "And do you believe in the years ahead there will be more or less miles of CO2 in hydrogen pipelines in operation in our country?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 7156.607,
+   "end": 7179.448,
+   "text": "You know, that's unclear. I think it depends on how you view with the clean energy transition. I know that there's different views on that for super critical CO2 pipelines. I think the code is fairly sufficient in regulating them. We might want to do some updates to the latest industry consensus standards."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "low",
+   "start": 7179.848,
+   "end": 7200.845,
+   "text": "Yeah. Well, many believe more pipelines in the future. And so if the infrastructure already exists, is there any reason why we wouldn't want more information to improve the safety of their operations, such as knowing how far people should be from ruptured pipelines to be safe, which was the subject of some of these terminated awards."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 7201.365,
+   "end": 7282.006,
+   "text": "So some of these awards kind of, when you look at, we wanna have R&D that can go to market, that can move the needle on safety. And some of these grants you're speaking of, I took a personal interest to make sure that were we making the right decisions on the appropriate use of taxpayer money and basically they were looking at approaches that would reduce carbon footprints associated with corrosion mitigation and that just didn't seem that we were an appropriate area to experiment with taxpayer money. So there were instances like that. Focusing on the hydrogen economy with this administration, it seemed that we could achieve more safety outcomes moving those dollars to areas that were going to be real and palpable in terms of the infrastructure that's gonna be deployed to meet the energy demands. And I'm not aware of whether we had specific dollars associated with CO2, but those efforts are, I don't think they are in the front seat right now of where America's energy economy is going."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "low",
+   "start": 7282.707,
+   "end": 7295.317,
+   "text": "Well, PHMSA's website says these projects were terminated, and I quote, due to changes in the administration's priorities. What does that mean? Is the administration no longer prioritizing safety?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 7295.978,
+   "end": 7332.813,
+   "text": "It's actually about prioritizing safety and doing less R&D on opportunities for conversion to alternative fuels with lower carbon footprints. That was a much less direct way to achieve safety outcomes than to focus on R&D, on developing better ways of detecting corrosion and inhibiting corrosion on pipelines. The real threats that may result in a rupture to a pipeline."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "low",
+   "start": 7333.943,
+   "end": 7416.053,
+   "text": "Well, in December, a PHMSA spokesperson was quoted in any news stating, quote, taxpayers don't want those resources wasted on the Democrats' green new scam agenda. So I'm assuming the renewables are what they were focused on. I'd like to point out that these awards were being carried out by research institutions, including North Dakota State University, the University of North Dakota, the University of Oklahoma, and Texas A&M. Not exactly places that are thought of as bastions of Green New Deal thought leadership, but they are places that have a lot of nearby pipeline infrastructure. I would guess that those communities want to know how to maximize safety. So Administrator Roberti, is it It is incumbent, I think, on you to rise above politics when people's lives are at stake and that means making certain that PHMSA research agenda items are accurately reflecting the emerging issues and knowledge gaps that exist to promote pipeline safety, especially when renewables are the cleanest and most readily added to the grid. So I would strongly encourage you to keep this in mind as PHMSA funds researching moving forward. So with that, I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7416.073,
+   "end": 7426.377,
+   "text": "Thank you very much. The gentleman yields back the remainder of his time and the Chair now recognizes the gentleman from Colorado's 8th District for five minutes for questions."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_23",
+   "confidence": "low",
+   "start": 7427.663,
+   "end": 7512.885,
+   "text": "Thank you Chairman and of course to the ranking member and to the administrator for taking the time for this important hearing. I spent over a decade as a cop. I'm 12 years in the U.S. Army and Colorado Army National Guard and I now get to represent one of the top energy producing regions in the nation. And so pipeline safety aligns perfectly with those two priorities which is energy dominance and then public safety and national security. We need more reliable power and we have to keep the safety of our communities top of mind. Now, lucky for us, the United States, my district, produces some of the cleanest and safest oil and natural gas in the world and reauthorizing PHMSA, the Pipeline Safety Program, will enable us to continue that legacy. Over about 80% of the oil and 60% of the natural gas in the state of Colorado comes out of my district. Unfortunately, the ruling Democrats in Colorado are working to completely eliminate natural gas by 2050, and oftentimes they do that by attacking pipelines and the distribution infrastructure to get this form of energy into people's homes or to other end users. of natural gas. And so my question to you is, how do burdensome environmental regulations and climate mandates in blue states like Colorado actually prevent the safe and consistent maintenance of pipeline infrastructure?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 7514.637,
+   "end": 7630.201,
+   "text": "Well, every time the industry and this is right now it's a state by state issue. Many states are trying to eliminate pipelines and what it does is to the extent that states hold decisions, say for distribution systems that are made of compromised materials like cast iron, beer steel, or even Adelaide, which is a plastic that is moving high up on the list for pipeline assets that need to be replaced. States that are pursuing decarbonization are saying, hold on, let's take a time out. We won't need these pipelines anymore. Unfortunately, whether they're regulators or they're legislators, they're operating in a world of delusion. These pipelines will be necessary for decades to come. The electric grid can't possibly accommodate the megawatt hours that would be necessary to convert the fuel, the high density sources of energy, like oil and jet fuel and natural gas, let alone fly planes. It cannot happen. And so the math really belies and demonstrates the problem here. So when industry is distracted, by these policies, new policies and changes have to occur over long periods of time, and when you try to force huge changes in an industry by a date certain because you pick off a round number like 2020 or 2050, you're setting yourself up for failure. But what it does to safety is this, these companies no longer have the support of state economic regulators, that's not the case at the federal level, to continue investing in systems to make sure that they are safe."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_23",
+   "confidence": "low",
+   "start": 7630.632,
+   "end": 7659.062,
+   "text": "So is it fair to characterize that as when regulators and regulatory burden goes after pipelines, they actually can't invest the money, the time, the resources and the technology into making those distribution systems safer because they're dealing with a regulatory structure or a regulatory concept that says we're not even going to need these pipelines in the case of Colorado by 2050 where natural gas is banned for residential heating. Is that a fair characterization?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 7659.142,
+   "end": 7681.251,
+   "text": "Absolutely. What they're saying is that the customer should get a heat pump that won't even make your home feel warm if you've experienced the weather in New England like we have in the past month. And on top of it, your electric rates will quadruple to pay for at the higher elevated electricity prices. Is that progress? I don't think so."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_23",
+   "confidence": "low",
+   "start": 7681.531,
+   "end": 7705.486,
+   "text": "And as we know in Colorado, natural gas is oftentimes cleaner than the electricity that's coming out of the grid right now per equivalent use of for equivalent amount of energy and when we measure that in terms of carbon footprint. I got 30 seconds left here. Talk about how the information sharing systems of this pipeline safety bill that we're talking about, tell me about how that enhances public safety, 25 seconds."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 7705.566,
+   "end": 7738.916,
+   "text": "Okay, well we think that it will be modeled after what the FAA has done. There's a lot of data information that comes from in-line inspection tools. All of this data, there's a hesitation among the industry to share it for fear of the safeguards that are built into this bill. And this would facilitate sharing of information. We could probably leverage AI to figure out ways to take this data, share it, and make the pipeline system safer and achieve that zero-incident future."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7739.736,
+   "end": 7749.04,
+   "text": "Thank you. Yield back. Thank you very much. The gentleman's time has expired and yields back. The Chair now recognizes the gentlelady from Washington's 8th District for five minutes for questions."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_16",
+   "confidence": "low",
+   "start": 7751.242,
+   "end": 7883.299,
+   "text": "Thank you, Mr. Chairman, and thank you, Administrator Roberti, for being here today. Today, I'd like to focus our attention on safety of liquid pipelines. Less than four months ago, a blueberry farmer just outside my district discovered an oil spill at the BP Olympic Pipeline, which is a critical supply line for jet fuel. It took roughly three weeks for BP to respond and repair and then restart operations during the busy travel season and flights were canceled. And severe fuel shortages at SeaTac, I believe also in Portland, resulted in our state and the state emergency declaration. I'd love to think that this was a one-off, but unfortunately it's not the first time this has happened. This marks the 26th reportable incident in the last 13 years, resulting in nearly 30,000 total gallons of oil spilled. And while we're lucky that in this particular instance, there weren't reports of significant harm to wildlife or to public health. A leak in 2023 caused 25,000 gallons of gas to seep into fish habitat and close a nearby school. So Administrator Roberti, as I mentioned earlier, blueberry farmer tending to his land detected this first leak randomly. It wasn't BP. And from discovery, again, it took a couple weeks to identify the point of origin and then longer to fix it. And so despite BP touting their systems as state of the art, I'm really concerned that this is considered state of the art if a blueberry farmer detected it, essentially, and if this is a pattern. And so I guess my question is, you know, It's alarming, I think, to most of us when a farmer discovers this and not to the art systems. Can you kind of comment on why the public seems to be more able to detect these than leak operators?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 7883.539,
+   "end": 7951.546,
+   "text": "Well, it's interesting on the natural gas side, the mercaptan that is in all natural gas is a mechanism for the public being alert that there's a leak and that does save lives. But I share your concerns. I mean this is the same. I'm well aware of this pipeline. I've been very active in asking the enforcement division where we are with these reports, failure investigation reports and I'm going to continue to do that. Both of those most recent accidents are under investigation, so I'm not going to talk too much about them, but I want you to know they're under investigation. I also know this is the same pipeline, the Olympic pipeline that caused the horrible tragedy. in 1999 that took the lives of three young people. And so that's the type of stuff I live with every day. That's the type of stuff that keeps me up at 2 a.m. My goal is to ensure that the operators of pipelines are waking up as much as I'm waking up over incidents like this."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_16",
+   "confidence": "low",
+   "start": 7951.906,
+   "end": 7996.281,
+   "text": "So I guess here's where I'd like to really go. standards help companies rise to standards. And as you know, PHMSA requires liquid pipeline operators to maintain an effective leak detection system, but PHMSA has declined to actually set performance standards after Congress directed a study to examine whether they were necessary. And it seems like in every other industry, You put a standard on there if you want an industry to meet it. And so does PHMSA need clear statutory direction to set a quantitative, not just a qualitative performance standard on leak detection systems?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 7997.086,
+   "end": 8037.151,
+   "text": "I don't know that we need a standard. I do believe that that's one of the areas I profiled in our enforcement agenda to look at leak detection and I think that that's a really, really important area where we need to look at those technologies. So that's definitely, I think our agency with the current leadership, we have been doing, we've been out in advance, many of the the proposed mandates and efforts that have come out of the competing bills in Congress, we've already been doing. We've been very active on this front, but I will commit to you and to this committee that we're going to work aggressively to improve this."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_16",
+   "confidence": "low",
+   "start": 8037.231,
+   "end": 8070.588,
+   "text": "It's just a final comment in my 13 seconds. Please strongly consider actual standards. It will demand the best in companies and will give more tools to PHMSA. And I also just have to comment, as many of my colleagues have, that it's very regrettable that this was not a bipartisan bill. They managed to do it in TNI. They managed to do it in the Senate. And here we are. I really would hope that in this committee known for bipartisanship, we could you know, have a seat at the table and bring a bipartisan bill because we need FEMSA reauthorized. Thank you. Yield back."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8070.868,
+   "end": 8080.653,
+   "text": "Thank you. The gentlelady's time has expired and yields back. The Chair now recognizes the gentleman from Texas' 11th District for five minutes for questions."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_18",
+   "confidence": "low",
+   "start": 8081.053,
+   "end": 8136.288,
+   "text": "Thank you, Mr. Chairman. And just a note, it is still a discussion draft and there's plenty of time to make it bipartisan. It should be. Pipelines are the safest delivery method in the world. We appreciate what you're doing. In a state like Texas, we have almost a half a million miles of pipeline that transport the vast majority of our oil, natural gas, CO2, and other things. And our national security depends on that. We're seeing that play out with the situation in Iran. We need to continue to build out this network because it is the safest network. So, Administrator, thank you. The ERCOT grid relies heavily on natural gas fire generation to meet the peak demand and maintain grid stability and adequate pipeline capacity and timely infrastructure development. are directly tied to reliability and affordability, but can you mention how will the reauthorization of PHMSA help ensure that pipeline infrastructure can be developed safely and efficiently to improve that reliability and the affordability for every American family?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 8137.149,
+   "end": 8188.809,
+   "text": "Yes, I believe in the value of growing the nation's pipelines because of how safe they are. We stand ready to assist in reviewing the plans, designs for pipelines. We don't permit them, but we work very cooperatively to assist and make sure that the design and the construction and the operation of those pipelines will be safe and in accordance with our Code of Federal Regulations. That to me, having clarity, having understandable regulations, and being a good government agency that is going to hold operators accountable if they fail to meet the code, I think goes a long way to supporting the development of pipelines."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_18",
+   "confidence": "low",
+   "start": 8189.615,
+   "end": 8222.655,
+   "text": "That's why this is so important because that predictability is important for them to know what those regulations are to meet them and they have every intent. I would invite my colleagues, especially on the other side of the aisle, to come visit my district and see exactly what these operators are doing not only to comply but above and beyond. Enhanced oil recovery is very important right now. It depends on CO2. There's many companies who have championed that technology and will PHMSA modernize the safety regulations for CO2 specifically in those pipelines to ensure that they're workable for operators, understandable, and that they can also be safe as well."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 8223.343,
+   "end": 8265.033,
+   "text": "Yes, and we have an outstanding gaseous CO2 mandate. The current regulations haven't been updated on the supercritical. I think we are going to move on that. We're going to try to update those regulations. We're not going to write whole bunch of regulations for hypothetical events. We're gonna try to focus on industry consensus standards, look at what meets the a good balance between costs and benefit and and that is on the list of mandates that I want to see done while I am here as administrator."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_18",
+   "confidence": "low",
+   "start": 8265.694,
+   "end": 8275.702,
+   "text": "How will a reauthorization strengthen the coordination between state agencies and work better to achieve stated objectives that we've been talking about in this hearing today?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 8275.722,
+   "end": 8338.7,
+   "text": "So the grant money that you give us for the state-based grants and the One Call and the excavation damage prevention grants are really good because not only does it create a partnership with the states, it's an accountability tool where we evaluate how states are doing on the various efforts, whether it is to enforce the code for interstate pipeline operators or in some instances like Washington if it's an interstate agent where they do the inspections for interstate as well as interstate, but But that those grants and that partnership I think is a great example of cooperative federalism. I have a lot of trust in that approach and I you know I know everybody needs more money. We try to give the states as much as we can. We fund up to 80 percent of their programs. We might be striking a level that's a bit lower than that right now with the current funding."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_18",
+   "confidence": "low",
+   "start": 8339.305,
+   "end": 8362.176,
+   "text": "Thank you. Last question for you. As PHMSA shifts towards more of a data-driven approach and a risk-based oversight model, does the agency intend to potentially revisit how gas gathering lines are classified, specifically for the inspection and compliance resources that are being used?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 8363.22,
+   "end": 8390.853,
+   "text": "Yeah, so for the gas gathering lines, the current pipeline safety law gives the secretary this discretion. It's a little convoluted if you read it. In fact, I went to talk to my chief counsel this morning about reading that language. And if you want to get into a, like, you know, like, twirl your head a little bit, you can look at that language. It's in the bill, but I digress. You know, that area."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_18",
+   "confidence": "low",
+   "start": 8390.873,
+   "end": 8393.555,
+   "text": "I may have to get it from you in writing. I'm sorry, I wanna be respectful."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8393.595,
+   "end": 8403.641,
+   "text": "Well, if the gentleman would submit that and write the answer to the gentleman from Texas for your answer to his question, that'd be appreciated."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 8404.001,
+   "end": 8407.223,
+   "text": "Yes, so on that area, what we have done."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8407.343,
+   "end": 8417.85,
+   "text": "I'm sorry, the time's expired. Okay. I'm sorry. Thank you. Thank you. The Chair now recognizes the gentlelady from Texas' 7th District for five minutes for questions."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_19",
+   "confidence": "low",
+   "start": 8418.55,
+   "end": 8667.729,
+   "text": "Thank you very much Chairman Latta, and thank you to you and Ranking Member Caster for holding this hearing. I'm sorry that my friend from Texas is leaving, but I will take him up on his offer. I've been to his district, I've been to the control rooms there, and I have the privilege of representing the energy capital of the world in Houston. And Houston companies, as you likely know, Administrator Roberti, control over 58 percent of the United States natural gas pipeline capacity and 33% of the oil capacity for oil pipelines. So the professionals who live and work in my district know that pipeline safety is paramount and they dedicate their lives and their careers to making sure that these pipelines are safe. And the safety of our communities has to remain a priority as demand for energy grows, which we talk about in this committee all the time. that we're gonna have increased demand for the energy and for the infrastructure to deliver it. And to that end, I know from having worked in various capacities here, that the safety of our pipeline infrastructure really depends on a working partnership between industry and government regulators at PHMSA. And unfortunately, what we've seen in this administration is that the cuts the sort of chaotic, I would say, cuts and a real push to deregulate have left FEMSA struggling to fulfill its statutory obligations. I appreciate your testimony, Administrator Roberti, and I know I can tell from this hearing that you are working hard to meet the challenges in front of you, but I also am very aware of the cuts that have been made that make that harder to do. And I've heard it from folks in the industry and a lot of concerns about what's happening. We know that since the beginning of this administration, more than half of FEMSA's senior leadership has left and several major rule makings were abandoned in response to the president's regulatory freeze pending review memorandum. So what I'm hearing from people in my district is that FEMSA lacks the resources for proper training and isn't prepared and we are not preparing FEMSA for the challenges of the growing demands for pipelines to meet our energy needs. And the bill that we're reviewing today and talking about really fails to address those issues. It provides significantly less funding, $200 million on average for pipeline safety activities. That's less than the bipartisan bill from T&I. It also fails to provide a path forward for PHMSA to address new technologies like hydrogen and CO2 pipelines. And we need FEMSA to be forward-looking and thinking about the technologies and the sources of the future. When I was on the Transportation and Infrastructure Committee, we worked on the 2020 reauthorization bill and I worked really hard to include this technology pilot provision. That was something that the people in my district told me was critically important to be able to get real-time testing results for new technologies in the field. And that was designed to really help address the concerns that my colleagues have raised on this side of the aisle about environmental concerns as well as concerns for overall safety and and. and concerns from communities. So I'm really disappointed that this bill doesn't reauthorize this bipartisan program, which is included in the Senate reauthorization bill. I hope, Mr. Chairman, we can work that into our bill. As we know, this is continuing in process, and I'd really like to ask for that. Mr. Roberti, in the time that we have, can you talk a little bit, like I said, I've heard concerns from operators that the pilot program's implementation really has prevented the ability for them to get these new pilot technologies into the field. And so as we continue working on FEMSA reauthorization, what can we do to ensure the success of this program and ultimately the reauthorization of this program? If you could talk about that for the committee, I think that'd be very helpful."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 8667.949,
+   "end": 8740.725,
+   "text": "Well, there was some, but it was a bit of alignment between that program and what we are currently doing on special permits. That program got bogged down because of the influence of extraneous aspects like strong application of NEPA review. In our current program, we have tried to be much more transparent by posting special permits, being open to companies that want to exploit innovative techniques, and prove that they can advance safety and not use the special permit process as a way of attaching all sorts of bells and whistles that are not really germane to the particular area of the code that the operator is seeking to operate under a different approach. So I think we're making headway. I mean obviously if Congress were to do the program again, we would do it. But we've made great headway, and I think the current legislation reflects some of the improved processes that we are putting in place to really help operators to say, if you've got a better way of doing it."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8740.925,
+   "end": 8752.535,
+   "text": "And I'm sorry to interrupt. The General Lady's time has expired, and the Chair now recognizes the at-large member from this great state of North Dakota, the General Lady, for five minutes for questions."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_15",
+   "confidence": "low",
+   "start": 8753.363,
+   "end": 8850.024,
+   "text": "Thank you, Mr. Chairman, and thank you, Mr. Roberti. We go way back, probably about 13 years now that I've known you. And I just want to first thank you for the passion that you've showed for this issue for many, many years. When I was just a very new commissioner at the North Dakota Public Service Commission and new at NARUC, I remember being at meetings, and it was shortly after the San Bruno explosion. And you are the lead voice in all of NAIRUC on calling attention to that and really getting state regulators focused on it and really focusing on the need for prevention, for training. And you are like the biggest leader in NAIRUC on that issue. So to see you continuing to share your passion and experience on pipeline safety is really gratifying. And I'm pleased to have you here today. So thank you. A couple things, speaking about the partnership with the states. Having been a regulator, we operated on behalf of PHMSA for some of the programs. I thought it was a great way to have folks who are committed to our state and really care deeply about what happens there. focus on pipeline safety. So I think it's a brilliant program. Tell me about the benefits of the state partnerships and if you have enough money for that and if you think that you could save money and have more safety by expanding that model of kind of that cooperative federalism and more state inspectors."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 8850.764,
+   "end": 8950.963,
+   "text": "Yeah, it is a great program. Our state partners cover 80 percent of the natural gas pipelines, the distribution pipelines. I think there's 1.3 million miles of distribution mains, almost a million miles of service lines. and they are front and center with their inspections. We work hard to train them, work cooperatively to share information. We have an annual certification program. I've made it very clear to my agency and the Office of Pipeline Safety Leadership, I want them to engage in all the regional meetings that the National Association of Pipeline Safety representatives have. They have their regional meetings like NAIRIC and to be fully engaged to support them, train them, share best practices and I I make it a, I drop everything when they have their annual meeting to go speak to them for all of the historical reasons and our legacy that we have with NARIC as public utility commissioners. So I really believe in it. Funding is up to 80%. I think we are tracking about a little below 60% on the funds that we can provide to states for their programs. You know, if Congress gave us more money on that, we certainly could use it for the states, but right now I think the current budget amounts and the President's budget may not have that in it."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_15",
+   "confidence": "low",
+   "start": 8951.043,
+   "end": 8978.264,
+   "text": "Yeah. Well, if there's any information that PHMSA could provide to us in the cost-benefit of that program would be helpful to have so I can be a good advocate for increasing dollars for that. On another point, you've mentioned additional focus on enforcement and accountability. Can you talk a little bit about that and how that kind of is an extension of your risk-based approach to and how those are working together?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 8979.059,
+   "end": 9071.545,
+   "text": "Yeah like I said in the our enforcement priorities every time an accident or an incident happens I believe that it's incumbent on us to to be there on on these significant incidents to evaluate to report out the facts, the who, what, where, when, what happened, and then to evaluate was there, you know, was there good faith compliance with the code. I'm not looking for quotas, numbers, you know, enforcement numbers, It's not about the numbers, it's about the safety results. I'm very focused on the safety results. I believe many of the criticisms that have occurred that predated me coming in as administrator, I'm hopeful that they will fade away because we'll be out there making sure operators know that they don't want us to show up, that we're not just going to show up and catalog and chronicle incidents and accidents. We are going to look and find out, like I used to say when I was subcommittee chairman at NARUC on pipeline safety, was the accident preventable? And if it was preventable, what could have been, what should have been done under the code. And that's the accountability mechanism that I think trickles right up to upper management and to boardrooms. And that is my goal and I'm gonna pursue that."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_15",
+   "confidence": "low",
+   "start": 9071.865,
+   "end": 9077.629,
+   "text": "Thank you. I appreciate your focus and your experience. And Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 9077.769,
+   "end": 9085.775,
+   "text": "And the gentlelady's time has expired and yields back. The chair now recognizes the gentleman from Massachusetts Fourth District for five minutes for questions."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_12",
+   "confidence": "low",
+   "start": 9086.555,
+   "end": 9126.597,
+   "text": "Thank you, Chairman. Just one question. I know you've got a relatively small R&D budget, 12 million, is that what it was? Yes. What could be done on the R&D and tech deployment around methane leak detection, potent greenhouse gas, and regrettably in this discussion draft version of the bill, protections against methane leaks have been scaled back, which I think is rightfully not going to be acceptable for a bipartisan product, but are there tech solutions that we should be cognizant of as we continue to negotiate this draft?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 9127.393,
+   "end": 9167.627,
+   "text": "I mean leak detection is critical whether it's methane or jet fuel and so our upcoming R&D forum which will occur at the end of this month I think is a good opportunity to find out what new technologies. There are some very expensive technologies out there. We want utilities like distribution utilities to avail themselves of the latest technology. Some are really expensive. If there are lower cost ways to monitor for methane in high consequence areas, I think that it is definitely a worthy"
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_12",
+   "confidence": "low",
+   "start": 9168.641,
+   "end": 9209.616,
+   "text": "What I would encourage you to do as you think about that, just from watching other agencies that have done it well or done it poorly, is issue very clear criteria for success that are actually tech agnostic criteria. Say, here are the outcomes we are looking for. Here's how we evaluate what those outcomes have been met. And then here's how we will remunerate for the success of that. And so you can create a market for innovators to sell into then if you're very clear about what you're expecting. That would be helpful if this committee would back that up with bipartisan language. I think there's a lot of ingenuity out there and I think some of these people will come and find you if you're very clear about what you're looking for."
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 9219.585,
+   "end": 9225.512,
+   "text": "the need to be technology agnostic is very, very important. So I agree with that."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_12",
+   "confidence": "low",
+   "start": 9226.233,
+   "end": 9234.402,
+   "text": "I've got a few extra minutes here. That was my only question. I know a couple times you got cut off. Is there anything else that you want to address that you haven't had a chance to say?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 9235.154,
+   "end": 9248.384,
+   "text": "No, I appreciate the interest of this committee and the passion you have for all of these really important issues. So it's a privilege to appear before you today."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_12",
+   "confidence": "low",
+   "start": 9249.285,
+   "end": 9249.885,
+   "text": "I yield back, Chair."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 9250.906,
+   "end": 9258.251,
+   "text": "Thank you very much. The gentleman yields back the balance at this time. The Chair now recognizes the gentleman from California's 15th District for five minutes for questions."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_20",
+   "confidence": "low",
+   "start": 9260.213,
+   "end": 9322.641,
+   "text": "Thank you, Mr. Chair. Thank you, Administrator Roberti, for your testimony today. 15 years ago, a natural gas pipeline exploded in San Bruno, which is in my district, just a few miles from my house. This tragedy claimed eight lives and destroyed or damaged over 100 homes. The impact on the community was devastating and long lasting. And it's why we need to get reauthorization of this pipeline safety program right. Compared to the bipartisan proposal coming out of the TNI committee, this partisan bill has at least $150 million less in funding for replacing dangerous and outdated gas distribution pipelines. My understanding is that this will not sustain the grant program that was established under the bipartisan infrastructure law to replace aging and inadequate pipeline infrastructure. So Administrator, by the time this grant program runs out of funding, will every dangerous and outdated gas pipeline in America have been replaced?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 9323.603,
+   "end": 9451.976,
+   "text": "Well, I wouldn't call the pipelines, the age has never been, no pipeline reaches a certain age where it's declared to be unsafe because of the technologies that can be employed to monitor them. But I think when you're looking at systems like cast iron main that could predate more than a hundred years ago, there comes a point in time where you have to have a long-term sustained approach for systemic investment and replacement. And all operators of utilities, whether they're publicly owned or investor owned, need to be doing that. So that's the imperative. focusing on systematic investment in systems to make sure that within 10 years or 50 years or 100 years, no pipeline asset is going to be 150 years old. And so the capital markets are Most communities have bond rating agencies give them the ability to attract funding. They have access to low-cost capital. You know, maybe the better way is to have a bank where there's low-cost capital revolving loan like they do on the clean water finance. for sewer projects for municipally owned. But I do get concerned if you just take the dump truck and unload hundreds of millions of dollars out there, I don't know that you get the same tight cost-effective outcomes in terms of infrastructure replacements. Now we've inherited this program, whatever Congress decides, we will implement it and we will implement it effectively. But at the end of the day, all operators need to be focused on knowing their assets, knowing where the risks are, and certainly knowing that if you've got a 100-year-old pipeline that's leaking, you've got to get that in the capital plan and you've got to address it and upgrade it."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_20",
+   "confidence": "low",
+   "start": 9453.137,
+   "end": 9479.462,
+   "text": "Well, I certainly agree with the systemic approach to this, but there are dangerous pipelines running right now. under schools and neighborhoods. And I have a deep concern if this committee is going to vote out a bill that would not fully fund the program to replace them, given what we've seen happen across the country. So I believe it's woefully inadequate. But thank you for being here today to answer the questions. Mr. Chair, I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 9482.744,
+   "end": 9495.027,
+   "text": "Thank you very much. The gentleman from Texas It's the 33rd district, isn't it? Boy, I got a good memory. It is recognized for five minutes for questions."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_02",
+   "confidence": "low",
+   "start": 9502.05,
+   "end": 9636.958,
+   "text": "Mr. Chairman, thank you very much. And Administrator, I appreciate your testimony here today. Last summer during our budget hearing, I said that pipeline safety is not a luxury, that it's a necessity. And we rely on millions and millions of infrastructure to power our country, and we definitely have a shared responsibility to make sure that this network is as safe as possible. And for those of us in the Fort Worth area, this isn't an abstract policy discussion. We're still very mindful, and I'm not sure if you're aware of the Sandman explosion that happened in downtown Fort Worth last year. As a matter of fact, my wife and I had just eaten at that hotel a week or two before that explosion, and it really was just a reminder of how important pipeline safety is. I really appreciate your focus on modernizing PHMSA and your efforts to complete outstanding mandates from the 2020 Pipes Act, and also appreciate that the discussion draft before us attempts to move reauthorization forward. But I do have some serious concerns that the bill does not fully meet at the moment. As a Texan, I strongly support building and maintaining energy infrastructure. But public confidence in energy infrastructure depends on trust, and trust obviously depends on safety to minimize incidents like the one I just mentioned in downtown Fort Worth. Our job here is simple. We have to make sure that Americans can turn on the heat, that they can fuel their economy, and live in their homes knowing the infrastructure around them is safe. I look forward to a very productive dialogue on how we can work together to achieve our common goal of of a zero-incident future. And so I wanted to ask you, pipelines are definitely the safest transportation method, but safety depends on strong standards and consistent enforcement. Would you agree public trust relies on both industry performance and effective oversight? Yes. Absolutely. Thank you. PHMSA oversees more than 3 million miles of pipeline infrastructure. and that continues to grow. What do you think happens operationally if funding fails to keep pace with new pipeline deployment?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 9638.499,
+   "end": 9683.717,
+   "text": "Well, for us as an agency, we work very hard to reorient and make sure that we are efficient and effective in how we run the agency with an eye towards our core activities for the most part, which is updating the code, making sure the code is updated and clear, and making sure that our enforcement program brings compliance and accountability in the industry. So we will continue to do that, and that will lead the industry and keep the industry operating, making sure that they invest properly, that they are employing the latest technologies, in-line inspection tools to make sure their systems are safe."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_02",
+   "confidence": "low",
+   "start": 9684.258,
+   "end": 9701.411,
+   "text": "Yeah, that makes a lot of sense. You mentioned in your testimony enforcement cuts and personnel reductions, but incidents continue to occur each year. Where do your current pipe bond policies fall short in preventing accidents before they happen? Have you had a chance to sort of look at that?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 9701.912,
+   "end": 9775.379,
+   "text": "Well, some of these, I mean, the majority, like 70 to 80 percent of the incidents that we're responsible for are with states. So we don't have primary jurisdiction and excavation damage, for instance, is a leading area. Even this morning there was an incident in Missouri. a house blew up because someone was drilling and putting in fiber optic cable and drilled through a pipeline. Those types of incidents lead to a lot of property damage and can lead to very serious consequences including death and they're avoidable, they're preventable. So we definitely need to do more on that front. on everything else, I mean leak detection for the liquid pipelines, that is, yes, we've got to do, we have to do better. We have to do better. And certainly pipelines in high consequence areas carry huge responsibilities by the operators to constantly maintain surveillance on those pipelines to ensure that they're operating safely."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_02",
+   "confidence": "low",
+   "start": 9776.959,
+   "end": 9789.095,
+   "text": "So I understand the practical impact If PHMSA doesn't have sufficient resources or authority, what specific safety activities do you think have to be dropped or sort of minimized?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 9789.695,
+   "end": 9829.351,
+   "text": "Well, you know, our Inspection Enforcement Division, those core personnel were were exempted from any reductions or early retirement programs. We did have a few retirements. We're not down that significantly and as we speak we are hiring more inspectors so we're not going to back off on that area. Like I said, when I was Chief Counsel, this agency's budget ballooned. in a matter of five years. We're back to where we were when I was Chief Counsel. And I thought we had a lot of resources that I aim to leverage those resources. I'm sorry to interrupt again."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 9829.531,
+   "end": 9837.916,
+   "text": "The gentleman's time has expired. The Chair now recognizes the gentleman from Pennsylvania's 13th District for five minutes for questions."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_05",
+   "confidence": "low",
+   "start": 9838.637,
+   "end": 9952.067,
+   "text": "Thank you, Chairman Latta, for holding this important hearing. And to you, Administrator Roberti, for testifying. As I have spoken at length during prior committee hearings, Pennsylvania has an incredibly strong natural gas industry that is well situated to meet both domestic and global supply. The resource that is under the feet of my constituents is plentiful, it's accessible, and it's affordable. But in order to move the natural gas to other parts of the country or to LNG export facilities, Pennsylvania must rely on the United States energy pipeline And that is what this discussion is all about, the safety of those pipelines. And while the US houses one of the most expansive pipeline networks in the world, as demand increases, so will the need for pipeline capacity. Our ability to expand and modernize our energy delivery network will rely on several factors. But two of the most important and timely are public trust in the safety, and predictable regulation. I think, Administrator, you will agree with that. Your agency has done incredible influence and responsibility in both of these areas, and I applaud you for the work that you have already done since your confirmation in working through overdue rulemaking and modernizing your regulation to match current technological standards. Congress and federal agencies often move slower than the commercial market when it comes to considering and adopting technological improvements. Administrator Roberti, as PHMSA works through its rulemaking process, what steps can you take to future-proof your regulations, allowing operators such as EQT, which drills in Pennsylvania, West Virginia, and Ohio, to adopt new technologies as they become available?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 9953.193,
+   "end": 10009.878,
+   "text": "Well, I think the most important thing to your question, you raise a really important issue, it's does the code reflect modern technologies? And so many of our efforts, we had 30 various rule makings in the last year on the pipeline side to do just that, to take the code. And I bring it with me here today because the code, it can't be a stale document. It really should be a living document. It should move with the times. And as it does, I think we get more the modern regulations that can leverage the best in advanced engineering practices, new technologies are going to lead to more cost-effective and safer outcomes. What that does is it lowers costs for the American consumer, but also it breeds safety and confidence in our pipeline system."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_05",
+   "confidence": "low",
+   "start": 10009.898,
+   "end": 10022.188,
+   "text": "And to the point that you're making, is there congressional direction that we can provide in the reauthorization that will assist in incentivizing industry innovation in both safety and efficiency rather than hindering it?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 10023.123,
+   "end": 10045.484,
+   "text": "Well, I think the biggest thing you can do and what is very nice about this discussion, Bill, is the attempt to expand the agency's mission beyond our core, what I've discussed here today, it's very helpful for us to maintain the course in not trying to expand the agency's mission like we saw in the last administration."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_05",
+   "confidence": "low",
+   "start": 10045.504,
+   "end": 10069.581,
+   "text": "And in your testimony, you emphasized FISMA's, FIMSA's refocused enforcement and infection, the inspection framework that should not go soft on safety. You also mentioned examples of recent high-profile enforcement actions by your agency. Can you expand on how refocusing your oversight allows you to target the areas with the highest impact on safety?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 10069.982,
+   "end": 10108.112,
+   "text": "Yeah, and I discussed this earlier about we want to focus on where accidents and incidents occur. That's a good place to deploy resources and we're doing that. We want to focus on control rooms and where the capabilities to detect leaks, leak detection, is front and center. We want to focus on high consequence areas where pipelines are in urban or high population areas. If something goes wrong, you have a disastrous consequence."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_05",
+   "confidence": "low",
+   "start": 10108.292,
+   "end": 10113.237,
+   "text": "Do you feel that this is a more targeted brand of oversight in pipeline safety?"
+  },
+  {
+   "speaker": "ADMIN. ROBERTI",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 10114.038,
+   "end": 10135.916,
+   "text": "Yeah, it is going to be more targeted. It's going to be safety driven. So instead of handing out 100 speeding tickets for five miles over the speeding ticket, we're more looking like we're going to have 25 where the speeds were in excess of 15 to 25 miles per hour."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_05",
+   "confidence": "low",
+   "start": 10135.936,
+   "end": 10164.938,
+   "text": "I think you have that overview that is so necessary, and the reauthorization of PHMSA's pipeline safety program will not overall help to just strengthen the U.S. energy pipeline network, but it will ensure, as it expands, that we can continue to innovate, something you talk about, and unleash that American energy dominance that we so desperately need. I thank you for being here today, Minister. I yield back the remainder of my time."
+  },
+  {
+   "speaker": "CHAIRMAN LATTA",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 10165.579,
+   "end": 10203.033,
+   "text": "Well, thank you very much. The gentleman's time has expired and yields back. Seeing no further members wishing to ask questions of our witness today, thank you so much for appearing before us today. Members may have additional written questions for you, and I remind members they have 10 business days to submit additional questions for the record. I ask that witnesses do their best to submit responses within 10 business days upon receipt of their questions. I ask unanimous consent to insert in the record the documents included on the staff hearing documents list. And hearing no objections, without objection, so ordered. And without objection, the subcommittee is adjourned. Thanks very much for appearing today."
+  }
+ ]
+}

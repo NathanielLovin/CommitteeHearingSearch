@@ -1,0 +1,933 @@
+{
+ "key": "house_ec_full-committee_20260325_249eeb",
+ "title": "Full Committee Markup of Two Bills to Reauthorize FirstNet and Modernize Emergency Alert System",
+ "chamber": "house",
+ "committee": "energycommerce/full-committee",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 18,
+ "n_turns": 84,
+ "n_speakers": 16,
+ "unknown_word_share": 0.022,
+ "roster": {
+  "people": [
+   {
+    "name": "Brett Guthrie",
+    "label": "CHAIRMAN GUTHRIE",
+    "role": "chair",
+    "title": "Chairman, House Energy and Commerce Committee",
+    "affiliation": "R-KY",
+    "evidence": "Thank you Chairman Guthrie. ... 'Chairman Guthrie, on that vote, there are 50 ayes and zero nos.'"
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "ranking_member",
+    "title": "Ranking Member",
+    "affiliation": "D-NJ",
+    "evidence": "I now recognize the gentleman from New Jersey, Representative Pallone for five minutes for an opening statement."
+   },
+   {
+    "name": "Neal Dunn",
+    "label": "REP. DUNN",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "R-FL",
+    "evidence": "I urge my colleagues to support the Bipartisan First Responder Network Reauthorization Act and I thank Representative McClellan for co-leading this legislation with me. ... 'I'd like to thank Dr. Dunn for his partnership'"
+   },
+   {
+    "name": "Doris Matsui",
+    "label": "REP. MATSUI",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "D-CA",
+    "evidence": "the Chair recognizes Ms. Matsui for three minutes for an opening statement."
+   },
+   {
+    "name": "Richard Hudson",
+    "label": "REP. HUDSON",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "R-NC",
+    "evidence": "For what purpose does a gentleman from North Carolina seek recognition? ... 'I also want to thank our ranking member Ms. Matsui'"
+   },
+   {
+    "name": "Jennifer McClellan",
+    "label": "REP. MCCLELLAN",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "D-VA",
+    "evidence": "the gentlelady from Virginia seek recognition. 'I have an amendment in the nature of a substitute at the desk' ... 'I'd like to thank Dr. Dunn for his partnership on this important legislation'"
+   },
+   {
+    "name": "John Joyce",
+    "label": "REP. JOYCE",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "R-PA",
+    "evidence": "the Chair recognizes Dr. Joyce from Pennsylvania for five minutes to speak on the amendment."
+   },
+   {
+    "name": "Debbie Dingell",
+    "label": "REP. DINGELL",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "D-MI",
+    "evidence": "The gentlelady from Michigan seeks recognition to speak on the amendment. ... 'In my district, fire departments, police departments, EMS, and the University of Michigan rely on FirstNet'"
+   },
+   {
+    "name": "Russ Fulcher",
+    "label": "REP. FULCHER",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "R-ID",
+    "evidence": "The Chair will recognize the gentleman from Idaho for five minutes to speak on the amendment."
+   },
+   {
+    "name": "Darren Soto",
+    "label": "REP. SOTO",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "D-FL",
+    "evidence": "The Chair recognizes the gentleman from Florida for five minutes ... 'from Osceola and Orange to Poe County', 'our Osceola County Emergency Manager Bill Litton'"
+   },
+   {
+    "name": "Raul Ruiz",
+    "label": "REP. RUIZ",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "D-CA",
+    "evidence": "Dr. Reeves is recognized for five minutes to speak on the amendment. ... 'As an emergency medicine physician ... communities like those I represent in the Coachella Valley'"
+   },
+   {
+    "name": "Troy Carter",
+    "label": "REP. T. CARTER",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "D-LA",
+    "evidence": "Mr. Carter from Louisiana recognized for five minutes to speak on the amendment. ... 'I proudly represent Louisiana's 2nd congressional district.'"
+   },
+   {
+    "name": "August Pfluger",
+    "label": "REP. PFLUGER",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "R-TX",
+    "evidence": "Amendment in the nature of a substitute to H.R. 7022 offered by Mr. Fluger from Texas."
+   },
+   {
+    "name": "Lizzie Fletcher",
+    "label": "REP. FLETCHER",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "D-TX",
+    "evidence": "the gentlelady from Texas has recognized for five minutes to speak on the amendment. 'I want to thank my friend from Texas, Congressman Pfluger' ... 'in Houston and across the state of Texas'"
+   },
+   {
+    "name": "Earl L. 'Buddy' Carter",
+    "label": "REP. B. CARTER",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "R-GA",
+    "evidence": "the chair will recognize Mr. Carter from Georgia for five minutes to speak on the amendment. ... 'My twin granddaughters were at this camp.'"
+   },
+   {
+    "name": "Committee Clerk",
+    "label": "CLERK",
+    "role": "staff",
+    "title": "Clerk of the Committee",
+    "affiliation": "House Energy and Commerce Committee",
+    "evidence": "H.R. 7386, a bill to amend the Middle Class Tax Relief and Job Creation Act of 2012 ... 'Mr. Latta. Mr. Latta records his aye.'"
+   }
+  ],
+  "presiding": "CHAIRMAN GUTHRIE",
+  "notes": "One speaker (a male member recognized as 'someone from Texas' who discussed Tarrant County and the District Attorney's Office) is never named in the transcript, so he is omitted. Roll-call names read by the clerk are votes recorded, not speech, and members who only had votes recorded are not listed. 'Dr. Reeves' is almost certainly a mis-transcription of Dr. Ruiz, matching the roll-call name 'Mr. Ruiz'."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "CHAIRMAN GUTHRIE",
+    "confidence": "high",
+    "evidence": "Gavels in ('The committee will come to order'), recognizes himself for opening statement, recognizes members, calls votes \u2014 presiding chair across 40 short turns."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "Single ~2 min turn opening 'Thank you Chairman Guthrie' at the ranking member's slot, describing years advocating for FirstNet preservation."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. DUNN",
+    "confidence": "high",
+    "evidence": "'I urge my colleagues to support the Bipartisan First Responder Network Reauthorization Act and I thank Representative McClellan for co-leading this legislation with me' \u2014 matches roster evidence for Dunn."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. MATSUI",
+    "confidence": "high",
+    "evidence": "'We see the impact clearly in my district. From downtown Sacramento to the California Delta' \u2014 Sacramento is Matsui's district; three-minute opening statement slot."
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "CLERK",
+    "confidence": "high",
+    "evidence": "Reads bill titles ('H.R. 7386, a bill to amend the Middle Class Tax Relief...'), reports amendments, and calls the roll recording ayes."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "REP. HUDSON",
+    "confidence": "medium",
+    "evidence": "Opening statement thanking both bill sponsors (Dunn and Pfluger) and recounting 'multiple panels of witnesses' over months \u2014 the subcommittee chair's perspective; matches Hudson, the remaining majority member recognized for an opening statement."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. MCCLELLAN",
+    "confidence": "high",
+    "evidence": "'I have an amendment in the nature of a substitute at the desk' and 'This amendment reflects extensive bipartisan work with Dr. Dunn' \u2014 the gentlelady from Virginia offering the ANS."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. JOYCE",
+    "confidence": "high",
+    "evidence": "'FirstNet is a critical component ... in the district that I represent in Pennsylvania. It is an incredibly rural district' \u2014 Dr. Joyce of Pennsylvania."
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "REP. DINGELL",
+    "confidence": "high",
+    "evidence": "'FirstNet is absolutely essential to public safety in Michigan ... In my district, fire departments...' \u2014 matches roster evidence for Dingell."
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. FULCHER",
+    "confidence": "medium",
+    "evidence": "Short turn on the underlying bill flagging an Inspector General audit's critical findings while still supporting; fits the gentleman from Idaho recognized at that point. Cluster also contains the chair's interjection 'The gentleman is recognized.'"
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. SOTO",
+    "confidence": "high",
+    "evidence": "'During hurricanes, flooding, fires, even freezes in Central Florida ... our local Central Florida law enforcement agencies' \u2014 Soto of Osceola/Orange County."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Describes 'In Tarrant County, FirstNet also plays an important role in supporting the District Attorney's Office' \u2014 Tarrant County matches no member on the roster (likely Rep. Veasey, who is unlisted)."
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "REP. RUIZ",
+    "confidence": "high",
+    "evidence": "'As an emergency medicine physician ... communities like those I represent in the Coachella Valley and Imperial Valleys' \u2014 matches roster evidence for Ruiz."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. T. CARTER",
+    "confidence": "high",
+    "evidence": "'I proudly represent Louisiana's 2nd congressional district' \u2014 verbatim roster evidence for Troy Carter."
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "REP. PFLUGER",
+    "confidence": "high",
+    "evidence": "'the July 4th flooding ... Camp Mystic, where two of my daughters were attending ... H.R. 7022, the Mystic Alerts Act' and offers the ANS to H.R. 7022 \u2014 Pfluger of Texas."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "REP. FLETCHER",
+    "confidence": "high",
+    "evidence": "'I want to thank my friend from Texas, Congressman Pfluger' and 'in Houston and across the state of Texas' \u2014 matches roster evidence for Fletcher."
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. B. CARTER",
+    "confidence": "high",
+    "evidence": "'Like Congressman Pfluger, my family was directly impacted by the Camp Mystic flooding' \u2014 Buddy Carter, whose granddaughters were at the camp."
+   },
+   {
+    "cluster": "UNASSIGNED",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "A single one-word 'Aye' during a roll call vote; no identifying content."
+   }
+  ],
+  "notes": "SPEAKER_07's first turn contains an embedded chair line ('The gentleman is recognized.') and SPEAKER_06's first turn ('Does anyone seek recognition on the bill?') is a chair utterance \u2014 both are likely brief bleed-through of Chairman Guthrie into member clusters, not separate speakers. SPEAKER_04 is most plausibly Rep. Veasey (Tarrant County, TX), who is not on the roster, so left UNKNOWN. Several one-word 'Aye' turns (SPEAKER_07, SPEAKER_13, SPEAKER_15, UNASSIGNED) are roll-call responses and are weak evidence for those cluster identities."
+ },
+ "turns": [
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 903.336,
+   "end": 1054.985,
+   "text": "Go take your seat. The committee will come to order. The chair recognizes himself for an opening statement and thanks everyone for being here today as we prepare to consider two bills that would strengthen our ever important public safety communications infrastructure. Many of us is a natural disasters up close and personal in our districts and our constituents deserve the best version of the infrastructure alert systems we are considering today. In moments of crisis, every American must be able to trust that our networks are strong and reliable. FirstNet is a central part of that mission, and that's why I'm looking forward to advancing the bipartisan First Responder Network Authority Reauthorization Act today. That's why it's so important that we remove the legislation ambiguity currently plaguing the program while preserving the importance of the FirstNet board and the voices of first responders. Since our hearing and markup in the beginning of February, we have worked tirelessly with first responders and public safety officials to incorporate wide-ranging edits and technical assistance to make this bill as strong as possible. We have run a very open process and are truly appreciative of their efforts to engage with us and find common ground wherever possible in this reauthorization. I would also like to thank the sponsors of the bill, Representatives Dunn from Florida and McClellan from Virginia, for their leadership and commitment to improving accountability, reliability, and transparency in the FirstNet program. Our markup today also includes the Mystic Alert Act led by Representative Pfluger, which will facilitate the use of satellite alerts to quickly convey information about potential threats in areas where traditional cell service may not be available. We've had multiple members of this committee, including my friend Mr. Pfluger from Texas, but also Buddy Carter from Georgia, who experienced firsthand the horrific events last summer. That's why I'm glad we've been able to advance this bill today. On so many issues, the Energy Commerce Committee is the place where we're able to work in a bipartisan way and advance strong, competent legislation. So I want to close by thanking my good friend, the ranking member, Pallone, and I want to thank your staff working closely with us to advance these joint priorities. I thank you and I will yield back and I now recognize the gentleman from New Jersey, Representative Pallone for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1055.665,
+   "end": 1184.475,
+   "text": "Thank you Chairman Guthrie. I'm pleased the committee is marking up two public safety communication bills this morning. The looming sunset of the first responder network authority which is set to expire in less than one year is one of the most urgent communications issues that we face right now. That is why for years I have advocated for committee action to preserve FirstNet, which has become a critical tool for public safety professionals and first responders in its first decade in operation. That is why I support H.R. 7386, the First Responder Network Authority Reauthorization which addresses the February 2027 sunset by reauthorizing the authority for 10 years. Extending the FirstNet authority means that millions of law enforcement, fire, emergency, medical, and other first responder users will maintain access to the nationwide public safety broadway network as it stands today. The bill also expands public safety's representation on the FirstNet board so the FirstNet users have multiple seats at the table. This will give public safety professionals and volunteers on the ground protecting our communities each day more opportunity to steer the FirstNet authority and nationwide public safety broadband network in the direction that best serves first responders. While the FirstNet Authority's work has been positive for public safety, it's clear that the original law that created FirstNet contains structural deficiencies that at times open the door to waste and mismanagement. These issues have been detailed at length in various Commerce Department Office of Inspector General reports over the years. In response to those issues, the bill in Ames v. Forrest today makes important reforms to increase transparency and accountability at the FirstNet Authority for the benefit of FirstNet users across the country. And I want to commend Representatives Dunn and McClellan for their bipartisan leadership on this important legislation and urge my colleagues to support it today. And I also support the second bill passage of H.R. 7022, the Mystic Alerts Act. And I appreciate the work of Representatives Fletcher and Pfluger on this legislation to expand access to emergency alerts. And thank you, Mr. Chairman. I yield back the balance of my time."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1184.835,
+   "end": 1203.782,
+   "text": "Thank you. The gentleman yields back. The chair reminds members that pursuant to the committee rules, All members' opening statements will be made part of the record. Are there further opening statements? Gentlemen from Florida, you're recognized for three minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1204.102,
+   "end": 1375.182,
+   "text": "Thank you, Mr. Chairman. I move to strike the last word on H.R. 7386. Thank you, Mr. Chairman. I urge my colleagues to support the Bipartisan First Responder Network Reauthorization Act and I thank Representative McClellan for co-leading this legislation with me. I'd also like to note that this bill has support from 16 public safety organizations that demonstrate broad support for the legislation among our first responders. Chairman Guthrie, I'd like to ask for unanimous consent to submit into the records that report. Thank you. FirstNet is not just a network, it is the backbone of public safety communications in this country. When Congress first established the first responder network, the objective was clear, build a preemptive network for first responders that they could rely on. These brave men and women the ones who step forward or others step back, who risk their lives to protect our communities deserve nothing less than a resilient communication system. They depend on this network every day at every kind of emergency. FirstNet's authority is set to expire at the end of this year. Without action, this Congress, we put at risk a network that our first responders rely on to save lives. The bill before us extends that authority through September 30, 2037, giving FirstNet the long-term certainty it needs to plan ahead and continue investing in this critical infrastructure. FirstNet is especially essential for communities such as my home state in Florida. It plays a critical role in preparedness, response, and recovery when disasters strike. My constituents understand all too well. how devastating the impact of hurricanes and tropical storms can have on our communities and our communications. Over the past eight years, the Panhandle has endured four major hurricanes, most recently Helene, and most devastatingly, Hurricane Michael. In those moments when lives are on the line and every second counts, reliable communication should not be in question. I just want to take a moment to thank the brave men and women across the country for their service and sacrifice, and a special thank you to Walton County's very own Sheriff Michael Atkinson for his leadership and dedication to FirstNet keeping our communities safe. Our first responders have never stopped showing up for us. It's long past time we showed up for them. Thank you, Mr. Chairman, for your work on this priority, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1376.069,
+   "end": 1381.95,
+   "text": "Thank you for your work. The gentleman yields back, and the chair recognizes Ms. Matsui for three minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1382.71,
+   "end": 1531.88,
+   "text": "Thank you very much, Mr. Chairman. Today's markup reauthorizing FirstNet is an important step forward for public safety. I'm happy we reached this point through a strong bipartisan process. FirstNet has made a real difference for first responders across the country. We see the impact clearly in my district. From downtown Sacramento to the California Delta, our firefighters, EMTs, and law enforcement are responding to wildfires that move fast, floods that threaten communities, and disasters that can knock out local infrastructure in a matter of minutes. They need priority service, strong coverage, and a network that performs when conditions are at their worst. When those calls come in, when evacuations are underway, and when crews are coordinating across agencies, a reliable connection is more than a convenience. It is essential to keeping people safe. FirstNet's mission remains just as important today as when Congress first created it, and I want to recognize the bipartisan work that's gone into improving this bill. We're protecting what works and fixing what doesn't. We're ensuring FirstNet is working as intended and delivering real value for public safety. That means strengthening oversight and accountability. Congress and the public deserve a clear picture of how funds are being spent, where their commitments are being met, and whether public safety goals are truly being achieved. It also means making sure the benefits of FirstNet reach all communities, including the rural and hard-to-serve areas that too often get left behind. And that's why I'm glad this bill places FirstNet under NTI's direct control while preserving flexibility for FirstNet authority to set strategic priorities and deploy emergency responses. These guardrails improve accountability while respecting the expertise of our public safety community. And importantly, now that Congress finally has access to the FirstNet contract, we've better positioned to provide the rigorous oversight this program deserves. That access helps Congress verify investments, track performances, and keep FirstNet on the right path. That's how we make sure this program remains worthy of the trust that first responders and the public have placed in it. I want to thank my colleagues on both sides of the aisle. the work on this bill and look forward to working together as we move it forward. With that, Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1532.281,
+   "end": 1545.837,
+   "text": "Thank you. The gentlelady from California yields back for their further opening statements. Seeing no further opening statements, the Chair calls up H.R. 7386 and asks the Clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 1547.827,
+   "end": 1559.997,
+   "text": "H.R. 7386, a bill to amend the Middle Class Tax Relief and Job Creation Act of 2012 to reauthorize the First Responders Network Authority and for other purposes."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1560.477,
+   "end": 1572.867,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point, so order. Does anybody seem to be recognized on the bill? For what purpose does a gentleman from North Carolina seek recognition?"
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 1573.148,
+   "end": 1573.768,
+   "text": "Speak on the bill."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1573.908,
+   "end": 1575.95,
+   "text": "You are recognized for five minutes to speak on the bill."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 1576.311,
+   "end": 1779.038,
+   "text": "Thank you and good morning to everyone. I am thrilled to be here to support Representative Dunn and Representative Fluger's important life-saving public safety bills that are before us, including the First Responder Network Authority Reauthorization Act and the Mystic Alerts Act, a bill to kick-start satellite transmission of wireless emergency alerts. It's been a long process to get to where we are today. Over the last several months, we've heard from multiple panels of witnesses. who shared their expertise and experience with FirstNet and provided input on how this legislation would improve the network and ensure it operates in the best interest of public safety. Their testimony helped shape the original text of the FirstNet reauthorization bill. Since our legislative hearing in January, we have been engaged in open negotiations with public safety organizations and other stakeholders to address concerns and incorporate recommendations. Multiple drafts were shared back and forth as we continued to improve this legislation. I'd like to thank the public safety organizations that came to the table to help define the board's continued influence over the future of this network. Your participation helped us improve this legislation. To those who still oppose this legislation because they believe the only path forward for reauthorization is a clean reauthorization with no reforms and to strike the sunset date and remove congressional oversight and review forever. That was never on the table or an appropriate path forward. This legislation strikes an important balance that explicitly outlines and preserves the board's role in determining the needs of public safety and the strategic direction of the network, while ensuring the proper and responsible oversight of the network and the reinvestment of funds. We heard directly from NTIA's public testimony that they rely on the board to provide crucial expertise and direction on the needs of public safety. This legislation preserves that existing relationship and goes even further to strengthen public safety's voice by requiring two additional seats on the board to be dedicated to public safety. I firmly believe this legislation will pave the way for a stronger and more resilient first responder network authority. Mr. Chairman, I'd also like to thank my colleagues across the aisle. We have worked very closely together. I think this is the most bipartisan piece of legislation I've worked on this Congress. And I want to particularly thank Representative McClellan for her hard work and her expertise. She brought so much experience to the table. She has been invaluable in this process from day one. And without her engagement and input and hard work, we would not be where we are today. So thank you, Representative McClellan. I also want to thank our ranking member Ms. Matsui for her engagement and our ranking member Mr. Pallone. I'm going to hear about that, Mr. Pallone. But once you're chairman, you're always a chairman, right? But I want to thank the Matsui and Plone teams. Their staff worked with us tirelessly, weekends, nights, side by side, to really committed to making this legislation better. And I think that's really important to point out and emphasize and celebrate. And look forward to reauthorizing reauthorizing the First Responder Network Authority. I look forward to moving this forward today, and I thank all of our committee members for your participation. And with that, Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1779.718,
+   "end": 1792.464,
+   "text": "Thank you. The gentleman yields back. The Chair recognizes the gentlelady from Virginia to speak on the... I'll tell you, we can call your amendment, then everybody who wants to speak on the bill can speak to the amendment. Okay. For our purposes, the gentlelady from Virginia seek recognition."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 1792.704,
+   "end": 1798.167,
+   "text": "I have an amendment in the nature of a substitute at the desk, label ANS underscore 04. Great."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 1799.013,
+   "end": 1807.026,
+   "text": "The clerk will report the amendment. Amendment in the nature of a substitute to HR 7386."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1807.086,
+   "end": 1812.194,
+   "text": "Without objection the reading of the amendment is dispensed with and the gentlelady is recognized for five minutes in support of the amendment."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 1812.389,
+   "end": 1982.416,
+   "text": "Thank you, Mr. Chairman. This amendment reflects extensive bipartisan work with Dr. Dunn, our colleagues, and most importantly, the public safety community. At its core, we have a simple but critical goal, making sure that the FirstNet network continues to work for the men and women who rely on it in life or death situations. First, this amendment strengthens public safety's role on the FirstNet Authority Board by increasing the minimum number of board members who are public safety professionals to five and staggering board terms to ensure continuity in leadership. It also gives the board a more meaningful role in selecting the director of FirstNet by formalizing its duty to provide a list of qualified candidates to NTIA from which NTIA will choose. Second, it reinforces accountability while avoiding unnecessary delays. The amendment ensures that the board will review and consult on the business continuity and disaster recovery plan, which is critical to ensuring rapid network restoration during emergencies. At the same time, it clarifies that FirstNet may carry out key operational and strategic functions without prior NTIA approval, addressing a key concern of the public safety stakeholders that bureaucratic delays could hinder timely decision-making. Importantly, this flexibility is paired with accountability by requiring NTIA to respond within 60 days to FirstNet recommendations on reinvestment and task orders. We heard clearly from first responders that they need a network that is reliable, resilient. and able to adapt quickly in emergencies. This amendment delivers on that goal by strengthening accountability while preserving the flexibility FirstNet needs to operate in real time. It ensures that public safety voices remain at the center of decision-making, improves coordination and transparency, and removes unnecessary barriers that could slow down action when every second counts. Just as importantly, this amendment reflects a thoughtful bipartisan compromise. We worked through areas of disagreement, listened to the stakeholders, and made targeted changes to ensure the bill supports FirstNet's mission without creating unintended consequences. As emergencies become more frequent and complex, the importance of this network continues to grow. And this legislation helps ensure FirstNet remains strong, responsive, and ready to meet those challenges. This is a good bill, and this amendment makes it even better. I'd like to thank Dr. Dunn for his partnership on this important legislation, and I urge my colleagues to support the amendment in the nature of a substitute and the underlying bill, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1982.676,
+   "end": 1989.3,
+   "text": "Thanks. The gentlelady yields back, and the Chair recognizes Dr. Joyce from Pennsylvania for five minutes to speak on the amendment."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1989.48,
+   "end": 2151.132,
+   "text": "Thank you, Mr. Chairman. FirstNet is a critical component of public safety communications in the district that I represent in Pennsylvania. It is an incredibly rural district, but not just rural districts in Pennsylvania benefit from FirstNet. FirstNet provides first responders the ability to respond to emergency situations throughout the United States with the most effective communication system that is possible. In an emergency, we all know there's no time to waste. First responders across the country know the grave consequences that can happen when a 911 call is dropped or communication systems fail in the seconds that matter the most. at Shade Gap Volunteer Fire Company in Huntington County, Pennsylvania, firefighters utilized the FirstNet system to save lives. Before the FirstNet system tower was installed in 2022, firefighters faced dropped 911 calls that were difficult to hear even when they did come through, or sometimes the phone calls did not come through. There are cases when individuals had to drive just to allow their 911 call to be received. Shade Gap Volunteer Fire Company President Tanner Locke said that with first net coverage in their area, firefighters have not had one single dropped 911 call since 2022. That's right, not one single drop 911 call. The FirstNet upgrade has allowed first responders to respond to emergencies when we all know that time is of the essence. In the previous subcommittee hearing on this important piece of legislation, I questioned witnesses on the transparency of the FirstNet contract and, specifically, its rural build-out. We must focus on transparency of the contract between the federal government and AT&T to ensure that areas like Huntington County, Pennsylvania, are not being left behind as deployment of this critical infrastructure accelerates. The provisions that are included in H.R. 7386, the First Responder Network Authority Reauthorization Act, will strengthen this essential program. By providing NTIA with the means necessary to conduct oversight and requiring detailed reporting on the performance of the FirstNet contractor, Congress can ensure that transparency and accountability are at the center as we continue to invest in public safety communications infrastructures in the United States. I urge all of my colleagues to support this important legislation, and Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2151.432,
+   "end": 2158.153,
+   "text": "The gentleman yields back. Is there a discussion on the Democrat side? The gentlelady from Michigan seeks recognition to speak on the amendment."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 2158.193,
+   "end": 2318.738,
+   "text": "Thank you, Mr. Chair. I move to strike the last word. Thank you. I want to thank Representatives Dunn and McCullen for their bipartisan leadership on this bill, as well as Chair Guthrie and Ranking Member Pallone for their work to move this important bipartisan legislation forward. FirstNet is absolutely essential to public safety in Michigan and across the country. It's a lifeline for first responders, many of whom we see in this room, so thank you for being here. In my district, fire departments, police departments, EMS, and the University of Michigan rely on FirstNet every day. Close to a thousand public safety agencies across Michigan use FirstNet. In my district alone, there are more than 10,000 FirstNet subscribers. And across the country, the network now supports over 7 million connections and covers 3 million square miles. FirstNet has proven its value time and time again during severe weather, large-scale disasters, and other operations and emergencies. When everything else fails, reliable and resilient communication can save lives. And that's why Congress has had a responsibility to ensure FirstNet continues to serve public safety first and foremost. I believe reauthorizing FirstNet is critical and necessary. Extending FirstNet's authority through 2037 ensures stability while we build on its success. And as we do so, we are working together to ensure proper safeguards are in place to preserve an independent voice for first responders in how the network is governed and operated while maintaining new oversight authority under NTIA. I believe the bill before us with the hard work of our two co-leaders strikes that balance. FirstNet's public-private partnership and self-sustaining funding model has driven innovation, expanded coverage, and we must preserve that progress while continuing to assure accountability, fair competition, and continued modernization. I look forward to working with my colleagues on both sides of the aisle to get this to get FirstNet reauthorized now and get it right. We have incorporated lessons we've learned since its creation to ensure we are prioritizing public safety while strengthening resiliency and modernization. I urge my colleagues to support this legislation, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2319.395,
+   "end": 2328.057,
+   "text": "The Chair will recognize the gentleman from Idaho for five minutes to speak on the amendment."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 2328.117,
+   "end": 2382.74,
+   "text": "Thank you, Mr. Chairman. This is actually to the underlying bill. The gentleman is recognized. Thank you, Mr. Chairman. I thank my colleagues for bringing this forward and certainly recognize the importance of it. I do want to go on record, however, just pointing out that the Office of Inspector General in a recent audit did show a number of what they call critical reports. And again, this is incredibly important to proceed with, and so I intend on supporting it. But as sometimes privately owned entities with government funding can do, there sometimes is a lack of accountability. And I just want to go on the record by saying, We need to be assured that these goals are being met, and I don't want to lose sight of the overall need for accountability. That said, I will be supporting the bill, but wanted to go on record with that. Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2383.38,
+   "end": 2388.823,
+   "text": "The Chairman yields back. The Chair recognizes the gentleman from Florida for five minutes to speak on the amendment."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 2390.204,
+   "end": 2464.845,
+   "text": "Thank you, Chairman. During hurricanes, flooding, fires, even freezes in Central Florida, reliable communication is critical for our brave first responders to be able to save lives. Congress stepped up after 9-11 to create the first net system with spectrum sale proceeds with an audacious goal that every community, no matter how rural or urban, has access to dependable communications. Every American deserves that protection. I had contacted a lot of our local Central Florida law enforcement agencies and emergency response agencies. We see all three of our counties and all of our major cities in the region. from Osceola and Orange to Poe County and all of our city's support and are utilizing this program. From our Osceola County Emergency Manager Bill Litton, he had mentioned We have a good experience with the service and the resources from FirstNet that they can provide our county pre and post disaster, and went on to mention that FirstNet had added two additional towers to the area. We heard in committee testimony about billions of dollars in new investment provided by the provider AT&T. This is a key public-private partnership, and I'm proud to support this 10-year reauthorization, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2465.86,
+   "end": 2474.504,
+   "text": "Jim O'Neill's back, the Chair will recognize, anybody on the Republican side seeking recognition? Someone from Texas seeking recognition to speak on the amendment, you're recognized for five minutes."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_04",
+   "confidence": "low",
+   "start": 2474.604,
+   "end": 2538.601,
+   "text": "Thank you, Mr. Chairman. In my district, FirstNet is not some abstract policy, it's daily necessity. Local first responders rely on FirstNet every day to maintain secure, reliable communication during emergencies, natural disasters, and major incidents. In Tarrant County, FirstNet also plays an important role in supporting the District Attorney's Office by ensuring smooth coordination with law enforcement and public safety partners, particularly during high-risk operations and large-scale investigations. I want to also recognize the strong role of the private sector partnering support FirstNet in our region. Their ongoing investment, local engagement, and commitment to public safety have made a meaningful difference for first responders in the broader community in North Texas. The reliability, priority, and that FirstNet provides directly enhances public safety outcomes in my district. And I appreciate the continued focus on strengthening and sustaining this network for those who protect our communities. I look forward to supporting this bill for everyone back home in my district. I yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2538.881,
+   "end": 2545.884,
+   "text": "Chairman yields back. Is there further or is there a regular gentleman from California recognized? Dr. Reeves is recognized for five minutes to speak on the amendment."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 2546.404,
+   "end": 2710.51,
+   "text": "Thank you, Mr. Chairman. As an emergency medicine physician, also trained in disaster aid. I can't stress enough how FirstNet is a lifeline. It's not just a program, it's a lifeline. It's the difference between chaos and coordination when disaster strikes, especially in rural and underserved communities like those I represent in the Coachella Valley and Imperial Valleys. It's the difference between getting the information that first responders need to do their jobs safely versus people dying because they don't have the speed and the coordination and the assistance and the help from our heroes who are putting themselves in harm's way in order to save lives. In my district, we face wildfires, extreme heat, and poor air quality events that threaten lives and overwhelm local response systems. We're right on top of the San Andreas Fault, so we're always vigilant of the big one, the big earthquake that may arise. Already in the month of March, our temperatures are about 116 degrees, about 20 degrees above the average. During these type of emergencies, when traditional networks become congested or fail, FirstNet ensures that our firefighters, EMTs, and law enforcement officers stay connected so that they can save lives. That's why I have consistently supported the reauthorization of FirstNet since its earliest consideration in the subcommittee. I've pushed for continued investment in network reliability, rural coverage, and deployable assets so that no community is left behind when it matters most. But our work is not done. As we look ahead, we must ensure FirstNet keeps pace with evolving threats and technologies. we have to make sure that all of our communities have access to FirstNet and other type of programs like this where first responders can be guaranteed and feel secure and confident and they can trust in their communication systems when all hell breaks loose. That means strengthening coverage gaps, improving interoperability and ensuring equitable access for all first responders whether they serve in dense urban centers or in remote desert communities like mine. Reauthorizing FirstNet is about preparedness and resilience. It's about protecting the men and women who risk their lives to protect us. So I urge my colleagues to support this legislation and reaffirm our commitment to the safety of our communities and of our first responders. I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2711.037,
+   "end": 2739.137,
+   "text": "Chairman Yeo's back, are there any speakers on the Republican side wish to speak on the amendment? Seeing none, Mr. Carter from Louisiana recognized for five minutes to speak on the amendment. Mr. Carter, are you trying to get your, are you trying to call up, Okay. Go off the cuff."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 2747.719,
+   "end": 2838.711,
+   "text": "We'll just strike the last word. I proudly represent Louisiana's 2nd congressional district. And in my home state, we know all too well how devastating natural disasters like hurricanes and flooding can be to our communities. That's why having reliable public safety communications and resilient infrastructure is essential to protecting lives and ensuring effective emergencies responses. Public safety stakeholders in Louisiana and across the country have called on Congress to reauthorize the federal net, the first net authority, so first responders have the tools they need to protect and to serve our communities effectively and efficiently. That's why I support Representative McLennan and Dunn's bipartisan First Responder Network Authority Reauthorization Act, which would extend this critical communication resource for our first responders. We must ensure that our communities are prepared and well-equipped to respond to disasters or emergency strike, especially our rural and underserved communities, which may lack modern infrastructure and can be hard to reach during natural disasters. Reauthorizing FirstNet is good for public safety and support the first responders, the hard work, the commitment that they do in districts like mine. I call on my colleagues to join me in voting yes for this critical bipartisan legislation. Thank you, Mr. Chairman. I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2838.831,
+   "end": 2876.954,
+   "text": "Thank you for yielding back. And that's why I still get a paper ticket before this is a backup. This is a backup. Any further recognition for speak on the amendment? Seeing none. There's no further discussion. The vote occurs on adopting the amendment in the nature of a substitute. We'll do this by voice and then final passage. So if there's no further discussion, the vote occurs on the amendment in the nature of a substitute. All those in favor say aye. Aye. All those opposed, no. The ayes have it and the amendment is agreed to. The question now occurs on adopting HR 7386 as amended. A roll call vote has been requested and the clerk will call the roll."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 2878.775,
+   "end": 3011.51,
+   "text": "Mr. Latta. Mr. Latta records his aye. Mr. Griffith. Mr. Griffiths records his aye. Mr. Bilrakis. Mr. Bilrakis records his aye. Mr. Hudson. Mr. Hudson records his aye. Mr. Carter from Georgia. Mr. Carter from Georgia records his aye. Mr. Palmer. Mr. Palmer records his aye. Mr. Dunn. Mr. Dunn records his aye. Mr. Crenshaw. Mr. Joyce. Mr. Weber. Mr. Weber records aye. Mr. Allen. Mr. Allen records aye. Mr. Balderson. Mr. Fulcher. Mr. Fulcher records aye. Mr. Fluger. Mr. Fluger records aye. Ms. Harshbarger. Ms. Harshbarger records aye. Ms. Miller-Meeks. Ms. Miller-Meeks records aye. Ms. Kamik. Mr. Obenorty. Mr. James. Mr. Bents. Mr. Bents records aye. Ms. Houchin. Ms. Houchin records aye. Mr. Frey. Mr. Frey records aye. Ms. Lee. Ms. Lee records aye. Mr. Langworthy. Mr. Langworthy records aye. Mr. Kane. Mr. Ruley. Mr. Ruley records aye. Mr. Evans. Mr. Evans records aye. Mr. Goldman. Mr. Goldman records aye. Ms. Fedorchek. Ms. Fedorchek records aye. Mr. Palone. Aye. Mr. Palone records aye. Ms. DeGette. Aye. Ms. DeGette records aye. Ms. Schakowsky. Aye. Ms. Schakowsky records aye. Ms. Matsui. Aye. Ms. Matsui records aye. Ms. Castor. Aye. Ms. Castor records aye. Mr. Tonko."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 3011.75,
+   "end": 3011.85,
+   "text": "Aye."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3012.55,
+   "end": 3018.975,
+   "text": "Mr. Tonko records aye. Ms. Kelly. Sorry. Ms. Kelly records aye. Ms. Clark."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 3019.836,
+   "end": 3019.916,
+   "text": "Aye."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3020.436,
+   "end": 3083.689,
+   "text": "Ms. Clark records aye. Mr. Ruiz. Aye. Mr. Ruquez records aye. Mr. Peters. Mr. Peters records aye. Ms. Dingell. Ms. Dingell records aye. Mr. Vesey. Mr. Baragon. Ms. Baragon. Mr. Soto. Mr. Soto records aye. Ms. Schreier. Ms. Schreier records aye. Ms. Traian. Ms. Traian records aye. Ms. Fletcher. Ms. Fletcher records aye. Ms. Acasio-Cortez. Ms. Acasio-Cortez records aye. Mr. Auchincloss. Mr. Auchincloss records aye. Mr. Carter from Louisiana. Mr. Carter from Louisiana records aye. Mr. Menendez. Mr. Menendez records aye. Mr. Mullen. Mr. Mullen records aye. Mr. Landsman. Mr. Landsman records aye. And then Ms. McClellan. Ms. McClellan records aye. Mr. Guthrie. Aye."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3084.209,
+   "end": 3088.813,
+   "text": "Mr. Guthrie records aye. Dr. Joyce. Aye."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3088.853,
+   "end": 3089.893,
+   "text": "Mr. Joyce records aye."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3090.894,
+   "end": 3092.135,
+   "text": "Anyone else? Mr. James."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3096.258,
+   "end": 3099.681,
+   "text": "He's not recorded. Mr. James. Aye."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3100.081,
+   "end": 3100.922,
+   "text": "Mr. Balderson."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3102.863,
+   "end": 3107.166,
+   "text": "Mr. Balderson is not recorded. Mr. Balderson is aye."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3107.727,
+   "end": 3112.11,
+   "text": "Any on the Democrat side? How's Ms. Clark recorded?"
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3118.436,
+   "end": 3123.079,
+   "text": "She's recorded as aye. Thanks."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3123.599,
+   "end": 3124.6,
+   "text": "Ms. Cammack? Aye."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3126.321,
+   "end": 3127.402,
+   "text": "Ms. Cammack recorded as aye."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3128.723,
+   "end": 3139.77,
+   "text": "I think there's somebody walking in the door right now. Give about 10, 15 seconds. Oh, wait."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3140.13,
+   "end": 3141.411,
+   "text": "Oh, yeah."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3141.931,
+   "end": 3145.474,
+   "text": "They got one more. Okay. They got Mr. Vesey coming."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3146.274,
+   "end": 3149.939,
+   "text": "How's Mr. Vesey recorded? He's not recorded."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3151.179,
+   "end": 3152.58,
+   "text": "He's not in the hallway, he won't go."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3154.28,
+   "end": 3155.24,
+   "text": "Mr. Vesey is aye."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3157.801,
+   "end": 3158.821,
+   "text": "The clerk will report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3166.723,
+   "end": 3170.484,
+   "text": "Chairman Guthrie, on that vote, there are 50 ayes and zero nos."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3172.284,
+   "end": 3190.064,
+   "text": "Sorry, 51 ayes. The ayes have it and the bill is adopted. All right, the chair calls up H.R. 7022 and ask the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3190.084,
+   "end": 3199.029,
+   "text": "H.R. 7022, a bill to provide for the transmission of emergency alerts by satellite and for other purposes."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3199.429,
+   "end": 3203.831,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point so ordered."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3205.552,
+   "end": 3207.333,
+   "text": "Does anyone seek recognition on the bill?"
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3208.66,
+   "end": 3211.022,
+   "text": "For what purpose does the gentleman from Texas seek recognition?"
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3211.863,
+   "end": 3214.284,
+   "text": "Mr. Chairman, I have an amendment in the nature of a substitute."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3214.985,
+   "end": 3215.886,
+   "text": "The clerk will report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3226.774,
+   "end": 3232.639,
+   "text": "Amendment in the nature of a substitute to H.R. 7022 offered by Mr. Fluger from Texas."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3233.213,
+   "end": 3237.914,
+   "text": "Without objection, reading the amendment as dispensed with, and the gentleman is recognized for five minutes in support of the amendment."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3238.094,
+   "end": 3366.014,
+   "text": "Well, thank you, Mr. Chairman. As many of you know, this is a personal issue for me. After the July 4th flooding that swept through Central Texas, including the All Girls Camp Mystic, where two of my daughters were attending, I knew that Congress had to act and had to act quickly to improve the redundancy and the reliability in the wireless emergency alert system to ensure that alerts reach families and first responders, even in the most challenging circumstances. H.R. 7022, the Mystic Alerts Act, is the result of these efforts, and this legislation ensures that during natural disasters that the wireless emergency alerts can still be delivered via satellite when traditional networks go down or service is unavailable. This need for improvement was reinforced during last year's Communications and Technology Subcommittee hearing, titled Legislative Improvements to Public Safety Communications in the United States. There, we heard from expert witnesses about the need to strengthen the WEA systems, and the risk when Americans lose access to alerts due to damage, overwhelmed, or nonexistent cellular infrastructure, especially in rural areas. The Mystic Alert Act would close these gaps by incorporating space-based mobile broadband into the wireless emergency alert system. And this amendment, in the nature of a substitute, incorporates technical assistance into the Mystic Alerts Act to ensure sound implementation of legislation with the WARN Act, as well as ensure that if a provider elects to transmit emergency alerts they may not impose a fee for that service. I'd like to thank my co-leads representatives Lizzie Fletcher and Mark Vesey from Texas who are familiar with this camp and the need for this and representative Buddy Carter who also had grandchildren that were at the camp and I'd like to thank them for working closely with my office with myself to advance this bipartisan but also common sense legislation. Their collaboration has been instrumental in advancing this effort and I think we owe it to the families that lost their lives to continue to do the best that we can and I think this legislation represents that effort. I urge my colleagues to support this important bipartisan legislation and yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3366.034,
+   "end": 3388.882,
+   "text": "The gentleman yields back and I'll speak for the committee to say our thoughts and prayers have been with you especially after what happened last 4th of July with you and your family and with Mr. Carter and his granddaughter and her family. I believe his granddaughter lost her cousin from the other side of the family and the Thoughts and prayers are with you. So, the gentlelady from Texas has recognized for five minutes to speak on the amendment."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 3389.503,
+   "end": 3665.016,
+   "text": "Well, thank you, Mr. Chairman. I want to thank you and Ranking Member Pallone for including the Mystic Alerts Act in today's markup, and I want to thank my friend from Texas, Congressman Pfluger, for his leadership and his commitment on this issue, as well as my other co-leads, Congressman Vesey and Congressman Carter, I'm really proud to work on this important bill in response to the devastating floods that swept through the Texas Hill Country last summer. And I think in Houston and across the state of Texas, we are still heartbroken. We are still grieving. There are still green ribbons on the trees in my neighborhood for the neighbors that we lost in the flood. There were 135 people who were killed in the floods and the destruction of communities all along the Guadalupe River last summer. And people across Texas, generations of Texans, have gone to the hill country in the summer for that little bit of breeze that you can get. And that slightly only slightly cooler weather. I spent my summers there growing up at a camp just down the river. And it's full of summer camps and church camps and campsites for families, family homes. Just so many generations of Texans have been in this beautiful and majestic part of our state. And last summer it became a place of an unthinkable tragedy. And as I said we're still trying to put the pieces back together. Some of those pieces will never be put back together and the loss to the families that I represent is just incalculable. But I think this bill is a small but important way to provide a meaningful response. And it's a bipartisan effort to respond to these devastating floods and to learn from this tragedy and to try to mitigate some of the pain and loss that our communities felt for communities across the country so that they don't have to go through the similar challenges in moments of emergency. And while there have been great strides that have been made in telecommunications, there are still large sections of our country that lack reliable and consistent cell service. And unfortunately, that's one of the challenges that we saw last summer, whether it is in some dense urban areas to rural communities, from camping spots to hiking trails, cell coverage is not always guaranteed. And especially in the Hill Country, reception is spotty and unreliable. While some parts in some major towns have good coverage, others do not. And in this time of heightened connectivity, a lack of cell service can make all the difference in receiving a life-saving emergency notification. So this bill addresses that communications gap. It requires the FCC to encourage mobile service providers to adopt satellite alerting capabilities for emergency alerts. The technology exists to notify people who lack cell service of these life-threatening emergencies, but not every carrier utilizes this technology. And everyone should be able to get these alerts, you know, whether it's through their traditional service or through this kind of emergency alerting coverage. No one should miss a life-saving emergency alert. because they don't have cell service. So, by encouraging mobile providers to adopt these capabilities, this bill helps ensure that emergency alerts can reach people no matter where they live, no matter what signal they have. And as I said earlier, this is a small but important way to learn a lesson from the tragedy in Texas last summer and to put the pain and the loss and the grief of the families that I represent and families across the state of Texas and across the country into action and to learn a lesson from what we saw. Nothing can bring back those that we lost in the flood, but we owe it to their survivors and to everyone we represent to do everything we possibly can to try to prevent another tragedy like the one that we saw last summer. And so I'm really glad to join Congressman Pfluger and Congressman Vesey and Congressman Carter in leading this effort. and I hope that everyone on the committee will join us in voting in favor of this bill. Thank you, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3665.336,
+   "end": 3670.438,
+   "text": "Thank you. The gentlelady yields back, and the chair will recognize Mr. Carter from Georgia for five minutes to speak on the amendment."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3670.478,
+   "end": 3672.218,
+   "text": "Mr. Chairman, I move to strike the last word."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3672.238,
+   "end": 3674.379,
+   "text": "The clerk is recognized to speak on the amendment."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3674.839,
+   "end": 3824.494,
+   "text": "Mr. Chairman, I rise in strong support of the Bipartisan Mystic Alerts Act introduced by Congressman Pfluger. Public safety is one of Congress's most serious responsibilities, and this bill addresses a clear and urgent gap in our emergency communications system. Like Congressman Pfluger, my family was directly impacted by the Camp Mystic flooding in Texas. It was a tragedy that demonstrated how quickly conditions can change and how devastating the consequences can be when people do not receive timely warnings. My twin granddaughters were at this camp. And for 10 hours, the longest 10 hours of my life, I didn't know what was going on. I didn't know if they were safe or if they weren't. They turned out to be safe, but unfortunately their nine-year-old cousin, Janie Hunt, succumbed to that flood and is now in heaven. While we have made real progress in delivering wireless emergency alerts, recent disasters have shown that alerts can fail when terrestrial networks are damaged, overloaded, or unavailable, precisely when people need them the most. The Mystic Alerts Act strengthens our emergency alerting framework by directing the FCC to establish standards and requirements that allow alerts to be delivered via satellite connectivity, ensuring redundancy when traditional networks are down. By incorporating satellite-based capabilities, this bill helps ensure emergency alerts can reach rural communities, disaster zones, and other hard-to-reach areas, improving resilience and saving lives during floods, wildfires, hurricanes, and other emergencies. This legislation honors the victims of the Camp Mystic flood, like Janie Hunt, by taking meaningful action to prevent similar tragedies and by making our emergency communication system more reliable, modern, and resilient. I commend Congressman Pfluger for his leadership and the other co-sponsors of this bill and the bipartisan approach. I urge my colleagues to support the Mystic Alerts Act. I thank you for your thoughts and prayers that have been extended to my family. This is something that you don't get over and we'll never get over it. but our family does appreciate this very much, the efforts of this Congress to address this situation. Thank you, Mr. Chairman, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3826.136,
+   "end": 3851.493,
+   "text": "Thank you. The gentleman yields back, and I think I can speak for the committee that our prayers are continuing for you and Mr. Pfluger's family and all the families in Mississippi. Are there any further speakers on the amendment? Seeing none, No further discussion, the vote occurs on the amendment in the nature of substitute. All those in favor shall signify by saying aye."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 3852.333,
+   "end": 3852.433,
+   "text": "Aye."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3852.593,
+   "end": 3864.696,
+   "text": "All those opposed, nay. The ayes have it and the amendment is agreed to. The question now occurs on adopting HR 7022 as amended and a roll call vote has been requested and the clerk will call the roll."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3866.436,
+   "end": 4061.706,
+   "text": "Mr. Latta. Aye. Mr. Latta votes aye. Mr. Griffith. Mr. Griffiths votes aye. Mr. Bilrakis. Mr. Bilrakis votes aye. Mr. Hudson. Mr. Hudson votes aye. Mr. Carter of Georgia. Mr. Carter of Georgia votes aye. Mr. Palmer. Mr. Palmer votes aye. Mr. Dunn. Mr. Dunn votes aye. Mr. Crenshaw. Mr. Joyce. Mr. Weber. Mr. Allen. Mr. Allen votes aye. Mr. Balderson. Mr. Balderson votes aye. Mr. Fulcher. Mr. Fulcher votes aye. Mr. Pfluger. Mr. Pfluger votes aye. Ms. Harshbarger. Ms. Harshbarger votes aye. Ms. Miller-Meeks. Ms. Kamik. Ms. Kamik votes aye. Mr. Olbernoti. Mr. Obernolte votes aye. Mr. James. Mr. Bentz. Mr. Bentz votes aye. Ms. Hauchen. Mr. Frey. Mr. Frey votes aye. Ms. Lee. Ms. Lee votes aye. Mr. Langworthy. Mr. Langworthy votes aye. Mr. Kane. Mr. Ruley. Mr. Ruley votes aye. Mr. Evans. Mr. Goldman. Mr. Goldman votes aye. Ms. Fedorchek. Ms. Fedorchek votes aye. Mr. Palone. Mr. Palone votes aye. Ms. DeGette. Ms. DeGette votes aye. Ms. Schakowsky. Ms. Schakowsky votes aye. Ms. Matsui. Ms. Matsui votes aye. Ms. Castor. Ms. Castor votes aye. Mr. Tonko. Mr. Tonko votes aye. Ms. Clark. Ms. Clark votes aye. Mr. Ruiz. Mr. Ruiz votes aye. Mr. Peters. Mr. Peters votes aye. Ms. Dingell. Ms. Dingell votes aye. Mr. Vesey. Mr. Vesey votes aye. Ms. Kelly. Ms. Kelly votes aye. Ms. Baragon. Ms. Baragon votes aye. Mr. Soto. Mr. Soto votes aye. Ms. Schreyer. Ms. Schreyer votes aye. Ms. Trayan. Ms. Trayan votes aye. Ms. Fletcher. Ms. Fletcher votes aye. Ms. Ecosio-Cortez. Ms. Ecosio-Cortez votes aye. Mr. Oshkoffosh. Mr. Ashton Claus votes aye. Mr. Carter, Louisiana. Mr. Carter, Louisiana votes aye. Mr. Menendez. Mr. Menendez votes aye. Mr. Mullen. Mr. Mullen votes aye. Mr. Landen. Mr. Landsman votes aye. Ms. McClellan. Ms. McClellan votes aye. Chairman Guthrie. Chairman Guthrie votes aye."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4062.006,
+   "end": 4064.728,
+   "text": "Is there anyone seeking recognition? General Eddy from Iowa."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4067.621,
+   "end": 4073.744,
+   "text": "Mr. Miller-Beekes votes aye. Dr. Joyce. Mr. Joyce votes aye."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4073.764,
+   "end": 4074.304,
+   "text": "Mr. Weber."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4076.545,
+   "end": 4084.868,
+   "text": "Mr. Weber votes aye. Ms. Houchin. Ms. Houchin votes aye. Mr. Evans. Mr. Evans votes aye."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4085.368,
+   "end": 4089.19,
+   "text": "Anyone on the Democrat side? Mr. James."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4090.35,
+   "end": 4094.238,
+   "text": "Mr. James not recorded. Mr. James, aye."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4094.579,
+   "end": 4101.809,
+   "text": "Anyone on the Democrat side? You have everybody. Seeing none. Anybody else to answer the roll? Seeing none, the clerk will report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4110.79,
+   "end": 4114.352,
+   "text": "Chairman Guthrie, on that vote, there were 52 ayes and zero nays."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4114.572,
+   "end": 4128.161,
+   "text": "The ayes have it, and the bill is adopted. Without objection, the staff is authorized to make technical and conforming changes to the legislation approved by the committee today. So ordered. Without objection, the committee stands adjourned."
+  }
+ ]
+}

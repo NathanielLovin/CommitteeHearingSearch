@@ -1,0 +1,1465 @@
+{
+ "key": "senate_finance071626",
+ "title": "Finance, 2026-07-16 (nomination hearing)",
+ "chamber": "senate",
+ "committee": "finance",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 16,
+ "n_turns": 152,
+ "n_speakers": 16,
+ "unknown_word_share": 0.0,
+ "roster": {
+  "people": [
+   {
+    "name": "Mike Crapo",
+    "label": "SEN. CRAPO",
+    "role": "chair",
+    "title": "Chairman, Senate Finance Committee",
+    "affiliation": "R-ID",
+    "evidence": "Well, thank you, Chairman Crapo, as well, Ranking Member Wyden, to all the members of the Senate Finance Committee."
+   },
+   {
+    "name": "Ron Wyden",
+    "label": "SEN. WYDEN",
+    "role": "ranking_member",
+    "title": "Ranking Member, Senate Finance Committee",
+    "affiliation": "D-OR",
+    "evidence": "And with that, I recognize Ranking Member Wyden for his opening remarks."
+   },
+   {
+    "name": "Steve Scalise",
+    "label": "LEADER SCALISE",
+    "role": "other",
+    "title": "House Majority Leader",
+    "affiliation": "R-LA",
+    "evidence": "we are honored today to have the Majority Leader Steve Scalise here to introduce Mr. Brooke."
+   },
+   {
+    "name": "Francis Brooke",
+    "label": "MR. BROOKE",
+    "role": "witness",
+    "title": "Nominee to be Deputy Secretary of the Treasury",
+    "affiliation": "Department of the Treasury",
+    "evidence": "We will first hear from Francis Brooke, who is nominated to be Deputy Secretary of the Treasury."
+   },
+   {
+    "name": "Erin Brown",
+    "label": "MS. BROWN",
+    "role": "witness",
+    "title": "Nominee to be Under Secretary of the Treasury for International Affairs",
+    "affiliation": "Department of the Treasury",
+    "evidence": "Our second nominee is Erin Brown. Ms. Brown is currently serving as counselor to the Secretary"
+   },
+   {
+    "name": "S. P. Kothari",
+    "label": "DR. KOTHARI",
+    "role": "witness",
+    "title": "Nominee to be Assistant Secretary of the Treasury for Economic Policy",
+    "affiliation": "Department of the Treasury",
+    "evidence": "We will then hear from S. P. Kothari, who is nominated to be Assistant Secretary of the Treasury for Economic Policy."
+   },
+   {
+    "name": "Hunter McMaster",
+    "label": "MR. MCMASTER",
+    "role": "witness",
+    "title": "Nominee to be Assistant Secretary of the Treasury for Financial Markets",
+    "affiliation": "Department of the Treasury",
+    "evidence": "Finally, we will hear from Hunter McMaster, who is nominated to serve as Assistant Secretary of the Treasury of Financial Markets."
+   },
+   {
+    "name": "Steve Daines",
+    "label": "SEN. DAINES",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-MT",
+    "evidence": "Senator Daines. Mr. Chairman, thank you. Congratulations to each of the nominees here today"
+   },
+   {
+    "name": "Mark Warner",
+    "label": "SEN. WARNER",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-VA",
+    "evidence": "Thank you, Senator Warner. Thank you, Mr. Chairman. You know, Mr. Brooke, I enjoyed our visit"
+   },
+   {
+    "name": "Sheldon Whitehouse",
+    "label": "SEN. WHITEHOUSE",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-RI",
+    "evidence": "Thank you, Senator Warner. And next is Senator Whitehouse."
+   },
+   {
+    "name": "Roger Marshall",
+    "label": "SEN. MARSHALL",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-KS",
+    "evidence": "Thank you, Senator Whitehouse. Senator Marshall. Thank you, Chairman, and welcome to our nominees."
+   },
+   {
+    "name": "Maggie Hassan",
+    "label": "SEN. HASSAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-NH",
+    "evidence": "Senator Hassan. Thank you, Mr. Chair and Ranking Member Wyden."
+   },
+   {
+    "name": "Marsha Blackburn",
+    "label": "SEN. BLACKBURN",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-TN",
+    "evidence": "Senator Blackburn. Thank you, Mr. Chairman. ... what we're hearing in Tennessee"
+   },
+   {
+    "name": "Elizabeth Warren",
+    "label": "SEN. WARREN",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-MA",
+    "evidence": "Thank you very much, Senator Warner. I'm Warren. Thank you, Mr. Chairman."
+   },
+   {
+    "name": "Catherine Cortez Masto",
+    "label": "SEN. CORTEZ MASTO",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-NV",
+    "evidence": "Senator Cortez Masto. Thank you. Thank you to the chair and ranking member."
+   },
+   {
+    "name": "Chuck Grassley",
+    "label": "SEN. GRASSLEY",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-IA",
+    "evidence": "Thank you, Senator Grassley. I just came across the hall from the last of the Judiciary Committee hearing"
+   }
+  ],
+  "presiding": "SEN. CRAPO",
+  "notes": "Diarization merged some recognition lines (e.g., 'Senator Daines' and 'Thank you, Senator Warner' appear in the Daines cluster) but Chairman Crapo presided throughout. The four nominees' one-word answers to the obligatory questions were also merged into the chair's cluster."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "SEN. CRAPO",
+    "confidence": "high",
+    "evidence": "Opens with 'The committee will come to order', introduces all four nominees, thanks Leader Scalise, runs questioning and closes the hearing \u2014 classic presiding chair pattern."
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "SEN. WYDEN",
+    "confidence": "high",
+    "evidence": "Speaks second after the chair with a critical opening statement on 'today's Trump nominees', then presses Brooke on the Trump audit immunity deal \u2014 ranking member's role and tone."
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "LEADER SCALISE",
+    "confidence": "high",
+    "evidence": "Single ~4-minute turn: 'thank you, Chairman Crapo... great to be over here in the Senate. We have some votes on the House floor... to introduce my friend, Francis Brooke.'"
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "MS. BROWN",
+    "confidence": "high",
+    "evidence": "Opening statement on international economic policy, then answers on the G20 presidency, China board of investment, and soybean purchase commitments \u2014 the Under Secretary for International Affairs nominee."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "MR. BROOKE",
+    "confidence": "high",
+    "evidence": "'honored to be here with you as the nominee for Deputy Secretary of the Department of the Treasury... thank Leader Scalise'; answers on Working Families Tax Cuts implementation and Trump accounts."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "DR. KOTHARI",
+    "confidence": "high",
+    "evidence": "Nominee for Assistant Secretary; 'long career as an academic at MIT and at the University of Rochester', 'I'm from MIT' on quantum computing, and discusses budget/deficit projections (economic policy)."
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "MR. MCMASTER",
+    "confidence": "high",
+    "evidence": "'nominee of Assistant Secretary for Financial Markets'; answers on financing the government at lowest cost, Treasury issuance, and strong capital markets."
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "SEN. DAINES",
+    "confidence": "high",
+    "evidence": "Turn begins with the chair's recognition 'Senator Daines' then 'Mr. Chairman, thank you'; digital assets/Genius Act questions, and yields to Senator Warner."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "SEN. WARNER",
+    "confidence": "high",
+    "evidence": "'Mr. Brooke, I enjoyed our visit'; references 'before my friend Senator Daines leaves', the Clarity Act, and AI \u2014 matches roster evidence for Warner."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "SEN. WHITEHOUSE",
+    "confidence": "high",
+    "evidence": "Single five-minute block on climate risk clobbering insurance, mortgage markets and systemic risk; Dr. Kothari later refers to 'climate change that Mr. Whitehouse talked about.'"
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "SEN. MARSHALL",
+    "confidence": "medium",
+    "evidence": "Follows Whitehouse in the member order; jokes about congressional baseball curveballs referring to 'Senator Marshall'/'Roger Marshall' self-deprecatingly, and presides briefly ('Mr. Chairman, you're just in time for me to yield back')."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "SEN. HASSAN",
+    "confidence": "high",
+    "evidence": "'Thank you, Mr. Chair and Ranking Member Wyden' matches roster evidence; asks her standard 'follow the law or the president's directive' question and cites her scams bill with Senator Scott."
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "SEN. BLACKBURN",
+    "confidence": "high",
+    "evidence": "'Thank you, Mr. Chairman... what we're hearing in Tennessee is that people are pleased with this' \u2014 verbatim match to roster evidence."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "SEN. WARREN",
+    "confidence": "high",
+    "evidence": "Sustained attack on Treasury handling of defaulted student loans and Social Security offsets, 'I'll be a no on you' \u2014 Warren's signature line of questioning."
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "SEN. CORTEZ MASTO",
+    "confidence": "high",
+    "evidence": "'Thank you. Thank you to the chair and ranking member' matches roster evidence; questions on China investment board and CFIUS."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "SEN. GRASSLEY",
+    "confidence": "high",
+    "evidence": "'I just came across the hall from the last of the Judiciary Committee hearing' \u2014 verbatim roster evidence; asks about Midwest agriculture/soybeans and federal debt management."
+   }
+  ],
+  "notes": "No cluster appears to be split across two speakers. SPEAKER_06 and SPEAKER_04 each begin with a fragment of the chair's recognition ('Thank you. Senator Daines.' / 'Thank you, Chairman.'), which is likely brief bleed-over from SEN. CRAPO, but the dominant speaker in each is the member named. SPEAKER_04 (Marshall) appears to preside for part of his block while the chair steps out."
+ },
+ "turns": [
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 1060.0,
+   "end": 1348.969,
+   "text": "The committee will come to order. Thank you to our nominees, Mr. Brook, Ms. Brown, Dr. Koltari, and Mr. McMaster for being here today. And congratulations on your nominations and thank you for your willingness to serve. This is an important and timely hearing for the Finance Committee. Less than two weeks ago, we marked the first anniversary of the Working Families Tax Cuts. Over the past year, the Treasury Department has worked expeditiously to implement the law's signature policies and to provide historic tax relief for working-class Americans. While each of you have been nominated for distinct roles, if confirmed, you will all oversee important work at the Treasury to implement these and other policies, with a shared goal to promote domestic investment and boost economic growth. We will first hear from Francis Brooke, who is nominated to be Deputy Secretary of the Treasury. The Deputy Secretary of the Treasury assists in development of policies in all aspects of the Treasury Department's activities. Mr. Brooke has an extensive record of public service, most recently as the Assistant Secretary for Treasury for International Trade and Development. as well as policy director to House Majority Leader Steve Scalise, and as a senior White House official during the first Trump administration. I'm confident this extensive background in government service has prepared him to support Secretary Besant in the execution of important Treasury priorities, including the ongoing implementation of the Working Families Tax Cuts. If confirmed, I look forward to working with him on promoting economic growth and delivering on the historic tax relief for all Americans. Next, we will hear from Aaron Brown, who is nominated to serve as Undersecretary of Treasury for International Affairs. If confirmed, Ms. Brown will manage a significant portfolio of international economic matters, including issues relating to global macroeconomic and financial developments, international financial regulation, and international trade and investment. In addition, she will oversee U.S. participation in international financial institutions and working groups. Given her background, she is well qualified to manage these issues. Most recently, Ms. Brown was Managing Director and Portfolio Manager at PIMCO, a global asset management firm. She's also held senior positions at UBS and Citigroup, among other firms. If confirmed, I look forward to working with her as we ensure American leadership in global markets. We will then hear from S. P. Kothari, who is nominated to be Assistant Secretary of the Treasury for Economic Policy. The Assistant Secretary For Economic Policy is the Department of Treasury's principal economist and advises on the economic effects of tax and budget policy. Dr. Kothari's robust experience in academia, government, and industry has well prepared him to provide this critical advice. Prior to his current government service, Dr. Kothari was the Gordon White Billard Professor of Accounting and Finance at MIT's Sloan School of Management. where he also served as Deputy Dean and Head of the Department of Economics, Finance and Accounting. From 2019 to 2021, Dr. Kothari served as Chief Economist and Director of the Division of Economic and Risk Analysis at the U.S. Securities and Exchange Commission. Prior to his tenure at SEC, he also held several roles in the private sector. If confirmed, I'm confident his expertise will serve him well at Treasury. Finally, we will hear from Hunter McMaster, who is nominated to serve as Assistant Secretary of the Treasury of Financial Markets. The Assistant Secretary oversees a complex portfolio related to financial markets, including federal debt, government credit, and lending policies. Mr. McMaster joins the government from the private sector, where he was previously head of trading at Key Square Group. He's also held positions at Morgan Stanley and Goldman Sachs, where he focused on foreign exchange and interest rate markets. Since last year, he's also served as counselor to the Secretary, as well as Director of Policy and Planning. I look forward to working with him, if confirmed, on policies to preserve the integrity and stability of the U.S. financial system. I want to thank all of you nominees again for your time. And with that, I recognize Ranking Member Wyden for his opening remarks."
+  },
+  {
+   "speaker": "SEN. WYDEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 1349.09,
+   "end": 1669.806,
+   "text": "Thank you very much, Mr. Chairman. Today, the committee considers an array of Trump nominees. Unfortunately, in my view, they simply aren't qualified. All four of today's nominees have been chosen to serve at the Treasury Department. That's the epicenter of the Trump administration corruption and self-dealing operation. Scott Besant at the helm. The first person I believe that I'm going to have questions for is S.P. Cut-3, an Assistant Secretary of the Treasury for Economic Policy. Earlier this year, he met with my staff on the committee, and they talked in some detail about what steps the Treasury Department took to assess the potential economic fallout of the Trump illegal war in Iran. This nominee told my staff stunningly that he was unaware of any analysis, none whatsoever by the Treasury Department, without any background on limiting the economic impact of a war the American people didn't want. So we had a nominee. We understood that he should have known about whether or not there'd been some preparation. He told the committee, none, no information about how you might limit the economic impact of the war. This became painfully clear when gas prices soared across the country to five, even six dollars a gallon. Prices remain high to this day and families are trying to make tough choices about whether they want to buy groceries or gas for the week. Any person nominated to serve in this role ought to have some idea of a plan to deal with the economic challenge, and particularly in my view, to rein in the Trump economic agenda of economic anarchy. But this nominee, over his own admission and at the Treasury Department, failed to do the bare minimum to protect the American people, and I have no reason this morning to believe that he would serve the country differently if confirmed. Next up is Francis Brooke, nominated to serve as the Deputy Secretary of the Treasury, second highest ranking position. Now, this individual is a long-documented Trump loyalist. He's already held numerous influential positions within the administration, but as far as I can tell, is unscathed by practical experience. He's been in the Treasury building for more than a year, serving as an acting deputy secretary since April. He was the number two person at Treasury when Donald Trump was granted his settlement for the now well-known $1.7 billion slush fund and immunity from tax audits. I find it hard to believe that Mr. Brooke had no knowledge of how the stunning display of corrupt self-dealing came to be. If confirmed, my own view is he would be a rubber stamp also for whatever corrupt schemes are being plotted at Treasury. Next up, Aaron Brown to serve as Undersecretary of the Treasury for International Affairs. We'll hear from. This person has a big job ahead of them, basically serving as the Treasury Department's top financial diplomat, coordinating with international partners on key matters. of trade and financial issues. Last year, the President made it his mission to embarrass the country on the national stage by slapping tariffs on most of the world. There was no discernible goal of a plan to help workers and families. The person in this position has to have the experience necessary to help rebuild our economic and trading partnerships and to do it from the ground up. I'm nothing short of skeptical that these qualifications are there as we assess Ms. Brown. Finally, Hunter McMaster is an Assistant Secretary for Financial Markets for consideration in this position. He's a Besant loyalist who previously worked as head of trading at the hedge fund Key Square. Between the war in Iran and Trump's terror of chaos, the first year and a half of the Trump presidency has in my view plagued our global markets with uncertainty. So I'm going to be listening today carefully to determine if Mr. McMaster will show Mr. McMaster, at the end of the table, I'm glad we have you there. We've got questions as well to assess your independence and judgment, which is an important certainty that's required to help these markets be confident about the Trump economic stance. I'll close with this. Donald Trump is not picking his nominees based on qualifications. are being well served to address the American people. He's picking them based on their willingness to enable and carry out essentially stonewalling at the expense of the American people. My own view is, with respect to evaluating these nominees going into this hearing, nothing shows me that they will be anything more independent than the predecessors who addressed these issues earlier. And I look forward to getting a chance to get into the questions, Mr. Chairman."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 1671.57,
+   "end": 1712.177,
+   "text": "Thank you. And in a moment, we will proceed to our nominee's opening statements. But before doing so, we are honored today to have the Majority Leader Steve Scalise here to introduce Mr. Brooke. And I will, after that, provide a short introduction for our other nominees. And, Majority Leader, thank you for honoring us and bringing some of the strength and wisdom of the House over here to us here in the Senate. We welcome you here. I have enjoyed working with you over the years and I know you've got a really busy schedule in the house that you had to break out of to get over here. We appreciate you taking that opportunity to do so. You may now introduce Mr. Brooke."
+  },
+  {
+   "speaker": "LEADER SCALISE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1713.166,
+   "end": 1937.598,
+   "text": "Well, thank you, Chairman Crapo, as well, Ranking Member Wyden, to all the members of the Senate Finance Committee. It's great to be over here in the Senate. We have some votes on the House floor, but it means a lot to be here for this moment. It's especially great to be here today to introduce my friend, Francis Brooke, who's been nominated by President Trump to be Deputy Secretary of the Treasury. I'm proud that a former member of my team has been given this honor, and I know Francis' wife, Caitlin, and his three children, Trip, Liddy, and Bobby, are equally proud of him. I'd like to share a few personal points about my friend Francis. I first met Francis not when he came to work on my team, but actually when he was volunteering on the congressional baseball team, alongside many of my colleagues and other staff. We all shared a lot of fun times on the baseball field, and little did I know at the time that he would end up being one of my most senior and trusted staffers. Before working on my staff, Francis was no stranger to Capitol Hill, having worked on both House and Senate staff. He then served in the first Trump administration in various roles, eventually serving as the deputy director of the National Economic Council under Larry Kudlow. After that, Francis joined my staff in 2021 when I was the Republican whip, and he stayed with me when I became the House Majority Leader. As my policy director, he managed my policy team and was instrumental in every legislative accomplishment the House had during that time. In early 2025, he left Team Scalise to head back into the Trump administration to serve as Assistant Secretary of the Treasury for International Trade and Development. While it was a loss for me and the rest of the Republican leadership, we were proud to see him move into this role at Treasury to help move our agenda forward alongside the rest of the great team that President Trump assembled. President Trump is delivering on his promises to cut taxes and regulations to make life more affordable for hardworking families and make it easier for small businesses to grow in increased wages for American workers. Secretary Besant and his team at Treasury have been at the tip of the spear when it comes to executing President Trump's economic agenda. So I was excited to see President Trump nominate Francis Brooke to be deputy secretary. I'm confident that with Francis as Secretary Besson's deputy, Treasury will continue the great work implementing our agenda, including the working families tax cuts, Mr. Chairman, that you alluded to earlier, a bill that was a top priority for all of us. In fact, most of the members of this committee supported that important piece of legislation that is delivering for American workers. Because he was a trusted advisor of mine, I'm familiar with Francis' work ethic and his professionalism. I can think of no better person to serve as deputy secretary, and I know that his experience in the House, Senate, and White House over at Treasury will yield a close working relationship with all the members of this committee as well as the entire Senate. I'm confident that President Trump made the right choice in nominating Francis Brooke to be Deputy Secretary and I appreciate Secretary Besson's leadership and the trust that he's placed in Francis. I urge the committee and the Senate to support Francis' nomination. Thank you again, Chairman Crapo, Ranking Member Wyden, and for all of the members of the committee. Appreciate the important work that you're doing here today, and I yield back."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 1938.468,
+   "end": 2115.514,
+   "text": "Thank you, Leader Scalise, for that introduction. Mr. Brooke, you are truly honored to have the Majority Leader come here to give you that introduction. We know that the House is eagerly awaiting for you to get back to the floor right now, so Mr. Leader, you're excused. And we, again, appreciate you being here with us this morning. I will now make a brief introduction of the other three nominees, beyond what I've already said in my opening statement, and then we will have the opening statements of our nominees. Our second nominee is Erin Brown. Ms. Brown is currently serving as counselor to the Secretary after a distinguished career in asset management. Before joining Treasury, she also held senior leadership positions, as I've indicated, at PIMCO and UBS Asset Management, following earlier roles at several leading investment firms. Her expertise in macroeconomics, markets, and global investment strategy has earned widespread recognition, including being named among Barron's 100 Most Influential Women in the United States Finance. She earned her bachelor's degree in economics from Georgetown University. Our next nominee is Dr. S. P. Kothari. Dr. Kothari currently serves as Senior Advisor at the Treasury Department and brings experience across government and academia and industry. He previously served as Chief Economist and Director of the Division of Economic and Risk Analysis at the Securities and Exchange Commission, as I've indicated, and spent many years at MIT's Sloan School of Management, where he later served as Deputy Dean. His career reflects deep expertise in economic analysis, financial regulations, securities markets, and corporate governance. Our final nominee is Hunter McMaster. Mr. McMaster currently serves as counselor to Secretary Besant and previously performed the duties of Assistant Secretary of Financial Markets. Before joining Treasury, he held senior roles in private sector, including at Key Square Group, Morgan Stanley, and Goldman Sachs, where he focused on foreign exchange and interest rate markets. He is a graduate of Washington and Lee University and a native of Columbia, South Carolina. To all of you, I consider you to be highly qualified. But before we proceed to your opening statements, I have four obligatory questions that we ask all nominees before this committee. We will begin as I ask these questions and just go down the line. You can simply answer. I hope your answers are yes. But first of all, let me say, actually, I hope your answers are no on some of these. But we'll just go right down the line. First, is there anything that you're aware of in your background that might present a conflict of interest with the duties of the office to which you've been nominated? Mr. Brooke. No, sir."
+  },
+  {
+   "speaker": "MS. BROWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2116.722,
+   "end": 2117.142,
+   "text": "No sir."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 2117.963,
+   "end": 2131.073,
+   "text": "No sir. No sir. Thank you. Secondly, do you know of any reason, personal or otherwise, that would in any way prevent you from fully and honorably discharging the responsibilities of the office to which you've been nominated? No sir."
+  },
+  {
+   "speaker": "MS. BROWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2131.694,
+   "end": 2132.094,
+   "text": "No sir."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 2132.735,
+   "end": 2147.117,
+   "text": "No sir. No sir. And third, do you agree, without reservation, to respond to any reasonable summons to appear and testify before any duly constituted committee of Congress, if you are confirmed? Yes, sir."
+  },
+  {
+   "speaker": "MS. BROWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2147.717,
+   "end": 2148.177,
+   "text": "Yes, sir."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 2148.638,
+   "end": 2158.524,
+   "text": "Yes, sir. Yes, sir. And then finally, do you commit to providing a prompt response in writing to any questions addressed to you by any senator of this committee? Yes, sir."
+  },
+  {
+   "speaker": "MS. BROWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2158.944,
+   "end": 2159.364,
+   "text": "Yes, sir."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 2159.845,
+   "end": 2169.927,
+   "text": "Yes, sir. Yes, sir. Thank you very much to each of you and we will now begin. Mr. Brooke, you may begin and we will then proceed down the line with your opening statements."
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2170.968,
+   "end": 2453.271,
+   "text": "Thank you. Chairman Crapo, Ranking Member Wyden and members of this committee, I'm honored to be here with you as the nominee for Deputy Secretary of the Department of the Treasury. I would like to thank President Trump for nominating me, and I would like to thank Secretary Besant for his confidence in me. I also want to thank the members of his committee and staff for meeting with me and sharing your views on the important issues facing our country. I would also like to thank Leader Scalise for his mentorship, friendship, and for introducing me today. Finally, I would like to thank my wife, Caitlin, who is here with me, as well as our three children and extended families for all of their love and support. I have dedicated my career to serving the American people. I have had the great fortune of working in both the House of Representatives and the Senate, as well as the White House. For the past year, I have served at the Department of the Treasury, working on a range of international financial and economic issues. It has been a great privilege to work to implement President Trump's international economic agenda and advance America's economic interests. If confirmed as Deputy Secretary, I look forward to continuing this work across the Department of the Treasury's broad array responsibilities both domestically and abroad. Strong financial markets and sound economic policies are essential to our country's future and the well-being of the American people. I want to highlight three priority areas for the Treasury Department if confirmed. The first priority is economic growth. For the U.S. economy to continue to prosper, economic policy needs to create a stronger investment environment that drives productivity and innovation. These policies include reducing government spending, eliminating red tape, advancing tax policy that rewards work and risk taking, and incentivizing savings with policies like Trump accounts. Together, these policies will create the conditions for investment in our country that increases productivity and grows the economy, delivering a better quality of life for all Americans. Thanks to the Working Families Tax Cuts, 97% of taxpayers received a tax cut this year, with those benefits being concentrated among low and middle income Americans. Additionally, the legislation strengthens investment incentives and U.S. competitiveness. Thanks to this legislation, along with deregulation across the economy, real wages are again rising and the United States is experiencing an investment boom. Second, we must continue reforming the international economic system so that it benefits the American people as well as our allies. In my current role under the Secretary's leadership, I am proud of the work we are doing to enhance the United States' competitiveness in international markets and to return international financial institutions to their core mission of supporting global financial stability, economic growth, and poverty reduction. We have also focused on leading internationally on setting open, secure, market-based standards that reward innovation protect intellectual property, and ensure that competition is not distorted by discrimination. Digital assets, stablecoins, tokenization, and new payment systems will help to shape the future of money. The United States should not consign itself to the sidelines while that future is built elsewhere. We should support innovation that cements the dollar's status as the reserve currency improves efficiency, expands access, and preserves the integrity of the financial system. And we should insist that new technologies meet our standards for transparency, security, and consumer protection. Finally, economic security is national security. We have rediscovered the wisdom of Alexander Hamilton that every nation ought to endeavor to possess within itself all the essentials of national supply. In addition to domestic policies, success in this regard also requires working with and pushing allies. Partnership with the United States is not a one-way option. It carries reciprocal obligations which have not always been upheld. On issues ranging from market access and fair treatment of American companies to alignment on supply chain resilience, technology security, and the rules governing strategic sectors, we have made meaningful progress. The United States remains the best economic partner in the world. To partner with the United States is to gain privileged access to the world's most important economic ecosystem, the world's deepest and most liquid capital markets, the world's most generous export market, the reserve currency that anchors international commerce and finance, and an open, competitive system whose people, institutions, capital formation, and culture of enterprise have repeatedly pushed the frontier of innovation and productivity. These advantages are not incidental. They are the product of rules, trust, scale, and shared commitments built over the past 250 years. I'm confident that the work the Treasury and the rest of the administration is currently engaged in is setting the stage for another 250 years of prosperity. Thank you for your time today, and I look forward to answering your questions."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 2454.012,
+   "end": 2455.393,
+   "text": "Thank you very much. Ms. Brown."
+  },
+  {
+   "speaker": "MS. BROWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2456.045,
+   "end": 2757.275,
+   "text": "Chairman Crapo, Ranking Member Wyden, and distinguished members of this committee, I am deeply grateful to President Trump for his confidence in me and his leadership in restoring an America First economic agenda that puts American workers, American industry, and American strength at the center of international economic policy. I am also grateful to Secretary Besant for his trust and his leadership. Before I begin, I would like to introduce my family. Seated behind me are my parents, my husband Chris, and our five-year-old son Declan, who is especially excited to come to the Senate today. Our younger son Paxton is only three years old and while he's with us in spirit, we thought it was best to spare the committee from an endless stream of why questions. For Chris and me, today is particularly meaningful. We actually met as students at Georgetown University just a couple of miles from here. After navigating the global markets in New York and Newport Beach, the opportunity to return to Washington in service to our country is deeply humbling. I come before you after more than two decades in global financial markets, most recently as serving as managing director and head of asset allocation at PIMCO, where my work focused on assessing geopolitical and macroeconomic risk, navigating periods of financial stress, and helping safeguard the retirement savings of millions of Americans during times of extraordinary uncertainty. Those experience reinforced a lesson that is central to this role, economic policy, is national security, and they're increasingly inseparable. For too long, however, the United States tolerated an international economic system that rewarded unfair trade practices, weakened American manufacturing, hollowed out critical supply chains, and advantaged strategic competitors at the expense of American workers. President Trump has changed that trajectory. Under his leadership, the United States is no longer accepting an economic decline as inevitable. We are rebuilding American industrial capacity, reasserting economic sovereignty, using our economic leverage to advance the interests of the American people. If confirmed, I will advance that mission with a focus on three core priorities. First, I will work to ensure fairness and reciprocity in the global trading system. The United States must no longer allow non-market economies to exploit open markets while shielding their own industries through subsidies, currency practices, forced technology transfer, and state-directed economic policies. If confirmed, I will focus on strengthening American supply chains and promoting Americans' economic statecraft. That puts the American workers and manufacturers first. Second, I believe maintaining the predominance of the U.S. dollar is central to American economic and geopolitical leadership. The dollar remains the world's reserve currency because investors trust the stability of American institutions, the rule of law, and the depth of our capital markets. Preserving dollar predominance is not simply an economic priority. It is a strategic national advantage that strengthens American influences, reinforces our sanctions regime, lowers borrowing costs, and underpins global confidence in the United States. To sustain that leadership in the digital age, the United States must lead responsibly in financial innovation while ensuring transparency, accountability, and national security protections. I support the efforts to ensure that the future of digital finance is anchored firmly in the United States and governed by American rules and values. Third, economic security is national security. Treasury plays a critical role in protecting the United States from illicit finance, safeguarding sensitive technologies and capital flows, and ensuring that American capital does not strengthen the military and strategic capabilities of our adversaries. If confirmed, I will work aggressively to strengthen our economic defenses and preserve America's financial and technological advantages. I also believe that the United States must lead international economic institutions with clarity and purpose. Institutions such as the IMF and the World Bank should serve the cause of stability, transparency, and market reform, not subsidize unsustainable lending practices or increase dependence on strategic competitors. The American people deserve an international economic policy that prioritizes their prosperity, their security, and their future. That is what America First Agenda is all about. Thank you again for the opportunity to appear before you. I am grateful for your consideration and I look forward to your questions."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 2758.055,
+   "end": 2760.536,
+   "text": "Thank you very much. Mr. Kultari."
+  },
+  {
+   "speaker": "DR. KOTHARI",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2763.577,
+   "end": 3060.255,
+   "text": "Chairman Crapo, Ranking Member Wyden, and members of the committee. It is an honor to appear before you today as you consider my nomination to serve as an Assistant Secretary of the Treasury. I would like to thank President Trump for this opportunity to serve our country and Secretary Besant for his confidence in me. I'm also grateful to the members and staff of this committee who have taken the time to meet with me. I have appreciated these opportunities to discuss your priorities, and if confirmed, I look forward to working together. I would also like to thank my family. First, my wife, Daphne, who is here today. Daphne and I met in Rochester, New York, 38 years ago, and have been happily married for the past 36 years. I'm deeply grateful to Daphne for her support and love. Next, I'm blessed with two beautiful, accomplished daughters, Kavitha and Monica, and two precocious grandkids, Iden and Esgi. My two sons-in-law, Sarhan and Blake, both amazing, round out my immediate family. Finally, my parents, Prakash Chandra and Sarojini Kothari, both deceased. Words cannot adequately express my gratitude for the countless sacrifices they made while raising me. I'm fortunate to have had a long career in academia at MIT and the University of Rochester, in university administration as deputy dean for faculty at MIT Sloan School of Management, and in the private sector as global head of equity research at Barclays Bank. I also had the privilege to serve as the chief economist at the Securities and Exchange Commission in the president's first term. Economic incentives, evidence, and fairness inform my work. At the SEC, I crafted securities regulations that enhance transparency and protect investors without unduly burdening corporations with compliance costs. If confirmed, I would be honored to return to government service and contribute to the President and the Treasury Secretary's efforts to meet the new challenges and opportunities we face today. Treasury's responsibilities are vitally important. Americans' liberty and prosperity depend on Treasury's ability to protect the integrity of our financial system and our tax code, and to advance policies that foster economic growth. The Office of Economic Policy is essential in executing these responsibilities. The Office reviews, analyzes, and reports on current and prospective economic developments and domestic and international economies and financial markets. It also assists the Treasury Secretary in determining appropriate economic policies. Second, the Office participates along with the Council of Economic Advisers and the Office of Management and Budget in the preparation of the administration's budget. Third, the Office supports the Treasury Secretary in the roles as Chairman and Managing Trustee of the Social Security and Medicare Board of Trustees. Finally, the Office conducts research to assist in the formulation and articulation of micro and macroeconomic public policies and positions of the Treasury Department. I believe in having a close working relationship with Congress. The Office of Economic Policy provides Congress information about the health of the economy, employment, interest rates, and tax revenues. If confirmed, I hope to be informed by my experience in industry, academia, and past work at the SEC when working with Congress. Finally, if confirmed, I pledge that I will honor the Office of the Economic Policy's proud track record of consistently providing unbiased economic information and sound advice toward furthering the goals of the Treasury Department, the Treasury Secretary, and the President. Leading Treasury's Office of Economic Policy, which houses some of the world's most talented economists, is a special privilege. I would be honored to call them my colleagues, and I promise to work faithfully and vigorously to serve the department, and to enhance it for the future occupants of the office. Thank you again for your time today, and I look forward to your questions."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3061.015,
+   "end": 3062.996,
+   "text": "Thank you very much. Mr. McMaster."
+  },
+  {
+   "speaker": "MR. MCMASTER",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3066.906,
+   "end": 3327.314,
+   "text": "Chairman Crapo, Ranking Member Wyden, and distinguished members of the committee, it is the highest honor of my life to appear before you today as nominee of Assistant Secretary for Financial Markets at the United States Department of the Treasury. I would like to thank President Trump for the opportunity to serve our country and Secretary Besant for his confidence in me, both in this nomination and over the past several years. I'm also grateful to the members and staff of this committee who have taken the time to meet with me. I greatly valued our discussions, and if confirmed, I look forward to working together. I first would like to recognize my parents, Beth and Will McMaster. I have been deeply blessed by their unwavering support, steadfast love, and wise counsel. Even through life's most pressing trials, my parents have demonstrated faith, integrity, and trust in God's plan, a lesson of which I am profoundly grateful. I would also like to recognize my brother and sister, William and Dargan, their spouses, Emily and Rob, and my nieces and nephews. Their support has been indispensable. Finally, I would like to thank God for blessing me with the opportunity to appear before this committee. Throughout my professional career, I have focused on financial markets. After graduating from college, I worked at two large financial institutions focusing on foreign exchange and interest rates. In 2023, Secretary Besant gave me the opportunity to serve as head of trading at Key Square Group. These experiences have allowed me to develop an expertise in macroeconomics. However, nothing compares to the privilege of serving at the United States Treasury, nor the opportunity to be nominated for this position. Among the incredible strengths of the United States, abundant resources, an enduring constitution, a dynamic economy, and an enterprising population, the primacy of our capital markets cannot be overstated. The strength of America's capital markets isn't just a point of pride. It's a cornerstone of our economic leadership. Investors, domestic and foreign, choose the United States because we offer transparency, stability, and rule of law. Our capital markets fuel innovation, support businesses, enable millions of Americans to save for retirement, bolster national security, and raise standards of living. At the core of this system is the US treasury market, the deepest and most liquid market in the world. The US dollar serves as the world's reserve currency, and US treasuries as the world's reserve asset. This unique position underpins borrowing costs across our economy. The Office of Financial Markets plays a central role in safeguarding America's global economic leadership. The Office helps finance the nation at the lowest cost to taxpayers over time, and it promotes deep, competitive, and well-regulated capital markets that support investment and economic growth. If confirmed, I would build upon the strong foundation established by my predecessors while bringing a market informed perspective shaped by years of analyzing capital flows, investor behavior, and global financial conditions. My experience has given me a deep appreciation for the importance of transparency, liquidity, and investor confidence in preserving the strength of the U.S. financial system. However, I recognize that the enduring strength of our markets ultimately comes from the American people. the millions of workers, savers, retirees, and investors whose participation power our economy. My goal will be to enhance the primacy of our financial markets, understanding that the great citizens of this country are the most powerful economic force in the world. My priority will be to advance President Trump and Secretary Besson's commitments to strong and vibrant capital markets, preserve the central role of US Treasuries as the world's premier reserve asset, and expand opportunities for Americans to invest with confidence. I will work to support policies that strengthen market integrity, foster capital formation, and maintain the stability that underpins America's economic leadership. Edmund Burke said that a disposition to preserve and an ability to improve taken together would be his standard of a statesman. Under the leadership of President Trump and Secretary Besant, if confirmed, That would be my standard as Assistant Secretary for Financial Markets. Thank you for your time today, and I look forward to your questions."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3328.714,
+   "end": 3354.398,
+   "text": "Thank you very much. I will start out with you, Mr. Brooke. Last summer, the Republicans acted to prevent what would have been the largest tax increase in American history and delivered meaningful pro-growth tax relief through the Working Families Tax Cuts. providing much needed support to American workers and families. Can you just discuss briefly the status of Treasury's ongoing work to implement the Working Families Tax Cuts?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3355.915,
+   "end": 3407.527,
+   "text": "Well, thank you so much, Senator, and I wanted to start by thanking you for your leadership on getting this bill passed. As you know, it's no easy feat and I appreciate all the work that you and your staff did to make it a reality. Treasury and the IRS have been moving as quickly as we can to implement the Working Families Tax Cuts, issuing dozens of significant guidance documents since enactment. Importantly, this work helped deliver the most successful filing season in American history. Over 63 million filers claimed at least one of President Trump's signature tax cuts, no tax on tips, no tax on overtime, the enhanced senior deduction and no tax on car loan interest. Over six and a half million Trump accounts have already been opened with nearly 1.5 million eligible for the $1,000 seed contribution. Benefits have been concentrated mainly among households earning less than $200,000. We're very proud of the work and if confirmed look forward to continuing to work with you to advance this agenda."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3408.43,
+   "end": 3427.196,
+   "text": "Thank you very much, and that work is appreciated. Ms. Brown, maintaining U.S. leadership in international economic issues has been a priority of Congress and of this committee. Can you speak to your ongoing work at the Treasury Department to prepare for the upcoming U.S. presidency of the G20?"
+  },
+  {
+   "speaker": "MS. BROWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3428.617,
+   "end": 3486.133,
+   "text": "Sure. Thank you, Senator, for your question, and it was really lovely to meet you yesterday. Senator, under Secretary Besson's leadership, Treasury is preparing a focused, results-oriented G20 presidency that returns the forum towards core economic mission. That is stronger growth, reduced regulatory burdens, correction of excessive global influences, and a more resilient international financial system. My work thus far at Treasury has focused on really bringing together these core deliverables into concrete action. including on debt transparency, digital assets, cross-border payments, and secure food and fertilizers supply chains. If confirmed, I will ensure our presidency advances President Trump's America First agenda and produces tangible benefits for American workers, American farmers, and American businesses."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3487.114,
+   "end": 3505.463,
+   "text": "Thank you very much. Dr. Kothari, you have significant public and private sector experience in economics, including as a professor at MIT. Could you explain how your experience in the public and private sector has prepared you for the role as Treasury's chief economist?"
+  },
+  {
+   "speaker": "DR. KOTHARI",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3508.425,
+   "end": 3576.971,
+   "text": "Thank you. Thank you, Senator, for that question. And I really enjoyed meeting you yesterday. So thank you for taking the time. I've been incredibly fortunate in all my professional endeavors. I have had a long career as an academic at MIT and at the University of Rochester. And that has been the highlight of my career. My experience in the public and private sector has required me to think critically, conduct extensive research, and tackle economic, financial, and accounting problems from all angles. I was editor of a world-renowned journal for 23 years, and that meant that submissions on all topics came across my desk, and I had to think critically about whether or not to accept those manuscripts. So in short, if confirmed, I plan to use the same approach to this rule, that is to think critically about economic issues and render an opinion."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3578.266,
+   "end": 3596.53,
+   "text": "Thank you. And finally, Mr. McMaster, the Treasury Department plays an important role in promoting domestic economic growth and ensuring leadership in global finance. Can you speak to your commitment to ensuring the United States remains the leader in financial markets?"
+  },
+  {
+   "speaker": "MR. MCMASTER",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3599.371,
+   "end": 3639.086,
+   "text": "Thank you for the question, Senator, and thank you for the time yesterday. As I said in my opening statement, the dollar is the world's reserve currency. and as such, Treasury is the world's reserve asset. This is because over the last 50 years, Treasury has issued debt in a way that is to the lowest possible cost to the taxpayer over time in a regular and predictable manner, seeking to evolve Treasury issuance with market practices and structural changes in demand. I commit to continuing that practice and ensuring that we have a broad base of investors that value the U.S. Treasury system."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3640.757,
+   "end": 3641.378,
+   "text": "Senator White."
+  },
+  {
+   "speaker": "SEN. WYDEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3641.558,
+   "end": 3691.573,
+   "text": "Thank you very much Mr. Chairman. Let me start with you if I could Mr. Brooke and I want to in particular see if we can reconcile what you told me in the office yesterday and what we found in Treasury records last night. Now in the office yesterday you told me you had nothing to do with the Trump audit immunity deal. In fact you said that you didn't know anything about it. So, that was your position yesterday, but a Treasury press release on April 28th, nearly a month before the audit immunity deal, announced that you were performing the duties of Deputy Secretary. So, let me ask you again, as the second in command at Treasury, what was Treasury's involvement in the Trump audit immunity deal?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3694.275,
+   "end": 3715.152,
+   "text": "Well, thank you for the question, Senator, and thank you for your time yesterday. You know, you gave me a homework assignment. I appreciate you letting me know that you were going to ask me this question yesterday. I'm sorry to disappoint you, but I have the same answer that I had yesterday. I did not work on this matter. My understanding is that it is subject of ongoing litigation, and I'd recommend that you talk to the Justice Department about it."
+  },
+  {
+   "speaker": "SEN. WYDEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3715.172,
+   "end": 3729.697,
+   "text": "So you're the second-in-command at Treasury, and there is this tax deal going forward, and you didn't know anything about it. You didn't participate in it, even though Treasury says you're number two there. It's just hard to reconcile the two."
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3730.737,
+   "end": 3733.458,
+   "text": "Thank you for the question, Senator. I did not work on that matter."
+  },
+  {
+   "speaker": "SEN. WYDEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3734.627,
+   "end": 3753.594,
+   "text": "Just this week, Treasury, excuse me, just this week, District Court Judge Williams ruled that the IRS audit immunity granted to Trump the family and his businesses was illegal, but no one in the administration has said it won't be followed. So yes or no, does the IRS audit immunity deal stand as of today?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3754.374,
+   "end": 3760.977,
+   "text": "Thank you for the question, Senator. As I've said, this is subject to ongoing litigation, and I'd refer you to the Justice Department."
+  },
+  {
+   "speaker": "SEN. WYDEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3761.539,
+   "end": 3785.505,
+   "text": "Well, with respect to this litigation question, this is not active litigation. This was an illegal executive action and you were already acting as a deputy secretary when the Sweetheart deal was announced. So it is getting harder and harder to reconcile these various statements that you're making now. Does the deal still stand as of today?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3786.443,
+   "end": 3805.754,
+   "text": "Thank you for the question Senator. In addition to the previous comment I made, one of the other things we talked about yesterday is the importance of taxpayer confidentiality in Section 6103. You know, Treasury and the IRS cannot comment on matters regarding taxpayer audits, as that would violate taxpayer privacy laws and would be a violation of the statute."
+  },
+  {
+   "speaker": "SEN. WYDEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3805.894,
+   "end": 3842.886,
+   "text": "We're not asking that you get into 6103 privacy issues on this committee. We've got a lot of privacy hawks, but we want to understand the process, and I will tell you what you said to me in the office yesterday. It's pretty hard to reconcile with what I've just been hearing this morning now. Let me move on. Career IRS attorneys wrote a 25-page memo preparing defenses against Trump's lawsuit and they recommended that DOJ move to have the lawsuit dismissed. The IRS reportedly gave this memo to Treasury people in April before the settlement when you were performing the functions of the Deputy Treasury Secretary. Did you see that memo?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3843.426,
+   "end": 3846.109,
+   "text": "I do not recall seeing that memo, Senator."
+  },
+  {
+   "speaker": "SEN. WYDEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3846.821,
+   "end": 3853.91,
+   "text": "So, are you saying that some mid-level Treasury official interfered to block IRS's legal opinion on something this sensitive?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3854.752,
+   "end": 3855.553,
+   "text": "I do not know, Senator."
+  },
+  {
+   "speaker": "SEN. WYDEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3856.774,
+   "end": 3876.976,
+   "text": "Okay, so basically you are answering all of the questions. In fact, I'll ask one more and then we'll sum it up. Three days before Trump filed his lawsuit, Treasury abruptly canceled the contracts with Booz Allen, the contractor, whose employees leaked the tax returns. This timing is hard again to reconcile as a coincidence. Were you involved in that decision?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3877.597,
+   "end": 3878.418,
+   "text": "I was not, Senator."
+  },
+  {
+   "speaker": "SEN. WYDEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3878.854,
+   "end": 3910.79,
+   "text": "Alright, so I find it just absurd that it's the number two position. You didn't know much of anything and you've been dodging all the questions. Dodged them yesterday afternoon, dodged them this morning. I suspect people right up to the highest levels of the Treasury Department. had a hand in crafting what I think is one of the most corrupt deals in the history of the United States. And to have you dodging all questions and not reconciling what you said yesterday with what you're saying today, I think is disqualifying. Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "SEN. DAINES",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3912.438,
+   "end": 4074.027,
+   "text": "Thank you. Senator Daines. Mr. Chairman, thank you. Congratulations to each of the nominees here today, and thank you for wanting us to jump back in the arena and serve. In partnership with the administration, this Congress has taken historic steps to advance American leadership in digital assets. In fact, we've established the first federal regulatory framework for payment stablecoins through the Genius Act. And I remain hopeful that Congress will finish the work we started on digital asset market structure legislation. But there's one very important piece of the framework that is unfinished, and that's the tax code. The current tax code forces taxpayers to apply rules written decades before blockchain technology even existed. Taxpayers deserve rules they can understand, the IRS deserves rules they can administer, and the American entrepreneurs deserve certainty that allows them to build their businesses here rather than overseas. My comprehensive digital asset tax framework that I've been developing over the past year would accomplish those goals. It is built around some common sense principles. Reduce unnecessary complexity, increase compliance, protect the tax base, and keep digital asset jobs and the innovation here in the United States. This is not about giving digital assets special treatment. Where digital assets function like securities or commodities, my proposal applies familiar tax principles, including wash sale rules, constructive sale rules, and elective mark-to-market regime. Where blockchain technology creates genuinely different transactions, the proposal provides tailored rules for stablecoin payments, network fees, staking lending, investment trusts, passive validation activity, and charitable contributions. Importantly, it pairs this common sense relief with strong guardrails to prevent abuse. The administration has made clear that America should lead the digital asset economy. We need now here in Congress to finish the tax side of that ledger, of course, the jurisdiction here in the Finance Committee. Mr. Brooke, could you explain how a comprehensive framework that would reduce needless complexity, apply traditional tax safeguards where appropriate, and include strong anti-abuse rules could improve compliance while at the same time protecting the tax base?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4075.664,
+   "end": 4121.021,
+   "text": "Well, thank you so much, Senator, and thank you for your leadership on this issue. I know that Treasury and you and your office have been working hard on this over the past year. In the interim, we've been making the best that we can with current laws and regulations. This is exactly why we need the Clarity Act to pass and why we need to move forward on proposals related to taxes for cryptocurrency. We need to make sure that the United States is the leader, that we're the ones setting the standards. We need to incentivize that the innovation takes place in the United States, not abroad. This allows us to have more compliance with tax laws and also ensures that anti-money laundering and illicit finance are able to be tracked. and people are held accountable for their actions. So I just want to thank you for your leadership, and we stand ready, and if confirmed, we'd love to work with you to try to get this across the finish line."
+  },
+  {
+   "speaker": "SEN. DAINES",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4121.341,
+   "end": 4149.165,
+   "text": "Mr. Brooke, thank you. Dr. Kothari, you've spent your career studying how government rules affect markets, affect capital formation, affect economic behavior. Could you tell us what the consequences might be for American competitiveness if Congress continues to leave digital asset taxpayers in businesses without clear and administrable tax rules?"
+  },
+  {
+   "speaker": "DR. KOTHARI",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4152.118,
+   "end": 4213.572,
+   "text": "Thank you for that question and I enjoyed meeting your staffers earlier. In businesses crave for transparency and clarity of rules and fuzzy rules erode both competitiveness as well as So if the U.S. has to have maintained a leadership position in digital assets, digital currency, then we need a regime that is clear in terms of rules of engagement and also we have to enforce those laws. So I would say that not having clarity around, not to make it a pun, but the Clarity Act and clarity, but not having clarity is fatal to the development and competitiveness of U.S. markets."
+  },
+  {
+   "speaker": "SEN. DAINES",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4214.427,
+   "end": 4222.051,
+   "text": "Thank you. That's why we have staff here. They have clever names for our bills here like the Clarity Act. So thank you, Dr. Qatari. Thank you, Senator Warner."
+  },
+  {
+   "speaker": "SEN. WARNER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4222.731,
+   "end": 4262.578,
+   "text": "Thank you, Mr. Chairman. You know, Mr. Brooke, I enjoyed our visit and I know the last time you were before the nomination panel. I understand you didn't get any questions, so I'm going to make sure you get all my questions today. Let me, before my friend Senator Daines leaves, on, on, I just, because I do want you to hear this, you know, I just want the bipartisan group still trying to get a clarity act done. We touched on this briefly. You would not want a clarity act that increased the ability of illicit finance to take place suddenly with the blessings of law, would you? Well, thank you, Senator."
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4262.758,
+   "end": 4273.983,
+   "text": "I mean, it's vital that the clarity act provides tools. Could you speak a little closer? It's vital that the, um, that the clarity act provide rules and tools for the treasury department and the administration to be able to counter illicit."
+  },
+  {
+   "speaker": "SEN. WARNER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4274.003,
+   "end": 4374.612,
+   "text": "So you would be concerned if the Trump department of justice with technical assistance said that the, the standard proposed by industry and some of my Republican colleagues would actually make it easier for illicit finance to take place. This just happened in the last couple of days. That would concern you, wouldn't it? It would be concerning, yes, Senator. Good. I intend to work with you and the Secretary, you know, I want this done. and I am tired of being in crypto hell, but we gotta do it in a way that doesn't make this circumstance worse. I want America to lead in digital assets. If we get it wrong, the downside ramifications could be huge as well. I also wanna hit you with two other comments. One, briefly, because my good friend, the chairman and I, and many on this committee have been big advocates for CDFIs. Your boss, the Secretary, the reasons I supported him so strongly and urged others was his support for CDFIs. I just came thinking my head was starting to explode from downstairs with Director Vogt, who has been reluctant to release Congressionally approved funds. He stated that all the funds from 25 and 26 have now been released. I don't trust but verify, so I'm going to find out if that's true. Do you commit in front of this group if you become Deputy Secretary that you will follow along with your boss, the Treasury Secretary, to make sure that when Congress appropriates funds and your boss has been strongly supportive, CDFIs, you will not allow what I would call a lower bureaucratic position, the OMB, to overrule what Congress and your boss would support?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4375.253,
+   "end": 4393.702,
+   "text": "Well, thank you for the question, Senator. I know how important CDFIs are. I know how much of a priority it is for you, the chairman. And for the chairman. Yeah, the chairman, the secretary, and a lot of other members, not only on this committee, but across the Senate and the Congress in general. If confirmed, I commit to work to get the money out as fast and responsibly as possible."
+  },
+  {
+   "speaker": "SEN. WARNER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4395.074,
+   "end": 4473.105,
+   "text": "I'm going to take that as, did you hear a yes there Mr. Chairman? It was intended as a yes. It could only get better from the performance of the last year where monies have not gone out and that Congress is all appropriated. Well, the other topic that I'm kind of obsessed about is AI. I think the release of Mythos from a national security standpoint was a game changer, particularly from the finance world, where I've heard from every major bank that they're going to look at finances pre-April 7th release and post-April 7th. And as we discussed, Mythos is almost yesterday's news because we've seen two or three more iterations of different models move quicker. Thank goodness on Mythos the CEO was, I think, responsible enough to say, hey, let's share this with government. How can we go forward, though, with a voluntary pre-release testing regime? Don't we need\u2014and again, I give your boss, Secretary Besant, credit when the administration looked like they were going to release Fable, but then said, oh my gosh, there may even be issues there. But this ad hoc approach is a prose to some level of mandatory pre-testing. It's easy to say, and I know the devil's in the details on this, who would even be on that testing board. It needs to be on just government. But do you have any thoughts on that?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4473.781,
+   "end": 4491.792,
+   "text": "Well, thank you for the question, Senator. You know, we had a great conversation about this and I hope to continue those going forward. You know, it's vital and one of the great things about Mr. Amadei being able to share it voluntarily. is that the innovation was done in America and by an American company. So it's important that we ensure the United States remains in the lead in AI."
+  },
+  {
+   "speaker": "SEN. WARNER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4492.492,
+   "end": 4506.32,
+   "text": "On that question, I want us to stay in the lead, but if this was a new car release and it was made in China and it came with no safety precautions at all, there would be regime that would be in place to not allow it to drive on our roads, right?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4507.18,
+   "end": 4517.445,
+   "text": "No, that's right. I don't know that in my role as deputy secretary it would or should be up to me, but I would say that this is a very important issue that Congress work out with the administration. I would hope you'll stay focused."
+  },
+  {
+   "speaker": "SEN. WARNER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4517.545,
+   "end": 4525.389,
+   "text": "I can almost think, I think there are very few issues as important as AI, both positive upside but potential downside as well. Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 4526.009,
+   "end": 4532.693,
+   "text": "Thank you, Senator Warner. And next is Senator Whitehouse. I would encourage all the witnesses to pull the mic a little closer to you as you respond."
+  },
+  {
+   "speaker": "SEN. WHITEHOUSE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4534.704,
+   "end": 4866.748,
+   "text": "Thank you all for being here. Thank you, Chairman. When we met, Mr. Book, we had a conversation about a very significant series of warnings that are out there that I put into this general category. Climate risk clobbers insurance markets. When insurance markets suffer, that clobbers mortgage markets. When mortgage markets suffer, that clobbers property values. When property values crash, that leads to widespread economic distress, what economists would call systemic risk. What I'd like all of you to pay attention to is some of the places where these warnings are coming from. include Fed Chair Powell warning the Senate Banking Committee that in 10 to 15 years, I'm quoting him here, it will be impossible to get insurance or a mortgage in certain coastal and fire-prone regions of the country. A board member of the biggest insurance company in the world, Allianz Gunter-Talinger, warned that climate risk is threatening the very underpinnings of the insurance model, and when that fails, that cascades into real estate. I'm not familiar, unlike Senator Warner, with high finance, but he also warned that insurance failure would compromise significant financial deals in which an insurance component is what holds the deal together. The US president of Aon testified before the Budget Committee, climate risk is a global systemic risk. Just as the US economy was overexposed to mortgage risk in 2008, the economy today is overexposed to climate risk. Dr. Piketty, the former chief economist at Freddie Mac, was the first mortgage guy to talk about this. He described the same cascade that I described and said, you look at the housing crisis of 2007 to 2008, it was a long time before property values came back, but they did come back. This is a different type of dynamic where property values are probably physically not able to come back. And so this is equity that's lost forever. It's extremely difficult to estimate nationally. I'm not sure I have enough zeros to do it. The Mortgage Bankers Association, not exactly a green group, has stated that chronic physical risk associated with climate change may exceed the capacity of insurance and government assistance. to sustain some areas. The Economist magazine warned of a $25 trillion hit to global real estate markets, looming, saying, if the size of the risk suddenly sinks in and borrowers and lenders alike realize the collateral underpinning so many transactions is not worth as much as they thought, A wave of repricing will reverberate through financial markets. Climate change, in short, could prompt the next global property crash. The International Financial Stability Board had put out a similar warning to the international banking community, warning that The climate risk cascade risks putting bank solvency at stake. Clearly, if collateral value is going to crash, LTV ratios are affected and solvency is affected as well. I commend that report to you. It is heavy going, but it is a pretty dire warning. I'd add that it's not just them. We had testimony from the former risk manager of Goldman Sachs. about this economic risk. We had testimony from the former head of the Bank of England, now the Prime Minister of Canada. And we had testimony in the Budget Committee from Nobel Prize-winning economist Joseph Stiglitz. So that's a pretty broad array of warnings. I'm afraid we've gone beyond warnings in Florida, that the climate risk in Florida is now so significant that Florida's insurance system is compromised and is not resilient enough to sustain any significant claims pressure. The result of that is that mortgages are increasingly hard to get in Florida. They have to go to Fannie and Freddie. No bank wants to hold a Florida mortgage in Florida. To get to Fannie and Freddie, they have to have rated insurance. I urge you to take a look at Demotech. Demotech is the name of the company that's providing most of the ratings in Florida. It has given A ratings to pop-up insurance companies that have then gone bust when they're presented with claims. If Demotech is a failure, then Florida mortgages can't get into Fannie and Freddie any longer. And you have a real sudden housing emergency on your hands in Florida. And finally, the last stage of property value loss that happens when mortgages become systemically unavailable. Florida is leading the country right now in property value loss. So, please take that to heart. Treasury has an insurance department. Ask them the right questions and pay attention."
+  },
+  {
+   "speaker": "SEN. MARSHALL",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4867.884,
+   "end": 4868.485,
+   "text": "Thank you, Chairman."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 4868.565,
+   "end": 4870.587,
+   "text": "Thank you, Senator Whitehouse. Senator Marshall."
+  },
+  {
+   "speaker": "SEN. MARSHALL",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4870.847,
+   "end": 4889.566,
+   "text": "Thank you, Chairman, and welcome to our nominees. I have a question for each one of you. So I'm looking for the 30 to 45 second answer, if possible. The first one is for Ms. Brown. How has your time in the private sector prepared you for your role as Undersecretary for International Affairs?"
+  },
+  {
+   "speaker": "MS. BROWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4890.139,
+   "end": 4940.253,
+   "text": "thank you senator for that question and I my career spanned 25 years in the private sector at a number of different leading asset management firms and with that I've also always brought practical market discipline a disciplined decision-making and and a real appreciation for how financial markets work and the interaction of how it affects everyday Americans and everyday businesses. And I think that based on my experience, I've spent the last 25 years at really the intersection of global macroeconomics, global capital flows, the dollar and how that translates into actual policy actions. And so I think that my experience having sat at really the heart of global financial markets will bring a lot of discipline and a lot of action to the priorities of the Trump administration."
+  },
+  {
+   "speaker": "SEN. MARSHALL",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4941.273,
+   "end": 4960.323,
+   "text": "Great, my next question for Mr. Brooke. Mr. Brooke, based upon your years of experience pitching batting practice at the congressional baseball team and spending time in the bullpen with the pitchers, who had the best, which congressional member had the best curve ball in your humble opinion?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4961.368,
+   "end": 4962.688,
+   "text": "That would be Senator Marshall, sir."
+  },
+  {
+   "speaker": "SEN. MARSHALL",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4962.808,
+   "end": 4985.636,
+   "text": "Thank you. I want to submit that for the record that Senator Marshall had the best curveball. His fastball left him about a decade ago. Mr. Brooke, let's talk about Trump accounts. I'm excited. I have a new granddaughter. She's getting a Trump account. She was born on the 4th of July, so it's exciting time as well. How do you see that? What's the vision? What's the impact that could have for America?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4986.436,
+   "end": 5017.255,
+   "text": "Thank you so much, Senator. I mean, it really is, you know, merging Wall Street and Main Street. This is an opportunity for every child under 18 to actually have a stake in the capitalism and the economic success of our country. We're seeing philanthropists like Michael Dell, others donating everything from stock to gifts to provide opportunity for these kids where they'll have a retirement account. based on the private sector right out of the gates. We had a very successful launch. We're looking to make sure we get as many children signed up across the country, and thank you for your leadership, sir."
+  },
+  {
+   "speaker": "SEN. MARSHALL",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 5017.515,
+   "end": 5039.543,
+   "text": "Yeah, teaching Americans to save money is always a good one. Dr. Kothari, now this is a, you don't have to answer this question, but I'm really excited about quantum computing. Do you have any, do you think there's opportunities, do you see a future for quantum computing in your world, and that's totally, any thoughts?"
+  },
+  {
+   "speaker": "DR. KOTHARI",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5042.477,
+   "end": 5047.543,
+   "text": "Thank you for that question, Senator, and I really enjoyed meeting you in your office."
+  },
+  {
+   "speaker": "SEN. MARSHALL",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 5048.244,
+   "end": 5051.067,
+   "text": "I should have asked you the question then, right? Sorry."
+  },
+  {
+   "speaker": "DR. KOTHARI",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5053.87,
+   "end": 5090.104,
+   "text": "I'm from MIT and I heard the term quantum computing. And I know that it is the next frontier, if you will, and it will dramatically change the game because the speed of computing would be so much faster. At the same time, as I understand, there are many roadblocks to that. So I think America should be emphasizing innovation and entrepreneurship, and that is the solution to many problems including climate change that Mr. Whitehouse talked about."
+  },
+  {
+   "speaker": "SEN. MARSHALL",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 5090.124,
+   "end": 5117.042,
+   "text": "Yeah, certainly there's some downside, there's some risk to it as well, but we can't have our head in the sand and I'm always looking for better data and more accurate data and sooner, quicker data as well. Mr. McMaster, what do we see here? Strong capital markets, why are those important to Americans? And more specifically, hardworking Americans, small businesses, those types of things. Savers, retirees."
+  },
+  {
+   "speaker": "MR. MCMASTER",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5118.623,
+   "end": 5146.956,
+   "text": "Thank you for the question, Senator, and I appreciate the time that you allowed me to meet with you. As I said in my opening statement, strong capital markets and transparent capital markets, they fuel innovation. They support businesses, both small and large. They enable millions of Americans to save for retirement. They bolster our national security. And overall, they raise the standard of living. So I commit to you today to continue the work of my predecessors in promoting strong capital markets in the United States."
+  },
+  {
+   "speaker": "SEN. MARSHALL",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 5147.276,
+   "end": 5159.544,
+   "text": "I'm gonna throw it out there. Does anybody else wanna talk about quantum computing with me? Anybody else have an opinion what the opportunities are? I'm just really excited, probably more excited about this than even AI. Anybody working on this? Mr. Brooke, go ahead."
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5160.044,
+   "end": 5170.291,
+   "text": "I would just say how exciting it is, and it's one of the great things about the Working Families Tax Cuts is that we made R&D permanent so that companies are incentivized to make these investments in these breakthrough technologies."
+  },
+  {
+   "speaker": "SEN. MARSHALL",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 5170.611,
+   "end": 5194.841,
+   "text": "Great. Anybody else? Okay, you should work for my messaging team. That's a great coming back to working family tax cuts. So Mr. Chairman, you're just in time for me to yield back. You missed some baseball lore though. Mr. Chairman, you missed the fact that one of our nominees agrees that Roger Marshall has the best curveball of any of the former congressional members."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 5196.15,
+   "end": 5201.042,
+   "text": "Thank you. I yield back. I don't find that personally threatening. Senator Hassan."
+  },
+  {
+   "speaker": "SEN. HASSAN",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5206.532,
+   "end": 5234.618,
+   "text": "Thank you, Mr. Chair and Ranking Member Wyden. Good morning to the nominees and congratulations on your nominations and thank you and your families for your willingness to serve. I'm gonna start with a question that I ask every nominee these days. And I'll start with you, Mr. Brooke, and this is a simple, you know, couple of word answer, yes or no answer. If directed by the president to take an action that would break the law, would you follow the law or follow the president's directive?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5235.553,
+   "end": 5237.574,
+   "text": "Thank you for the question, Senator. I would follow the law."
+  },
+  {
+   "speaker": "SEN. HASSAN",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5237.874,
+   "end": 5239.235,
+   "text": "Thank you. Ms. Brown."
+  },
+  {
+   "speaker": "MS. BROWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 5239.935,
+   "end": 5241.476,
+   "text": "I will always follow the law."
+  },
+  {
+   "speaker": "SEN. HASSAN",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5241.776,
+   "end": 5243.057,
+   "text": "Thank you. Mr. Qatari."
+  },
+  {
+   "speaker": "DR. KOTHARI",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5244.358,
+   "end": 5252.282,
+   "text": "I don't expect the president to ask me to perform anything illegal, but nonetheless, I would say I would follow the law."
+  },
+  {
+   "speaker": "SEN. HASSAN",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5252.482,
+   "end": 5252.822,
+   "text": "Thank you."
+  },
+  {
+   "speaker": "DR. KOTHARI",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5254.543,
+   "end": 5255.084,
+   "text": "Follow the law."
+  },
+  {
+   "speaker": "SEN. HASSAN",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5255.823,
+   "end": 5273.91,
+   "text": "Thank you. And Mr. Qatari, I'll just say that you should pay attention to the news because there's the president doing things that break the law or instructing others is a regular occurrence. Now, Mr. Brooke, I'm going to start with a simple question for you. Do you think that grocery prices are too high for American families right now?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5275.65,
+   "end": 5288.396,
+   "text": "Thank you for the question, Senator. It's been a huge priority at the Treasury Department and for the administration. to bring more affordability to the economy writ large. Core inflation has been coming down. We saw a good 0.4% decrease in headline inflation."
+  },
+  {
+   "speaker": "SEN. HASSAN",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5288.416,
+   "end": 5292.018,
+   "text": "But do you think the grocery prices are too high right now?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5292.098,
+   "end": 5297.061,
+   "text": "Thank you for the question, Senator. I think we're going to continue working every day to make everything more affordable for Americans."
+  },
+  {
+   "speaker": "SEN. HASSAN",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5297.081,
+   "end": 5331.822,
+   "text": "Look, I am concerned that both you and Secretary Besant won't just acknowledge that people are really struggling right now in this country with things like grocery prices. The Joint Economic Committee has found that Americans paid $310 more for groceries in President Trump's first year compared to 2024. And grocery prices are now more than 4% higher than when President Trump took office last year. And you should know that. Now let's go to what I hope is an easier question. Do you think that gas prices are too high for American families right now?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5333.625,
+   "end": 5340.306,
+   "text": "Well, thank you for the question, Senator. You know, we saw a 9% decrease over the past month, and we're working every day to try to lower prices for Americans."
+  },
+  {
+   "speaker": "SEN. HASSAN",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5340.386,
+   "end": 5407.365,
+   "text": "Again, I'm\u2014so here are the facts. The Joint Economic Committee found that Americans have paid $56.4 billion more for gasoline since the start of the President's war with Iran. That works out to an additional $477 for an average family. So, it is absurd to me that you and Secretary Besant and President Trump can't even say, yes, gas prices are too high. Headlines this morning in some parts of the country, they're over $5 again. That's too high, along with all the other costs that are going up for America's families. Ms. Brown, a question for you. Fentanyl trafficking into the United States and scam compounds in Southeast Asia that target Americans both depend on sophisticated international money laundering networks, including criminal networks tied to actors in China. What would be your strategy for using Treasury's relationship with finance ministries, with central banks, and multilateral organizations to increase international action against criminals that harm Americans?"
+  },
+  {
+   "speaker": "MS. BROWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 5407.965,
+   "end": 5440.548,
+   "text": "Thank you, Senator, for that question, and I appreciate the question. As you know, during the G20 presidency this year, which America is leading, as well as part of the G7, which we have the presidency for next year, financial fraud and financial crime is an important part of the dialogue that we're having with our G20 counterparties. And so this is something that is critical to the Secretary, critical to the President, and we really made one of the cornerstones of the dialogue that we're having along our G20 partners."
+  },
+  {
+   "speaker": "SEN. HASSAN",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5441.154,
+   "end": 5446.518,
+   "text": "I appreciate the dialogue. What are some of your thoughts about what that dialogue should produce?"
+  },
+  {
+   "speaker": "MS. BROWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 5446.858,
+   "end": 5480.518,
+   "text": "Absolutely. And we actually, amongst the G20, just released a working paper on this exact topic. Specifically, what we're looking at is early intervention and early education. And we think that education along the course of someone's life cycle is incredibly important in order to inform different individuals what the risks are out there. So very early in your life is different from later in your life in terms of the scams that people are being approached with. And so we think that education is an important tool and having accountability and transparency for that is important."
+  },
+  {
+   "speaker": "SEN. HASSAN",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5480.538,
+   "end": 5556.809,
+   "text": "It certainly is. As a separate issue, I'm going to follow up on the fentanyl part of this question in a question for the record because I'm running out of time. But let me be really clear, so Senator Scott and I just have introduced a bill to centralize reporting of scams in this country so that we can have a more coordinated, you know, everybody, federal, state, local law enforcement, they're all working around the clock here. But I want to just be really clear, it is not just older people who are being scammed, it is not people who lack sophistication. AI has produced scams now that are incredibly sophisticated. They convince people to act quickly. It's really critical that we get international partners to go after these scam compounds and after these transnational criminal organizations. Just to be clear, there are estimates now that the scam, the transnational scamming criminal organizations are costing the global economy more than the illicit drug trade. up to over a trillion dollars, I think in 25. So it's really important that we encourage people to come forward and that we don't stigmatize people who've been victimized by scams because people from every walk of life at every age level are victimized and we got to take it on. Thanks."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 5557.769,
+   "end": 5559.09,
+   "text": "Thank you. Senator Blackburn."
+  },
+  {
+   "speaker": "SEN. BLACKBURN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5560.667,
+   "end": 5630.94,
+   "text": "Thank you, Mr. Chairman. Thank you to each of you for being here and congratulations on your nomination. We are pleased with that. Mr. Brooke, I want to start with you. I think that one of the things we did well in the working families tax cut big beautiful bill was the creation of the Trump accounts and I am I'm thrilled that these are off to a good start. I've done an event with Secretary Besant earlier this year, but what we're hearing in Tennessee is that people are pleased with this. They like the accounts. They want more information about how they can elevate this and help grow that nest egg for their children. So I'd like for you to talk about what you're going to do to continue to increase awareness and continue to expand these so that we open that financial opportunity for more families."
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5632.44,
+   "end": 5681.487,
+   "text": "Well, thank you so much, Senator, for the question and thank you for your leadership on this issue. I know the Secretary had a great time a couple weeks ago in Tennessee with you, so thank you for that. You know, I totally agree that Trump accounts are vital and, you know, we view this in a couple-stage approach. First, we had a very successful launch. We have over 6.5 million kids that are enrolled. We've gotten the seed capital out to them. Secondly, we're working to try to make sure there's more awareness and more people are involved in the program. Social Security Administration announced last week that we're going to be including when you try to get a social security card for newborn child, that there'll be a box to make sure you can enroll right there. We're looking at other avenues for auto-enroll and working closely with Senator Cruz and others and hopefully would love to work forward with that with you as well, if confirmed."
+  },
+  {
+   "speaker": "SEN. BLACKBURN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5682.011,
+   "end": 5693.79,
+   "text": "I think building that awareness is going to be important. And then what about partners across the country at the state level? Are you all developing partnerships there?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5694.219,
+   "end": 5716.544,
+   "text": "Yes, ma'am, we are. So we're working with partners. We're partnering with state and local governments. We're also looking at distribution partners, engaging with banks, other financial institutions. So anywhere that people are connected to the financial system, they should be able to have an opportunity to be part of this program and learn about it. I mean, it provides such great benefits financially, but also with respect to financial literacy. It's a game changer if we get it right."
+  },
+  {
+   "speaker": "SEN. BLACKBURN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5717.034,
+   "end": 5824.302,
+   "text": "Yeah, you know, as we have worked on this Trump account issue, I have so many times thought about when I was a kid, and at that point we had a savings account, had a passbook, and we would take birthday money, holiday money, to the bank, put it in the account, and then we would see that interest, and then see how that balance grew. And I just, I really like this concept. Ms. Brown, I want to come to you. I have talked a good bit. This committee, as we were working on the Working Families Tax Cuts and Other about exports and looking at trade tariffs, the effects there. Soybeans are Tennessee's number one ag export, so we continue to work with USTR on this. Now, China has historically been the most important export market for not only Tennessee soybeans, but U.S. soybeans in total. So, we are grateful that President Trump has secured a commitment from the Chinese on the 25 million metric tons of soybeans through 2028. And we know Treasury plays a central role in monitoring these agreements with Beijing, we know that during the Biden years, they did not meet their quotas. And this is a problem for us. So I want to hear from you what you're going to do to make certain that they are held to account for what they've agreed to do."
+  },
+  {
+   "speaker": "MS. BROWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 5824.947,
+   "end": 5875.377,
+   "text": "thank you senator for your question and thank you for raising this issue it is incredibly important to the secretary as well as to myself that we hold trading partners accountable for the commitments that they're making and as you noted for far too long we haven't held our counterparties accountable for their actions and their unfair trade practices against the United States notwithstanding the trade commitments that they've made in terms of purchases of ag products such as soybeans. So it confirmed I would I will work to bring transparency, accountability, and certainty in terms of maintaining those trade commitments, watching them on a quarterly basis, ensuring that our counterparties are meeting the obligations that they're setting forth with us, with the Secretary and with the President."
+  },
+  {
+   "speaker": "SEN. BLACKBURN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5876.357,
+   "end": 5878.219,
+   "text": "Thank you. Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 5880.64,
+   "end": 5883.422,
+   "text": "Thank you very much, Senator Warner. I'm Warren."
+  },
+  {
+   "speaker": "SEN. WARREN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5884.653,
+   "end": 5956.76,
+   "text": "Thank you, Mr. Chairman. So, as part of Donald Trump's crusade to illegally abolish the Department of Education, Trump has moved the management of defaulted student loans from the Education Department over to the Treasury Department. Now, make no mistake, this is not a decision that is made to try to help people who are dealing with student loans. This is just a political stunt. In fact, instead of helping families get out of default, the Trump administration has repeatedly jacked up costs for borrowers. Trump's latest move? Killing the most affordable student loan repayment plan in history. for millions of borrowers. And now families, no surprise, are facing the biggest student loan default crisis in recorded history. Now, Mr. Brooke, you're asking to be the second highest ranking official at the Treasury Department, the agency that is now responsible for these defaulted student loans. So let's start with the basics. Mr. Brooke, how many federal student loan borrowers are currently in default under the Trump administration?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5959.002,
+   "end": 5967.846,
+   "text": "Well, thank you for the question, Senator. You know, Treasury acts as a fiscal agent in a lot of these areas. As you know, the fiscal of the Bureau of Finance, a fiscal service..."
+  },
+  {
+   "speaker": "SEN. WARREN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5967.966,
+   "end": 5982.653,
+   "text": "I'm sorry, I asked a very easy question. I'm not asking for a long oration here. The chair holds me on my time. How many people are you now dealing with? People who are in default on their student loans. You're going to be in charge."
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5983.83,
+   "end": 5988.032,
+   "text": "Well, thank you for the question, Senator. I don't know the specific number, but it's more than it should be."
+  },
+  {
+   "speaker": "SEN. WARREN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5988.172,
+   "end": 5991.094,
+   "text": "You don't have a specific number? How about a ballpark number?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5992.395,
+   "end": 5995.937,
+   "text": "Thank you for the question, Senator. I'd be happy for you to tell me the number."
+  },
+  {
+   "speaker": "SEN. WARREN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5996.157,
+   "end": 6003.581,
+   "text": "You don't have a ballpark number? Do you have a general region of the country number? What planet it is on?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6004.247,
+   "end": 6005.128,
+   "text": "Thank you for the question, Senator."
+  },
+  {
+   "speaker": "SEN. WARREN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6005.148,
+   "end": 6078.912,
+   "text": "That is how important this is to you that you don't even know generally. Let me tell you, it's nine million people who are in default right now and whose financial lives will be in your hands and you don't even know who they are or where they are. Look, going into default is devastating for people. One potential consequence under federal law Treasury can take away hundreds of dollars per month from Social Security benefits that seniors worked for decades to earn. Over the years, the government has used this power, it's called offsets, to cut over a billion dollars from American Social Security benefits. And according to the latest data, seniors with student loans are about twice as likely to be in default than younger borrowers. So since this is all in Treasury's jurisdiction and all part of what you want to go head up, let me ask you, Mr. Brooke, if the Treasury Department were to use this power, do you know how many seniors with student loans could face cuts to their Social Security benefits?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6080.573,
+   "end": 6082.153,
+   "text": "Thank you for the question, Senator. I do not."
+  },
+  {
+   "speaker": "SEN. WARREN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6084.477,
+   "end": 6166.413,
+   "text": "450,000, nearly half a million seniors who today are relying on those Social Security payments to come in and you're going to have the power in your hands just to slice that off for them in order to pay on their defaulted student loan debts. So, these cuts to Social Security benefits would be devastating for seniors. They're already squeezed by rising costs under the Trump administration. On average, borrowers who are subjected to Social Security offsets see their benefits cut by over $2,000 a year. And for many, that is the difference between living in poverty or not. Now, fortunately, we have had some bipartisan agreement on this issue. Last year, Secretary McMahon told me she would not restart Social Security offsets for student loan borrowers. But since Treasury took over defaulted student loans from the Department of Education, I've been asking the administration about whether or not that pause will continue. Mr. Brooke, can you commit to me this morning in this hearing that the Treasury Department will not take away Social Security benefits from seniors with defaulted loans?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6167.766,
+   "end": 6174.213,
+   "text": "Thank you for the question, Senator. Treasury is playing a fiscal agent role with respect to this program."
+  },
+  {
+   "speaker": "SEN. WARREN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6174.293,
+   "end": 6177.917,
+   "text": "So you're going to take this money away from seniors? Is that what you're telling me?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6178.618,
+   "end": 6182.702,
+   "text": "That's not what I said, Senator. If confirmed, I'd be happy to continue to work with your office on this issue."
+  },
+  {
+   "speaker": "SEN. WARREN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6183.29,
+   "end": 6198.338,
+   "text": "Are you gonna take the money away from the seniors or not? Department of Education had said they would not do this. All I need you to do is say we're gonna follow the same policy that the Republican Department of Education was following, and I can't get an answer."
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6199.659,
+   "end": 6207.743,
+   "text": "Thank you for the question, Senator. I'd be happy to continue to work with that. And I'm not getting an answer here. Secretary McMahon has been very clear on the issue."
+  },
+  {
+   "speaker": "SEN. WARREN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6209.018,
+   "end": 6236.73,
+   "text": "You know, I just want to say, I'm asking for the minimum here. I'm not into the nine million people whose lives have been turned upside down. I'm just looking for the half a million people who are seniors, just a commitment that they can count on getting that Social Security payment month after month after month without Donald Trump taking a big bite out of it. And I can't even get that out of this nominee. I'll be a no on you."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6239.682,
+   "end": 6240.843,
+   "text": "Senator Cortez Masto."
+  },
+  {
+   "speaker": "SEN. CORTEZ MASTO",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6241.223,
+   "end": 6295.793,
+   "text": "Thank you. Thank you to the chair and ranking member. Let me just say to all of you, congratulations on your nominations and thank you for your willingness to serve. I want to welcome all of your family here as well. Let me, Ms. Brown, start with you. Obviously, the positions you're taking, we are going to ask questions that we have concerns about and or task you're experiencing your ability to serve in these positions. So my question is about China investment and the administration recently announced that we would be setting up a board of investment with China for discussing investment related issues between the two countries. So my question to you is do you think the U.S. should be inviting more investment from China? And if so, what do you think about that? What type of investment?"
+  },
+  {
+   "speaker": "MS. BROWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6296.437,
+   "end": 6359.261,
+   "text": "Thank you, Senator, for your question. I enjoyed meeting with your staff as well last week. I think this is a really important issue. And the premise, the purpose of the Board of Investment is to set up an avenue for dialogue between the Secretary as well as with China and to really hold them accountable to the commitments that they're making as well as the the articles of the trade negotiation with China. There are certain issues that we are going to take a very critical look at, but let me make it clear that our trade with China, we are looking for a fair and balanced trade with China, which we have not yet seen. subsidized their industries, they've inflicted unfair trade practices upon American businesses, they have continued to subsidize and that has allowed and enabled dumping on the shores of American shores, which has directly hurt American manufacturers, American businesses, and American farmers."
+  },
+  {
+   "speaker": "SEN. CORTEZ MASTO",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6359.281,
+   "end": 6378.398,
+   "text": "I'm 100% with you, but let me ask you my concern here is that if we're looking at investments, the type of investments, the administration, President Trump recently stated that the US should let China come in to do to the auto industry and invest in factories. Is that something the board would be or you would be amenable to?"
+  },
+  {
+   "speaker": "MS. BROWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6379.468,
+   "end": 6382.849,
+   "text": "I think that we are looking for fairness."
+  },
+  {
+   "speaker": "SEN. CORTEZ MASTO",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6383.149,
+   "end": 6390.631,
+   "text": "I don't know what that means. Because I can tell you right now, the auto industry and the factories and people that I'm hearing from are concerned about that statement from President Trump."
+  },
+  {
+   "speaker": "MS. BROWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6390.831,
+   "end": 6401.354,
+   "text": "Absolutely. And President Trump is doing everything within his power to create an environment that is preferable for American businesses and American workers. And I will continue to commit to that."
+  },
+  {
+   "speaker": "SEN. CORTEZ MASTO",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6401.434,
+   "end": 6406.255,
+   "text": "Would you support something like that? The auto industry, China coming into the auto industry and investing in factories?"
+  },
+  {
+   "speaker": "MS. BROWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6406.855,
+   "end": 6421.778,
+   "text": "I will look at any matter that is before me if confirmed. I have not yet been involved in in those discussions but my focus if confirmed as Under Secretary for International Affairs will be to protect American workers and protect American businesses."
+  },
+  {
+   "speaker": "SEN. CORTEZ MASTO",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6421.898,
+   "end": 6428.52,
+   "text": "And then what role do you think CIFIA should play in in as the board makes these determinations? Should CIFIA still have a role?"
+  },
+  {
+   "speaker": "MS. BROWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6429.407,
+   "end": 6453.099,
+   "text": "I think CFIUS is an incredibly important legislation that the Treasury is obviously a part of. And CFIUS will look at any matters concerning critical supply chain technology, critical areas of American security, and anything that really touches the national security issues. And so CFIUS, in conjunction with the Board of Investment and all of the different controls."
+  },
+  {
+   "speaker": "SEN. CORTEZ MASTO",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6453.119,
+   "end": 6456.521,
+   "text": "So CFIUS should still have a role, no matter what the board decides. Is that correct?"
+  },
+  {
+   "speaker": "MS. BROWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6456.785,
+   "end": 6463.229,
+   "text": "believe that CFIUS should have a role in any type of negotiation in which it touches which is national security issues."
+  },
+  {
+   "speaker": "SEN. CORTEZ MASTO",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6463.649,
+   "end": 6499.89,
+   "text": "Okay I am concerned that Secretary Besant has made some statements that if the board approves some investments that it may not necessarily have to go to through CFIUS. So I just want to verify that CFIUS and the reason why we have worked in a bipartisan way is I hope it is not disregarded. any type of investment, whether the board decides it approves it or not."
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6500.73,
+   "end": 6513.438,
+   "text": "Yes, ma'am. You know, CFIUS plays a key role. It obviously is the law of the land and will follow the law of the land. I know the Secretary has talked about the Board of Investment as an additional screen to make it even more difficult on top of CFIUS."
+  },
+  {
+   "speaker": "SEN. CORTEZ MASTO",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6513.979,
+   "end": 6524.886,
+   "text": "Thank you. Mr. Qatari, welcome. If confirmed, will you work with OMB for the annual preparation of the administration's budget?"
+  },
+  {
+   "speaker": "DR. KOTHARI",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6527.226,
+   "end": 6541.175,
+   "text": "Thank you for the question. I enjoyed meeting your staff and that was nice. Yes, we already worked with the OMB on preparation of the budget."
+  },
+  {
+   "speaker": "SEN. CORTEZ MASTO",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6541.235,
+   "end": 6567.548,
+   "text": "And so for that reason, despite being required by law, this year's budget proposal did not include any projected deficit numbers. And that has been a concerted effort by this administration for some reason not to provide those deficit numbers. How do you feel about that? Do you think that the budget, the President's budget should be including those projections?"
+  },
+  {
+   "speaker": "DR. KOTHARI",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6572.931,
+   "end": 6603.016,
+   "text": "Thank you for the question. budget is you know all the revenues and all the expenses are there so explicitly whether the deficit is provided or not that can be easily calculated or it is it's already there I mean in the in the sense so I I'm sorry I do not fully understand the question thank you I know my time is up mr. chair thank you thank you senator Grassley"
+  },
+  {
+   "speaker": "SEN. GRASSLEY",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 6604.55,
+   "end": 6618.478,
+   "text": "I just came across the hall from the last of the Judiciary Committee hearing and I thought it was done an hour ago when people kept coming in and coming in. So if you're irritated with me showing up, it's okay."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6618.718,
+   "end": 6621.6,
+   "text": "I'll never be irritated when you show up to one of my hearings."
+  },
+  {
+   "speaker": "SEN. GRASSLEY",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 6623.019,
+   "end": 6648.795,
+   "text": "I'm going to start with Ms. Brown, something very important for the Midwest and agriculture. In October 2025, the Treasury Secretary announced that China agreed to purchase 25 million metric tons of U.S. soybean annually. Has China lived up to this commitment thus far? And how will the Treasury Department ensure China continues to live up to its commitment going forward?"
+  },
+  {
+   "speaker": "MS. BROWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6649.476,
+   "end": 6688.925,
+   "text": "Thank you, Senator, for the question and for raising a very important issue. And what the secretary is looking to seek, as well as the president, is fair and a reciprocal trade agreement and trade relationship with China going forward. And according to this, we haven't yet seen China really live up to the commitments that they made under the Trump 1.0 administration. under the last administration we didn't see those commitments really be upheld and they fell by the wayside and so I commit if confirmed that we will ensure that on a go-forward basis China will be held accountable for the commitments that they're making."
+  },
+  {
+   "speaker": "SEN. GRASSLEY",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 6689.843,
+   "end": 6780.431,
+   "text": "And you made very clear something that is a fact that the Biden administration didn't pursue it, and they should have, and farmers have been hurt as a result of that. Mr. McMaster, as Assistant Secretary, one of your roles will be to advise the Secretary on federal debt management. The debt exceeds $39 trillion. American taxpayers are paying one trillion in interest. Given the size of the debt, the average rate of interest paid on outstanding U.S. treasuries matters more than ever. For instance, just a few tenths of a percentage point. up or down can mean hundreds of billions of dollars, and I suppose over the long haul of a decade, trillions of dollars. In your view, has the Treasury Department historically managed that issuance with the adequate focus on minimizing interest costs? And then I suppose part of that ought to be, what are you going to do about it? Now, I think I might be able to hear you. Go ahead."
+  },
+  {
+   "speaker": "MR. MCMASTER",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6781.531,
+   "end": 6821.983,
+   "text": "As I said in my opening statement, the Treasury Department seeks to finance the government at the lowest possible cost to the taxpayer over time. We do that in a number of ways. Primarily, it's evolving the issue of profile as it relates to market demand and structural changes to the Treasury market. By seeking a broad set of investors, both foreign and domestic, we obtain the lowest yields and the lowest interest rate possible. I commit to you that I'll continue that practice, and given what I've seen over the last 18 months, treasury demand remains strong, both in the primary and secondary markets."
+  },
+  {
+   "speaker": "SEN. GRASSLEY",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 6824.962,
+   "end": 6844.59,
+   "text": "Mr. Brooke, I want to hear your view on how important the tax cut of last year, the Working Families Tax Cut Act as we call it, been in terms of promoting economic growth, job creation, wage growth, and have we seen all the benefit of it yet?"
+  },
+  {
+   "speaker": "MR. BROOKE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6846.52,
+   "end": 6885.938,
+   "text": "Well, thank you so much for the question, Senator. I don't think we've seen it yet. We've seen a lot of benefits. We've seen over 63 million Americans take advantage of the President's four new additions. No tax on tips, no tax on overtime, tax on car loan interest, and no tax on social security. But you know, we have seen a lot of benefits on the economic front. We've seen the beginning of a CapEx boom. CapEx expenditures are up over 15% year to date. We expect these to pay dividends going forward. I know that 45Z was a huge priority for you and for the American farmers. We're working to get that moving as quickly as possible and thank you for your leadership on all those issues."
+  },
+  {
+   "speaker": "SEN. GRASSLEY",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 6886.698,
+   "end": 6888.719,
+   "text": "Congratulations on your appointment."
+  },
+  {
+   "speaker": "SEN. CRAPO",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6888.779,
+   "end": 6973.748,
+   "text": "That's the end of my questions. Thank you. Well, thank you, and we are glad we got Senator Grassley's questions here before we wrapped up. That does wrap up the questions. And before we close, I just want to say to each of you, again, thank you for your willingness to step up and serve. As this hearing showed, there's a lot of conflict in our government today. and a lot of disagreement about what policies we should be pursuing. But you are all agreeing to step up and be a part of working to make our Department of Treasury the most effective and strongest department that we can have it be and strengthen America in our economics across this globe. And I appreciate your willingness to step into the political fray. and to engage in the management that you're willing to do. You are all highly qualified and I am going to encourage, I'm going to vote for your nominations and I'm going to encourage all of my colleagues to support your nominations as well. Before we close, I want to remind my colleagues that the deadline for submitting any questions for the record is 5 p.m. Friday July 17th and I encourage you to respond to any written questions for the record as quickly as you can. With that this committee stands adjourned."
+  }
+ ]
+}

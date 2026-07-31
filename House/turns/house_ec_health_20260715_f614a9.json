@@ -1,0 +1,285 @@
+{
+ "key": "house_ec_health_20260715_f614a9",
+ "title": "Health Subcommittee Markup",
+ "chamber": "house",
+ "committee": "energycommerce/health",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 6,
+ "n_turns": 23,
+ "n_speakers": 5,
+ "unknown_word_share": 0.003,
+ "roster": {
+  "people": [
+   {
+    "name": "Morgan Griffith",
+    "label": "REP. GRIFFITH",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Health",
+    "affiliation": "Virginia (R)",
+    "evidence": "\"Thank you, Chairman Griffith.\" / \"Amendment in the nature of a substitute to HR 8005 offered by Mr. Griffith of Virginia.\""
+   },
+   {
+    "name": "Diana DeGette",
+    "label": "REP. DEGETTE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Health",
+    "affiliation": "Colorado (D)",
+    "evidence": "\"I now recognize the ranking member, Ms. DeGette, for her five-minute opening statement.\""
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "REP. GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "Kentucky (R)",
+    "evidence": "\"recognize the gentleman from Kentucky, the chairman of the full committee, Mr. Guthrie, for five minutes\""
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "New Jersey (D)",
+    "evidence": "\"the ranking member of the full committee the gentleman from New Jersey, Mr. Pallone, for his five minutes\""
+   },
+   {
+    "name": "Committee Clerk",
+    "label": "CLERK",
+    "role": "staff",
+    "title": "Clerk",
+    "affiliation": "House Energy and Commerce Committee",
+    "evidence": "\"I now call up H.R. 7184 and ask the clerk to report.\" followed by reading of the bill title"
+   }
+  ],
+  "presiding": "REP. GRIFFITH",
+  "notes": "Five distinct voices in the audio. The clerk is unnamed in the transcript. Representatives Hageman, McDowell/McDowell (N.C.), Evans, and Miller-Meeks are mentioned as bill sponsors/colleagues but never speak."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "UNASSIGNED",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Only filler noise ('Yeah.') before the gavel \u2014 pre-hearing room audio, no identifying content."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "REP. GRIFFITH",
+    "confidence": "high",
+    "evidence": "Presiding language throughout: 'Subcommittee will come to order', 'The Chair recognizes himself', 'without objection', calling votes on forwarding bills to full committee."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. DEGETTE",
+    "confidence": "high",
+    "evidence": "Repeated 'Thank you, Mr. Chairman' followed by minority-side critiques on each of the three bills \u2014 the pattern of the subcommittee ranking member speaking in opposition/reservation on every measure."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. GUTHRIE",
+    "confidence": "medium",
+    "evidence": "Short single turn thanking 'chairman for the recognition and holding this important markup' and supporting the bills \u2014 full committee chairman's brief supportive statement, spoken before the minority full-committee remarks."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. PALLONE",
+    "confidence": "medium",
+    "evidence": "'Thank you, Chairman Griffith' with a detailed Democratic framing that credits 'the Biden administration's detect and defeat' \u2014 full committee ranking member's five-minute statement."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "CLERK",
+    "confidence": "high",
+    "evidence": "Four short turns reading bill titles ('H.R. 7184, a bill to amend the Controlled Substances Act...') and the amendment designation 'offered by Mr. Griffith of Virginia.'"
+   }
+  ],
+  "notes": "SPEAKER_03 vs SPEAKER_00 assignment rests on partisan framing and order rather than explicit naming; both are single-turn five-minute statements. No evidence any two clusters are the same person."
+ },
+ "turns": [
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 765.143,
+   "end": 866.192,
+   "text": ". . . . Yeah. you Yeah. Yeah."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 925.381,
+   "end": 1040.153,
+   "text": "Subcommittee will come to order. The Chair recognizes himself for an opening statement. Today's markup will focus on a few bills that work to combat the illicit drug crisis facing our communities, specifically targeting the growing threat posed by pill presses. These bills work together to create regulatory framework that allows DEA to conduct oversight of a closed system of distribution for pill presses and their critical parts, just like we have for controlled substances. This system ensures good actors are able to utilize pill presses for legitimate intended uses while giving DEA the tools to monitor suspicious orders and prevent bad actors from diverting pill presses for the illicit production of counterfeit pills. H.R. 5880, the Fight Illicit Pill Press Act is led by Representative Hageman from Wyoming and would establish requirements for serial numbers, record keeping, and transaction reporting for pill presses and their critical parts. the Preventing Rogue Equipment for Synthetic Substances Act, Press Act, H.R. 7184 is led by Representative McDowell from North Carolina. It would criminalize the importation of pill press equipment with the intent to illicitly produce a controlled substance. H.R. 8005, the Stop Pills That Kill Act is led by Representative Evans from Colorado. This legislation would apply enhanced criminal penalties to those who engage in the illicit manufacture of fentanyl, fentanyl analogs, or fentanyl-related substances. It would also direct the DEA to establish and implement a comprehensive plan to address the threat of counterfeit pills that contain fentanyl, methamphetamine, or any other illicit synthetic substance. I look forward to continuing the work on these policies and bringing them to the full committee. I now recognize the ranking member, Ms. DeGette, for her five-minute opening statement."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1040.749,
+   "end": 1255.35,
+   "text": "Thank you so much, Mr. Chairman. You know, we all want to curb the spread of dangerous illicit drugs, but I'm concerned that these bills fall short of meaningfully improving law enforcement efforts and could further our nation's addiction to criminalization. At best, I think these bills need work. I think we need to better consider practical concerns, and at the worst, I think these bills just make illegal conduct more illegal. I'm not sure the bills will help. So I want to talk briefly about something that I think would work. And that's bipartisan common sense legislation that Congresswoman Miller Meeks and I introduced yesterday. The CURE Hepatitis C Act paves the way for our country to eliminate hepatitis C as a major health threat. It's a gem of an opportunity to lower costs and save lives. Highly effective antiviral treatments for this debilitating disease have been around since 2013, and they cure more than 95% of cases without significant side effects. But even so, over 4 million people in the U.S. now have hepatitis C. Left untreated, this disease leads to a lifetime of chronic health issues and even death. Development of a cure was one of the most remarkable medical achievements of our lifetime, but still, more than a decade after initial approval, tens of thousands of Americans die of hepatitis C every year. That's because people with the disease don't always feel sick and know they're infected, which complicates diagnosis. And because the affected population is so disproportionately underserved already, sometimes they're in prison, for example, they're not consistently engaged with the healthcare system. The cost of antiviral therapies is also cost prohibitive for many, and a standard regimen can cost tens of thousands of dollars if you don't have insurance. This bill would close these access gaps and put lifesaving therapeutics in the hands of those who need it by taking a pilot program that was pioneered by Louisiana nationwide, allowing states to partner with manufacturers to tailor treatment to different priority populations. And so, in short, When we pass this bill, it will save thousands of lives. It will also save money in the health care system by reducing spending on chronic disease management, which can include expensive treatments for cirrhosis, liver cancer, and liver transplantation. A preliminary CBO estimate of this policy found, for example, it would save $6.6 billion. I'm so happy to have worked on this bill with my colleague and our committee member from Iowa, and also Representatives Hank Johnson and Don Bacon, as well as our Senate counterparts, Senators Cassidy and Van Hollen. Each of us is committed to passing this groundbreaking bill by the end of the year for a variety of reasons, but mostly because we need to start saving lives right now. Mr. Chairman, I'm sorry to hijack this opening statement, but we're going to need the full force of this subcommittee to pass this bill. And I think, really, the solution is before us. Lives are on the line, and we don't have a minute to delay. And so I'm looking forward to working with you, Ms. Miller-Meeks, and everybody else, and the chairman and ranking member to make sure we get this done, and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 1255.939,
+   "end": 1266.061,
+   "text": "General Lee yields back and I look forward to reading the bill that was introduced yesterday and now recognize the gentleman from Kentucky, the chairman of the full committee, Mr. Guthrie, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 1266.121,
+   "end": 1340.804,
+   "text": "Good morning everyone and thank you chairman for the recognition and holding this important markup. Today we're continuing the committee's work to combat the threat of existing and emerging drug threats by advancing legislation that will help to keep illicit drugs out of our communities. In 2025, DEA sees more than 47 million counterfeit pills containing fentanyl. Just two milligrams of fentanyl is considered a potentially lethal dose. That's small enough to fit on the tip of a pencil. Now bad actors are using punches and dyes that imitate the markings of legitimate prescriptions like oxycodone, Xanax, and Adderall. to manufacture counterfeit pills in illicit tabs. Over 98% of the pills seized and tested by the DEA had fake pharmaceutical imprints. These counterfeits are widely available due to criminal drug networks and are being falsely marketed as legitimate prescription pills to deceive the American public. The bills before us today take important steps to safeguard public health by equipping all law enforcement officials the necessary resources to protect Americans from the threat posed by deadly counterfeit bills. I appreciate the work that has gone into these bills already and I look forward to continuing the process. Thank you Mr. Chairman and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 1341.585,
+   "end": 1350.302,
+   "text": "Thank you and the gentleman yields back and now recognize the ranking member of the full committee the gentleman from New Jersey, Mr. Pallone, for his five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 1350.622,
+   "end": 1540.877,
+   "text": "Thank you, Chairman Griffith. Today, we are marking up three bills to address the supply chains that turn illicit chemicals into counterfeit pills. They target the equipment, the importation, and the production behind the fentanyl crisis. H.R. 5880, the Fight Illicit Pill Press Act, requires people to identify tabulating and encapsulating machines by serial number so that when the law enforcement sees it as a press, they can trace it. The bill mirrors the Biden administration's detect and defeat counter-fentanyl proposal, which called on Congress to establish a nationwide pill press and tableting machine registry so officials could track these machines and their illicit use. While I support the intent of this bill, I do have some concerns that it will tag unwitting individuals with criminal liability. There may be people who are not intending or are not aware that a pill press will be used for illicit use. Then there's H.R. 2184, the Press Act, would make it unlawful to manufacture, distribute, or import pill press equipment with the intent to illicitly produce a controlled substance. And then H.R. 8005, the Stop Pills That Kill Act, implements sentencing penalties for producing fentanyl, fentanyl analogs, or counterfeit pills, and it requires the DEA to create a comprehensive plan to address counterfeit substances. We shared jurisdiction over these bills with our colleagues on the House Judiciary Committee, and I hope we can work together to ensure that we fully understand the real implications of the criminal penalty component to all these bills. After all, we have made real progress over the last several years in a strong bipartisan fashion to combat the overdose crisis, but an enforcement-only strategy is not the answer, particularly at a time when the Administration's actions are jeopardizing all the progress we have made. This package of bills prioritizes more criminal penalties and more enforcement. But we already ran that experiment starting back in the 1980s, and decades of escalating drug penalties did not empty the pill mills. Instead, it filled our prisons while the supply chain adapted and the desks kept climbing. We know what does save lives. This Committee's own record shows that expanded access to medications for opioid use disorder, fentanyl test strips, and naloxone helped reduce overdose deaths by nearly 28 percent from 2023-24. That's the largest drop we've seen, and it came from treatment and harm reduction, not from a new felony. At the hearing that produced these bills, members agreed on a bipartisan basis that addiction should be treated as a disease. And that's why the Trump Administration's actions to slash substance use and recovery funding could stunt the progress we've made. The Trump Administration has dismantled the Substance Abuse and Mental Health Services Administration, SAMHSA, And that's the agency responsible for addressing the overdose crisis. SAMHSA staff have been reduced by half, and the Administration cut 1.7 billion in block grants for state health departments that cut $350 million in addiction and overdose prevention funding. These cuts are drastic and devastating, and if we want to truly protect our communities and win our ongoing battle against substance use disorders, we should work together to stop these attacks from the Trump Administration. With that, I yield back the balance of my time, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 1542.004,
+   "end": 1560.58,
+   "text": "The gentleman yields back. I would remind members that pursuant to committee rules all members opening statements will be made a part of the record. Are there any further opening statements? Seeing none, I now recognize the next page. I now call up H.R. 7184 and ask the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 1562.062,
+   "end": 1571.875,
+   "text": "H.R. 7184. a bill to amend the controlled substances act to prevent the importation of illicit pill press machines with the intent to counterfeit substances and further purposes."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 1573.035,
+   "end": 1662.898,
+   "text": "Without objection the first reading of the bill is dispensed with and the bill will be open for amendments at any point so ordered seeing no objection and I now recognize myself for five minutes on HR 71 eight for the press act and I offer my support for this bill with the recognition there is still work to be done on this policy and that we are engaged in bipartisan efforts to get this policy to a good place. The influx of illicit drugs into the U.S. has in part been driven by bad actors, I would say in big part, exploiting loopholes within our legal system. Currently one of those loopholes is the unfettered importation of pill presses and their critical parts which are in turn being utilized for mass production of counterfeit substances so as many as have heard in various testimonies they will make a pill that they then try to sell as pill x which doesn't have much of a harm to it but it's laced with fentanyl or some other dangerous substance and then we have young people who are dying thinking that they're just getting a little boost for studies or or something else so this act would give our federal prosecutors the tools they need to hold the nefarious foreign actors accountable for importing pill presses and pill equipment into the United States with the intent to illicitly produce controlled substances. I strongly urge my colleagues to support this bill and I yield back and I now recognize the gentlelady from Colorado, Ms. DeGette, the ranking member for her five minutes on the bill."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1663.197,
+   "end": 1745.574,
+   "text": "Thank you, Mr. Chairman. I'm really pleased to hear you say that you think this bill needs more work because it does and we look forward to working with you as it moves forward. The Press Act would expand DEA's jurisdiction over pill presses beyond our borders and it would make it illegal for an individual to manufacture or distribute pill press equipment if they know it will be used to manufacture illicit substances to be imported into the U.S. It also increases criminal penalties for listed chemicals, which are components of illicit substances or their production, and it directs the U.S. Sentencing Commission to update sentencing guidelines more likely than not to increase penalties. And so, it's like I said in my opening statement, it makes already illegal conduct more illegal. And I worry that such increasingly punitive sentencing will not deter criminals, but it will only further overburden our judicial system. I do support making sure we can prosecute bad actors who are importing dangerous drugs into the United States. That's energy and commerce as part of this referral. But when the penalties are already so high, I just don't think we should increase penalties for the sake of doing it. And so I look forward to working with you and your staff on this and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 1747.295,
+   "end": 1786.009,
+   "text": "Generally yields back. Anyone else wishing to speak on the bill? Seeing none. All those in favor. Hang on. Okay the question now occurs on forwarding HR 7184 as amended to the, not amended, but to the full committee. All those in favor say aye. Opposed no. The ayes have it and the bill is agreed to and forwarded to the full committee. All right now call up HR 8005. If the clerk would report HR 8005."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 1787.985,
+   "end": 1803.491,
+   "text": "HR 8005, a bill to amend the Controlled Substances Act to prohibit certain acts related to fentanyl, analogs of fentanyl, counterfeit substances, and for other purposes, be enacted by the Senate and House of Representatives of the United States of America and Congress assemble."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 1804.352,
+   "end": 1819.94,
+   "text": "And without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. Seeing no objections, so ordered. and I believe that there is an amendment in the nature of a substitute at the clerk's desk. Could the clerk please report that."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 1819.96,
+   "end": 1826.043,
+   "text": "Amendment in the nature of a substitute to HR 8005 offered by Mr. Griffith of Virginia."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 1827.103,
+   "end": 1951.08,
+   "text": "And without objection, we will dispense with the reading of the amendment in the nature of substitute. Any objection? Seeing none, I offer my support and I now recognize myself for five minutes and I offer my support to the amendment in the nature of substitute to H are 8005, the Stop Pills that Kill Act. The Ames Amendment in the nature substitute amends the underlying bill to clarify the scope of the legislation pertains to counterfeit pills containing fentanyl, methamphetamine, or an illicit synthetic substance. This legislation would require the DEA to create and implement a comprehensive plan to investigate and prevent the movement of such counterfeit pills. It allows prosecutors to apply enhanced penalties to those who are involved in the manufacturing of fentanyl, fentanyl analogs, and fentanyl-related substances. It would also require the Attorney General to conduct a report to Congress examining the collection and prosecutions of counterfeit pills that contain fentanyl, methamphetamine, or an illicit synthetic substance. This bill would give us more tools and information to prevent deadly counterfeit pills from reaching the hands of Americans, and I strongly encourage my colleagues to support this Aims and the bill. And I will tell you all that I understand that if we catch somebody doing these bad things and they've got the pills on them, it's already illegal. But I kind of equate these bills to the problem they had in Virginia in the 19th century where people were going into cemeteries and grave robbing. They couldn't always catch them with their hand in the grave, so they made it illegal to enter the cemetery after dark. Yes. If they're grave robbing, you've already got a crime. But by stopping it before they get to the grave, by saying it's illegal to be in the graveyard, they solve the problem. I think this will help solve the drug problem in the United States. Won't be a perfect cure, but I think it is one of the things that we need to do. And with that, I yield back and recognize the gentlelady of Colorado, the ranking member Ms. DeGette for her five minutes."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1951.64,
+   "end": 2044.07,
+   "text": "Thanks, Mr. Chairman. It's gonna take me some time to think through your grave robbing analysis. Not really sure it applies here, but let me talk about this bill because you're exactly right. If we catch them with fentanyl or fentanyl-laced substances, it's already illegal. So what this bill does, it enhances an existing criminal penalty for possession of equipment used to produce fentanyl, or an analog fentanyl, or a counterfeit substance. It also requires the DEA to establish a response plan to address counterfeit fentanyl and report to Congress on seizures and convictions under the bill. This is all where, at the same time, DEA is struggling to enforce current laws. Now they're going to do a response plan with all of this. Look, the bill targets a real problem of the spread of counterfeit fentanyl or misrepresentation of fentanyl as another substance, but the bill misses the mark in meaningfully addressing the issue. That's because it defines counterfeit fentanyl as a substance that contains fentanyl So, the substance in question is already illegal, and prosecutors already apply penalty enhancements for knowing misrepresentation of a drug. This bill simply duplicates existing criminal penalties. I guess silly season is approaching, and that's why I oppose this bill and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2045.29,
+   "end": 2097.005,
+   "text": "General Lee yields back. Is there further discussion on the amendment in the nature of a substitute? If there's no further discussion the vote occurs on the amendment. All those in favor of the amendment the nature of the substitute shall signify by saying aye. All those opposed nay. The ayes have it and the amendment is agreed to. And now we get to the bill and the question now occurs on forwarding HR 8005 as amended to the full committee. All those in favor say aye. Opposed no. The ayes have it and the bills agreed to and forwarded to the full committee. All right and now H.R. 5880. I call up H.R. 5880 and ask the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2097.025,
+   "end": 2109.978,
+   "text": "H.R. 5880 votes who amend the Controlled Substances Act to require regulated persons to identify tabulating machines and encapsulating machines by serial number. being enacted by the Senate and House of Representatives of the United States of America."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2110.598,
+   "end": 2186.564,
+   "text": "And without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. Seeing no objections, so ordered. And I will recognize myself for five minutes on the H.R. 5880 Fight Illicit Pill Press Act. I support this bill and urge all of my colleagues to do the same with the understanding that our work is to find that our work to fine tune this policy will continue after today's markup and before it gets to the full committee. One of the challenges we have had with stopping the influx of illicit drugs into our community stems from our lack of ability to regulate, monitor, and track the transactions involving pill presses and their critical parts. Consequently, this limits our ability to quickly identify cases of pill presses and their critical parts as being diverted and misused for the production of illicit drugs. H.R. 5880, the Fight Illicit Pill Presses Act would address this gap by mandating the serialization of pill presses in their critical parts in addition to updating the requirements to work with DEA to report and retain records of these regulated transactions and I urge my colleagues to support this bill and I yield back. I now recognize ranking member the gentlelady from Colorado for her five minutes to discuss the bill."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 2186.832,
+   "end": 2302.501,
+   "text": "Well, thank you, Mr. Chairman. Once again, I'm delighted to hear you say that we need to work to fine-tune this bill because this bill, again, is a really rushed-through effort. really a solution in search of a problem. This bill requires each component of a pill press to have a serial number to help law enforcement track and prosecute their uses to produce illicit drugs. I have several practical concerns with serialization and with the accompanying criminal penalties in particular. Well, here's some food for thought. We don't even require such stringent reporting requirements and serialization for firearms. for firearms. So everyday Americans who own pill presses for non-nefarious reasons, like making supplements or even making candy, would have to comply with this law. If those individuals who are making candy at home with the presses sold a pill press without proper serialization after they were done with it, they would risk going to federal prison. Under this bill, old equipment is not grandfathered in, and there's no way to practically serialize existing equipment. Now, I guess the response to this is prosecutors would not go after ordinary Americans. But I have to tell you, I'm a former public defender, and I really don't think we need to give the DOJ power to just go after people who are making candy in their basement. And so I think, as you do, Mr. Chairman, that this bill needs additional work. I can't understand why we're rushing through all of these bills that all need additional work and have very minimum impacts on deterring and fentanyl but be that as it may I'm going to oppose this bill too and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2303.562,
+   "end": 2341.541,
+   "text": "Generally yields back. Anyone else wish to be recognized to discuss the bill? All right the question seeing none then the question now occurs on forwarding HR 5880 to the full committee. All those in favor say aye. Opposed no. Two to one. The ayes have it and the bill is agreed to and forwarded to the full committee. All right and without objection, staff is authorized to make technical and conforming changes to the legislation approved by the committee today. Without objection, so ordered and the committee stands adjourned for a minute or two."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 2348.376,
+   "end": 2391.97,
+   "text": "Yeah. you"
+  }
+ ]
+}

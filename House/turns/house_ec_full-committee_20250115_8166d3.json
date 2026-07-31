@@ -1,0 +1,373 @@
+{
+ "key": "house_ec_full-committee_20250115_8166d3",
+ "title": "Full Committee: Organizational Meeting",
+ "chamber": "house",
+ "committee": "energycommerce/full-committee",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 6,
+ "n_turns": 34,
+ "n_speakers": 5,
+ "unknown_word_share": 0.0,
+ "roster": {
+  "people": [
+   {
+    "name": "Brett Guthrie",
+    "label": "CHAIRMAN GUTHRIE",
+    "role": "chair",
+    "title": "Chairman, House Committee on Energy and Commerce",
+    "affiliation": "Kentucky, Republican",
+    "evidence": "Thank you, Chairman Guthrie. I want to begin by congratulating you on becoming chair of the full committee."
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "ranking_member",
+    "title": "Ranking Member, House Committee on Energy and Commerce",
+    "affiliation": "New Jersey, Democrat",
+    "evidence": "I now recognize the gentleman from New Jersey, Mr. Pallone, for five minutes for his opening statement."
+   },
+   {
+    "name": "Kathy Castor",
+    "label": "REP. CASTOR",
+    "role": "member",
+    "title": "Ranking Member, Subcommittee on Energy",
+    "affiliation": "Florida, Democrat",
+    "evidence": "what my friend from Florida Ms. Castor brought up that whole package ... 'I'm looking forward to working with Bob Latta on the Energy Committee as well.'"
+   },
+   {
+    "name": "John Joyce",
+    "label": "REP. JOYCE",
+    "role": "member",
+    "title": "Vice Chairman, House Committee on Energy and Commerce",
+    "affiliation": "Pennsylvania, Republican",
+    "evidence": "Well, Dr. Joyce, I was going to recognize you in a little while later, but go ahead, Dr. Joyce. \u2014 'Thank you, Chairman Guthrie... As the Vice Chairman of this Committee'"
+   },
+   {
+    "name": "Committee Clerk",
+    "label": "CLERK",
+    "role": "staff",
+    "title": "Committee Clerk",
+    "affiliation": "House Committee on Energy and Commerce",
+    "evidence": "Resolution offered by Chairman Guthrie."
+   }
+  ],
+  "presiding": "CHAIRMAN GUTHRIE",
+  "notes": "Only five distinct voices appear. Many members and new members are named by the chair and ranking member during introductions (e.g., Bentz, Houchin, Fry, Lee, Langworthy, Kean, Rulli, Evans, Goldman, Fedorchak, Ocasio-Cortez, Auchincloss, Carter, Menendez, Mullin, Landsman, McClellan, Fletcher, Bilirakis, Hudson, Latta, Griffith, Palmer, Schakowsky, Matsui, Tonko, DeGette, Clarke) but none of them speak, so they are excluded. The clerk who reports the resolutions (SPEAKER_03) is never named."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "CHAIRMAN GUTHRIE",
+    "confidence": "high",
+    "evidence": "Calls committee to order, recognizes himself, 'The chairman recognizes himself for five minutes on the resolution', announces subcommittee chairs \u2014 presiding chair with many turns across hearing."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "CLERK",
+    "confidence": "high",
+    "evidence": "Short procedural reading: 'Resolution offered by Chairman Guthrie.'"
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "'Thank you, Chairman Guthrie. I want to begin by congratulating you on becoming chair' \u2014 ranking member opening statement, discusses subpoena/remote witness rules, 'the Democrats are prepared to support the rules package', mentions Democratic vice ranking member Lizzie Fletcher."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. CASTOR",
+    "confidence": "high",
+    "evidence": "'I'm looking forward to working with Bob Latta on the Energy Committee' matches roster evidence for Castor, Energy Subcommittee ranking member."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. JOYCE",
+    "confidence": "high",
+    "evidence": "'As the Vice Chairman of this Committee, I look forward to working with all 17 of our new members' \u2014 matches Vice Chairman Joyce."
+   },
+   {
+    "cluster": "UNASSIGNED",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Single filler token 'you' at end of hearing; no identifying content."
+   }
+  ],
+  "notes": "SPEAKER_01's fourth excerpt about Lizzie Fletcher slightly overlaps in content with SPEAKER_00's brief thanks, but attribution is clear from role statements. No clusters appear to be the same person."
+ },
+ "turns": [
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6.377,
+   "end": 7.418,
+   "text": "Good morning, everybody."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 8.559,
+   "end": 9.7,
+   "text": "Hey, thank you. Thank you."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 10.32,
+   "end": 512.499,
+   "text": "Good morning, everybody. It's great to see everybody fellowshipping and getting kind of like the first day of school. I will call the Committee on Energy Commerce will come to order and I'll recognize myself for an opening statement. Good morning and welcome, everyone, to the first meeting of the House Committee on Energy and Commerce of the 119th Congress. The Committee on Energy and Commerce is the oldest standing legislative committee in the U.S. House of Representatives and is vested with the broadest jurisdiction of any congressional authorizing committee. With this expansive authority and distinguished history comes a significant responsibility. What happens in the People's House impacts America, Americans in their homes. And the American people are counting on us to tackle the most pressing issues, delivering results that improve their lives. Together, this committee will hit the ground running, playing a pivotal role in restoring the American dream by unleashing American energy, lowering the cost of healthcare, and ensuring that America remains the world leader in technological innovation. As we look ahead to the new Congress, maintaining affordable and reliable energy will be key to America's success, supporting both our economic and national security. Unfortunately, over the past four years, the Biden-Harris administration has saddled the American people with higher energy prices, but I'm excited about changes we can make with the new administration. We must also take steps to protect our critical energy infrastructure. It's time to fortify our national security by strengthening the reliability of our electric grid. The past four years saw the implementation of a rulemaking agenda that has put American energy production in jeopardy while raising prices for American families. Energy and Commerce Republicans will offer solutions to address these issues and strengthen our grid by preserving existing baseload power, including natural gas, nuclear, coal, and hydropower. American leadership must extend into the development and deployment of emerging technologies by removing burdensome regulations and encouraging innovation. We will make sure that our economy can out-compete the Chinese Communist Party. Our leadership in artificial intelligence, advanced manufacturing, and wireless technologies will create jobs and unlock a generation of growth and prosperity. And we need to make sure that every American has access to that success. Unfortunately, the Biden-Harris administration failed on its own promise to connect all Americans by bogging down the broadband equity and access deployment program with unnecessary red tape that prevented even a single American from being connected despite $42 billion price tag. We're prepared to put the country on a new course where we close the digital divide and make sure everyone can enjoy the exciting technological developments that have only just begun. With broad health jurisdiction, this committee will continue focusing on driving down the cost of care, providing price transparency to consumers and businesses, supporting innovation, and most importantly, working to help restore trust in public health. We'll closely examine the Medicare and Medicaid programs to ensure they are working efficiently and better serving the individuals they were originally designed to assist. Additionally, we'll work to address the opioid epidemic, advancing policies to help individuals avoid fentanyl poisoning, while also giving hope to families and individuals struggling with substance use disorder. While the task before us is significant, the committee will champion a bold vision to deliver the change demanded by the American people. From healthcare and energy to telecommunications and consumer protection policy, I look forward to working together to ensure we successfully advance solutions to our nation's greatest challenges. It's an honor to serve as Chairman of the House Committee on Energy and Commerce, and I am confident that our collective efforts will lead the way to restoring the American Dream. take the privilege of introducing our new members. I want to welcome all of our new members to the committee. I know that my good friend from New Jersey is going to introduce the new members from his side, but I will now begin by introducing our new members. First, we have Congressman Cliff Bents. He's from Oregon's Second District. Congressman Bents is a third-generation Oregonian raised on his family's cattle ranches in Harney County. and an attorney he specializes in rancher reorganizations and water law and was a member of the Oregon State Senate. Welcome, Cliff, Mr. Bentz, I guess you should say. Next is Congresswoman Erin Houchin from Indiana's 9th District. Congresswoman Houchin was a Hoosier small business owner operating a public relations company focused on helping law enforcement communicate the good work they do. In addition to her private sector work, she served as a member of the Indiana State Senate for nearly a decade and has held several leadership positions in her community. Welcome, Congresswoman. Congressman Russell Fly from South Carolina's 7th District. Congressman Fry is a true example of the American Dream. He put himself through undergraduate education at the University of South Carolina and law school at Charleston School of Law. Congressman Fry served South Carolina as a member of the state's House of Representatives. As an Eagle Scout, Congressman Fry shares the sentiment that you should leave your campsite better Then you found it. Welcome to the committee. Congressman Laura Lee joins us from Florida, 15th district. Congressman Lee is a wife, mother, and daughter of a two-star general in the United States Air Force. Laura grew up in a military family, born at Wright-Patterson Air Force Base. Congresswoman Lee has been a lifelong public servant, including being the 30th Secretary of State of the great state of Florida, and a judge for the 13th Judicial Circuit Court of Florida. Welcome to the committee. Next is Congressman Nick Langworthy from New York's 23rd District. Congressman Langworthy has a deep background rooted in public service and represents the communities in New York where he was raised and worked his entire life. His deep-seated belief in the values of hard work is driven by his upbringing working in his family's restaurant business. Welcome to the committee. Congressman Tom Kane Jr. joins us from New Jersey's 7th District. From a young age, Congressman Kaine has understood and recognized the importance of civic engagement. As a former staffer and member of the New Jersey General Assembly, Tom has been dedicated to serve in his community. Welcome, Tom, to the committee. Oh, I've left out a part. In addition to his professional duties in Washington, DC, he was the vice president of a fire department where he volunteered as a firefighter and an emergency medical technician. Thanks for, welcome to the committee. And next is Congressman Mike Ruhle from Ohio's 6th District. Over 100 years ago, Congressman Ruhle's grandfather and great-uncle founded Ruhle Brothers Market, which he and his brother ran together before he came to Congress. He is extremely passionate about our nation's future, previously serving as a member of the Ohio Senate, representing the 33rd District. Welcome to the committee. Congressman Gabe Evans is from Colorado's 8th District. Congressman Evans served his country in the U.S. Army and Colorado National Guard as a Black Hawk helicopter pilot and company commander, completing a combat deployment to the Middle East. Thank you for your service, and welcome to the committee. Congressman Craig Goldman is from the 12th District of Texas. Congressman Goldman is a fifth-generation Texan and fourth-generation Fort Worth native. Before entering public office, Craig spent nearly a decade working alongside his father at their family-run business in Fort Worth and served in the Texas State House, representing the 97th District. Welcome to the committee. And welcome Congresswoman Julie Fordorchak from North Dakota. Congresswoman Fordorchak is a fourth-generation North Dakotan and brings a wealth of experience, previously serving on the North Dakota Public Service Commission. So welcome to the committee. I now recognize the gentleman from New Jersey, Mr. Pallone, for five minutes for his opening statement."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 512.519,
+   "end": 889.035,
+   "text": "Thank you, Chairman Guthrie. I want to begin by congratulating you on becoming chair of the full committee. Over the last couple of Congresses, it's been a pleasure working with you on some of the most important bipartisan health care bills that we have advanced out of the Committee and seen passed into law. This Committee, as you mentioned, has a strong and proud tradition of bipartisan collaboration. I am hopeful that bipartisan cooperation will continue this Congress, and I look forward to working with you to advance policies that will make a real difference in the lives of the American people. And I did want to particularly mention Beijing, China. I do agree with you completely. As you know, previous Chair Kathy Rogers was very constantly emphasizing to us the threats that we face, not only from a national security point of view, but from an economic point of view from Beijing. And I just want you to share that, to say that that's one of the things I think that we have to be mindful of, and I appreciate your mentioning it. I have to say that I'm very concerned about what we're hearing from President Trump. Democrats will fight any efforts to gut health care, environmental and consumer protections that we fought so hard for to enact over the years. And we're going to work to protect Americans' health care from attempts to repeal Medicare price negotiation or sabotage the Affordable Care Act or cut Medicaid funding. low-income elderly and disabled Americans. And I am concerned from what I hear that Republicans are crafting plans to do what I consider to take health care away from low- and middle-income Americans so they can provide huge tax cuts for billionaires and big corporations. Next year, thanks to Democrats finally empowering Medicare to negotiate lower prescription drug prices. Seniors are expected to save $1.5 billion in out-of-pocket costs on the first 10 drugs that were negotiated. That's a lot of money, and Medicare is set to negotiate another 15 drugs this year. It was also another year of record enrollment in the Affordable Care Act marketplaces, with nearly 24 million Americans signing up so far for 2025. These records are thanks to Democrats' efforts to make the ACA more affordable, saving Americans an average of $800 annually on their premiums. Nearly 80 million Americans are now enrolled in Medicaid, and the Children's Health Insurance Program, thanks to Democrats easing unnecessary burdens that make it impossible for people to enroll in and maintain their coverage. So again, we should be working together to build upon these successes, not repealing or weakening them. And we will also, as Democrats, oppose any efforts to repeal the climate provisions in the Inflation Reduction Act. that are strengthening our economy, lowering energy costs, and combating the worsening climate crisis that is costing lives and livelihoods. We are seeing the results of the climate crisis play out right now in California with the devastating wildfires in Los Angeles. It is just another reminder that we have to continue to aggressively combat the climate crisis. Our investments in clean energy are growing our economy for the future. So far, more than 400,000 good-paying jobs have been created, and the law is expected to create 9 million jobs over the next decade. Many of those are in Republican districts. So if Republicans move forward with any kind of agenda that puts polluters over people, That will undermine our clean energy efforts and that will also surrender our clean energy leadership to our adversaries. So again, I think that we can focus on fighting on behalf of the American people on a bipartisan basis. We should be focused on lowering everyday costs for American families, growing our economy, protecting consumers, and leading the clean energy transition. So let me now, if I can, welcome and introduce the seven new Democratic members of the committee. They are a diverse group in terms of their talent and very capable new members. I'm not saying as much about them as you did. Maybe that's my fault that I should have more information, but I think you know most of them. So first is Representative Alexandria Ocasio-Cortez of New York. I think most of you know she's been a strong advocate for addressing the climate crisis and protecting the environment. and also fighting to create a more just economy. Then we have Representative Jake Auchincloss of Massachusetts. He's in his third term. He's prioritized promoting clean energy, lowering health care costs, and ending gun violence. And I do know a little bit about his family because I have to say, I often talk about how in my district we have so many Republican presidents, particularly from Ohio, as Bob Latta knows. One of my predecessors in Congress was a guy by the name of James Auchincloss, not Jake, but James Auchincloss. And I asked Jake one time whether they were related. And in fact, they are. And he was a Republican too, James Auchincloss, just so you know. Then we have Representative Troy Carter of Louisiana, who's focused on environmental justice, mental health and health equity during his four years in the House. And of course, one of the reasons I like him is because he's from Cajun country. So now we have a Cajun country guy here. And then we have from my own state, very proud to have Representative Rob Menendez, who's he used to be before he was in Congress, he was on the Port Authority and he did a lot in our state to modernize our crumbling infrastructure and also increase affordability for American families. So we have two New Jerseyans, one on your side and one on our side. And then we have Representative Kevin Mullen of Northern California, who's fought to strengthen climate resilience and to build an economy that works for everyone. And we have Representative Greg Landsman of Ohio who has been a strong advocate for children and families over his entire career in Congress, the last two years in particular, but even before. And last but not least is Representative Jennifer McClellan of Virginia. She's in her second term. She's focused on a lot of issues, but I'm very proud of her record in preserving and being an advocate for reproductive healthcare. So congratulations to all the new members on both sides of the aisle. Welcome everyone. And obviously, after today, we get to work. Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 889.615,
+   "end": 929.814,
+   "text": "Thank you. I do welcome everyone. I know you mentioned our new member, Mr. Carter. I think all of us watched you as you were dealing with what was going on in your great city on New Year's Day. Our thoughts and prayers are with you. And I know, Ms. Buttigieg, we've got a lot of Californians on the committee. I know you're in LA and surrounding LA. Obernolte's LA, our northern part of it because district comes in and our thoughts and prayers with you and all Californians and hopefully the winds will die down and we can get a handle on this so thank you for your and our thoughts and prayers. So the Chairman reminds members that pursuant to the committee rules all members opening statements will be made part of the record. Are there any further opening statements?"
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 930.234,
+   "end": 931.655,
+   "text": "Mr. Chairman."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 931.855,
+   "end": 933.356,
+   "text": "General ladies recognized for one minute."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 933.838,
+   "end": 1022.532,
+   "text": "Thank you, Mr. Chairman. Welcome to all of the new members. But I wanted to say to you, Mr. Chairman, I think we got to know each other. It was probably 15 years ago on a trip to Afghanistan. And since that time, you have demonstrated that you're a thoughtful and effective member. And I'm really looking forward to your leadership of this outstanding committee, the committee that produces most legislation that passes. through the U.S. House. I'm looking forward to working with Bob Latta on the Energy Committee as well. But at the end of the year, there were so many bipartisan initiatives coming out of Energy and Commerce that did not make it across the finish line, whether we're talking about community health centers, preventing maternal deaths, Mission Zero, Pediatric Cancer, Hidden Fees Act, the TICKET Act. a lot of bipartisan work to protect kids online. of their privacy and their safety and the shine for automax. So there were, there was a lot of work at the end of the year that just didn't get done. And I'm curious about your view of getting to work early to get back to some of those bipartisan initiatives. I'm looking at Mr. Carter, everything that we did to combat the gouging of pharmacy benefit managers as well. So just I'm curious before we go into the rules, what your view is on getting back to that bipartisan work and trying to get it enacted."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1022.723,
+   "end": 1070.916,
+   "text": "Well, thank you for asking that. We're all, I was disappointed that those didn't get past the finish line at the end. It's a lot of hard work by members on this committee and bipartisan. I know that we will have our moments, but most of you will know, we worked almost every, I was telling our new members, almost every bill we pass, most of the bills we pass has a sponsor from both sides of the aisle and everything in that package was one of those. They were important. Trying to find the right avenue for them, they are still alive. They are, it's a priority of the this side of this committee. I know it's part of because they're all bipartisan they wouldn't have been in that bill. We're just trying to find the right avenue to be able to move those policies forward and it is they're a priority so thanks for bringing that up. Well, Dr. Joyce, I was going to recognize you in a little while later, but go ahead, Dr. Joyce."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 1071.416,
+   "end": 1133.024,
+   "text": "Thank you, Chairman Guthrie. As we begin this new Congress, the Energy and Commerce Committee stands ready to meet the challenges that are facing our nation. As the Vice Chairman of this Committee, I look forward to working with all 17 of our new members to achieve meaningful victories that our constituents are expecting us to do. Returning our nation to energy dominance, closing the digital divide, and addressing the health care issues that matter most to the American people will be critical in the upcoming days. It is time to lower the cost of medications. It is time to utilize the energy resources that are underneath the feet to secure our electric grid. and it's time to connect more Americans to fast and reliable internet. These will be issues that we will all face together. As the only member of this esteemed committee from the Commonwealth of Pennsylvania, I am excited about the chance to address these issues. And again, I extend welcome to all 17 of the new members. Thank you, Mr. Chair, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1133.344,
+   "end": 1148.015,
+   "text": "Thank you. I was actually going to announce as we were moving forward, but Dr. Joyce is the vice chair of the full committee and will be engaged in everything we're doing, so we really appreciate you taking that responsibility and look forward to working with you in the whole committee."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 1148.335,
+   "end": 1150.636,
+   "text": "So- Thank you, Chairman, and thank you, Ranking Member Pallone."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1150.756,
+   "end": 1160.72,
+   "text": "Thank you, and Ranking Member Pallone was the vice chair of the- Yeah, I was gonna do it later too, but I wanna mention that Lizzie Fletcher is our vice ranking member, and we're very proud of that. Thank you, Lizzie."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1161.12,
+   "end": 1161.46,
+   "text": "Thank you."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1161.56,
+   "end": 1162.04,
+   "text": "I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1162.32,
+   "end": 1173.882,
+   "text": "Thank you. Any other opening statements? Seeing none, the chairman now calls up the resolution to adopt the committee rules for the 119th Congress and ask the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 1174.542,
+   "end": 1176.444,
+   "text": "Resolution offered by Chairman Guthrie."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1177.945,
+   "end": 1385.359,
+   "text": "Without objection, the first reading of this resolution is dispensed with and resolution will be open for amendment at any point. The chairman recognizes himself for five minutes on the resolution. These committee rules are identical to the rules adopted from the 118th Congress. Okay, these are identical to the Okay, that's why we changed the jurisdiction. Identical to the rules adept 118th Congress. That said, I would like to quickly go through a few policies the committee will follow this Congress. We'll have paperless hearings. The committee will continue its policy of paperless hearings by electronically distributing testimony before all hearings. Subcommittee hearing protocol. Next, a policy on participation in subcommittee hearings of which you are not a member. Right, all members of the House are entitled to non-participatory attendance at hearings, even if they are not on the Energy and Commerce Committee. So they can sit on the dais, but they cannot make a statement or question witnesses. For members of the Energy and Commerce Committee, however, you may question witnesses at a hearing even if you are not on the relevant subcommittee. Members should let this committee know if they plan to participate in any off-subcommittee hearing because we will need to make a unanimous consent request which traditionally has been given. In addition, you will not be recognized at the hearing until all of the subcommittee members have been recognized. That said, still try to attend as much of the subcommittee hearing as possible so you have a better sense of what questions have been asked and topics covered. Showing up to the hearing on time, on a related note, I encourage members to be propped and show up on time for hearings. This is a courtesy to both our witnesses and your fellow members. So markup protocols. The committee will continue its longstanding tradition of giving bipartisan amendments priority recognition. That means if the amendment is sponsored by members on both sides of the aisle, those are members who have priority when we have markups. For the last several years, priority recognition has been given to amendments submitted at least two hours before the start of a markup. Members are encouraged to submit their amendments as soon as possible, but I believe two hours prior to the start of a markup would be sufficient for all members to review the amendments. The Majority Leader follows protocols in scheduling legislation for the floor, and while these protocols are not binding in committee, I would encourage you to observe the protocols in drafting legislation. Following those protocols will help our bills be considered and passed on the floor. I intend to continue the committee's tradition to not postpone or roll votes. I will only postpone or roll votes if a unique situation arises. I will work with the minority in determining a time to resume proceedings. That said, I want to make sure that we know as Based on what happens, we may have row votes more in the future than in the past. We want to make our markups efficient. I think I heard that from my members, you probably heard it from your members, making markups more efficient. And if we have to postpone our row votes, we will be able to do that. So, other protocols. With regard to the chairman's authority to call and convene meetings and markups, I will try the maximum practical extent to avoid scheduling committee proceedings on days and at times. that would conflict with Democratic caucus meetings or Republican conference meetings and other leadership functions to avoid scheduling issues and other committee events. I now recognize Mr. Pallone for a colloquy on the subpoena authority."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1387.14,
+   "end": 1503.065,
+   "text": "I had two questions. I'll start with the subpoena authority since that's what you mentioned, but I also wanted talk a bit about remote witness and the House rule. But with regard to the subpoena authority, Mr. Chairman, the Committee rules authorize the Chair to issue subpoenas after and to the extent practical consultation 72 hours in advance of issuance between the Democratic Leader of the Committee and the Chair. And written notice must be provided to Committee members no later than one week from the date of issuance. The subpoena power obviously is one of Congress's most important tools for collecting information and needs to legislate effectively. So experience shows that the mere threat of subpoena is often sufficient to get Congress the information that it needs. However, as with all government authorities, the subpoena power should be used thoughtfully to avoid abuse. The current committee rule was written in the 114th Congress. Then-Chairman Upton used his authority five times during that Congress. Then Mr. Walden used the authority just once during the 115th Congress. In each case, the subpoena was either requested by the witness, a so-called friendly subpoena, or authorized only after extensive attempts to gather the information from the witness and being denied said information. I did not use the subpoena authority at all during the 116th and 117th Congress when I was the Chair. and Chair Rogers used the authority just once during the 118th Congress. So I'm hopeful that reasonable and responsible exercise of this authority continues. So my question, Mr. Chairman, will you commit to taking reasonable steps before resorting to the subpoena authority, such as building a committee record on the matter by requesting voluntary briefings or interviews, information requests, negotiating with objects of the subpoena so that it can be tailored to the committee's specific needs?"
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1503.943,
+   "end": 1515.087,
+   "text": "I think that is a reasonable of what you just read and spoke about. And I intend to follow the rules set forth in our committee rules with respect to subpoenas, but I absolutely think that's reasonable."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1515.447,
+   "end": 1529.153,
+   "text": "Well, thank you. Now let me ask also, will the chairman commit to taking reasonable steps, including a face-to-face conversation or phone call or email to consult with me at least 72 hours before issuing the subpoena?"
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1529.353,
+   "end": 1529.613,
+   "text": "Yes."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1530.117,
+   "end": 1533.839,
+   "text": "and to provide the required notice to members after issuing a subpoena."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1534.079,
+   "end": 1534.659,
+   "text": "Yes I will."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 1535.079,
+   "end": 1535.6,
+   "text": "Okay."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1537.541,
+   "end": 1781.984,
+   "text": "I think these exchanges are good to get on the record and I appreciate your colloquy and I think it's important for the function of the Committee when things do get heated that we have these understandings going in for both sides. And so with that, Mr. Chairman, I do want to ask about remote or comment on the remote witness. Now the remote witness rule is actually a House rule that governs the appearance of remote witnesses at committee hearings for the 119th Congress. But even before the COVID-19 pandemic, on a bipartisan basis, the Energy and Commerce Committee allowed witnesses to testify remotely when warranted. Allowing witnesses to participate in hearings remotely provides the ability to hear from people from all across the country in all walks of life. It has been extremely valuable in broadening the voices and opinions that we all hear from during our hearings. So Congress doesn't compensate witnesses for taking time off from work and leaving their families to fly across the country on short notice to participate in our hearings. So before the last Congress, the decision about whether to allow specific remote witnesses, like other decisions related to Committee witnesses, was a decision made by the Committee and not by the House majority leadership. But on an almost straight party-line vote, the Republicans in the House adopted rules that only allow non-governmental witnesses to appear remotely at Committee or Subcommittee proceedings at the discretion of the Committee's Chair in accordance with the regulations for Section 3i of H.Res. 5. The regulations prohibit remote participation by witnesses unless the Committee Chair submits a letter to the Majority Leader detailing the necessity for the witness to participate remotely a description of why the witness could not participate in person and why such testimony was necessary for purposes of fulfilling Congress's Article I responsibility. So it's a pretty strict and limited situation. And then the majority leader would then have to provide written approval of such remote participation. Obviously, I don't like this because I think it defies the way this committee works, the House rules, that is. So for any hearing, the Republicans pick their witnesses and the Democrats pick ours, and Republicans cannot object to someone we pick and vice versa. But my concern, Mr. Chairman, is that the Majority Leader would be able to reject our witnesses if they could not appear in person. As a committee, I don't think we should be ceding that control to any leadership outside of this committee. I am concerned that this requirement can also be abused to allow committees to hear from remote witnesses that speak to Republican goals, but not those who speak to ours. I am concerned that these House rules provide unnecessary restrictions on remote witnesses that will result in Congress only hearing more from the wealthy and the well-connected who can afford to come here. That's a shame. I don't want to hear from D.C. lobbyists. I want to hear from hardworking people at home when we have our hearings. But I understand that we have to comply with the House rules, so I am interested in ensuring that the minority retain our authority to select minority witnesses to the greatest extent possible in compliance with the rules. As the minority, we are best positioned to determine who are witnesses and who are forgiven hearings that can fulfill our Article 1 responsibility. and at times well-qualified witnesses who can provide the Committee with valuable information. and different perspectives may be unable to appear in person because of financial hardships or family responsibilities or even health concerns. Mr. Chairman, let me just ask this question after all that. There may be instances when nongovernmental witnesses selected by the minority are only available to participate remotely due to extreme hardship or other exceptional circumstances. Can I ask for your assurance that you will work with me to get approval for minority selected remote witnesses under the House rule."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1782.184,
+   "end": 1789.747,
+   "text": "I commit to working with you to help get approval through the Majority Leader's Office for remote witnesses for hearings."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1790.187,
+   "end": 1807.575,
+   "text": "I appreciate that and I know I went on here for a while about this, but I really did not agree with the House rule. But thank you for your response. I appreciate it. And with that, Mr. Chairman, I will say that the Democrats are prepared to support the rules package and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1808.153,
+   "end": 1847.72,
+   "text": "Thank you. The gentleman yields back. Is there any further discussion on the resolution? Seeing no further discussion, the question now occurs on approving the resolution to adopt the committee rules for 119th Congress. All those in favor shall signify by saying aye. Aye. All opposed, no. The ayes have it and the resolution is approved. The chair calls up the resolution establishing the subcommittees of the Energy and Commerce Committee for the 119th Congress and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 1848.501,
+   "end": 1850.402,
+   "text": "Resolution offered by Chairman Guthrie."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1851.722,
+   "end": 2038.408,
+   "text": "Without objection, the first reading of the resolution is dispensed with and the resolution will be open for amendment at any point. The chairman now recognizes himself for five minutes on the resolution. I look forward to our six subcommittees getting to work this Congress. The jurisdiction for each subcommittee are in front of you. The only changes made to the subcommittees were to simplify a couple of subcommittee names and to make a couple of clarifying edits to the jurisdiction of the subcommittee on communications and technology. So we added streaming, which when we wrote the rules it's kind of relatively new that we have to update as the time updates, right? And to say that we update when the time updates, we also added the the Telecommunications Act of 1934. So that was never listed in that group. So we're going from 1934 to streaming. So the jurisdictions of all the subcommittees remain the same with those two additions. Is there any further discussion on the resolution? Any discussion? Seeing none, the question now occurs on approving the resolution to adopt the committee subcommittees for the 119th Congress. All those in favor shall signify by saying aye. All the opposed, no. The ayes have it and the resolution is approved. I recognize myself to announce the Republican subcommittee rosters for the 119th Congress. Members will find the Republican subcommittee rosters and Democratic rosters at their seats. I know you're all excited to get work on your respective subcommittees. And I really appreciate Megan Jackson and Sophie Katamati in my office working with your office as well with Tiffany and your office has worked really hard to get the ratios and to get members on both sides of the aisle on the subcommittees. Y'all do a little different than we do, but make sure we have the slots for the most part to get members of this committee on the subcommittee of their highest interest because we know we're going to have a lot of work and they're going to do a lot of work and we appreciate working with you in your office to make sure we had the ratios necessary to accommodate our member interests. So thanks to your side Mr. Pallone for that and thanks for our staff directors for working on that. I'd also like to introduce as we said Vice Chairman of the full committee is going to be Dr. Joyce of Pennsylvania. I didn't read his biography earlier. He's a fellow American Academy of Dermatology. I'm not a fellow, so a fellow of mine. He is a fellow in the American Academy of Dermatology. John operated a private dermatology practice. along with his wife, Dr. Alice Joyce, for over 25 years in his hometown of Altoona before coming to Congress in 2019. As a practicing physician and small business owner, John brings unique perspective to the committee's work, and since coming to Congress, he has prioritized efforts to increase access to affordable healthcare, energy, and broadband for the Appalachian, South Central, Pennsylvania communities he represents. And thank you, Dr. Joyce. So you announced your, you wanna say something on Ms. Fletcher?"
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2039.418,
+   "end": 2131.06,
+   "text": "Well, I didn't know I was going to talk about Ms. Fletcher any more than I already have, but all of you know her. And the one thing I will say is she's very nice, but she can be tough when she has to be. So we'll see as time goes on. But thank you, Lizzie, absolutely, for doing this. You know, Mr. Chairman, I guess I could mention that We have a rule amongst the Democrats that the vice chair has to be someone who served less than five terms in Congress. And it's actually an elected position. The other thing I could mention, if you don't mind, is the ranking members. Now, again, on our Democratic caucus, and I don't know if it's true in the Republican conference, I can't really officially announce the ranking members because they actually have to go back to the Steering and Policy Committee and the caucus to be ratified. We choose them amongst ourselves and make a recommendation. But the ranking members that we have recommended, For the Subcommittee on Commerce, Manufacturing, and Trade is Jan Schakowsky. For the Subcommittee on Communications and Technology is Daris Matsui. For the Subcommittee on Energy is Kathy Castor. For the Subcommittee on the Environment is Paul Tonko. And for the Subcommittee on Health is Diana DeGette. And for the Subcommittee on Oversight and Investigations is Yvette Clark. So thank you again. I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 2133.001,
+   "end": 2219.547,
+   "text": "I think ours were at their seats, but I will Say go down the list you just had. So our subcommittee chair for Commerce, Manufacturing, and Trades is Mr. Bilirakis. For Communications and Technology is Mr. Hudson. For Energy is Mr. Latta. For Environment is Mr. Griffith. For Health is Mr. Palmer. For Health is Mr. Carter. And Oversight and Investigations is Mr. Palmer. Got that right. So thanks, and you said she's both tough and pleasant, I think you said. And I think that kind of summarizes our committee. There are going to be issues that we are going to not always agree on. There are going to be more opportunities to agree than disagree, and I think that's been what my friend from Florida Ms. Castor brought up that whole package of enormous importance to this country that was in the final bill that didn't quite get across the finish line is a great example of so many members of this committee working together. We're going to continue that tradition. I know as you said we'll work together when we can and we'll figure out how to how to move forward when we can't, but we really appreciate being part of this committee and I think I'll welcome all the members. I think we've done all of our official business. Without objection, the staff is authorized to make technical and conforming changes to the resolutions considered by the committee today. So ordered. Without objection, the committee will stand adjourned."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 2225.827,
+   "end": 2225.887,
+   "text": "you"
+  }
+ ]
+}

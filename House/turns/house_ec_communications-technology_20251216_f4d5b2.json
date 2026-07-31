@@ -1,0 +1,1585 @@
+{
+ "key": "house_ec_communications-technology_20251216_f4d5b2",
+ "title": "C&T Subcommittee: Legislative Improvements to Public Safety Communications in the United States",
+ "chamber": "house",
+ "committee": "energycommerce/communications-technology",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 20,
+ "n_turns": 160,
+ "n_speakers": 20,
+ "unknown_word_share": 0.0,
+ "roster": {
+  "people": [
+   {
+    "name": "Richard Hudson",
+    "label": "REP. HUDSON",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Communications and Technology",
+    "affiliation": "North Carolina, Republican",
+    "evidence": "\"Thank you, Chairman Hudson. Thank you for bringing us together for this important hearing.\""
+   },
+   {
+    "name": "Doris Matsui",
+    "label": "REP. MATSUI",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Communications and Technology",
+    "affiliation": "California, Democrat",
+    "evidence": "\"I will recognize the ranking member on the committee, the gentlelady from California, Ms. Matsui, for five minutes\""
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "REP. GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "Kentucky, Republican",
+    "evidence": "\"I now recognize the chairman of the full committee, Mr. Guthrie, for five minutes for your questions.\""
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "New Jersey, Democrat",
+    "evidence": "\"Thank you, Ranking Member Pallone, and thank you to all the witnesses for being here.\""
+   },
+   {
+    "name": "Troy Carter",
+    "label": "REP. T. CARTER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Louisiana, Democrat",
+    "evidence": "\"I would like to yield the remainder of my mind to the gentleman from Louisiana, Mr. Carner.\" / \"the gentleman from Louisiana, my partner in NG911, Mr. Carter\""
+   },
+   {
+    "name": "Jack Varnado",
+    "label": "CAPT. VARNADO",
+    "role": "witness",
+    "title": "President, APCO International; 911 Director, Livingston Parish Sheriff's Office",
+    "affiliation": "APCO International",
+    "evidence": "\"My name is Captain Jack Varnedoe, and I have worked in emergency communications for over 30 years. I am the president of APCO International.\""
+   },
+   {
+    "name": "Jennifer Manner",
+    "label": "MS. MANNER",
+    "role": "witness",
+    "title": "Senior Vice President of Regulatory Affairs and International Strategy",
+    "affiliation": "AST SpaceMobile",
+    "evidence": "\"My name is Jennifer Manner, and I'm the Senior Vice President of Regulatory Affairs and International Strategy at AST Space Mobile\""
+   },
+   {
+    "name": "Matthew Gerst",
+    "label": "MR. GERST",
+    "role": "witness",
+    "title": "Partner, Wilkinson Barker Knauer; outside counsel to CTIA",
+    "affiliation": "CTIA",
+    "evidence": "\"Mr. Matthew Girtz, partner at Wilkinson Barker Nauer.\" / \"on behalf of CTIA and the U.S. wireless industry, thank you for holding this important hearing\""
+   },
+   {
+    "name": "Jeannette Sutton",
+    "label": "DR. SUTTON",
+    "role": "witness",
+    "title": "Associate Professor, College of Emergency Preparedness, Homeland Security and Cybersecurity",
+    "affiliation": "University at Albany",
+    "evidence": "\"My name is Jeanette Sutton. I have a PhD in sociology, and I'm an associate professor in the College of Emergency Preparedness, Homeland Security, and Cybersecurity at the University at Albany.\""
+   },
+   {
+    "name": "Unidentified Vice Chairman",
+    "label": "VICE CHAIRMAN",
+    "role": "member",
+    "title": "Vice Chairman of the subcommittee",
+    "affiliation": "Georgia",
+    "evidence": "\"Mr. Vice Chairman, thank you for the question, and thank you for your experience in Hurricane Helene\" / \"Now I would recognize myself for five minutes of questioning.\""
+   },
+   {
+    "name": "Darren Soto",
+    "label": "REP. SOTO",
+    "role": "member",
+    "title": "",
+    "affiliation": "Florida, Democrat",
+    "evidence": "\"I will yield back and call on Representative Soto for his five minutes of questioning.\""
+   },
+   {
+    "name": "Morgan Griffith",
+    "label": "REP. GRIFFITH",
+    "role": "member",
+    "title": "",
+    "affiliation": "Virginia, Republican",
+    "evidence": "\"I'll recognize the gentleman from Virginia, Mr. Griffith, for five minutes for your questions.\""
+   },
+   {
+    "name": "Raul Ruiz",
+    "label": "REP. RUIZ",
+    "role": "member",
+    "title": "",
+    "affiliation": "California, Democrat",
+    "evidence": "\"I'll recognize the gentleman from California, Mr. Ruiz, for five minutes for your question.\""
+   },
+   {
+    "name": "Craig Goldman",
+    "label": "REP. GOLDMAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas, Republican",
+    "evidence": "\"The Chair now recognizes the gentleman from Texas, Mr. Goldman, for five minutes for your questions.\""
+   },
+   {
+    "name": "Scott Peters",
+    "label": "REP. PETERS",
+    "role": "member",
+    "title": "",
+    "affiliation": "California, Democrat",
+    "evidence": "\"The Chair now recognizes the gentleman from California, Mr. Peters, for five minutes for your questions.\""
+   },
+   {
+    "name": "August Pfluger",
+    "label": "REP. PFLUGER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas, Republican",
+    "evidence": "\"Chair now recognizes the gentleman from Texas, Mr. Fluger, for five minutes to ask your questions.\""
+   },
+   {
+    "name": "Nanette Barragan",
+    "label": "REP. BARRAGAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "California, Democrat",
+    "evidence": "\"The Chair now recognizes the gentlelady from California, Ms. Baragon, for five minutes for your questions.\""
+   },
+   {
+    "name": "Erin Houchin",
+    "label": "REP. HOUCHIN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Indiana, Republican",
+    "evidence": "\"The Chair now recognizes General Lay from Indiana, Ms. Houcham, for five minutes for your questions.\""
+   },
+   {
+    "name": "Jennifer McClellan",
+    "label": "REP. MCCLELLAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Virginia, Democrat",
+    "evidence": "\"The Chair now recognizes the gentlelady from Virginia, Ms. McClellan, for five minutes to ask your questions.\""
+   },
+   {
+    "name": "Buddy Carter",
+    "label": "REP. B. CARTER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Georgia, Republican",
+    "evidence": "\"The Chair now recognizes the gentleman from Georgia, Mr. Carter, for five minutes to ask your questions.\" / \"I represent South Georgia, I represent the coast of Georgia\""
+   }
+  ],
+  "presiding": "REP. HUDSON",
+  "notes": "One member who presided briefly and questioned witnesses is only identified as 'Mr. Vice Chairman' (a Georgia member whose district was hit by Hurricane Helene); no surname appears in the transcript, so he is listed as unidentified. Two members named Carter appear: Troy Carter of Louisiana (co-sponsor of the Next Generation 911 Act) and Buddy Carter of Georgia; labels are distinguished by initial. Witness surname is rendered 'Varnedoe'/'Bernardo'/'Vernado' by the transcription; the committee's spelling 'Varnado' is used."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "REP. HUDSON",
+    "confidence": "high",
+    "evidence": "Gavels in ('The subcommittee will come to order'), recognizes himself and members, references North Carolina NG911 deployment, closes hearing with unanimous consent and 10-business-day record notice \u2014 classic presiding chair pattern."
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. MATSUI",
+    "confidence": "high",
+    "evidence": "Opens second with 'Thank you very much, Mr. Chairman,' cites the Camp Fire in Northern California near her district, and questions on Kerry's Law/Emergency Reporting Act \u2014 ranking member from California."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. GUTHRIE",
+    "confidence": "high",
+    "evidence": "'Thank you, Chairman Hudson... when I first got on this committee'; references Kentucky floods and tornadoes and living in Bowling Green; speaks as full committee chair about E&C jurisdiction."
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "Long-time advocate for 'passing and fully funding the Next Generation 9-1-1 Act,' speaks early after chair/ranking member with full-committee framing, thanks 'Mr. Chairman' at close."
+   },
+   {
+    "cluster": "SPEAKER_19",
+    "speaker": "REP. T. CARTER",
+    "confidence": "high",
+    "evidence": "'Thank you, Ranking Member Pallone'; 'As a member representing Louisiana' and welcomes Captain Varnado from his days as a Louisiana state senator; co-leads NG911 bill with Chairman Hudson."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "CAPT. VARNADO",
+    "confidence": "high",
+    "evidence": "'My name is Captain Jack Varnedoe... president of APCO International... 911 director of the Livingston Parish Sheriff's Office.'"
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "MS. MANNER",
+    "confidence": "high",
+    "evidence": "Witness opening about 'space-based mobile broadband connectivity my company is providing,' Midland-based, partners AT&T/Verizon, worked on FirstNet creation \u2014 AST SpaceMobile witness."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "MR. GERST",
+    "confidence": "high",
+    "evidence": "'on behalf of CTIA and the U.S. wireless industry... As outside counsel on public safety matters to CTIA and a former vice president for the association.'"
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "DR. SUTTON",
+    "confidence": "high",
+    "evidence": "'My name is Jeanette Sutton. I have a PhD in sociology... University at Albany'; answers on alert fatigue, five message elements, training standards."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "VICE CHAIRMAN",
+    "confidence": "medium",
+    "evidence": "'I thank the ranking member for yielding. Now I would recognize myself for five minutes' and later 'I will yield back and call on Representative Soto' \u2014 presiding member other than Hudson, and describes Hurricane Helene damage across his district, matching the roster's Vice Chairman evidence."
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "REP. SOTO",
+    "confidence": "high",
+    "evidence": "Speaks immediately after being called by the presiding vice chairman; repeatedly references Central Florida, Cape Canaveral launches, and Spanish/Portuguese/Haitian Creole constituents."
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. GRIFFITH",
+    "confidence": "high",
+    "evidence": "'the area I represent, Southwest Virginia'; describes Hurricane Helene damage 'just over the border from North Carolina' and being at the command center in Independence, Virginia, Grayson County."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. RUIZ",
+    "confidence": "high",
+    "evidence": "'As an emergency medicine physician and previous command physician for the city of Pittsburgh during my residency'; cites rural Imperial and Coachella valleys \u2014 California physician member."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. GOLDMAN",
+    "confidence": "medium",
+    "evidence": "Short Texas-focused exchange with Ms. Manner: 'since you are Texas-based'... 'Let me brag on a great Texas company. I yield back.' Timing matches the Texas Republican recognized just before Mr. Peters."
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "REP. PETERS",
+    "confidence": "high",
+    "evidence": "'police officers and firefighters in San Diego'; 'I'm proud to represent Qualcomm in my district' \u2014 California member."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. PFLUGER",
+    "confidence": "high",
+    "evidence": "Cites his Amateur Radio Emergency Preparedness Act, the Guadalupe River camp tragedy where his kids attend, and 'my very first visit in Midland, Texas' to AST \u2014 West Texas Republican."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. BARRAGAN",
+    "confidence": "medium",
+    "evidence": "Democratic member complaining the hearing conflicts with a classified briefing on military strikes; focused on multilingual wireless emergency alerts and Spanish-speaking recipients; slot after Pfluger matches the gentlelady from California."
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. HOUCHIN",
+    "confidence": "high",
+    "evidence": "'first responders in my district in Southeast Indiana'; describes visiting dispatch centers \u2014 Indiana Republican."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. MCCLELLAN",
+    "confidence": "medium",
+    "evidence": "Thanks 'Mr. Chairman and Ranking Member Matsui,' asks Ms. Sutton about language used in alerts and multi-jurisdictional coordination; timing matches the gentlelady from Virginia recognized before Mr. Carter."
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "REP. B. CARTER",
+    "confidence": "high",
+    "evidence": "'I represent South Georgia, I represent the coast of Georgia'; had two granddaughters at Camp Mystic and co-sponsors the Mystic Alert Act with Congressman Pfluger."
+   }
+  ],
+  "notes": "SPEAKER_05 is a second presiding voice (recognizes himself, then hands to Rep. Soto) and is distinct from SPEAKER_11/Hudson; it matches the roster's unidentified Vice Chairman, though his Hurricane Helene district description could also fit a North Carolina/Georgia member. SPEAKER_03 and SPEAKER_01 are assigned by recognition order and regional cues rather than explicit naming, so those are medium confidence."
+ },
+ "turns": [
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 871.077,
+   "end": 1065.716,
+   "text": "All right. Everyone will take their seats. The subcommittee will come to order. The chair recognizes himself for an opening statement. Good morning. Welcome to today's legislative hearing on public safety communications in the United States. I'm glad we were able to convene this hearing in a bipartisan manner and we have several bipartisan bills in front of us today. I'm looking forward to hearing from our witnesses about how these bills will improve communications for public safety and give first responders additional tools to do their jobs so they can best serve our communities and come home safe. This hearing will be the next step in advancing the important legislation before us. In September, we held a hearing examining the broad state of public safety communications. Now we're looking at legislative improvements to that space. Important things like upgrading our 911 call centers, improvements to our wireless emergency alerting, and improvements to our outage reporting are crucial improvements that we now can look at through a legislative lens. Alongside my friend, Representative Carter from Louisiana, I recently introduced the Next Generation 9-1-1 Act. This legislation would establish a grant program at the National Telecommunications and Information Administration, or NTIA, for next generation 9-1-1 technology. It would also establish a nationwide Next Generation 911 Cybersecurity Center and a Next Generation 911 Advisory Board. Upgrading our nation's call centers to NG911 technology is crucial for public safety. This internet protocol-based system will open the door for advanced tools for both the public and our first responders to use. Further, this legislation will enable deployment nationwide. A patchwork of call centers that still have aging, outdated legacy systems risks a communication landscape that is uneven and non-interoperable. I've long been a supporter of NG911 deployment nationwide, and I am proud to lead this legislation along with my friend from Louisiana. We have a few bills before us that look to improve our wireless emergency alerts, or WEAs. Wireless alerts to mobile phones can be powerful tools to quickly and directly disseminate warnings of dangerous weather, threats to public safety, national emergencies, and even missing children. However, these alerts can only be received if a phone is in range of traditional cell service. As we see mobile carriers moving towards innovative technologies like satellite-directed device connections, it's worth exploring how this technology can be used as another tool for public safety communications when outside of terrestrial cell service networks. Our public safety and law enforcement officers put their lives on the line every day to help us in our times of need, and we must make sure that they have the best tools at their disposal to do their jobs. Today, we will hear from our witnesses about the legislative improvements to public safety communications before us and how these bills can make our country a safer place. I look forward to hearing from the witnesses today about these issues and how Congress can stand ready as a partner. I now recognize the ranking member, the gentlelady from California, for her opening statement."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 1066.618,
+   "end": 1268.698,
+   "text": "Thank you very much, Mr. Chairman. I'm really glad that we're having this hearing today to consider bipartisan solutions to strengthen our public safety communications. Emergencies can happen anywhere at any time. And in their moments, every second counts. When a parent is trying to get help with a child, when an older adult has fallen, or when a wildfire is moving fast, Americans should never have to wonder whether 911 will connect. In the tragic campfire in Northern California near my district, In 2018, the deadliest wildfire in a state's history, our emergency communication systems faced significant challenges. More than half of initial calls to 911 never got through, and emergency alert system warnings weren't consistently sent out. Since the campfire communities in my district, like Elk Grove, have made real progress modernizing emergency communications, moving to cloud-based systems that connect 911 dispatch with real-time information. Elk Grove is leading the nation by integrating drone first response operations into its real-time information center to strengthen situational awareness, community trust, and officer safety. But local leadership can only go so far without strong federal follow-through. And it's frustrating that earlier this year, House Republicans walked away from a bipartisan bill to fund Next Generation 9-1-1 through spectrum auction proceeds instead of steering those dollars to corporate tax breaks and leaving first responders in limbo. Our communities shouldn't have to face that uncertainty in a crisis, and our first responders shouldn't be left without the information they need to fight the fire and save lives. We know that we still have work to do to improve our emergency communication system. That's why I'm proud to work with my colleague, Congressman Bilirakis, on two bipartisan deals to improve the accessibility and reliability of these networks, the Emergency Reporting Act and Carries Law Reporting Act. These bills make straightforward improvements to our existing emergency systems, ensuring the protection we already have in place are actually working. The Emergency Reporting Act is about learning from failures quickly, transparently, and with accountability, so the next disaster doesn't become a repeat of the last. If people can't reach 911 during a major event, we should know why and we should have a clear way to fix it before the next crisis exists. The CARES Reporting Act makes sure that basic protections Congress already enacted are working in the real world by checking whether companies are actually complying with the original law. CARES law was born out of a heartbreaking tragedy when a child tried again and again to call 911 and couldn't because the system required dialing 9 before any call. That should never happen in America. Our job is to make sure call 911 means exactly that, no extra steps, no confusion, no barriers. Today, I'm looking forward to hearing from our witnesses about what's working, where the gaps remain, and what Congress should do next to strengthen resiliency, improve coordination, and make sure 911 is easily reachable when it matters the most. With that, I yield back the balance of my time."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 1269.519,
+   "end": 1274.682,
+   "text": "Thank you. And I'll recognize the chairman of the full committee, the gentleman from Kentucky for five minutes for his opening statement."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 1274.782,
+   "end": 1376.086,
+   "text": "Thank you, Chairman Hudson. Thank you for bringing us together for this important hearing. And thank you to our witnesses for being with us today. We thank you for participating. And today we're considering several critical pieces of legislation to improve public safety communications in the United States. I look forward to hearing from our witnesses about how these bills will improve public safety. and help our nation's first responders better serve those in crisis. In September, this committee held a hearing to examine the broad state of public safety communications in the United States. We heard directly from first responders, emergency management officials, and public safety industry leaders about the technologies they utilize, their effectiveness, and where improvements are needed. The message was clear. Reliability is non-negotiable. Regardless of the technology or service provider, first responders need certainty that their equipment will perform in the heat of a crisis. As I've mentioned before, my home state of Kentucky has faced significant flooding and tornadoes this year. Similarly to what my district experienced just a few years ago, I have seen firsthand how reliable access to communications infrastructure is critical for our first responders and communities during emergencies. Before us, We have several bipartisan legislative solutions to strengthen our public safety and ensure our first responders have the tools they need to do their jobs. These bills will make important improvements in next-gen 911 technology, deployment, wireless, emergency alerting, outage reporting, and more. Thank you again to our witnesses for your participation. I look forward to hearing from you today. And, Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 1376.798,
+   "end": 1381.701,
+   "text": "Thank you. I now recognize the gentleman from New Jersey, the ranking member for five minutes, for his opening statement."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 1382.302,
+   "end": 1563.167,
+   "text": "Thank you, Mr. Chairman. I am pleased the Subcommittee is holding this hearing today to discuss legislation to make emergency communications more accessible and reliable for all Americans. For years, I have consistently advocated for passing and fully funding the Next Generation 9-1-1 Act. There are thousands of emergency communications centers across the nation, and too many of them still rely on legacy communications infrastructure that was first installed about 60 years ago. While I'm glad to see this subcommittee consider the bill here today, I must reiterate my disappointment with Republicans' decision to use spectrum auction proceeds to pay for tax breaks for billionaires and their big ugly bill instead of investing in modern public safety communications infrastructure. These funds are hard to come by, and the task of funding this effort is now that much more difficult as a result. Every one of our nation's 9-1-1 centers should have the best technology we have at our disposal. By equipping them with modern infrastructure and state-of-the-art equipment, we can help 9-1-1 telecommunications assess the nature and location of an emergency more quickly with better information. This information in turn helps police, fire and emergency medical services respond to a situation more safely and effectively. And equally as important are the benefits of Next Generation 9-1-1 to first responders is the increased access it grants to the public to reach emergency assistance. These upgrades allow Americans to communicate with 9-1-1 the same way we communicate regularly with our friends and family beyond traditional phone calls. Now the public is able to send pictures and video to 911, and with some applications, create a live video feed from their location, which dispatchers can use to inform their work and first responders can use to scout the scene before they arrive. While I'm glad that some jurisdictions have begun to prioritize these investments already, I look forward to continuing our work to fully fund the nationwide deployment of Next Generation 911 so that all communities have modern equipment in place to better protect the people they serve. And as we look at modernizing this equipment, we have to also make our communication networks more resilient so that our constituents always have access to emergency information and services when it matters most. When Superstorm Sandy hit my district in 2012, my constituents were left without communications capabilities in some places for weeks. A lot has changed for the better since Sandy. There is more work to do to ensure our communications networks are constructed with resiliency and redundancy in mind so that no one is left in the dark during a major disaster. We have work to do in this Committee to address the impending sunset of the First Responder Network Authority, or FirstNet, which is set to expire a little over a year from now. It is important that we reauthorize FirstNet, and I look forward to working together in a bipartisan manner to ensure first responders do not lose access to this important service as well. With that, I would like to yield the remainder of my mind to the gentleman from Louisiana, Mr. Carner."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 1565.305,
+   "end": 1696.907,
+   "text": "Thank you, Ranking Member Pallone, and thank you to all the witnesses for being here. I'm very honored to advance this bill along with Chairman Hudson to make sure that state-of-the-art resources are in fact available. As a member representing Louisiana, I want to extend a special welcome to Captain Jack Varnedale, someone that's no stranger to me. We worked well together during my days as a state senator in Louisiana. Jack serves as President of the Association of Public Safety Communications Officers, APCO International, and as the 911 Director of Livingston Parish Sheriff's Office in my home state of Louisiana. Captain Varner, I want to thank you. Thank you for sharing your expertise as we discuss the importance of public safety communications and the legislation needed to make necessary improvements to this critical infrastructure. In Louisiana, we know all too well how devastating natural disasters like hurricanes and flooding can be to our communities. That's why having reliable public safety communications and resilient infrastructure is essential to protecting lives and ensuring effective emergency responses. Our communities must be prepared and well equipped to respond when disasters or emergencies strike. That is why I'm proud to introduce the Next Generation 911 Act with Chairman Hudson, which will modernize our 911 system infrastructure, save lives by reducing response time, and equip first responders with the best digital tools available. I look forward to working with my colleagues to advance this Next Generation 911 Act and discussing the importance of modernizing our outdated emergency systems during this hearing and to continue to demonstrate to the rest of the world, to America, to Louisiana, to Washington, D.C., that we can work together. This is a bipartisan effort demonstrating that when members come together and put aside our differences, we can advance causes that save lives. This is a perfect example of that. Mr. Chairman, I yield."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 1697.527,
+   "end": 1757.695,
+   "text": "Thank the gentleman's time has expired. We've now concluded with member opening statements. The chair reminds members that pursuant to the committee rules, all members opening statements will be made part of the record. We'd like to thank our witnesses for being here today to testify before the subcommittee. Our witnesses will have five minutes to provide opening statements, which will be followed by a round of questions from members. The witnesses here before us today Our Captain Jack Varnedoe, the President of APCO International and 911 Director of Livingston Parish Sheriff's Office. Ms. Jennifer Manner, Senior Vice President of Regulatory Affairs and International Strategy at AST Space Mobile. Mr. Matthew Girtz, partner at Wilkinson Barker Nauer. and Dr. Jeanette Sutton, Associate Professor of the College of Emergency Preparedness and Homeland Security and Cybersecurity at the University of Albany. Thank you all for being here. Captain Varnedoe, you are recognized for five minutes for your opening statement."
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1759.773,
+   "end": 2072.34,
+   "text": "Good morning, Chairman Hudson, Ranking Member Matsui, and distinguished members of the subcommittee. My name is Captain Jack Varnedoe, and I have worked in emergency communications for over 30 years. I am the president of APCO International. I'm also the 911 director, as you've heard, of the Livingston Parish Sheriff's Office in Louisiana, where I am leading the transition to Next Generation 911. I am honored to represent Livingston Parish Sheriff's Office and APCO International. APCO is the world's oldest and largest organization of public safety communications professionals with over 45,000 members. Our members are on the front lines of every type of emergency and handle the full spectrum of public safety telecommunications. I welcome the opportunity to share with you their expertise. To start, I want to talk about 9-1-1 because 9-1-1 is the most critical of our nation's critical infrastructure. This is largely due to our public safety telecommunicators. On any given day, these telecommunications professionals might guide callers through CPR or childbirth or coach callers on how to stay safe during an active shooter event while ensuring help is on the way. Their work is indispensable to every emergency response, and that is why we are committed to their reclassification as a protective service occupation in OMB's standard occupational classification. We deeply appreciate efforts to address this issue, including the 9-1-1 Saves Act. Our public safety telecommunicators deserve the best resources, but the reality is that for many, today's 9-1-1 calls are answered using yesterday's 9-1-1 technology. Modern cell phones can pinpoint locations and instantly transmit videos to friends and family, and yet they can't share this information with many 9-1-1 centers. With your support, we can bring 9-1-1 into the 21st century. NG911 isn't just an upgrade, it's a reimagining of how emergency services operate. NG911 envisions a fully integrated ecosystem. 911 professionals, law enforcement, fire services, and emergency medical services can access and share critical data in real time, enhancing coordination, reducing response times, and improving public safety outcomes. Federal legislation is essential to establishing NG911 nationwide. This includes establishing a baseline definition of what NG911 means. It's a comprehensive end-to-end transformation of emergency communications. Interoperability is a core component of NG911. Interoperability is straightforward. The ability to exchange all forms of 911 traffic regardless of jurisdiction, vendors, and equipment used. With NG911, agencies can support one another during periods of high call volume, natural disasters, or system outages. NG911 also requires robust cybersecurity standards, which are essential for protecting both 911 infrastructure and the sensitive data that it handles. NG911 also requires funding. A federal grant program will help all emergency communication centers regardless of their size or location. We are grateful to Representative Hudson and Carter for introducing the Next Generation 911 Act, which will make a real difference in saving lives. In all cases, we must be able to count on public safety communications to work. I'm from Louisiana, as Representative Carter said, and we have endured some of our nation's most devastating natural disasters, including hurricanes. Unfortunately, I know from experience that the same emergencies that result in widespread calls to 911 are the same emergencies that knock out communications. We must consider alternatives to ensure public safety communications are resilient. Leveraging new technologies and services like satellite connectivity, they can help. Satellite service often remains operational during disasters or immediately following and providing a layer of resiliency for 911. Satellite service can also support wireless emergency alerts and we can't forget our analog technologies too. Our amateur radio broadcasters have been long-standing public safety partners. We recognize that despite best efforts and intentions, there will be network outages. And when they occur, we need actionable information about their nature, scope, and duration to mitigate the impact. Clear visual representations of the outage would be a significant improvement over the text-based notifications that we've received today. We thank Congresswoman Matsui and Congressman Bilirakis for introducing legislation on these matters. We appreciate their leadership in introducing legislation. to ensure that the critical protections Congress enacted under Kerry's law are fully implemented. When people call for help from buildings or organizations like during an emergency on a college campus, they should be able to reach 911 directly without needing to dial a prefix. In closing, APCO remains committed to working together with each of you to advance public safety communications. I appreciate the opportunity to testify today and I welcome your questions."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2073.583,
+   "end": 2078.184,
+   "text": "Thank you. Ms. Manor, you are recognized for five minutes for an opening statement."
+  },
+  {
+   "speaker": "MS. MANNER",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 2079.571,
+   "end": 2363.566,
+   "text": "Chairman Hudson, Ranking Member Matsui, Chairman Guthrie, and Ranking Member Pallone, thank you for the opportunity to speak about improving public safety communications. Such improvements coupled with American- I'm sorry, you might need to pull the mic a little closer. Sorry, I'm from New York, so I'm quiet. Such improvements coupled with American innovation, such as the space-based mobile broadband connectivity my company is providing, will improve the daily lives of all Americans, including during emergencies. My name is Jennifer Manner, and I'm the Senior Vice President of Regulatory Affairs and International Strategy at AST Space Mobile, a Texas-based company. We're proud to be the first and only provider of space-based mobile broadband services directly to unmodified mobile user devices like our smartphones. Our system is the only purpose-built system for direct-to-device services to provide a superior mobile broadband experience, voice, video, streaming, apps, even when the terrestrial network is not available. We plan to have 45 to 60 satellites in space by year end of 2026, which will enable continuous coverage of the United States. Because of our space-based wide area coverage, our network will have a vast impact on Americans' day-to-day lives and in times of emergencies. Our mission is to eliminate connectivity dead zones in the United States and worldwide and expand broadband access globally to the billions of people that are currently left unconnected. The AST space mobile network will not only provide service where the terrestrial network does not exist, but also supplement the wireless networks of our U.S. partners AT&T, Verizon, and FirstNet, where coverage is inadequate to ensure an OE's best connected experience. In addition to advances in industry, thoughtful governmental policy is needed to ensure reliable emergency communications. AST SpaceMobile is pleased to be supportive of several pieces of legislation that are being considered today. We support the goals proposed by the Emergency Reporting Act. However, I'm hopeful that as our services become available across the United States, network outages will become a thing of the past as mobile phones automatically switch over to space-based mobile broadband connectivity when the terrestrial network is not available. As a Texas-based company, we take the need for improved emergency services very seriously. The recent flooding in Texas is a tragic reminder of how critical it is to have constant access to communications. Because of AST Space Mobile's coverage and capabilities, we're well positioned to partner with first responders and governmental stakeholders to advance public safety for Americans across the country. Therefore, we fully support the intent and purpose of the Mystic Alerting Act to provide consumers with information to ensure their satellite-based connectivity to their mobile device is always on. We never want to see a day again in Texas or anywhere in America like we did on July 4, 2025. We are pleased to see Congress considering the Next Generation 9-1-1 Act to provide the public safety community with the resources it needs to make the NG911 a reality. But we don't want action to end there. We're working with our partners AT&T and Verizon to ensure that they can meet their public safety requirements to subscribers of our space-based services. We're working together to integrate our technologies as our network is deployed to enable these critical emergency services. This will take time and funding, but we're committed. Finally, I want to address the important role of our network for first responders, including FirstNet. I was deputy chief of the FCC's Public Safety and Homeland Security Bureau when FirstNet was created by Congress. During that time, we knew access to mobile broadband satellite connectivity was necessary, but there wasn't a direct-to-device solution. Therefore, we plan for regional supplies of transportable satellite broadband equipment to be available. An important step, but it wasn't ideal as it required pre-planning. Now, because of U.S. innovation, AST Space Mobile, working with FirstNet and the public safety community, will ensure every first responder has broadband capability in their mobile device. Therefore, we look forward to the passage of the Public Safety Communications Act and working closer in collaboration with NTIA and other U.S. government agencies to ensure public safety has access to space-based mobile broadband connectivity. It is my honor to be included in today's hearing and to collaborate on how we can work together to make a truly generational impact on public safety communications for all Americans. I look forward to answer any questions you may have. Thank you."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2364.306,
+   "end": 2367.808,
+   "text": "Thank you. Mr. Gerst, you're recognized for five minutes for your opening statement."
+  },
+  {
+   "speaker": "MR. GERST",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2371.43,
+   "end": 2687.975,
+   "text": "Chairman Hudson, Ranking Member Matsui, Chairman Guthrie, Ranking Member Pallone, and members of the subcommittee, on behalf of CTIA and the U.S. wireless industry, thank you for holding this important hearing. Your longstanding bipartisan leadership continues to strengthen our nation's emergency communications, alerting, and resiliency capabilities. As outside counsel on public safety matters to CTIA and a former vice president for the association, we know that Americans rely on wireless in the moments that matter most. When we're calling or texting 911 or 988 for help in a moment of crisis, or when our phones are buzzing with warnings to help save us from a disaster, wireless services and devices are the first and sometimes the only connection between Americans and the emergency response heroes that keep us safe every day. The U.S. wireless industry is committed to building and delivering the most robust wireless networks in the world. Last year, wireless providers invested nearly $30 billion to expand capacity and coverage strengthen infrastructure, and deploy innovative technologies that can maintain wireless service under extraordinary and challenging conditions. For example, we've deployed nearly 450,000 cell sites that provide overlapping coverage to maintain connectivity even when some cell sites go out of service during a disaster. Since I last appeared before this committee in 2020, we have also followed through on our commitment to build new relationships with electric power companies that enhance our ability to maintain wireless service, and speed restoration efforts during disasters. These investments continue to deliver results. It's typical for the vast majority of cell sites to remain operational during a disaster. Of course, those efforts do not diminish the real challenges faced in the hardest-hit areas of a disaster like those faced by those in the path of Hurricane Helene. We agree with Ranking Member Matsui and Representative Bilirakis that tasking the FCC with developing a comprehensive view of disaster responses in the Emergency Reporting Act can help us better prepare and respond to the next event. Our investments in resiliency ensure that wireless is there for every American who needs to reach 911 or receive wireless emergency alerts. In fact, wireless is the primary on-ramp to 911 for U.S. consumers, with four out of five every 911 call originating on a wireless device. Wireless providers have spent much of the last decade investing and deploying the most innovative solutions to ensure that emergency responders have actionable information that they need to help. Today, more than 80% of all wireless 911 calls to 911 can produce a location estimate that's within one city block and within a few floors in multi-story buildings. This information improves response times and situational awareness for first responders. The transition to a modern, interoperable, and resilient next generation 911 system, it's the next step. After more than a decade of planning, technology development, and testing, the transition to NG911 is well underway. Under a new framework adopted by the FCC, wireless providers are actively partnering with 911 authorities to deliver wireless 911 traffic in the NG911 formats that they request. Chairman Hudson and Representative Carter's Next Generation 911 Act, as well as Representative Cammack's Public Safety Communications Act, these bills demonstrate the leadership this committee can bring to ensure that the federal government can help to expedite the nationwide adoption of NG911. Wireless Emergency Alerts, or WEA's, are another public safety solution produced by this committee's leadership. These short emergency alerts delivered in real time to your wireless device are now among the most powerful tools in our nation's alert system. And since they launched in 2012, alert originators, that's the federal, state, local government officials authorized by FEMA to send these messages, they've issued more than 96,000 wireless emergency alerts. Whether these alerts are telling us to take shelter from severe weather, evacuate from a fast-moving wildfire, or help to locate a missing child, wireless emergency alerts save lives. Alert originators, they decide whether to send a WEA, where it goes, and what it says. For our part, the wireless industry delivers WEAs with geographic precision, and we enable flexibility for the alert originators to convey the relevant and timely information that meets the needs of their communities. Representative Pfluger and the Mystic Alert Act, and Representative Palmer's Lulu's Law, these recognize the importance of alert originators effectively using WIAAs to keep Americans safe from a wide array of emergency events, particularly in rural and remote areas. In closing, wireless is central to our nation's emergency communications ecosystem. The work that the U.S. wireless industry undertakes to invest in network resiliency, enhance the capabilities of 911, support timely and effective use of WEA reflects our shared commitment with this committee and public safety officials across the U.S. to ensure that all Americans can access our nation's emergency resources when help is most urgently needed. Thank you again for the opportunity to appear today. I look forward to your questions."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2688.575,
+   "end": 2692.998,
+   "text": "Thank you. Dr. Sutton, you're recognized for five minutes for an opening statement."
+  },
+  {
+   "speaker": "DR. SUTTON",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 2694.319,
+   "end": 3014.244,
+   "text": "Good morning. And thank you, Chairman Hudson, Chairman Guthrie, Ranking Member Pallone, and Ranking Member Matsui for having me here today. My name is Jeanette Sutton. I have a PhD in sociology, and I'm an associate professor in the College of Emergency Preparedness, Homeland Security, and Cybersecurity at the University at Albany. I have spent my entire academic career focused on effective warning messages. I have been funded by the National Science Foundation, NOAA, USGS, and most recently FEMA's Integrated Public Alert and Warning System, IPAWS. My comments today focus on three things. First, what makes an alert and warning message effective? Second, why evidence-based practices are not followed? And third, the impacts of poor messaging? I'd like to begin by saying merely deploying a message does not guarantee that it will be effective. With more than 70 years of social and behavioral science research, we know how to motivate people in emergencies, and it centers on the message. Every warning, regardless of hazard type, should include five primary elements. The source, who the message is from, the hazard and its impacts, the location affected by the threat, the time of the threat, and guidance and instructions on how to protect oneself. A review of the first decade of wireless emergency alerts from 2012 to 2022 found that only 8.5% of messages issued by local jurisdictions included all five of these elements. Warnings should also use plain language descriptions of hazards and the actions people should take to protect themselves. One study on public understanding of the use of the technical language evacuation warning and evacuation order found that a significant portion of respondents were unable to determine the relevant associated actions to prepare to evacuate or to evacuate now. There has also been a dramatic increase in the use of jargon for missing and endangered persons. Across the country, different state legislators have created more than 40 additional types of named alerts. Examples of state-specific alerts include the Athena Alert, Levi's Call, and the Purple Alert. Our research has found that named alerts are unfamiliar and result in confusion. Furthermore, iPAWS does not restrict organizations from sending any type of message through the WEA system. Why are evidence-based messages and practices not followed? I have suggested three reasons. First, there are deficient requirements. The iPods program within FEMA is the only resource that provides the technological capability for jurisdictions to broadcast wireless emergency alerts. However, there are no requirements for an organization to have an internal policy or procedures on how to use the system to show a minimal capability of effective messages or to establish a training plan. Alert origination software companies do not provide prompts for effective messaging as a routine service to their customers, nor has iPause made this a requirement. Second, there is an absence of national standards. The Federal Communications Commission creates rules for broadcasters and cellular companies. It does not create rules that directly apply to the alerting authorities. Technological changes have been made to improve the messages delivered, but no requirements are directed to alerting authorities as they make use of new capabilities. Third, there are insufficient training opportunities. There are general training opportunities for alerts and warnings provided by FEMA IPAWS, the National Disaster Emergency Management University, and Hawaii Center for Disaster Preparedness. However, none focus on effective message design. In 2022, with funding from FEMA IPAWS, my team at the University of Albany developed the message design dashboard and trained more than 500 emergency managers across the U.S. We found this led to a significant improvement in their knowledge, skills, and abilities. That training concluded in May of 2025, and I continue to provide independent training and consultation through my small business called The Warren Room. There are clear consequences of poor messaging. It results in concerns about over-alerting, warning fatigue, and its impacts on WEA use. One national study conducted in 2023 found that WEA opt-out rates are correlated with states that issue AMBER alerts and messages that are sent statewide. The state with the highest opt-out rates is Texas. In conclusion, I have three recommendations. We need additional funding for research to support the design of effective warning systems, including messages. We need national standards for evidence-based messaging to be adopted and implemented into training programs, and we can require third-party emergency notifications to include message prompts within their software to ensure complete and actionable messages. Thank you again for inviting me to speak, and I welcome your questions."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 3014.605,
+   "end": 3056.561,
+   "text": "Thank you. We'll now begin questioning, and I recognize myself for five minutes. As I mentioned in my opening statement, next-gen 911 technology is a top priority for me. I'm very proud of my home state of North Carolina and the way we've deployed NG911 statewide. Captain Varnedoe, I understand you said you were overseeing the transition at your parish to NG911 technology. and you've talked in your testimony about why it's so important. I want to give you a little more time to talk about why it's so important that all call centers across the country upgrade to this technology and maybe how are call centers that are running on this legacy technology at a disadvantage?"
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3058.581,
+   "end": 3079.499,
+   "text": "Thank you so much, Chairman Hudson. The issue that we're having in the industry is that we're building a system of haves and have-nots, and we can't do that because 9-1-1 needs to be for every single person, local, tribal, state, and federal."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 3082.965,
+   "end": 3093.892,
+   "text": "Talk a little bit more about how the experience works with the new technology versus the legacy technology and why that's such a disadvantage for folks that aren't upgraded."
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3094.232,
+   "end": 3126.783,
+   "text": "There are several disadvantages there. Number one, we can't share data in an interoperable manner. 911 calls now are rich with data. including voice, video, text, all of that. In the legacy system, there's no opportunity for that. Location data is very, very limited in the legacy systems, where in the NextGen 911 system, we can utilize many different sources of location to compare and accurately find those individuals."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 3127.564,
+   "end": 3145.522,
+   "text": "That's great, and so obviously, When someone is in trouble, the ability to locate them with real-time location data, the ability for them to share video technology, that sort of thing, it speeds up the time for emergency responders to get to them, enables them to find that person faster."
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3145.803,
+   "end": 3180.517,
+   "text": "That location is key. That's the very first piece of information we need. And by getting that location, we can serve that person, that caller better, whatever the situation is. It may be someone lost in the woods. It may be somebody having a heart attack or, God forbid, an active shooter. We can find the location. That is key in these instances. All of the data is great. but that location data is key. And in next generation 911, we can leverage that so much different. Absolutely."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 3180.977,
+   "end": 3205.645,
+   "text": "So after so many states and localities have deployed this technology, what factors need to be considered when determining the amount of funds appropriate for this program? A lot of folks like my state have already upgraded. Your parish is in the process of upgrading. The last cost estimates we had are pretty outdated. What do you think the appropriate amount of funds is for this program? Do you have an updated number in mind?"
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3207.126,
+   "end": 3264.756,
+   "text": "I don't have an updated number to be honest with you. I think that we're we're still looking at that that that number we've been talking about a 15 billion but we need to and forgive me I don't I speak pretty plain okay. We don't need to kick the can down the road anymore. We need to start this process. We need to get this going in a much more organized manner. Because what we're doing is we are leaving the smaller, more rural, less funded centers behind. And those people are the ones that need to be brought into this. Larger jurisdictions, well-funded jurisdictions, they have some of the resources to begin this, but in many cases, it's the smaller ones that don't have those resources. They don't have the personnel and the ability to have the technical expertise. that's needed in this. We need to start moving on this."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 3265.216,
+   "end": 3319.33,
+   "text": "I agree with you. But the challenge for us as policymakers is we have finite resources and we want to make sure we're deploying them efficiently. And if APCO can help us in this, we're trying to figure out What is the cost so that we can meet that need? It may be less than 15 because a lot of other folks have upgraded. It might be more than 15 because the technology is more expensive than it was a few years ago. So as much as APCO can help us, drill down and figure out what exactly that need is, the better we can define it, I think the more successful we'll be in garnering those resources. We will be glad to work with you on that. Appreciate that. Thank you. I am about out of time, so if I run over, then I can't call down my colleagues if they run over, so with that, I will recognize the ranking member on the committee, the gentlelady from California, Ms. Matsui, for five minutes for her questions."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3319.711,
+   "end": 3353.97,
+   "text": "Thank you very much, Mr. Chairman. Our nation's 911 infrastructure has remained largely unchanged since its inception in 1968. More than ever, we need to expand access to life-saving technologies such as NextGen 911 for faster and more accurate emergency responses. Mr. Gerst, a majority of calls to 911 originate on wireless phones, and most wireless phones today include substantially more capabilities than traditional landlines, How can the capabilities of today's smartphones be leveraged to enhance calls to 911?"
+  },
+  {
+   "speaker": "MR. GERST",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3353.99,
+   "end": 3439.695,
+   "text": "Ranking Member, thank you so much for the question. You're absolutely right about how critical NG911 is for our emergency communications ecosystem and for consumers, because 911 is the most important call you're probably going to make at any point in your lifetime, and we know that 80 percent of calls to 911 originate on wireless. For that reason, we've been investing for well over the last decade in new solutions that can better locate people and bring the advances the way the consumers expect to be using wireless services. They call, they text, they send pictures, right? They want to be able to get that information to 911, and that's what NG911 can help us with. With respect to location, about 10 years ago, we were asked the question, hey, why can Uber locate me, but 911 can't? right and that's because we had built purposely 911 location proprietary solutions to meet certain regulatory obligations and we were missing the commercial solutions that everybody was using. We are actually able to leverage those solutions and today 80% of all calls to 911 are using the same type of mapping technologies that we use in our phones We're locating people within a one city block and within a few floors if they're in a high rise building. This is information that's improving response times for public safety, situational awareness for them, making them safer when they're responding to help."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3440.195,
+   "end": 3502.564,
+   "text": "Okay, thank you very much. The Carries Law Reporting Act directs the FCC to report on compliance with Carries Law. Congress passed Carries Law in 2018. to ensure the public can directly access 911 from multi-line telephone systems such as those used in schools, hotels, and offices. Unfortunately, according to market research, nearly 40% of organizations who should be compliant with this law are not. Kerry's law was enacted after tragic circumstances led to a young child been unable to reach 911 from a hotel phone. This legislation would ensure that the critical protections Congress enacted are working as intended, and that no American is ever prevented from reaching 911 in their time of need. Captain Barnardo, what are the risks today if manufacturers or vendors fail to comply, and how would this new reporting requirement for the FCC help ensure that the public can reliably reach emergency services?"
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3503.483,
+   "end": 3532.67,
+   "text": "Well, I think your first question, and thank you for the question, I think your first question is the most poignant, is people will lose lives. If we do not force these carriers and vendors to actually comply with the law, we hear reports regularly that people delayed by not knowing that they needed to dial a specific digit to get out of a specific phone line to call 911."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3533.688,
+   "end": 3546.475,
+   "text": "Right. The report also asks for recommendations to Congress on whether additional legislation is needed. In your view, what gaps or enforcement challenges might require additional congressional action?"
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3547.596,
+   "end": 3550.277,
+   "text": "To be honest, I don't know. I would have to get back with you on that."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3550.678,
+   "end": 3573.18,
+   "text": "Oh, certainly. That's fine. You know, the Emergency Reporting Act aims to improve the information 911 centers receive during a service outage, which can affect the public's ability to reach 911. Captain Varnedoe, what types of information do 911 centers currently receive during an outage, and how can we improve this information to improve the response to service disruptions?"
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3573.92,
+   "end": 3605.199,
+   "text": "First of all, we get very generic data that could encompass many states, and it doesn't apply to the jurisdiction that it's being affected or it's very broad data. A representation of a visual representation of a map that shows us the specific location of the outage, then we can target notifications to those areas that there is a communications challenge in that area. Those are the challenges that we have on the ground."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3605.559,
+   "end": 3617.084,
+   "text": "Right, absolutely. And we're talking about better technology and enhancing this, so that's great. I can't ask a question in a short time, so I will yield back, Mr. Chairman. Thank you."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 3618.287,
+   "end": 3622.608,
+   "text": "Thank you. I now recognize the chairman of the full committee, Mr. Guthrie, for five minutes for your questions."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3622.728,
+   "end": 3660.878,
+   "text": "Thank you, Chairman Hudson. I appreciate the recognition and thank our witnesses for being here again. And this committee, we spent a lot of time this past year discussing artificial intelligence and how much artificial intelligence is emerging and how it touches everywhere, particularly all of our jurisdiction. We famously say in energy and commerce, if it moves its energy, if it's not moving its commerce, have jurisdiction over about everything, and the one consistent across all of them is artificial intelligence. So to start with, Captain Bernardo, are you currently, or do you plan to use AI in your 9-11 call center? And if so, how does it benefit public safety? And if you're not, how do you think you could use it?"
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3661.721,
+   "end": 3694.014,
+   "text": "Currently, thank you for the question and thank you for being here. First of all, we are not currently using AI in our ECC, but we are planning to. And one of the most important ways is translation of foreign languages. That is a big topic for us in our area to be able to translate quickly. It takes us two to four minutes to get a translator on a phone during a 911 call. and that's just not acceptable. So we're looking for that to be an advantage for us."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3694.854,
+   "end": 3733.278,
+   "text": "Okay, thank you. And then Mr. Gertz, as I mentioned in my opening statement, Kentucky's had floods and tornadoes in 2021, actually in my neighborhood. My neighbors right behind me lost their homes. We were blessed, but they were right behind them. And it comes with, I can tell you, it came with a little warning. It's like we saw it coming and Well, you did see it coming for a while, but before you knew it was going to come to your area, it's just a few minutes. Sometimes they just develop, particularly if you're west of where I was. My question is, how do wireless emergency alerts help officials deliver life-saving information more quickly than traditional communications channels?"
+  },
+  {
+   "speaker": "MR. GERST",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3733.979,
+   "end": 3795.629,
+   "text": "Mr. Chairman, thank you so much for the question. As you just mentioned, when you get a wireless emergency alert, you know it, right? Your phone's going to light up. Somebody else's phone who you're with, they're lighting up to, and they're conveying in there, hopefully, critical information that you need to be able to react very in a timely fashion. We, this committee, helped us usher in this service that we're now broadcasting these messages to any device that can receive them. It doesn't matter what service you're on. You can receive these WEA messages if alert originators send them out with the information that they need. And over the years, we've invested in new capabilities that they've wanted. They wanted better geotargeting. They want the ability to embed links so they can go to a website to get more information. And actually, next year, we're going to be introducing new location-aware mapping technologies. So when you get that alert, it's going to pop up and show you a map of where the alert is targeted at so you know how relevant it really is for you and how much action you need to take. So these alerts are critical. We know that when they're sent, they save lives."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3797.185,
+   "end": 3831.51,
+   "text": "And it is the geography. You know, Kentucky has small counties, but sometimes my county will get a tornado warning. And if you see it on television, you can see where it's going. South of Bowling Green, where I live in a town called Bowling Green, or goes north. And even though our whole county's on alert, you can know where it's going if you're alerted to the specific geo level. So Dr. Sutton, I know your work focuses on what should be included in the content of wireless emergency alert messages. I think Mr. Gertz kind of pointed you when he was making his comment on the alert messages. So what components of an alert message makes it effective?"
+  },
+  {
+   "speaker": "DR. SUTTON",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3832.811,
+   "end": 3859.485,
+   "text": "A wireless emergency alert should include five components. It should say who the message is from, the source, information about the hazard itself, what the hazard is and what it is doing, the location of the threat, and where it's occurring, the time that the threat is occurring at, and most importantly, what people should do to protect themselves. We frequently find that there are contents missing from these messages and hope to see some significant improvement in that."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3860.585,
+   "end": 3920.998,
+   "text": "Okay, thank you. And it's good that you do your research and work because it's helpful. When I first got on this committee, one of these hearings on this similar topic, we had a 911. hearing and a child had been in a home, her mother, the child's mother, I think it was a boy, his mother had escaped an abusive, I don't know if it was a husband or a male, and he found her in a hotel, came in and was abusive, and the kid dialed 911, and they knew it was in the hotel, but they had no idea which room, and so they show up to, I guess it was a motel, but by the time they got to the actual room, it was too late, so the more we can, We can target and we can nail it down the better. I think then we added something where even if there's an extension, you have to kind of identify where the extension is coming from. So unfortunately, tragic incidences sometimes, that's where we learn lessons that we can hopefully apply to help other people in their lives. So thank you for your testimony today. This is important and I'll yield back."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 3921.558,
+   "end": 3925.74,
+   "text": "Thank you. I now recognize the ranking member of the full committee, Mr. Plone, for five minutes for your questions."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3926.32,
+   "end": 3969.635,
+   "text": "Thank you, Mr. Chairman. Next generation 911 capabilities allow public safety, telecommunicators, first responders and the public to share and exchange important data such as GPS location and patient health information. in the course of responding to an emergency and the use cases for these kinds of capabilities was seen to be endless. I have four questions, two of Captain Varnedoe and two of Dr. Sun. If you could quickly respond. Captain Varnedoe, can you describe some real-world examples of what is possible in an end-to-end next generation 911 environment? these capabilities help a firefighter or an emergency room doctor in the course of an emergency response. One minute to respond."
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3970.355,
+   "end": 4023.396,
+   "text": "Thank you, sir. I'll tell you this. I was on a motor vehicle accident a couple of years ago and a A emergency room physician, we were in the process of cutting this victim out of the car. During the process, an emergency room physician from the local trauma center in New Orleans showed up on his way to work. He took pictures of that and we're sending it via text message to his counterpart working to know what the patient was going to be coming in with and so forth. I sat there and I looked at that and I said, that's next generation 911. That's what the 911 should be doing here. We can take that picture, put it into the system, send it through to the firefighters, the medics, the emergency room physicians, the trauma surgeons. That's just one small case, but those are the types of data, but it's able to be interoperable and shared across jurisdictions."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4024.623,
+   "end": 4033.608,
+   "text": "That's important. I know you made me think of NCIS New Orleans, which I watch in repeats almost every night. But let me ask you a second question."
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4033.868,
+   "end": 4044.935,
+   "text": "Do you think we need another cost study for Next Generation 911? No, sir. I think we're ready to move forward. Even if we take small steps, we can move forward."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4047.43,
+   "end": 4096.259,
+   "text": "When disaster strikes, the ability to disseminate information and communicate clearly with the impacted community can be a matter of life and death. Let me ask Dr. Sutton two questions. First, your testimony highlights the five key elements of an effective alert message \u2013 who sent the alert, the hazard and its impacts, location, time, and instructions on how to stay safe. And these sound simple and reasonable, yet your testimony also notes that only about 8.5% of all wireless emergency alert messages sent from 2012 to 2022 included all five elements. So Dr. Sutton, what information is the most often missing from alert messages, and how do incomplete messages hinder efforts to maintain public trust in a crisis environment, if you would?"
+  },
+  {
+   "speaker": "DR. SUTTON",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 4097.045,
+   "end": 4123.541,
+   "text": "Thank you for the question. We know that the most frequently missing content from a wireless emergency alert is the time and the source of the message. But I think that what's very important here is to notice that the contents that people most need is the guidance and the name of the hazard itself. Without those two things, people do not know why they should be taking action and the specific actions they should be taking to protect themselves."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4124.33,
+   "end": 4155.755,
+   "text": "Okay, and my last question. I believe that access to emergency alerts is critical for all Americans, but I do worry that access means nothing if our alert infrastructure is used frivolously for events that are not relevant to the recipient. So, Dr. Sutton, what is this concept of alert fatigue? How do some alerting practices like those requiring statewide dissemination across large states contribute to widespread opt-outs from the wireless emergency alerts and erode trust when it matters most. I am concerned about this."
+  },
+  {
+   "speaker": "DR. SUTTON",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 4156.69,
+   "end": 4242.902,
+   "text": "Many emergency managers across the United States are also concerned about this, which is one of the reasons they are hesitant to push the button when they need to. Over-alerting is one of their primary concerns, that if they issue too many alerts too frequently for things that are frivolous or not considered to be severe and certain, that they will be penalized by their community, certainly questioned very strongly about why they chose to send something However, when you do not use the alert system, it does also erode trust because when a message is not sent, that is when people are in the gravest danger. The over-alerting issues that we are currently seeing are related to warning fatigue and also concerns about opting out of messages. In the state of Texas, what we found in the study following the 2023 national test of the wireless emergency alert system that The state of Texas has the most number of opt-outs, and that is related to the geographical scope of the message that they send and also the type of hazards they send messages for. So we've seen that in Texas they send the most statewide alerts. and the most amber alerts. And perhaps the most famous alert that they sent at four in the morning was for a blue alert, which the FCC received more than 6,000 phone calls following that alert from people who were very frustrated by being woken in the morning for something they could not do anything about."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4243.722,
+   "end": 4248.705,
+   "text": "That's tough decisions that have to be made. Thank you, Mr. Chairman. Thank you."
+  },
+  {
+   "speaker": "VICE CHAIRMAN",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4250.02,
+   "end": 4391.883,
+   "text": "I thank the ranking member for yielding. Now I would recognize myself for five minutes of questioning. More than a year ago, Hurricane Helene with over 100 mile power winds ran through the entire stretch of my district and caused widespread damage and loss. We suffered multiple deaths and a loss of power for weeks in some areas. I remember the first press conference that we held in the district, nobody had power, nobody had communications, and people asked, where do we get shelter? Where do we get water? Where can we get food? And our disaster director said, just go to our website. and it'll tell you everything. We had no communications. And I realized then that something, we need desperately do something about this. I do want to thank several groups that came together, obviously the generosity of Starlink, They pretty quickly got at least our disaster centers up. Georgia Power with Southern Link, at least so we could communicate and start the cleanup and get power back on. But their communications with Southern Link was critical. and then the efforts of our cell services, putting in temporary facilities and generators to at least give some limited cell service. But we all learned the importance of resilient communication networks when commercial networks were severely disrupted. It was next to impossible for constituents to access information and resources during approximately 10 to 12 days. I want to thank Chairman Hudson for holding this important hearing today, and to our expert witnesses, and I want to thank you for joining us. Mr. Gurus, from a cost-benefit perspective, how does investment in wireless emergency alerts compare to other public safety communication tools?"
+  },
+  {
+   "speaker": "MR. GERST",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4393.384,
+   "end": 4443.661,
+   "text": "Mr. Vice Chairman, thank you for the question, and thank you for your experience in Hurricane Helene was, I'm sure, challenging. But I can say that our networks are stronger than they were before because we've spent billions of dollars deploying cell sites with overlapping coverage and capabilities. Every communication in a disaster situation is important, whether it's a 911 communication or wireless emergency alert, we want to make sure that service is there. And so, you know, we invest in both equal, you know, at equal efforts, making sure that our Networks are available to get the emergency alerts out so people can know what to do in an emergency. And we invest in solutions to make sure that the 911 capabilities are what consumers would expect. They can text, they can call, and they take advantage of the commercial solutions that we use every day."
+  },
+  {
+   "speaker": "VICE CHAIRMAN",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4443.821,
+   "end": 4455.71,
+   "text": "To follow up, if we want to have wireless emergency alerts delivered everywhere, we need coverage everywhere. Isn't that a good reason why Congress should improve the permitting process so that providers can more easily extend their coverage?"
+  },
+  {
+   "speaker": "MR. GERST",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4456.47,
+   "end": 4490.842,
+   "text": "Vice Chairman, absolutely. We appreciate this committee's leadership on that issue of making sure that we can deploy wireless services, wireless infrastructure in more places, right? We've deployed 450,000 cell sites with overlapping coverage so that if some cell sites go out, we still try to maintain services. You noted that We also have temporary capabilities. We call it the barnyard, the cows, the coats, the goats, the flying cows we can bring in. But overall, if we can reduce red tape and be able to get more infrastructure out into more places, we're going to have more resilient networks."
+  },
+  {
+   "speaker": "VICE CHAIRMAN",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4491.583,
+   "end": 4501.334,
+   "text": "Thank you. Captain, do first responders have the communication tools necessary to do their jobs effectively? In some instances, yes, we do."
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4501.914,
+   "end": 4513.681,
+   "text": "In many, we do not. We need a new reimagining of Next Generation 9-1-1 and the communications possibilities that that can bring to us."
+  },
+  {
+   "speaker": "VICE CHAIRMAN",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4514.502,
+   "end": 4528.65,
+   "text": "As far as this is for any of the witnesses, I got about 42 seconds. What improvements can be made to the public safety communications ecosystem? Would anybody like to offer a suggestion? Yes, Ms. Mather."
+  },
+  {
+   "speaker": "MS. MANNER",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 4529.827,
+   "end": 4553.652,
+   "text": "Thank you very much and thank you for the question. I think that's where space comes in and satellite and you saw it yourself when you were talking about the recent example with Starlink like Starlink is T space mobile. Ashley will be providing broadband, and that will give first responders the ability when the networks are down to communicate, but also for users across the country to reach emergency services like 911."
+  },
+  {
+   "speaker": "VICE CHAIRMAN",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4553.692,
+   "end": 4565.803,
+   "text": "Great. Thank you. Thank you very much. Again, thank you to the witnesses. And with that, I'm out of time. I will yield back and call on Representative Soto for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4566.744,
+   "end": 4659.686,
+   "text": "Thank you, Chairman. 9-1-1 is a lifeline for every American. Hurricanes, medical emergencies, violent crimes, accidents. At one point or another, every Central Floridian will experience one of these emergencies, unfortunately. Cops and firefighters, EMTs, our heroes are ready to come to the rescue. But only if that call comes through. Unfortunately, we've seen Republicans took away a key funding source for 9-1-1 with the Spectrum sale, using proceeds to help fund their big ugly law that was helping billionaire tax breaks. But here we are, trying to get this done finally, and Next Generation 9-1-1 will be critical. to upgrade legacy communications infrastructure for local 911 systems. The key is redundancy, cellular, broadband, satellite. When one fails, another picks up the call. We've seen this over and over again in Florida. We launch a lot of those satellites from the Cape, the district right next to mine. When everything else fails, that has been a helpful part of it, although we need to continue to increase speeds. Ms. Manor, how do you think we're doing on, it fills the gap, speeds are starting to improve. How do you think low earth orbit satellites can help with a disaster recovery during those first couple hours to days where we may struggle and how is the speed improving?"
+  },
+  {
+   "speaker": "MS. MANNER",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 4661.384,
+   "end": 4735.897,
+   "text": "Thank you for the question. Yes, we're launching many of our satellites from Florida. And one of the things I think that would help is there is a great constraint on launch capability today. So I think you would see more satellites being launched as launch capabilities increase. Our system's somewhat different than what's up today, which is we're starting to launch and we'll have deployed in the next year. We'll be able to provide broadband speeds. We've already tested at 120 megabits, which is comparable to what you get with your cellular system. So with that, you're going to be able to have the ability for first responders to communicate using broadband. So our partner FirstNet, for instance, or other first responders are using our partners now. networks, AT&T and Verizon will be able to have broadband communication, so downloading plans of a house if you're fighting a fire, knowing where things are. We're also working with our partners. Our system is capable for the public safety requirements, 9-1-1 and emergency alerting, so as that gets integrated into our partners' networks, this will take a little bit of time. It's a brand new a brand new technology, you'll have those services available. And I think that will make everything much easier for users as well to get the help they need."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4736.157,
+   "end": 4769.747,
+   "text": "Thank you, Ms. Manor. And we've had a record number of launches over 100 this year at Cape Canaveral. We see it twice a week from our backyard, so we know we'll be getting there. Ms. Sutton, you know, in Central Florida, we have a very diverse community. We have folks who speak Spanish, Portuguese, Haitian Creole. You add in a million tourists at any given time to Central Florida who could come from around the world. How can we make emergency alerts more accessible to constituents and tourists in Central Florida, especially during a hurricane, who may not speak English as a first language?"
+  },
+  {
+   "speaker": "DR. SUTTON",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 4770.762,
+   "end": 4815.919,
+   "text": "Thank you for the question and you're raising one that's very important and very difficult for local emergency managers to address. We do not have good strategies for translation to other languages. While AI solutions have been proposed, a more reliable strategy is to have in-office personnel who have the ability to do that translation activity. However, it's very limited across the states. I appreciate that Florida has a more robust activity in that area. and has supported the efforts within the hurricane area of helping to do translation using AI. But it is a problem that we need more research and more resources to address."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4816.274,
+   "end": 4837.12,
+   "text": "Thank you, Ms. Sutton. And you mentioned if we have translators, professionals to be able to help, that's ideal. But as Captain Vernado, you mentioned if we don't have those, AI may be the best that we can do. What has been your experience in any tests that you may have seen with attempts to use AI to improve different languages for 911?"
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4837.86,
+   "end": 4869.863,
+   "text": "What we have seen, and I've only seen it in beta tests so far, we're going to be beta testing it here in the near future in our center. in Livingston, but there are many ways to leverage AI, to leverage new technologies that are out there to improve the notifications, language translations, also transcriptions of calls that we can actually see the transcription coming across and even translated at that point."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 4870.668,
+   "end": 4877.092,
+   "text": "Thank you, my time's expired. Thank you, Chair, and I'll recognize the gentleman from Virginia, Mr. Griffith, for five minutes for your questions."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4877.913,
+   "end": 4911.268,
+   "text": "Thank you very much, Mr. Chairman. I appreciate you calling this important hearing, and I appreciate all of our witnesses for being here today. Ms. Manor, your company, AST Space Mobile, really seems to have a great use case in rural and mountainous areas like the area I represent, Southwest Virginia. Can you speak to the reasons why a mobile service provider currently may not allow for satellite alert capabilities? Does that make sense to you?"
+  },
+  {
+   "speaker": "MS. MANNER",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 4912.685,
+   "end": 4945.094,
+   "text": "Let me try. So thank you for the question. So I think first off, it takes a little while to get networks integrated. So one of the things we're doing, our partners here in the United States are AT&T and Verizon. So we're working them. This is a first time that you're ever integrating satellite into the emergency alert system. So we're working with testing with AT&T and Verizon. So you will see it. It's just gonna take a little bit of time for it to, to get to a place we don't wanna deploy before it's reliable and people can depend on the service."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4945.274,
+   "end": 5083.365,
+   "text": "And I do appreciate that. I will tell you that this is of great concern to me because when Hurricane Helene hit, I'm just over the border from North Carolina to one county in particular and part of one county were hit not quite as hard as the worst of North Carolina but pretty darn close. Most of my district was hit in some heavy fashion, and for various reasons, and I checked into it afterwards, and it was different stuff in different parts and different carriers. In at least five of my counties, we lost cell service completely. We lost land lines because of the disruptions, the flooding and the wind, and then we lost cell service And if it wasn't for space-based technologies being brought in, we would have been really literally up the creek without a paddle. And so I'm really excited about this because, you know, in those emergencies where everything is lost, you got to have something. I can remember being in Grayson County at the command center where they did, for some reason, they did have Wi-Fi working there, and one of the guys had to leave to go check on his mother. He told her to stay home, but she wanted to go out and see what was going on. As it turned out, she was fine, but he had no way of getting in touch with her, and he didn't know where she was. He lost track of where his mother was, so he had to go look for her. I was driving separately from my district director, He went into a hole, literally a small opening happened in the road and his car went into it. Now the back end of his car went in. Let me tell you about my district. A farmer saw him go in, got a tractor out there and they pulled him out, but for over two hours, nearly three hours, I had no idea why he didn't show up at the rendezvous point because we had no way to communicate. So having you know all the technologies working together seamlessly is important and then that raises the question what prevents the seamless transfer between terrestrial and satellite coverage for first responders."
+  },
+  {
+   "speaker": "MS. MANNER",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5085.487,
+   "end": 5118.24,
+   "text": "So I think for us we're just putting up our satellite so well as I said we'll have full continuous coverage so we have to get our FCC approval still pending we have to get the satellites up. But once we have that and once we get through the testing process and the integration, I don't think there's really much of anything that will prevent it. But it does take a little bit of time. I agree how urgently I've been working on this issue for 30 years of my career. So I'm happy to say that I do think we're there and we'll start to become more pervasive across the United States very quickly."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5119.8,
+   "end": 5173.053,
+   "text": "And I think that's great. I just have to tell you that I know there are a lot of people who want fiber run to every house. In my district, in some areas to get to that house at the end of the last mile or the last mile and a half or the last two and a half miles, you're talking about more than a hundred thousand dollars, maybe a couple hundred thousand dollars to get to one, two, or three houses. Those folks would be thrilled to have space based of any type. available to them. I know that's not what we're here about today, but it's extremely important and competition always lowers prices, which is important to my district as well. Captain, let me ask you a question, and I appreciate you being here today. So, you know I'm a little biased towards the space stuff, but what type of mobile network adage information would be helpful to first responders during a natural disaster? Knowing what"
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5173.986,
+   "end": 5188.115,
+   "text": "a visual knowing of what is out. Right now I can look at my power companies and I can tell what power lines are out, where power is not being provided, but I can't tell where my telecommunications infrastructure is not working."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5188.255,
+   "end": 5212.138,
+   "text": "And I've run out of time and Chairman's gonna beat me down, so I appreciate that answer. But that's extremely important because I didn't know why my district director wasn't responding. And if we'd had some way, when I was at the command center in Independence, Virginia, For Grayson County, if we'd had some way of knowing that we were out, the only reason I know that there were five or six counties out is I was traveling in those counties and didn't have service. That's the only way I knew that. I yield back."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5212.859,
+   "end": 5217.441,
+   "text": "Thank you, Chair, and I'll recognize the gentleman from California, Mr. Ruiz, for five minutes for your question."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5217.821,
+   "end": 5358.233,
+   "text": "Thank you, Mr. Chairman. As an emergency medicine physician and previous command physician for the city of Pittsburgh during my residency, at the University of Pittsburgh Affiliated Residency and Emergency Medicine. I understand that when someone dials 911, they're often experiencing the worst moment of their life. They expect their call to go through, that the dispatcher can locate them, understand the situation, and send help immediately. Unfortunately, in too many communities across this country, including parts in my district in the Coachella Valley and Imperial Valley that I represent that expectation is not always met. In my district, first responders cover vast rural areas, agricultural communities, tribal lands, and desert terrain. During extreme heat events, wildfires, flash floods, or medical emergencies, reliable communications can mean The difference between life and death, you all know that speed is a factor during emergencies. And yet many 911 centers still operate on legacy systems that cannot handle modern data, are vulnerable during disasters, and struggle to interoperate across jurisdictions. Copper wild theft has compounded these challenges, leaving some communities without reliable landline service and further jeopardizing access to emergency help. That is why next generation 911 is so critical. NG911 allows text, images, video, and precise location data to reach dispatchers capabilities increasingly necessary when a caller cannot speak, does not know their exact location, or is calling from a mobile device. But technology alone is not enough. Congress must ensure that policy, funding, and governance structures allow these systems to function when they are needed most. Captain Bernardo, what are the main barriers \u2013 financial, regulatory, technical, or all of the above \u2013 preventing rural and underserved communities like the Coachella and Imperial Valleys from fully adopting Next Generation 9-1-1?"
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5361.157,
+   "end": 5377.107,
+   "text": "I think the largest is funding, especially in the rural areas, because they don't have the infrastructure to have the resilient and redundant features of Next Generation 9-1-1. Thank you."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5377.127,
+   "end": 5419.558,
+   "text": "And at the end of the day, this is about fair allocation of resources and safety. A family in rural Imperial or Coachella valleys deserve the same reliable access to emergency services as someone in a major metropolitan area. Satellite-enabled connectivity has the potential to fill gaps where traditional networks fail, especially in the desert and agricultural communities. Mr. Gerst, first you and then Ms. Manor, how can satellite technology support wireless customers' access to public safety communications and improve reliability during outages and disasters?"
+  },
+  {
+   "speaker": "MR. GERST",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5420.146,
+   "end": 5455.045,
+   "text": "Congressman, thank you for that question. I think it's safe to say that wireless has reset consumers' expectations on public safety. They expect to be able to reach 911 and get those emergency alerts everywhere they are at all times. We've been working for years to build out our networks as far as they can go, but there have been areas that we just can't reach, particularly in rural and remote areas. We're very excited about the new partnerships that the wireless industry is entering into with satellite companies to be able to extend those services to extend the reach of 911 communications and emergency alerts out to those areas. Thank you, Ms. Manor."
+  },
+  {
+   "speaker": "MS. MANNER",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5456.565,
+   "end": 5507.55,
+   "text": "So thank you. I think it's one important thing to know. It's not just when the terrestrial network isn't available, it's when the terrestrial network isn't adequate, isn't of a high enough quality. And satellite can complement the terrestrial wireless operations to provide that additional connectivity, especially in areas where maybe you don't have the best of service. So I would add that that's an important consideration. And I really do, I worked on the creation of FirstNet And I was quite serious when I talked about we were looking for a way, I did the funding analysis for FirstNet for how it was funded, and we knew there was only enough money to provide service to a certain percentage of population coverage across the U.S. So to get handheld service, direct-to-device broadband service out to the first responders in areas like your district, I think is critical, and you're never gonna get there with terrestrial alone."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5508.07,
+   "end": 5533.793,
+   "text": "Thank you. This is a continuum of emergency care that we need, all the way from recognizing the emergency, calling, having the first responders respond quickly, having an emergency department, potentially an ICU, and saving a person's life, keeping them alive, and seeing them walk out the hospital. This is one component of that continuum of emergency care. Thank you."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5534.896,
+   "end": 5545.181,
+   "text": "Thank you. I like that phrase, Doctor. Continuum of emergency care. I like the application here. Very good. The Chair now recognizes the gentleman from Texas, Mr. Goldman, for five minutes for your questions."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 5545.401,
+   "end": 5567.716,
+   "text": "Thank you, Mr. Chairman, very much. Ms. Manor, since you are Texas-based, I'm going to focus on that. Tell us more about your company and what your goals are in the future. It's very interesting what you're doing, but how big do you plan to get, and is it only to fill in a gap of what's not there or to expand even further?"
+  },
+  {
+   "speaker": "MS. MANNER",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5569.417,
+   "end": 5573.14,
+   "text": "So thank you, and we're very proud to be located in the great state of Texas."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 5573.501,
+   "end": 5574.441,
+   "text": "Where are you based, by the way?"
+  },
+  {
+   "speaker": "MS. MANNER",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5574.602,
+   "end": 5593.237,
+   "text": "In Midland. Okay. And we have our manufacturing facilities there. And just to give you an idea, I joined in May of this year, and the company's already grown exponentially. We're now manufacturing six satellites a day in our facility."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 5593.457,
+   "end": 5594.338,
+   "text": "And how many employees?"
+  },
+  {
+   "speaker": "MS. MANNER",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5594.878,
+   "end": 5601.464,
+   "text": "about 1,800 across the company, and we continue to grow. I actually have a number of openings, if you know of anyone."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 5601.645,
+   "end": 5602.245,
+   "text": "Okay, good."
+  },
+  {
+   "speaker": "MS. MANNER",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5602.505,
+   "end": 5604.808,
+   "text": "Everyone now knows."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 5604.968,
+   "end": 5606.569,
+   "text": "I hope my staff's not listening."
+  },
+  {
+   "speaker": "MS. MANNER",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5608.008,
+   "end": 5651.477,
+   "text": "So I think our vision of our CEO, Abel Avalon, who founded the company, was to really solve the digital divide. When I went to meet with him when I was first joining, he really recognized the only way you're going to solve the digital divide is to get broadband into people's devices. And so I think our goal is to make sure that anyone who needs to be connected is connected. We find being headquartered here and working in Texas that we have the skills and the staff that we need to help meet that goal. And working with our partners here, we're also deploying globally. So it's a global service. We have over 50 partners around the world today as well as our strategic investors. So we're well on the path to getting there."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 5651.697,
+   "end": 5661.503,
+   "text": "So you mentioned that you're trying to get those who are connected, connected, not connected, connected. Is the future though to compete in the open market with those who are connected?"
+  },
+  {
+   "speaker": "MS. MANNER",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5662.424,
+   "end": 5681.991,
+   "text": "We are partnering with the MNOs. I think that was one of the important visions of our founder of Abell Avalon was to work with the wireless partners to bring the service to subscribers across the globe. So for instance, we're unique. If you think about it, we brought together AT&T and Verizon. to work together with us in a partnership."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 5682.291,
+   "end": 5689.713,
+   "text": "And is there any discussions or any 911 or any emergency services? Talk to us about that."
+  },
+  {
+   "speaker": "MS. MANNER",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5690.153,
+   "end": 5712.507,
+   "text": "It's a tremendous focus of our company is making sure that we have the capabilities which we will in our network to provide all the required public safety, meet all the required public safety requirements of our partners like AT&T and Verizon. So whether that's 911, emergency alerts. We're working with them to bring that to their subscribers."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 5712.968,
+   "end": 5719.073,
+   "text": "Okay, thank you very much. Mr. Chairman, thank you for the time. Let me brag on a great Texas company. I yield back the rest of my time."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5719.974,
+   "end": 5724.558,
+   "text": "Thank you. The Chair now recognizes the gentleman from California, Mr. Peters, for five minutes for your questions."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5724.861,
+   "end": 5814.404,
+   "text": "Thank you Mr. Chairman and Chairman for holding this important hearing. Congress has a responsibility to empower our first responders locally with the tools they need to make informed decisions and keep our communities safe. Federal investments in public safety communications will provide police officers and firefighters in San Diego and across the country with the most up-to-date information and this ensures that they're prepared to aid the community in times of trouble. One thing I'd say too about our police department is it's very large. It's difficult to make big changes all at once and so the federal participation in terms of funding is really a smart strategy for communities like ours and I applaud the chairman for his legislation. One of the ways Congress can help public safety authorities be even more responsive is through next generation 9-1-1. So I'm glad I could see we're considering HR 6505. We did have an opportunity to fund this from spectrum auctions. The majority went a different way. And we'll have to find money for that. But I do appreciate the opportunity to discuss this. I had an opportunity recently to participate in a ride along with my local police department. And one of the things that was most striking about it was how antiquated the technology was in the car and to respond to. And so I wanted to ask Captain Vernado and then Mr. Gerst What sort of technological improvements have been made? What sort of upgrades would Next Generation 911 enable? What can we expect to see in the next five or ten years as a result of this innovation?"
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5816.384,
+   "end": 5837.905,
+   "text": "As communications technology advances, we're going to see major changes. But right now, we're seeing very small steps. We need to have major change in our networks specifically. so that it can run the types of technology that is needed in our systems."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5838.665,
+   "end": 5841.326,
+   "text": "Thank you Congressman."
+  },
+  {
+   "speaker": "MR. GERST",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5841.486,
+   "end": 5903.183,
+   "text": "You know, for our part, the wireless industry, the connection to deliver the communications to the public safety community, we want to deliver services the way the consumers expect to be able to reach 911. That's through voice, that's through text, that's through using all the great commercial applications we use on our devices almost every day. And so, for the better part of uh available nationwide by the providers and for the public safety community PSAPs that receive it. We have location-based services that allow us to pinpoint based on within a city block within a few floors of a building and we also are able now to route calls based on that information. Previously we were doing that based on the cell site that was resulting in some of the calls going to the wrong PSAP and now we're using location-based information to make sure that all those calls are getting to the right PSAP So all these technologies that are in our phones use every day, we're using them for public safety services too."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5903.683,
+   "end": 5913.071,
+   "text": "Right. I guess the hardware follows the network, right? So once the network is available, you expect people to respond with hardware that can go in each police car, for instance, right?"
+  },
+  {
+   "speaker": "MR. GERST",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5913.631,
+   "end": 5934.23,
+   "text": "Yeah, absolutely. I mean, the availability of the innovation that we've seen on wireless networks, the investments in 5G technology. investments the you know innovation and the devices that we get you know almost on an annual basis a new device that's got all these new features we integrate all those capabilities for public safety purposes too."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5935.09,
+   "end": 5972.359,
+   "text": "I'm proud to represent Qualcomm in my district They're developing advanced public safety solutions leveraging 5G technology and also Qualcomm is a central part of developing the 6G technology. That's direct voice, video, text communications, even when cellular networks are unavailable as with regions that are devastated by hurricanes or by wildfires. Captain Vernado, are you hearing about technology that's out there that will be helpful for our first responders already for deployment and how will next-gen 911 expedite the ability of first responders to adopt emerging technologies?"
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5973.08,
+   "end": 6008.651,
+   "text": "I think the biggest is that we are currently using yesterday's technology. We're utilizing technology from the 60s and 70s to run the 911 systems currently today. So there is innovation. but we've got to have that improvement in the networks so that that information can be shared, it can be interoperable, and interoperable is really the key word there. We've got to be able to share that data from beginning to end, as Congressman Ruess said, that continuum of care."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6009.452,
+   "end": 6022.009,
+   "text": "That's what we really need. What's sort of the timeline? If everything went great for you, how long do you see it the network being in such a condition that we're really going to see different hardware in police cars?"
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6024.431,
+   "end": 6044.698,
+   "text": "I would find a hard time giving you a specific timeline. I would say in the next two to five years we would see a total transformation of that. We're already seeing it with AI coming. Abco and ICERT are working together on AI innovation and things, so I think it's coming."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6045.038,
+   "end": 6046.439,
+   "text": "My time has expired."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 6046.479,
+   "end": 6052.04,
+   "text": "Mr. Chairman, I yield back. Thank you. Thank you. Chair now recognizes the gentleman from Texas, Mr. Fluger, for five minutes to ask your questions."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 6052.2,
+   "end": 6195.483,
+   "text": "Thank you, Mr. Chairman. At the most recent hearing on public safety, we heard about the critical role that wireless emergency alerts play in public safety and how low Earth orbit and satellites with direct-to-device capabilities from mobile carriers can enhance that. During natural disasters when communication infrastructure is damaged or in rural areas where it doesn't exist at all, like in my district, mobile service can be inconsistent not having access to emergency alerts. can also mean the difference between life and death. And every member of this committee has learned this all too well, whether it was during wildfires that we've talked about today or the flooding in Central Texas at Camp Mystic, for which the bill I'm going to talk about is named after. And on July 4th, the devastating floods swept through my hometown and throughout much of Central Texas, where two of my daughters were attending camp. Gosh, it's even hard to talk about it now. But these alerts can be life-saving. And, you know, you see the damage that was done at that time there, and I think this is why it's really important what you all are talking about today. So we've decided to name my bill the Mystic Alert Act. which would incorporate satellite into wireless emergency alert process to close the divide to deliver timely alerts via satellite. And I appreciate both sides of the aisle coming together to discuss this. And we know that low Earth orbit satellite partnering with commercial services to provide that direct-to-device capabilities will help to not only close that digital divide, but also provide the emergency services when you're in a situation where it's needed. And it's neat to have a home district company, AST, that offers this exact service. So, Ms. Manor, I'll get to you in just a second, but Mr. Gerst, in your written testimony, you described WEA's as among the most powerful alert and warning tools available to protect the public when emergencies unfold. Can you discuss how incorporating the space-based mobile broadband into the WEA system would improve this, and especially in areas where that infrastructure is damaged during rural areas?"
+  },
+  {
+   "speaker": "MR. GERST",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6196.723,
+   "end": 6241.049,
+   "text": "Congressman, thank you so much for your question. I know this is a personal issue for you. It's personal for me, too, the data of kids who go to summer camp. We as work, when they're sent, they save lives. And so our goal is to get those messages out as quickly as possible with the capabilities that our networks, wireless networks, can reach. We know that they don't reach all areas right now, despite all of our efforts and investment and deployment. So we're very excited about the opportunity to partner with satellite companies. We're in the very early stages of that right now, but there are some advancements we're seeing already. It shows real leadership to help us move that forward. So thank you for that."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 6241.349,
+   "end": 6265.063,
+   "text": "Well, thank you. And Ms. Manor, we're very proud of AST and have been following the progress for many years since my very first visit in Midland, Texas to watch what y'all are doing with satellites. But can you talk about the work that you're doing, that AST is doing to support the emergency alerting system and how incorporating space-based mobile broadband into the WIAAs would help first responders in the preparedness?"
+  },
+  {
+   "speaker": "MS. MANNER",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6266.116,
+   "end": 6324.902,
+   "text": "So thank you very much, Congressman, and we're very proud to be a Midland-based company. So I think going back to basics is our network ensures that we have emergency alert capability. That's part of our DNA, part of our recipe. So right now we're working with our partners here in the US AT&T and Verizon to make those services available. But I do want to say it's going to take a little bit of time and a little bit of money because we have to make sure we have sufficient satellites up and operational. And as you know, Congressman, we're on our way there, planning to launch 45 to 60 satellites this year. So we'll have full coverage of the US and we must complete network integration with our partners. But when it's deployed, that's where we get exciting, is that U.S. subscribers will be able to receive emergency alerts even on the most tragic days in the U.S. when the terrestrial network's not available. And that's why we do support the purpose and intent of the Mystic Act. So thank you very much."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 6325.002,
+   "end": 6378.869,
+   "text": "Well, thank you. Thank you for the work that you do. Captain Vernado, I'm gonna have to submit a question for the record on my Amateur Radio Emergency Preparedness Act. But I just want to say that this event, I think, it's tragic. The loss of life along the Waterloo River where I've grown up as a kid and now having kids that are attending that camp was just so tragic. And this is something, technologically speaking, that you all have a solution for. that I am very hopeful that our Congress can come together to utilize this and to prevent that from happening, not just there, but in any area, in any circumstance that we can have that information at our fingertips. And Mr. Chairman, thank you for holding this hearing. I yield back."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 6379.389,
+   "end": 6384.33,
+   "text": "Thank you. The Chair now recognizes the gentlelady from California, Ms. Baragon, for five minutes for your questions."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_01",
+   "confidence": "medium",
+   "start": 6384.645,
+   "end": 6470.413,
+   "text": "Thank you, Mr. Chairman. I think this is an important hearing, but I have to say I'm extremely disappointed that it would be held in conflict with a classified briefing in which they're talking about possible military strikes and war that we would get into. So it's just shocking to me that that would be done. The wireless emergency alerts are one of the fastest ways to get life-saving information to the public, and so I'm so grateful for the work that everybody on this panel has done on that work. They give families the critical seconds they need to stay alive during fires and earthquakes and other emergencies. I know when I see an alert, I immediately look at it and then ask myself, did my family get it? Do people I know get it? This is so important. Recently, there are recent events in my district, like a container ship fire at the Port of Los Angeles happened where a shelter-in-place alert was not put in place for nearly six hours. It demonstrates how human error puts lives at risk. So Dr. Sutton, I want to ask you, Los Angeles communities have seen repeated emergency alerting failures over the past year, including alerts accidentally sent hours too late or missing critical details about where and when the emergency is taking place. Where do you see the largest gaps in training for the public safety officials who send emergency alerts, and what can Congress do to address them?"
+  },
+  {
+   "speaker": "DR. SUTTON",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 6472.013,
+   "end": 6528.317,
+   "text": "Thank you for that question. The gaps in training are linked to standards, that there are no specific standards for training for emergency alert providers beyond being trained to utilize the system itself. Monthly tests are simply issued as test messages within a closed system, not requiring individuals to practice writing messages or sending them to live locations. Training would significantly improve, but the standards need to be set requiring authorized alerting providers to take additional training on how to write complete and actionable messages. And currently, those things do not exist. Training also is not complete in that area. Most of the times, public information officers are trained on crisis communications and not on alerts and warnings."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_01",
+   "confidence": "medium",
+   "start": 6529.138,
+   "end": 6612.37,
+   "text": "Great. Thank you. Mr. Gerst, I found your testimony to be pretty powerful and very important. I want to thank you and the wireless industry for the important and often the life-saving role they play in delivering emergency alerts to the public. Now when I was reading your testimony, I think what really struck me is when you talk about during these life-threatening situations, you say wireless communications are often the first and sometimes the only connection between Americans and the emergency response heroes that keep everybody safe. And so I think that just highlights the critical role that the wireless industry plays. You also write in your testimony about how the wireless industry works to ensure that all Americans can get access to critical information when help is needed the most. And I think the critical word there is all Americans. I think about people like my mom. I think about people like neighbors that I know who may not have English as a first language. And making sure that people in my district that speak Korean and Tagalog and Vietnamese also can get those emergency alerts. You would agree they too should be able to receive these wireless emergency alerts in a language they can understand, yes?"
+  },
+  {
+   "speaker": "MR. GERST",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6613.01,
+   "end": 6613.39,
+   "text": "Absolutely."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_01",
+   "confidence": "medium",
+   "start": 6614.291,
+   "end": 6700.167,
+   "text": "Well, thank you. The FCC recently published a rule on December 10th, 2025. It's called the Wireless Emergency Alerts in the Emergency Alert System. The summary talks about the implementation of parameters for multilingual wireless emergency alerts. It states in here it's requiring commercial mobile service providers who participate in WEA to support multilingual templates for the most commonly issued and most time-sensitive types of alerts in English, the next 13 most commonly spoken languages in the United States, and American sign language. Mr. Cruz, I think this is progress. I think this is real progress. It's why I worked with the Congressional Hispanic Caucus. I worked with the Congressional Black Caucus. and the Asian Pacific American caucuses to support moving forward with something like this immediately. Because we know that once the wireless industry implements this plan, alerts sent by public safety officials in English will automatically show up in your phone's default language. The innovation will save lives. Mr. Gross, will you commit on behalf of CTIA that a wireless industry representative will meet with me in my office to discuss how the industry will implement the FCC's 30-month plan to ensure that wireless emergency alerts reach all Americans, as you say, including my constituents who don't speak English?"
+  },
+  {
+   "speaker": "MR. GERST",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6700.987,
+   "end": 6730.816,
+   "text": "Congresswoman, we're happy to meet with FEMA. We work with the FCC. We work with FEMA and all agencies to enhance wireless emergency alerts. We are working to implement multilingual alerting as well. In fact, today, alert originators can use an embedded link in a device to get multilingual information out. So in the meantime, we encourage alert radiators to do that so they can get the information they need to the communities they serve. But we were happy to meet with government officials on this issue."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_01",
+   "confidence": "medium",
+   "start": 6731.417,
+   "end": 6736.721,
+   "text": "Great. I look forward to hearing about the wireless plan done in 30 months. Thank you."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 6737.402,
+   "end": 6741.525,
+   "text": "Thank you. The Chair now recognizes General Lay from Indiana, Ms. Houcham, for five minutes for your questions."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6742.506,
+   "end": 6854.657,
+   "text": "Thank you, Mr. Chairman. Thank you to the ranking member and the witnesses for being here today for your testimony. I'm glad to see this committee is taking up a slate of bipartisan bills. Public safety communications is one of those rare areas where the technology is moving fast, the stakes are high, and Congress has a real opportunity to make systems work better in the moments that matter most. When I've met with first responders in my district in Southeast Indiana, I consistently hear that clear coordinated systems allow them to share information quickly, direct resources effectively, and keep both first responders and the public safe and in very, very critical moments. We've heard today how much the landscape has changed. Wireless networks now carry more than 80 percent of 911 calls, and providers are investing heavily in resiliency and backup power. But at the same time, our 911 professionals are still operating on infrastructure that traces back to the 1970s. Without federal standards or directed funding, adoption of next-generation 911 remains an uneven and fragmented process across multiple states and localities. Against that backdrop, the bills before us today ranging from the NG911 Act to the Mystic Alert Act, the Emergency Reporting Act, and others, represent a chance to build a modern, interoperable, and resilient public safety ecosystem. Mr. Varnedoe and Mr. Gerst, several bills today aim to strengthen interoperability across public safety ecosystems. What should Congress prioritize to ensure that 911 systems, alerting platforms, wireless networks, and emerging satellite services function as a unified network across state and local boundaries?"
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6857.938,
+   "end": 6869.732,
+   "text": "I think Congress should adopt a comprehensive framework. our Next Generation 9-1-1 to ensure all communities have access to modern, reliable, and interoperable emergency communications?"
+  },
+  {
+   "speaker": "MR. GERST",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6872.354,
+   "end": 6903.639,
+   "text": "Congresswoman, thank you for the question. We are working every day right now to work with 9-1-1 authorities to implement Next Generation 9-1-1 for our part. Our part is delivering the calls to the call centers. We completely agree that the federal government should marshal its forces or its resources to help state and local governments move to the next generation 911 services as quickly as possible, given the interoperability, the redundancy, all of the capabilities that consumers who place calls on our networks expect our public safety services to have."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6904.539,
+   "end": 6950.391,
+   "text": "It's really honestly unbelievable to me that we're here at this point when we're 20 plus years post-9-11, when we saw those interoperability problems exacerbated to tragic levels. And we're still yet talking about next generation 911, so I do hope that this hearing will move our work forward to completion. Mr. Gerst, as NG911 systems come online, AI tools are already being tested for call triage, translation, and identifying high-risk situations. What opportunities and risks do you see in applying AI inside 911 call centers, and what safeguards should we consider if those capabilities become standard elements?"
+  },
+  {
+   "speaker": "MR. GERST",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6951.051,
+   "end": 6992.816,
+   "text": "We're very excited about AI overall, whether it's network optimization and better speeds and services for the consumers we serve. And we're also seeing how AI can be helpful, as you mentioned, in triage processes. I believe NTIA put out a report just a couple weeks ago that their analysis or analysis that was provided to them showed that AI using triaging non-emergency calls reduced those calls by 40%, and that helps our telecommunicators, the folks who actually take the calls, have the ability to respond to the calls that they need, actually need help. I defer to Captain Jack and Renato on the specifics of the operations, but overall, we're very excited about what AI can do in that space."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6993.076,
+   "end": 7043.107,
+   "text": "Thank you, and as a member of Congress, I have visited some of my dispatch centers, fielded a call or two for the dispatch system. and really am grateful for the work that they do and the support that we can give them is critical. I would encourage lots of members of Congress to go take the time to visit the dispatch center to see what they deal with on a daily basis and the difficulties engaged in that. Thank you again to the witnesses. Today's hearing makes one thing unmistakably clear. First responders cannot do their jobs without communication systems that are trustworthy, interoperable, and resilient. This bipartisan work in front of us is an opportunity to close those gaps. I look forward to continuing this efforts with our colleagues on both sides of the aisle. Thank you, Mr. Chairman, and I yield back."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7043.453,
+   "end": 7050.255,
+   "text": "Thank you, Chair, and I'll recognize the gentleman from Louisiana, my partner in NG911, Mr. Carter, for five minutes for your questions."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7050.335,
+   "end": 7132.478,
+   "text": "Thank you, Mr. Chairman, and thank you for your leadership. Thank you to our witnesses for being here today. Across the United States, hundreds of millions of calls are made to 911 every year. However, there are 911 call centers in Louisiana and across the country that still lack modern 21st century communication infrastructure. This can significantly delay emergency response times and put lives at risk. This is why I'm proud to co-lead this bipartisan legislation with Chairman Hudson to modernize our 911 systems infrastructure. This legislation will ensure dispatchers and first responders have the best digital tools at their disposal and are well-prepared and equipped to respond when disasters or emergencies strike our communities. Captain Varnedoe, as you know, Louisiana has faced some of the nation's most devastating natural disasters, including hurricanes that stress our 9-1-1 system. How can improving our interoperability between emergency communications centers across parishes help ensure that first responders can coordinate effectively during these events and maintain reliable access to 9-1-1 for all Louisianians?"
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7133.181,
+   "end": 7197.357,
+   "text": "Congressman, thank you so much for that, and thank you for the work that we've done in the past at the state legislature. But I can tell you, you know during hurricanes, especially the large hurricanes that we've had come ashore in the last 25 years, we have seen evacuations needing to occur, call volumes increasing on call centers in upper Inland Louisiana and we right now we don't have the ability to be able to transfer our 911 operations to a different center in the legacy network. We need that that ability to be able to transfer that and get them out of harm's way. for being able to be the resource during times of emergency. So a resilient, robust, and secure network is what we need to be able to function for our citizens. We don't take everybody out of the cone of damage. We're staying."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7197.377,
+   "end": 7237.588,
+   "text": "A lot of pieces of this puzzle that people never see. The challenges that you undertake. are grave and we greatly appreciate the heroic acts that you and your men and women perform. Captain Varnedoe, as you know, my district includes both urban areas and smaller rural communities. Many of the rural and underserved areas in my district face unique challenges, including continued reliance on outdated 911 legacy systems. How would funding from proposals like Next Generation 911 Act improve and enhance emergency response response capabilities in rural and underserved communities that might lack adequate communication infrastructure."
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7238.386,
+   "end": 7267.073,
+   "text": "It's going to give them a level playing field to be able to access those high-speed internet networks. They need the ability. In many of those rural areas, there's one internet provider. There's one. There's no resiliency there. That's why we're glad to see the satellite companies coming in to be able to, here in the near future, be able to do that. But we need to have resilient and redundant communication networks."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7267.657,
+   "end": 7294.115,
+   "text": "Any small gap in communication means precious minutes, seconds, which translates to, in many cases, a person's life or death. If a person has a stroke, a heart attack, in need of instruction, those precious seconds that a lack of state-of-the-art technology provides could mean the difference between life and death."
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7294.415,
+   "end": 7296.697,
+   "text": "Is that correct? They absolutely."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7297.192,
+   "end": 7313.16,
+   "text": "So, can you describe the importance of cybersecurity in the transition of next-gen 911? And these upgrades alleviate some of the security vulnerabilities that might exist across the antiquated legacy systems."
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7314.101,
+   "end": 7352.432,
+   "text": "In your years and Chairman Hudson's bill, it does that. It sets up a cybersecurity resource center that we can share data about threats, but in our current legacy systems, the operating systems on a lot of these are so old, they cannot even take some of the new cybersecurity measures into place. So there's a huge vulnerability right there, but in your bills, they actually have that cyber resource center that we need so badly because we're not the experts in cybersecurity."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7353.076,
+   "end": 7379.384,
+   "text": "But you are the experts in saving lives. We are. And as we conclude my portion of this and pass on to my other colleagues, I want to say thank you. Thank you to you all for the incredible work that you do, the unsung heroes that often people don't see. They don't see the voice behind 9-1-1, the person that offers the help, the person that administers the resources. So we've never said it before. Let us be very clear. We greatly appreciate you."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7380.814,
+   "end": 7386.571,
+   "text": "I yield back. I thank the gentlemen. The Chair now recognizes the gentlelady from Virginia, Ms. McClellan, for five minutes to ask your questions."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 7386.792,
+   "end": 7600.053,
+   "text": "Thank you, Mr. Chairman and Ranking Member Matsui, for holding this very important topic, hearing on a topic that impacts all of our communities. As we've heard today, communities rely on 911 systems not only in moments of crisis, but for the trust and confidence that comes from knowing that help is on the way. As we confront school shootings, hurricanes, flooding, wildfires, and other emergencies, We have to ensure that our first responders have reliable, inoperable, and modern communication tools. That is a necessity, not a luxury. It is critically important that no community gets left behind in the transition to next-gen 911. Yet the latest data available shows, and as Captain Vernardo has so eloquently stated many times today, many communities, particularly our rural ones, are in fact being left behind. The most recently available data from 2021 shows that only 12 states have 100% of their population served by next-gen 911-capable PSAPs, or Eleven states have zero percent of their population so served. Our September hearing on this issue made clear that funding is a primary challenge to PSAPs making this transition. We've heard that here today. It's important to note that generally it's our local governments that own and operate and therefore have to pay for the establishment, operation, maintenance, and transition of these PSAPs through their general funds, and in some cases, local and state-imposed E911 surcharges. That's not enough. Our local governments face numerous fiscal challenges, and that's why I'm so pleased to see Chairman Hudson and Representative Carter's bipartisan leadership to establish a funding mechanism to help upgrade legacy 911 systems to NG911. But as the conversation here today, particularly with Captain Bernardo, has illustrated, the rub will come in how much money gets appropriated for these grants. Congress last estimated the cost to transition all 5700 PSAPs, primary and secondary, to next-gen 911 in 2018. But the costs have likely gone up in the past seven years through inflation, through the cost of labor, increases in costs and fiber optic components, PVC and other insulation materials used as a result of tariffs. So the total cost to upgrade all 5700 primary and secondary PSAPs has likely gone up. So today's discussion and the associated bills are critical to ensuring that these benefits are realized nationwide and no community is left behind. But whether these bills are successful in closing those gaps is going to depend on how much funding Congress makes available. So far, we've failed the mark. So let me ask all witnesses, how do these uneven levels of NG911 capability and deployment undermine emergency response when federal responders and law enforcement operate across multiple state and local jurisdictions, particularly during large-scale or cross-border emergencies? And I'll start with you, Captain."
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7603.997,
+   "end": 7623.946,
+   "text": "We're talking about two different types of things. Locals and states usually handle 911 calls and emergencies, planned events at the federal level. So they're a little bit different there, but the need to be able to coordinate those responses is very much so needed."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 7624.686,
+   "end": 7640.173,
+   "text": "And do you think that having different levels of capability to receive emergency calls in different jurisdictions that have to coordinate in a multi-jurisdictional event, particularly with federal officials, makes that coordination more complicated."
+  },
+  {
+   "speaker": "CAPT. VARNADO",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7640.473,
+   "end": 7650.623,
+   "text": "It does make it more complicated. We need to be a seamless, resilient network together, that we can share data back and forth, one to the other."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 7651.104,
+   "end": 7681.296,
+   "text": "Thank you, and I don't have much time left, but if anybody would like to add on to that, All right. And then I had one question that I may need to have Ms. Sutton answer on the record. You talked about how one of the biggest hurdles we have to overcome is also the language we use to communicate. What is the top actionable change you would like to see in how emergency systems communicate with the public?"
+  },
+  {
+   "speaker": "DR. SUTTON",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 7682.488,
+   "end": 7708.194,
+   "text": "I would like, thank you for that question, and I would like to see training required for every authorized alerting provider who touches the system. That means everyone who writes messages, who has the authority to push the button, they need to be trained and not have just a single person within the office have that required training. Instead, it should go through every single person who has the ability to push the button. Thank you, and now you're back."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7708.594,
+   "end": 7713.355,
+   "text": "Thank you. The Chair now recognizes the gentleman from Georgia, Mr. Carter, for five minutes to ask your questions."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 7713.575,
+   "end": 7779.503,
+   "text": "Well, thank you, Mr. Chairman, and thank all of you for being here. Mr. Chairman, this is such an important hearing. Public safety debate is so very important. It's also very personal for me. I had two granddaughters at Camp Mystic, and unfortunately, one of their cousins didn't make it, and Janie Hunt is now in heaven. So, this is certainly Certainly something that's very important to me and to everyone who was involved at Camp Mystic. We come a long way with wireless emergency alerts and especially at critical times but sometimes the system doesn't work like we want it to and unfortunately that was one of those times. Mr. Gertz, I'm curious and this was kind of just alluded to by the doctor but I'm curious as to how we can make sure alert originators are providing the right information in a way our constituents can digest it quickly. In other words, do we need more training programs? Would you agree?"
+  },
+  {
+   "speaker": "MR. GERST",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7780.219,
+   "end": 7781.179,
+   "text": "Congressman, yes, absolutely."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 7781.519,
+   "end": 7825.425,
+   "text": "You know, one of the things that I've done in my district is, and I represent South Georgia, I represent the coast of Georgia and in South Georgia, we have a lot of hurricanes and one thing we have, we try to do every spring before the hurricane season starts is get all the emergency personnel together and start communicating and sharing ideas, making sure everybody knows everybody and that everybody is, because a hurricane doesn't know county boundaries and every county has got a a different public service personnel and groups, so we try to make sure that we're communicating, and certainly making sure that we're training is very important. How can we improve some of these alerts that we have, Mr. Gertz?"
+  },
+  {
+   "speaker": "MR. GERST",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7826.365,
+   "end": 7881.44,
+   "text": "Congressman, again, on your personal experience, I know this is a personal issue for you, it's also a personal issue for I think all of us who want to make sure that wireless emergency alerts get out to the people that need them when they need them. For our part, we deliver the message that alert originators send. They decide where it goes, when it goes, what it says. We have new capabilities. We've included geo-targeting. We enable different features within the devices. We're gonna have location-aware mapping capabilities coming out next year. The FCC continues to encourage the industry and push the industry to add new features. Alert originators need to know how to use those features so that they can effectively serve their communities. The work Dr. Sutton is doing in trying to help train alert originators is critical to make sure that they can use those as effectively and maintain WEA as a powerful tool."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 7882.32,
+   "end": 7895.209,
+   "text": "What about sending emergency signals with satellite technology? I know in Western North Carolina, after Hurricane Helene, that was something that was certainly something that would have been useful."
+  },
+  {
+   "speaker": "MR. GERST",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7896.451,
+   "end": 7949.489,
+   "text": "Congressman, absolutely. We believe our networks are stronger than they've ever been. With billions of dollars we've invested, with redundancy, with all the capabilities to make sure that our cell sites are up and running when they need them, we have two challenges to that. That's the availability of power and the availability of fiber backhaul. And that's why we're really excited about satellite technology. Because in those situations where it's hard to get the power back on, it's hard to get to those areas to deploy that fiber, if we can rely on satellite technologies to make sure that public and consumers can reach 9-1-1 or they can get it wireless emergency alerts it's gonna make them ultimately safer. We're already seeing some examples of that today you know hikers in a rural area being able to reach 9-1-1 and you know challenges of the 9-1-1 community now having to serve those areas that they didn't have to serve before. So we're working through all these issues but we're in and we're in the early stages. It's very exciting opportunity though to serve the public."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 7950.383,
+   "end": 7988.571,
+   "text": "You know, I'm proud to be the co-sponsor of the Mystic Alert Act with Congressman Pfluger, who had daughters at Camp Mystic as well. It's in honor of Janie Hunt and the other victims of the Camp Mystic flood. This bill, it would direct the FCC to undertake a formal rulemaking to establish technical standards, to establish protocols and operational requirements that allow commercial mobile service providers to deliver emergency alerts via satellite connectivity. If this bill were signed into law, Mr. Gerds, how should the FCC balance flexibility for innovation with the need to uniform national alerting standards?"
+  },
+  {
+   "speaker": "MR. GERST",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7989.182,
+   "end": 8022.522,
+   "text": "Congressman, thank you for that question because, you know, this committee helped to usher in wireless emergency alerts from the beginning and put in a flexible framework to be able to use the technology that we have available. And we settled on cell broadcast technology so that anybody, no matter what service they're subscribed to, can get access to wireless emergency alerts if they have a WEA-capable device. So we think that that system works well. We want to make sure that as we're integrating new capabilities we were able to preserve those capabilities going forward. Happy to work with you and the Congressman on your bill."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 8022.963,
+   "end": 8029.727,
+   "text": "Okay, well I'm out of time but I want to ask you real quickly what kind of timeline is realistic for the FCC to establish something like this?"
+  },
+  {
+   "speaker": "MR. GERST",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8030.467,
+   "end": 8033.97,
+   "text": "Congressman, it's a great question and something that I'm sure we're happy to work with you on."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 8034.39,
+   "end": 8039.213,
+   "text": "Okay, thank you very much. Thank all of you for everything you're doing. Thank you from the bottom of my heart."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 8040.853,
+   "end": 8074.983,
+   "text": "Thank the gentleman. I ask unanimous consent to insert in the record the documents included on the staff hearing documents list. Without objection, so ordered. Seeing there are no further questions, I would like to thank our witnesses for being here today. This was a fantastic hearing. We learned a lot of good information. Thank you for making the time to be here. I remind members they have 10 business days to submit questions for the record and I ask the witnesses to respond to these questions promptly. Members should submit their questions by the close of business on Tuesday, December 30th. Without objection, the subcommittee is adjourned."
+  }
+ ]
+}

@@ -1,0 +1,1737 @@
+{
+ "key": "house_ec_environment_20260603_ca9fca",
+ "title": "Environment Hearing: Rules of the Road: Examining Legislation to Modernize the Clean Air Act's Mobile Source Requirements",
+ "chamber": "house",
+ "committee": "energycommerce/environment",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 24,
+ "n_turns": 176,
+ "n_speakers": 20,
+ "unknown_word_share": 0.05,
+ "roster": {
+  "people": [
+   {
+    "name": "Gary Palmer",
+    "label": "REP. PALMER",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Environment",
+    "affiliation": "Alabama, Republican",
+    "evidence": "\"The subcommittee on environment will now come to order. The chair recognizes himself for five minutes\" / witness: \"Good afternoon, Chairman Palmer, Ranking Member Tonko\""
+   },
+   {
+    "name": "Paul Tonko",
+    "label": "REP. TONKO",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Environment",
+    "affiliation": "New York, Democrat",
+    "evidence": "\"the ranking member of the subcommittee, the gentleman from New York, Mr. Tonko, for five minutes\""
+   },
+   {
+    "name": "Randy Weber",
+    "label": "REP. WEBER",
+    "role": "member",
+    "title": "presiding at times",
+    "affiliation": "Texas, Republican",
+    "evidence": "\"Thank you, Mr. Weber.\" (full committee chairman) and \"The Chair now recognizes the gentleman from Texas for his five minutes of questions.\" / \"Thank you, Madam Chair. I would certainly say we got an upgrade.\""
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "REP. GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "Kentucky, Republican",
+    "evidence": "\"Chair now recognizes the chairman of the full committee, the gentleman from Kentucky\" / later \"thank you, Chair Guthrie, for including one of my bills\""
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "New Jersey, Democrat",
+    "evidence": "\"the ranking member of the full committee, the gentleman from New Jersey\" / \"The Chair now recognizes Mr. Pallone for his five minutes of questions.\""
+   },
+   {
+    "name": "Fred Ferguson",
+    "label": "MR. FERGUSON",
+    "role": "witness",
+    "title": "President and CEO",
+    "affiliation": "American Bus Association",
+    "evidence": "\"My name is Fred Ferguson and I serve as the president and CEO of the American Bus Association.\""
+   },
+   {
+    "name": "Katherine Garcia",
+    "label": "MS. GARCIA",
+    "role": "witness",
+    "title": "Director, Clean Transportation for All Campaign",
+    "affiliation": "Sierra Club",
+    "evidence": "\"My name is Catherine Garcia, and I am the Director of Sierra Club's Clean Transportation for All campaign.\""
+   },
+   {
+    "name": "Jacqueline Gelb",
+    "label": "MS. GELB",
+    "role": "witness",
+    "title": "President and CEO",
+    "affiliation": "Truck and Engine Manufacturers Association",
+    "evidence": "\"I am Jacqueline Gelb, President and CEO of EMA\""
+   },
+   {
+    "name": "James Conde",
+    "label": "MR. CONDE",
+    "role": "witness",
+    "title": "Partner",
+    "affiliation": "Boyden Gray PLLC",
+    "evidence": "\"My name is James Conde and I'm a partner at the law firm Boyd and Gray PLLC\""
+   },
+   {
+    "name": "Bob Latta",
+    "label": "REP. LATTA",
+    "role": "member",
+    "title": "Chairman, Energy Subcommittee",
+    "affiliation": "Ohio, Republican",
+    "evidence": "\"the gentleman from Ohio, the chairman of the Energy Subcommittee, Mr. Latta, for five minutes\""
+   },
+   {
+    "name": "Julie Fedorchak",
+    "label": "REP. FEDORCHAK",
+    "role": "member",
+    "title": "presiding for the question period",
+    "affiliation": "North Dakota, Republican",
+    "evidence": "\"thank you, Chair Guthrie, for including one of my bills in the hearing\" and \"my state of North Dakota\"; chair earlier thanked \"Representative Fredorechk\" for work on these bills"
+   },
+   {
+    "name": "John Joyce",
+    "label": "REP. JOYCE",
+    "role": "member",
+    "title": "",
+    "affiliation": "Pennsylvania, Republican",
+    "evidence": "\"The Chair now recognizes Mr. Joyce from Pennsylvania for his five minutes of questions.\""
+   },
+   {
+    "name": "Raul Ruiz",
+    "label": "REP. RUIZ",
+    "role": "member",
+    "title": "",
+    "affiliation": "California, Democrat",
+    "evidence": "\"The Chair now recognizes Mr. Reeves from California\" / \"I represent California's 25th congressional district, the Coachella Valley\""
+   },
+   {
+    "name": "Buddy Carter",
+    "label": "REP. B. CARTER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Georgia, Republican",
+    "evidence": "\"The Chair now recognizes Mr. Carter of Georgia for his five minutes of questions.\""
+   },
+   {
+    "name": "Scott Peters",
+    "label": "REP. PETERS",
+    "role": "member",
+    "title": "",
+    "affiliation": "California, Democrat",
+    "evidence": "\"The chair now recognizes Mr. Peters of California for his five minutes of questions.\""
+   },
+   {
+    "name": "Nanette Barragan",
+    "label": "REP. BARRAGAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "California, Democrat",
+    "evidence": "\"The chair now recognizes Ms. Berrigan for her five minutes of questions.\" / \"I represent the Port of Los Angeles\""
+   },
+   {
+    "name": "Laurel Lee",
+    "label": "REP. LEE",
+    "role": "member",
+    "title": "",
+    "affiliation": "Florida, Republican",
+    "evidence": "\"The chair now recognizes Ms. Leah Florida for her five minutes of questions.\" / \"I am from Florida and we are the third largest auto market\""
+   },
+   {
+    "name": "Troy Carter",
+    "label": "REP. T. CARTER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Louisiana, Democrat",
+    "evidence": "\"the chair now calls on my friend Mr. Carter from Georgia\" \u2014 \"Louisiana this time.\" \u2014 \"Louisiana, sorry, Mr. Carter.\" / \"I represent Louisiana\""
+   },
+   {
+    "name": "Gabe Evans",
+    "label": "REP. EVANS",
+    "role": "member",
+    "title": "",
+    "affiliation": "Colorado, Republican",
+    "evidence": "\"The chair now recognizes Mr. Evans of Colorado for five minutes of questions.\""
+   },
+   {
+    "name": "Greg Landsman",
+    "label": "REP. LANDSMAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio, Democrat",
+    "evidence": "\"The chair now recognizes Mr. Landsman from Ohio for five minutes of questions.\""
+   }
+  ],
+  "presiding": "REP. PALMER",
+  "notes": "Chairman Palmer gavels in and presides for opening statements and the first questions; Rep. Weber presides briefly during opening statements and witness introductions, and Rep. Fedorchak (\"Madam Chair\") presides for most of the question period and adjourns. Two additional members spoke but were never named in the transcript and so are omitted: a congresswoman from Iowa (recognized only as \"the gentlelady from Iowa,\" referenced Reps. Buddy Carter and Peters) and a congressman from Florida (Central Florida, asked about hybrids and hydrogen trucks), whose recognition line was garbled (\"The gentlelady photo from Florida\"). Early timestamps before 55:13 are pre-hearing room noise with no identifiable speech. Names spoken as \"Conda/Condie,\" \"Reeves,\" \"Berrigan,\" and \"Leah Florida\" are transcription artifacts."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "UNASSIGNED",
+    "speaker": "UNKNOWN",
+    "confidence": "high",
+    "evidence": "Only filler/room noise ('Yeah. Mhm.', 'We'll be right back') before and around the gavel; no substantive speech."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "UNKNOWN",
+    "confidence": "high",
+    "evidence": "Tiny turns of filler and 'Thank you very much' during pre-hearing noise; not identifiable."
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "REP. PALMER",
+    "confidence": "high",
+    "evidence": "Gavels in: 'The subcommittee on environment will now come to order. The chair recognizes himself for five minutes for an opening statement'; recognizes witnesses and Mr. Latta/Mr. Tonko."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "REP. TONKO",
+    "confidence": "high",
+    "evidence": "Democratic minority opening on transportation pollution ('Thank you, Mr. Chair...'), then questions Ms. Gelb on SCR systems and yields back \u2014 the ranking member's slot."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. WEBER",
+    "confidence": "high",
+    "evidence": "Presides ('Chair now recognizes the chairman of the full committee, the gentleman from Kentucky'), then questions with 'I have a district along the Gulf Coast of Texas' and 'Thank you, Madam Chair. I would certainly say we got an upgrade' \u2014 matches roster evidence."
+   },
+   {
+    "cluster": "SPEAKER_19",
+    "speaker": "REP. GUTHRIE",
+    "confidence": "high",
+    "evidence": "'Thank you, Mr. Weber. I want to thank the chairman Palmer, the full committee...' \u2014 full committee chairman's opening statement immediately after Weber recognized the gentleman from Kentucky."
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "Full committee minority opening ('Republicans are choosing to put forth a slate of bills...'), then five minutes of questions to Ms. Garcia on fuel prices."
+   },
+   {
+    "cluster": "SPEAKER_20",
+    "speaker": "MR. FERGUSON",
+    "confidence": "high",
+    "evidence": "'My name is Fred Ferguson and I serve as the president and CEO of the American Bus Association.'"
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "MS. GARCIA",
+    "confidence": "high",
+    "evidence": "'My name is Catherine Garcia, and I am the Director of Sierra Club's Clean Transportation for All campaign.'"
+   },
+   {
+    "cluster": "SPEAKER_22",
+    "speaker": "MS. GELB",
+    "confidence": "high",
+    "evidence": "'I am Jacqueline Gelb, President and CEO of EMA' representing the Truck and Engine Manufacturers Association."
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "MR. CONDE",
+    "confidence": "high",
+    "evidence": "'My name is James Conde and I'm a partner at the law firm Boyd and Gray PLLC'; answers all California-waiver/Title II questions."
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "REP. LATTA",
+    "confidence": "high",
+    "evidence": "First member questioner after witness panel ('Thank you, Mr. Chairman'), and 'In Northeast Ohio, there are seven counties required to participate in E-Check' \u2014 Ohio member."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. FEDORCHAK",
+    "confidence": "high",
+    "evidence": "Presides for questions: 'the chair now recognizes herself... thank you, Chair Guthrie, for including one of my bills... my state of North Dakota'; closes the hearing."
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. JOYCE",
+    "confidence": "low",
+    "evidence": "Republican member's five-minute block on Biden-era EV mandates, questioning Ferguson and 'Mr. Condi'; position in the recognition sequence (after Fedorchak, before the California Democrat Ruiz) fits Joyce, but nothing self-identifying."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "REP. RUIZ",
+    "confidence": "high",
+    "evidence": "'I represent California's 25th congressional district, the Coachella Valley, Imperial Valley...'"
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. B. CARTER",
+    "confidence": "high",
+    "evidence": "Republican block on modernizing the Clean Air Act ('Thank you, Madam Chair'); a later member says 'I agree with Representative Buddy Carter' about half-century-old regulations, echoing this speaker."
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "REP. PETERS",
+    "confidence": "high",
+    "evidence": "Democrat citing 77% pollutant reduction vs 200% GDP growth and 'regulatory ping-pong'; next speaker says 'I also agree with Representative Peters that sometimes we hear that a regulation will be so onerous...'"
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Female Republican farm-state member ('Thank you Madam Chair...', DEF costs for farmers, 'my state'), but she thanks the chair and references Buddy Carter and Peters, so she is not Fedorchak; no matching roster label."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. BARRAGAN",
+    "confidence": "high",
+    "evidence": "'Thank you, Madam Chairwoman. I represent the Port of Los Angeles' and 'in my district, we have a Pacific Harbor Line... ports of Los Angeles and Long Beach'."
+   },
+   {
+    "cluster": "SPEAKER_21",
+    "speaker": "REP. LEE",
+    "confidence": "high",
+    "evidence": "'Florida's motor coach industry generates 7.5 billion... we don't have a regulatory system like New York... a state like mine'; 'We welcome them in Florida.'"
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Democratic-sounding member from Central Florida discussing greenhouse gases and hydrogen vehicles; distinct from Rep. Lee's block and no roster label fits."
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "REP. T. CARTER",
+    "confidence": "high",
+    "evidence": "Says 'Louisiana this time' correcting the chair, then 'I represent Louisiana, where some of our communities are breathing some of the nation's most polluted air'."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. EVANS",
+    "confidence": "high",
+    "evidence": "'states like California and Colorado' making a patchwork; Republican block on gas prices and national standard, matching the Colorado member recognized late in the hearing."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. LANDSMAN",
+    "confidence": "medium",
+    "evidence": "Final questioner before votes ('Thank you, Madam Chair. I'll be quick because we got to go vote'), Democrat on school bus idling and childhood asthma, citing 'Mr. Peters' and bipartisan path forward \u2014 fits the last member recognized, Landsman of Ohio."
+   }
+  ],
+  "notes": "Three chairs presided in sequence: Palmer (SPEAKER_16) opened, Weber (SPEAKER_03) presided during openings and also took his own question time, and Fedorchak (SPEAKER_02) presided through the question period and closed. UNASSIGNED and SPEAKER_04 are pre-gavel room noise/filler. SPEAKER_12 and SPEAKER_09 appear to be members of the subcommittee who were not in the roster (a Republican farm-state woman and a Central Florida Democrat, respectively); left UNKNOWN rather than guessed. SPEAKER_14's identity rests only on recognition order."
+ },
+ "turns": [
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "high",
+   "start": 1585.724,
+   "end": 1597.365,
+   "text": "Yeah. Yeah. Mhm."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 1597.425,
+   "end": 1600.406,
+   "text": "Yeah. Yeah. Mhm."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "high",
+   "start": 1626.53,
+   "end": 1742.576,
+   "text": "Thank you. We'll see you next time. Yeah. Mhm. you Yeah. Yeah."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 1756.077,
+   "end": 1780.615,
+   "text": "Yeah. Yeah. Yeah."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "high",
+   "start": 1812.78,
+   "end": 1844.984,
+   "text": "Yeah. Mhm. you"
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 1851.708,
+   "end": 1880.267,
+   "text": "Yeah. Yeah. you."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "high",
+   "start": 1896.427,
+   "end": 2200.486,
+   "text": "Yeah. you Yeah. Mhm. you Yeah. Mhm. We'll be right back. We'll be right back. Yeah. Mhm. Yeah. Mhm. Yeah. Mhm. Yeah. Mhm. Yeah."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2200.586,
+   "end": 2201.126,
+   "text": "Yeah."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "high",
+   "start": 2227.615,
+   "end": 2228.716,
+   "text": "Yeah. Mhm."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2254.925,
+   "end": 2285.287,
+   "text": "Yeah. you"
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "high",
+   "start": 2313.56,
+   "end": 2447.456,
+   "text": "Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2475.09,
+   "end": 2475.83,
+   "text": "Thank you very much."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "high",
+   "start": 2500.993,
+   "end": 2502.134,
+   "text": "Yeah. Yeah."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2529.526,
+   "end": 2530.886,
+   "text": "Yeah. Yeah."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "high",
+   "start": 2566.052,
+   "end": 2601.227,
+   "text": "Thank you. Yeah."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2631.927,
+   "end": 2639.212,
+   "text": "Thank you very much."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "high",
+   "start": 2658.485,
+   "end": 2708.747,
+   "text": "Yeah. Yeah. Yeah. Yeah. Yeah."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2742.691,
+   "end": 2743.892,
+   "text": "Yeah. Yeah."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "high",
+   "start": 2776.981,
+   "end": 2938.987,
+   "text": "you Yeah. Yeah. you All right."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2961.003,
+   "end": 2961.123,
+   "text": "Yeah."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "high",
+   "start": 3003.57,
+   "end": 3212.221,
+   "text": "Yeah. you Yeah. Yeah. Yeah. you Yeah. Yeah. Mm hmm. Yeah. Mhm."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3269.278,
+   "end": 3269.518,
+   "text": "Yeah."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3313.194,
+   "end": 3565.295,
+   "text": "The subcommittee on environment will now come to order. The chair recognizes himself for five minutes for an opening statement. Good afternoon. I'd like to welcome everyone to today's hearing entitled rules of the road examining legislation to modernize the Clean Air Act's mobile source requirements. This hearing continues the committee's efforts to modernize the Clean Air Act to reflect the modern landscape of air emissions and trends. At the core of the Clean Air Act is the idea that we can protect our environment without sacrificing economic growth. But it has been decades since Congress updated the act, causing many of its outdated provisions to become burdensome and counterproductive to its original goals. That's why this committee is considering nuanced and tailored updates to improve the Clean Air Act Today, we will consider 10 pieces of legislation that aim to provide common-sense updates to Title II of the Clean Air Act, which governs mobile sources. I welcome feedback from our witnesses and others as the committee considers these bills. I also would like to thank Representative Fredorechk and Representative Langworthy for their work on these bills and their leadership in modernizing the mobile source provisions of the Clean Air Act. The witnesses we will hear from today have extensive experience with the challenges presented by out-of-date provisions and are well suited to explain their impact. I look forward to their testimony on the discussion drafts and legislation. I'm particularly interested in testimony that relates to the continued use of the California waiver and the Clean Air Act. One of the bills we will consider today epitomizes the concerns of the committee. The Locomotives Act, introduced by Representative LaMaffa and championed by Representative Obernolte, illustrates the problematic outcomes associated with the waiver. In 2023, the California Air Resources Board proposed a rule that would ban the operation of any locomotive 23 years or older from operating in California unless it is running on a zero emissions configuration. The proposed rule, issued in the twilight of the Biden-Harris presidency, was withdrawn before the current administration took office. but it would have effectively prohibited 67 percent of the national locomotive fleet from entering California and accessing two of the nation's largest ports. Under this proposal, trains would be required to stop at the California border or any state that might adopt these standards and wait for a compliant train to collect their cargo, increasing transit time and cost. These disruptions to our national rail system would also impact national security, causing delays and operational breakdowns. Two of the largest rail carriers in the United States estimate that they would each have to pay the state of California $800 million annually in compliance costs. Basically, rail would be economically infeasible in California, and these costs would be passed along to American consumers. This is especially worrisome because under the Clean Air Act, the California rule would become national in scope. Two-thirds of the locomotive fleet would be prohibited from operating in California by 2030. And even more states could have adopted this approach under the Clean Air Act. I have real concerns with allowing the state of California to set national emission standards for trains, cars, and all other mobile sources, especially given its track record of Green New Deal policies and EV mandates. Our vast nation depends on a complex and healthy transportation system. California should not dictate national policy. Congress needs to do its job and modernize the existing statute. We must revise existing law to meet modern life. If we do not, our nation's families will pay the price. I thank the members of this committee who are leading these efforts, and I hope my colleagues will take this opportunity to engage in positive discussions about the legislation before the committee today. Thank you. The Chair now recognizes the ranking member of the subcommittee, the gentleman from New York, Mr. Tonko, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 3565.335,
+   "end": 3831.898,
+   "text": "Thank you, Mr. Chair. The transportation sector is a major source of air pollution. It is often cited as the largest source of greenhouse gas emissions in our country. And even despite progress over the past 50 years to reduce traditional pollutants, Our vehicles continue to spew particulate matter, nitrogen oxides, and other toxic emissions. More than 150 million Americans live in areas that fail to achieve federal air quality standards. That pollution imposes tremendous costs on them, including a $150 billion worth of annual healthcare costs and lost productivity. The Clean Air Act exists to protect Americans from this life-threatening and economy-burdening pollution. And when the law has been allowed to work to provide long-term regulatory certainty and drive technology innovation, Americans have benefited tremendously. Investments in research have enabled the development of pollution control technologies, including selective catalytic reduction that have improved fuel economy and allowed liquid fuels to become less polluting. Zero-emission vehicles have also seen major improvements in performance and cost reductions in recent years, which has also reduced pollution and lowered Americans' dependence on fossil fuels. Today, thanks to President Trump's unnecessary war with Iran, American drivers are feeling pain at the pump. Gasoline is over $4.25 per gallon and diesel is well over $5. Americans have already spent $51 billion more on gasoline and diesel since the beginning of Trump's war and many of those costs are being passed on to people regardless of whether or not they drive to higher grocery prices and other increases to their cost of living. Reducing Americans' dependence on volatile fuel markets is exactly why a steady, long-term transition away from polluting vehicles is so economically beneficial. EPA's own analysis of its repeal of clean vehicle standards confirms this. By keeping Americans dependent on fossil fuels, it will cost us some $1 trillion more in gasoline by 2055. Unfortunately, over the past 18 months, we have seen a very concerning trend at EPA and among Republicans in Congress to upend the Clean Air Act's proven track record of delivering cost-effective public health improvements and economic benefits. In February, EPA rescinded the endangerment finding and repealed all greenhouse gas emission standards for vehicles. EPA has also announced the reconsideration of 2024 standards for traditional pollutants. These and other recent vehicle standards have reduced fuel consumption and enhanced efforts to grow a competitive domestic industry to build advanced vehicles, batteries, and emission control technologies. This regulatory upheaval is on top of Republicans' enactment of last year's Big Ugly Bill, which repealed incentives for zero-emission vehicles, making it harder for Americans to afford new and used clean cars and insulate themselves from oil price spikes. Electric vehicles have 60 percent lower fuel costs and significantly lower maintenance costs. And yet, the majority seems committed to making it more difficult for people to buy affordable, American-made EVs. Undermining Clean Air Act protections is not the answer, especially at this time of Trump's gas hike. Americans' wallets are under pressure, and efforts to double down on proposals that undermine fuel economy and pollution standards, like many of the bills before us today, will all but ensure Americans continue to purchase unnecessary amounts of fuel at over four dollars per gallon while also needing to access more health care for the additional air pollution they will breathe. While I have concerns with most of the bills being considered today, I would like to express my support for H.R. 2140, Congresswoman Matsui's bill, to authorize EPA's DERA program. DERA has a long track record of success using incentives to take the most polluting vehicles off the roads in lower costs for Americans. This is an example of the type of bipartisan bill that we should be advancing to reduce air pollution, and deploy new innovative technologies. With that, Mr. Chair, I thank you again. I look forward to today's discussion. And with that, I yield back."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 3832.058,
+   "end": 3837.802,
+   "text": "Chairman yields back. Chair now recognizes the chairman of the full committee, the gentleman from Kentucky for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 3838.302,
+   "end": 3932.481,
+   "text": "Thank you, Mr. Weber. I want to thank the chairman Palmer, the full committee of the committee for holding this hearing and thank to our witnesses for being here. Since last year, the environment subcommittee has been examining ways to modernize the Clean Air Act by reducing burdens and costs associated with building new energy generation advanced manufacturing needed infrastructure while continuing to protect the environment and human health. Today we're taking another step in our efforts to modernize the Clean Air Act by examining 10 pieces of legislation that would update how vehicles, engines, and other mobile sources of air pollution are regulated. Nitrogen oxide emissions from heavy duty diesel trucks have decreased by more than 92% over the past 25 years, but important safety and cost benefit concerns have come to light following EPA emission control requirements that have been imposed on diesel engines. These requirements can cause trucks, buses and other heavy-duty vehicles to slow down or stop working entirely. EPA Administrator Zeldin recently issued guidance on ways farmers and truckers can improve safety and reduce costs as an interim step. But we will be considering today several potential legislative fixes that will provide a more durable solution for farmers, truckers and others who rely on heavy-duty diesel engines to keep our economy running. Today, we're also examining legislation to rein in California's attempts to impose an electric vehicle mandate on the railroad industry, which would have devastating consequences for interstate commerce. I look forward to hearing from our witness on how these bills on today's agenda would eliminate overly burdensome requirements that drive up transportation costs and limit choices for drivers and consumers. And thank you, Mr. Chair. I yield back."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 3933.922,
+   "end": 3941.084,
+   "text": "Thank you, Mr. Chairman. The gentleman yields back. The chair now recognizes the ranking member of the full committee, the gentleman from New Jersey, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3941.68,
+   "end": 4196.524,
+   "text": "Thank you, Mr. Chairman. I wish I could say we were coming back from the Memorial Day recess to address the high gas prices American families are facing this summer, but instead Republicans are choosing to put forth a slate of bills that I think are only going to make matters worse. Gas prices hit a four-year high around Memorial Day weekend My Republican colleagues remain content to just sit back and do nothing while Trump continues to wage his reckless war of choice in Iran. As the Strait of Hormuz remains closed, gas prices are projected to continue to soar. And diesel prices are also skyrocketing, having increased nearly 50 percent since the start of the war. The impacts are being felt by our farmers, home builders and manufacturers, as well as the truck, rail and freight industries. Increased fuel costs are being passed on to American consumers for higher prices for groceries and other goods. And this is on top of price hikes from Trump's disastrous tariffs. So it's no wonder that in April, inflation rose to a three-year high. yet Trump says he does not think about Americans' financial situation. Adding insult to injury, since the start of the war, Republicans' big oil buddies earned a $40 billion boost in profits while hardworking Americans have spent more than $51 billion more on gasoline and diesel fuel. And to make matters worse, the Trump Administration has repealed the landmark endangered finding, the legal foundation of federal climate protections. And with this repeal, the Administration is also repealing all clean vehicle standards, forcing Americans to rely on higher-polluting vehicles that could cost them over a trillion dollars more at the pump. The transportation sector is the largest source of climate pollution in the United States, threatening public health and welfare through increased exposure to extreme heat, ground-level ozone, extreme weather events, wildfires, smoke, and more. Passenger vehicles, heavy-duty trucks, and locomotives also emit particulate matter, nitrogen oxides, and volatile organic compounds into the air, leading to respiratory disease, cardiovascular disease, and even premature death. These are serious health consequences that would have been avoided with longstanding Clean Air Act standards. But today, we are considering bills that undercut these clean air protections and force Americans to use even more fuel while increasing pollution. For example, H.R. 6200 attempts to eliminate cost-saving, efficient, and innovative technology that helps save American families money at the pump. There is also a discussion draft that would block restrictions on ailing school buses, wasting fuel, and exposing children to dangerous air pollution. Then there is H.R. 3194 that attacks states' abilities to meet air quality, public health, and climate goals by blocking them from setting more protective standards for older, dirtier locomotives in use today. And Republicans are also dredging up a bill that would further drag us backwards in cleaning up and modernizing our transportation sector. In stark contrast, we also are considering H.R. 2140, the Diesel Emission Reduction Act led by Representative Matsui, which reauthorizes a longstanding bipartisan program to cut pollution from legacy diesel engines. Through the DERA program, EPA administers grants and loans projects that help replace and retrofit dirty diesel engines around the country. EPA estimates that DERA projects helped generate $8 billion in health benefits between 2008 and 2018. I am pleased that this builds up for consideration. And the success of DERA demonstrates the importance of investing in clean technologies. Cleaning up the transportation sector helps Americans save on fueling costs while cleaning up the air that we breathe and combat the climate crisis. The average electric vehicle driver pays roughly the equivalent of $1 to $2 per gallon while everyone else is spending over $4 at the gas station right now. So at a time when Americans are hurting financially, we should be looking to cut costs for hardworking families. And I am disappointed that the Republican bills seek to block these cost-effective policies in favor of doubling down on Americans' reliance on volatile and expensive fossil fuels. With that, Mr. Chairman, I yield back the balance of my time."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4199.179,
+   "end": 4256.564,
+   "text": "The Chair would like to remind members that, pursuant to the Committee rules, all members' opening statements will be made part of the record. We want to thank our witnesses for being here today and taking the time to testify before this Subcommittee. The witnesses will have the opportunity to give an opening statement, followed by a round of questions from members. Our witnesses for today are Fred Ferguson, President and CEO of the American Bus Association. Catherine Garcia, Clean Transportation for All Campaign Director, Sierra Club. Jacqueline, is it Gelb? Is that how you say that? Okay. President and CEO of Truck and Engine Manufacturers Association. And James Condi, that one I can do, James. partner of Boyden Gray PLLC. We appreciate you all being here today. I now recognize Mr. Ferguson for five minutes to give his opening statement. Mr. Ferguson."
+  },
+  {
+   "speaker": "MR. FERGUSON",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4257.084,
+   "end": 4560.209,
+   "text": "Thank you, Mr. Weber, Mr. Palmer, Ranking Member Tonko, and members of the subcommittee. Thank you for the opportunity to testify today. My name is Fred Ferguson and I serve as the president and CEO of the American Bus Association. We present the private motor coach, charter bus, and group travel industries across North America. I'm here to offer support for the bipartisan buses act sponsored by subcommittee member representative Langworthy. There is currently no uniform federal idling standard for commercial passenger vehicles. As a result, states and municipalities have adopted a patchwork of varying local restrictions that interstate operators must navigate daily. The Buses Act would set a uniform idling floor using EPA guidance to promote safety and eliminate this patchwork. This debate is not about whether unnecessary idling should be reduced. Our industry supports cleaner air, newer equipment, lower emissions and limited idling. The question is whether local government should be allowed to punish federally regulated passenger carriers for the limited engine operations and the need to keep people safe while complying with federal regulations. A motorcoach is not a passenger car. It is a federally regulated commercial passenger vehicle carrying our seniors, students, workers, military personnel, tourists, and people with disabilities. These vehicles rely on engine operation to build air pressure for braking systems, suspension systems, passenger doors, wheelchair lifts, and HVAC to keep passengers and workers comfortable. Federal law requires drivers to conduct pre-trip inspections and confirm the vehicle is safe before it moves. That requires the engine to run, and a sufficient pre-trip inspection can take anywhere from 15 minutes and sometimes more, depending on the features of the bus. The Buses Act also supports passengers and employee health. Many modern motor coaches are sealed passenger environments. In extreme heat, cold, or humidity, airflow and cabin temperature are directly connected to passenger and workforce health. This point is not coming just from us or from our passengers. This week, SMART, a union representing professional motor coach operators and transportation workers serving New York City and the greater region, sent a letter raising serious concerns about the operational workforce and safety impacts of New York City's idling enforcement framework. In parts of the city, motor coaches face a zero-minute idling rule, and in other parts of the city, they have between one and three minutes of idling time. Neither reflects the reality of safely placing a federally regulated passenger vehicle into service, or promoting safe conditions inside the cabin. Similarly, transit buses, taxi cabs, ride shares, trains, planes, all other movers of people are not subjected to the same idling regime as the private motor coach industry, which calls into question some of the benefits the underlying program may create. New York City's system has also become a bounty program. According to public reporting, the city has paid many individuals over $500,000 per year through its citizen idling complaint program. This program targets the private motor coach industry for doing their job and complying with federally regulated rules. Buses are part of the environmental solution. A full motor coach can remove as many as 35 cars from the road. It reduces congestion, it moves people efficiently, and provides one of the cleanest forms of passenger transportation in the country. According to research, there's less carbon emitted per passenger mile by motor coach than all other forms of mass transportation, including trains, planes, van pools, ferries, and even transit buses. Lastly, buses bring business. Motor coach travel generates approximately $158 billion in total economic output. We support $50 billion in wages and contribute over $27 billion in taxes to federal, state, and local coffers, a significant contrast with some of the other operators of buses that don't pay any taxes at all. The Buses Act is a safety solution. It does not eliminate anti-idling laws, it does not authorize unlimited engine operation, and it does not weaken clean air goals. It establishes a reasonable federal floor while preventing bounty-style enforcement mechanisms tied to bus operations. Thank you for the opportunity to be here today."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4563.591,
+   "end": 4565.893,
+   "text": "Mr. Garcia, you are now recognized for your testimony."
+  },
+  {
+   "speaker": "MS. GARCIA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4568.974,
+   "end": 4871.137,
+   "text": "Good afternoon, Chairman Palmer, Ranking Member Tonko, and members of the Subcommittee for Environment. My name is Catherine Garcia, and I am the Director of Sierra Club's Clean Transportation for All campaign. I live with my family in Washington, D.C., and I'm the mother of a six-year-old son. I am honored to speak on behalf of our millions of members and supporters today, particularly those who experience severe air quality issues living near highways, ports, and railyards. These freight hubs are often located where Black, Latino, and low-income people breathe in toxic pollution from diesel trucks and buses every day. At the Sierra Club, we're focused on accelerating the nation's vehicle fleet to cleaner cars, trucks, and buses and trains. And our bedrock environmental law, the Clean Air Act, is crucial to this work. I urge Congress to protect and uphold the Clean Air Act protections. Today, I'm here to discuss the importance of urgently addressing three crises that are impacting our members, affordability, air quality, and climate. One of the best tools we have for addressing these issues is meaningful implementation of vehicle emissions standards. The vehicle standards are most successful when paired with manufacturing investments that create jobs here in the U.S. and purchasing incentives that drive demand. When federal agencies were working to implement the Inflation Reduction Act, we saw overwhelming support by industry and experienced a manufacturing renaissance. That meant good jobs in your states. Folks in Michigan, Texas, Nevada, California, Kentucky, Georgia, and Ohio were benefiting from record job growth in clean energy, clean vehicle and battery manufacturing and charging infrastructure assembly until last year when President Trump and his administration made it clear that he wanted to prioritize his big oil buddies over the economic welfare and health of Americans. Last year, President Trump and the EPA repealed crucial standards that would steadily increase the availability of cleaner, more fuel-efficient vehicles. With Republican support, he also made it more expensive for the general public, fleet owners, school districts, and transit agencies to transition to cleaner vehicles that are cheaper to own and operate. Since February, the war in Iran has caused a massive increase in the price of gasoline, which, according to a Pew Research survey, found as the biggest concern among Americans about the war. Gas and diesel prices have increased, and it's caused a ripple effect in our economy. By shifting their focus and producing affordable cleaner cars and trucks for the US market, manufacturers can help shield drivers from disruptive fuel price increases. Here in the U.S., drivers are eager to purchase electric trucks by Daimler and Volvo and cars from Ford, GM, and Toyota if they were more affordable. Congress, you can help by upholding the Clean Air Act, reinstating incentives, pushing back on the administration's rollbacks, and holding manufacturers accountable to deliver for businesses and families. The American Lung Association reports that nearly half of American children live in counties that received a failing grade for air pollution. Congress should fund programs that protect children. The bipartisan Diesel Emissions Reduction Act, also known as DERA, has broad support across stakeholders and should be reauthorized since it has a long history of delivering cost-effective health benefits across the country. Last year, Congress overturned vehicle standards that states implement to protect their residents from harmful pollution. And this year, the EPA proposed a two-year delay for criteria pollutant standards for cars and trucks. And I actually testified this morning at that EPA hearing, which continues tomorrow. Combined with some of the proposed legislation discussed here today, sustained attacks on clean transportation will continue to make kids sick. Decades of relentless lobbying by the oil industry has slowed clean vehicle innovation, which has resulted in the transportation sector becoming the largest source of carbon pollution. President Trump's egregious rollback of the greenhouse gas vehicle standards earlier this year means more polluting vehicle more polluting vehicles for decades to come, and will continue climate-driven extreme weather. Thank you for the opportunity to testify, and I'm happy to answer any questions you may have."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4872.817,
+   "end": 4875.298,
+   "text": "Ms. Gelb, you are now recognized for your testimony."
+  },
+  {
+   "speaker": "MS. GELB",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 4876.538,
+   "end": 5184.742,
+   "text": "Thank you. Chairman Palmer, Ranking Member Tonko, and members of the subcommittee, thank you for the opportunity to testify today on behalf of the Truck and Engine Manufacturers Association. I am Jacqueline Gelb, President and CEO of EMA, which represents the leading manufacturers of heavy duty diesel engines and commercial vehicles operating in the United States. Our members build the trucks, engines, and equipment that move freight, harvest crops, construct infrastructure, support emergency response, and power essential sectors of the American economy. We have worked closely with Congress, EPA, and our customers for decades to develop technologies that achieve dramatic environmental improvements, while maintaining the performance, durability, and affordability that our customers depend upon. Today, I would like to discuss the critical role that diesel exhaust fluid, or DEF, and selective catalytic reduction, known as SCR, play in achieving the near-zero emissions performance of modern diesel engines. and why Congress should support efforts to improve the customer experience while preserving these environmental gains. Twenty-five years ago, EPA adopted a groundbreaking rule requiring more than a 90 percent reduction of nitrogen oxide emissions from heavy-duty diesel engines. Meeting those standards required unprecedented technological innovation and nearly a decade of development and implementation by manufacturers. The technology that makes those reductions possible is SCR. SCR uses DEF, a simple mixture of high-purity urea and deionized water, to convert smog-forming nitrogen oxides into harmless nitrogen and water vapor before they leave the tailpipe. The results have been extraordinary. Modern SCR systems routinely achieve greater than 90% NOx conversion efficiency. According to the U.S. CPA, advanced diesel engines equipped with SCR technology have contributed a 76 percent reduction in NOx emissions from on-highway vehicles and a 42 percent reduction from off-road equipment since these standards were implemented. Together, those reductions account for nearly 79 percent of the nation's total reduction in smog-forming NOx emissions during that period. Importantly, SCR has delivered more than cleaner air. It has also improved fuel efficiency. By allowing engine manufacturers to optimize combustion while cleaning emissions downstream, SCR technology has reduced fuel consumption and lowered operating costs for truck fleets, farmers, contractors, and equipment owners across the country. This is one of the rare environmental technologies that simultaneously delivers cleaner air, better performance, and lower fuel use. However, SCR can only work when DEF is available. A typical heavy-duty diesel engine uses just 2 to 4 gallons of DEF for every 100 gallons of diesel fuel consumed. Without DEF, emissions can increase significantly, effectively reversing decades of environmental progress. That is why EPA requires manufacturers to provide warnings when DEF levels become low and ultimately to limit engine performance if those warnings are ignored. While the goal of these requirements is understandable, experience has shown that some inducement strategies can create unintended operational burdens. Truck drivers, farmers, and contractors have reported situations where equipment can become stranded far from service stations, creating delays, costs, and potential safety concerns. Over the past year, EMA has worked constructively with EPA to develop practical improvements to these requirements. EPA's guidance, issued in August 2025 and in January and March of this year, provides manufacturers with greater flexibility to reduce operational disruptions while still ensuring DEF is on board and emissions systems continue to function as intended. Manufacturers are already implementing updates consistent with that guidance. For that reason, we welcome the Committee's efforts to codify EPA's commonsense approach through the Diesel Emission Fluid Flexibility Act. We believe it strikes the right balance between environmental benefits and operational efficiencies. We also strongly support reauthorization of the Diesel Emissions Reduction Act, or DERA. DERA has a proven record of placing safer and cleaner vehicles on the road. It remains one of the most effective and bipartisan clean air programs in the federal government. In closing, the story of SCR and DEF is a story of American innovation. Together, manufacturers, regulators, and customers have achieved dramatic reductions in diesel emissions while improving fuel efficiency and maintaining the productivity our economy requires. As Congress considers changes to DEF-related requirements, we encourage a balanced approach that preserves those environmental gains while improving the real-world experience to the men and women who rely on this equipment every day. Thank you for the opportunity to testify, and I look forward to your questions."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5185.401,
+   "end": 5188.523,
+   "text": "The chair recognizes Mr. Conde for five minutes for his testimony."
+  },
+  {
+   "speaker": "MR. CONDE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5189.624,
+   "end": 5406.59,
+   "text": "Chairman Palmer, Ranking Member Tonga, members of the subcommittee. My name is James Conde and I'm a partner at the law firm Boyd and Gray PLLC, a boutique law firm founded by former White House counsel and Clean Air Act lawyer extraordinaire C. Boyd and Gray. I've been working on Title II issues for over a decade now. Title II is nearing retirement age. It goes back 60 years to the 1965 Motor Vehicle Pollution Control Act. That year, Martin Luther King marched to Selma and the United States sent the first ground troops to Vietnam. In 1965, four and five American families already owned at least one car. These cars were affordable and some were powerful. Just the year before, Ford had released the iconic 1964 and a half Mustang. These cars were cool, but not clean. They spewed black clouds of hydrocarbons, soot, and nitrogen oxides. They had no catalytic converter, no computerized engine controls, no oxygen sensor, and no fuel injection. And they used lead or gasoline, a potent neurotoxin. Diesel heavy-duty trucks were even dirtier. The result was smog. Photochemical smog was a particularly serious problem in the Los Angeles basin. Because of the area's sunlight, boat-like geography, and wind patterns, LA is prone to photochemical smog. As Judge Janice Rogers Brown memorably put it, in the 1960s, the air in the Los Angeles basin was so thick with smog that a mountain, or even a nearby mountain range, could simply disappear. Those days are well behind us. Since 1970, manufacturers have reduced smog-forming emissions from new cars and trucks by over 99%. Leaded gasoline has disappeared from the pump. Severe smog advisories, which used to plague LA, have dropped to near zero. In sum, Title II has accomplished its goal. We have clean cars and trucks. But the bureaucracies empowered by Title II keep moving the goalposts to justify ever more expensive regulation. During the last administration, EPA in California attempted to use Title II to shift the entire transportation sector to electric vehicles, including everything from sedans to freight trucks that need to carry tens of thousands of pounds and travel hundreds of miles per day. These standards were out of touch with reality. Even by EPA's accounting, they would have cost over a trillion dollars and delivered negligible improvements in actual air quality for Americans. Fortunately, Congress stepped in and passed bipartisan legislation to block California's electrification mandates. This failed regulatory push has resulted in one of the greatest misallocations of capital in U.S. history, with over $100 billion in write-downs in electric vehicle investments so far. This regulatory overreach is a good inflection point to reform Title II. Here are three suggestions for Congress. First, Title II needs to be cleaned up. Title II is over 100 pages long and contains many outdated provisions and programs pertaining to vehicles and fuels in the 1970s or 1990s. Congress should repeal provisions that have outlived their purpose. Second, California's waiver needs to be reformed. The extreme smog that justified the highly unusual waiver in the 1960s is a thing of the past. In my view, Congress would simply repeal California's waiver authorities going forward for future model years, placing California on an equal footing with every other state consistent with the principle of equality among the states. Third, Title II should clearly prohibit EPA from considering electric vehicles when setting standards for internal combustion vehicles. Seismic industrial policies should be debated and enacted, if at all, by this body and not EPA. I welcome your questions."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5409.015,
+   "end": 5420.658,
+   "text": "I thank all of you for your testimony. We will now move to the question and answer portion of the hearing. The chair now recognizes the gentleman from Ohio, the chairman of the Energy Subcommittee, Mr. Latta, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5421.098,
+   "end": 5458.822,
+   "text": "Well, thank you, Mr. Chairman, and thanks to our witnesses for coming before the subcommittee today. Mr. Conda, last Congress, we passed the CARS Act, which seeks to prevent the EPA from implementing any future vehicle emissions regulations that would mandate certain technologies or engine types. We've heard testimony today claiming the current administration is solely responsible for the decrease in electric vehicle purchases. Would you expand on your point about the auto manufacturers write downs and what this is about Americans interest in buying certain cars unless the government mandates them or takes the alternative away?"
+  },
+  {
+   "speaker": "MR. CONDE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5461.592,
+   "end": 5497.503,
+   "text": "Sure, so I can speak to the point that manufacturers are not selling electric vehicles because of a change in policy. I don't think that's frankly true. I think they started underwriting their investments and the sales started flatlining even while the mandate was still in place. So even by 2024 when the mandate was finalized, all these investments were already collapsing and frankly because there's no consumer demand. So there's a niche market for electric vehicles, you know, luxury cars in certain areas of the country, but it's just not something that's going to take off in this country, at least in the foreseeable future."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5498.163,
+   "end": 5536.623,
+   "text": "Well, I think you made a point when you said about consumer demand. And one of the things I've always said is I think that the American people should drive whatever they want. If they want to drive an internal combustion engine or they want to drive an EV, that's up to them. But the mandates coming from Washington usually don't turn out very well. for the consumer. Let me continue, Mr. Conda. You also stated in your testimony that the Environmental Protection Agency, under the last administration, weaponized Clean Air Act under Section 202A, enforced power train changes. Do you believe it's appropriate to use this section to eliminate new motor vehicles with this type of authority?"
+  },
+  {
+   "speaker": "MR. CONDE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5537.21,
+   "end": 5574.025,
+   "text": "No, absolutely not and we're in litigation on that precise question in several cases. This is a major question of the kind that the Supreme Court has been clear as committed to this body to Congress and EPA cannot without clear authority mandate an entire shift to electrification of the whole motor vehicle fleet. We had the same issue exactly in West Virginia versus EPA, where the Supreme Court said you can't mandate a shift from coal to solar and wind. The same issue applies here. So it's illegal, and we're glad that President Trump is stopping it."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5574.663,
+   "end": 5622.213,
+   "text": "Thank you. Repealing mandatory state level inspection and maintenance programs for motor vehicles could allow states to determine whether vehicle inspections are appropriate for their air quality needs and save consumers time and money through inspection fees, repair requirements and administrative burdens. In Northeast Ohio, there are seven counties required to participate in E-Check program, which is a vehicle emissions inspection program. It requires certain vehicles to undergo emissions testing every two years before registration renewal. And I'm picking on you, but again, Mr. Conda, regarding Ohio's E-Check program that exists primarily because of the federal Clean Air Act requirements, how much flexibility and cost savings would Ohio consumers gain if the federal inspection and maintenance mandate was eliminated?"
+  },
+  {
+   "speaker": "MR. CONDE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5623.536,
+   "end": 5643.349,
+   "text": "I don't have precise numbers for you on that, but I'm sure it would be very helpful. I know that states all have an incentive to meet the Clean Air Act requirements because otherwise there are certain regulatory burdens that are applied to them. So I think states can do what they think is best in this area to improve their own air quality without federal mandates."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5643.649,
+   "end": 5647.492,
+   "text": "Well, thank you very much. And Mr. Chairman, I'm going to yield back constantly time. Thank you very much."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5648.675,
+   "end": 5655.976,
+   "text": "The Chair now recognizes the Ranking Member, the gentleman from New York, Mr. Tonko, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5656.256,
+   "end": 5664.038,
+   "text": "Thank you, Mr. Chair. Ms. Gelb, is it correct that selective catalytic reduction systems were not the norm 25 years ago?"
+  },
+  {
+   "speaker": "MS. GELB",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 5666.038,
+   "end": 5692.888,
+   "text": "That's true. You know, when we started as part of my testimony 20 years ago to working on the regulation really focused on not new NOC standards and Moving into greenhouse gas one and greenhouse gas two for trucks that's where we started to see SCR coming to the marketplace and it was to be able to balance the fuel efficiency requirements what our customers needed to be able to be successful as well as meet our federal emissions standards."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5693.049,
+   "end": 5734.452,
+   "text": "As you indicate those past two decades EPA has set those ambitious standards to reduce NOx and other pollutants from heavy-duty vehicles. And during this time, vehicle engine and emission control manufacturers have made major investments in R&D, developing new and improved technologies to comply with EPA's requirements and address this environmental challenge. This is a great example of American ingenuity at work. But we have only been successful because there was long-term regulatory certainty through a Clean Air Act requirement pushing technology development forward. So Ms. Gelb, is it accurate that these vehicles with selective catalytic reduction systems actually use less diesel fuel?"
+  },
+  {
+   "speaker": "MS. GELB",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 5735.998,
+   "end": 5796.027,
+   "text": "Yes, that's correct. Thank you for the question. This is a technology that's been in place for our industry. Our industry, to your point, has invested billions of dollars to bring it to the marketplace. It's also a technology that continues to be improved. I want you to think of our manufacturers as constantly thinking through continuous improvement, right? They want to bring technology to the marketplace that first gives them time to bring it from a durability standpoint, being able to test and validate that, but also making sure that it works for our customer. Our customer is a business. I want you to think of, it's a truck fleet, right? It's a farmer. It's someone who's out on a construction site. Our equipment needs to be able to work for them. It needs to give them a benefit. It needs to work for their operations. They need to see operational savings. And so the ability to save fuel, be more fuel efficient, save fuel, is something that is going to give them that operational benefit to where they want to go and purchase the newest and cleanest truck on the road."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5796.288,
+   "end": 5812.354,
+   "text": "Well, that cost reduction is about 40 cents per gallon of diesel. So progress was made, but if a vehicle is not properly supplied with diesel exhaust fluid, can that actually result in higher NOx emissions?"
+  },
+  {
+   "speaker": "MS. GELB",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 5813.927,
+   "end": 5853.983,
+   "text": "Yes it could Congressman. You know that that is also you know when these this technology has been engineered by our manufacturers it's been engineered over a period of time for it's now fully integrated into the system of that piece of equipment. So just as we think of power trains as the transmission and the engine are linked to each other the SCR system is the exact same way. You know, this is not a bolt-on technology. It's not something we can take on, something we can take off. So, having DEF, making sure that that system works properly, gives some fuel savings, but it's also making sure that it's taking care of the components, the health of the components."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5854.263,
+   "end": 5902.209,
+   "text": "So, there is a challenge then of relying upon vehicle operators to make certain the equipment is being used correctly. and the public health and environmental benefits of these systems are being fully realized, which is why inducements are necessary. I know there will be members that will say, well, look how much progress we've made in reducing vehicle emissions. Our cars are clean enough already. But it's clear that if we fail to enforce Clean Air Act rules, that progress can quickly be eroded and evaporated. Ms. Garcia, there are still many people, especially those living near ports and highways and distribution centers that are dealing with high levels of pollution. Why is it critical for these communities that we maintain strong Clean Air Act public health protections that do indeed promote innovation?"
+  },
+  {
+   "speaker": "MS. GARCIA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 5903.517,
+   "end": 6001.919,
+   "text": "Thank you for the question. Yes. So one of the things that we want to point out here is that for decades, every time industry has engaged in rulemaking, they have exaggerated the cost that it would cost for transitioning to a cleaner type of vehicle. Just for example, in the 1970s, My fellow panelists here, Mr. Conde, mentioned that in the 70s, before catalytic converters, there was a terrible smog problem in the LA basin. That is true. But those manufacturers in the 1970s argued with EPA. demanded that the vehicle regulation be weakened and drag their feet until they continued, until EPA was successful with passing regulation. And now we have catalytic converters in combustion vehicles. This is the same story we have seen decade after decade after decade. Manufacturers have continued to push back against regulations. Given that we have distribution centers all over the country, we have highways dividing communities, we have homes in the shadows of overpasses, the Clean Air Act has not gone far enough. We need stronger regulations, and as you mentioned, we do need certainty. As we speak, members of the community are telling telling EPA that we need to continue to uphold the Clean Air Act and we need to uphold and implement the standards that are in place."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 6002.519,
+   "end": 6007.522,
+   "text": "I thank you for that. And with that, Mr. Chair, I yield back. Madam Chair, I yield back."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6007.542,
+   "end": 6014.505,
+   "text": "Thank you. Thank you, sir. The Chair now recognizes the gentleman from Texas for his five minutes of questions."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6015.586,
+   "end": 6043.498,
+   "text": "Thank you, Madam Chair. I would certainly say we got an upgrade. Mr. Conday, in 1967, amendments to the Clean Air Act allowed the federal government to raise preemption for the state of California. While this may have been necessary at the time, your testimony highlights that California's waiver is presently outdated, and I'll say way outdated. Can you explain to what California's current waiver authority impacts the emission standards and regulations in other states as well as interstate commerce at large?"
+  },
+  {
+   "speaker": "MR. CONDE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 6044.612,
+   "end": 6074.263,
+   "text": "Yes, so in 1967, Congress enacted a particular waiver authority that's pretty unique, that allows California to set emission standards within its state. But then in 1977, Congress further amended the act to allow other states in the country to adopt California standards. And this in practice means that California has a veto over manufacturer production decisions in about one third of the market, which effectively means the whole national market. So that gives California enormous regulatory authority."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6074.343,
+   "end": 6092.356,
+   "text": "Well absolutely it does. And is there something to be said that all of these regulations serve more so to drive the cost of vehicles as well as freight and delivery and fuel higher than it has such a small impact on curbing emissions in a small way? Is that safe to say?"
+  },
+  {
+   "speaker": "MR. CONDE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 6092.677,
+   "end": 6093.738,
+   "text": "That is very safe to say."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6094.078,
+   "end": 6095.499,
+   "text": "Mr. Ferguson would you agree with that?"
+  },
+  {
+   "speaker": "MR. CONDE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 6097.36,
+   "end": 6097.921,
+   "text": "Yes I would."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6098.421,
+   "end": 6148.113,
+   "text": "Okay thank you for that. I'm going to come back to you, Mr. Condie, I think is where I'm going next. I have a district along the Gulf Coast of Texas that is home to several key waterways. We have seven ports, a lot of manufacturing, a lot of refinery on the Gulf Coast of Texas. We serve as a lifeline to not only our energy, our country's energy export trade, and also import in a lot of things, and import a lot of trade in there in the Gulf Coast of Texas. As such, our inland waterways remain an absolutely crucial linchpin to our nation's transportation sector. Can you explain some of the effect that California emission waivers could have even on ocean faring vessels?"
+  },
+  {
+   "speaker": "MR. CONDE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 6149.082,
+   "end": 6180.477,
+   "text": "Yes, so California has a rule requiring ocean-going vessels to essentially electrify when they stop at the Port of Los Angeles, for example, and the ports in California account for about 40% of the freight moved in the country. So pretty much every ocean-going vessel moves through California, and essentially that requires vessels, even foreign flag vessels to adopt equipment to electrify that they currently don't have and spend millions of dollars just to dock at the Port of Los Angeles."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6181.057,
+   "end": 6212.022,
+   "text": "And can you imagine the amount of paperwork and the expense from a legal document, whether there's attorneys involved? I think you're right. Any other attorneys on the panel? Okay, so you're safe right now. So imagine the amount of paperwork that's involved in trying to make sure that all of these other vessels, these companies, whether they're from the United States or they're from, as you pointed out, an ocean flag vessel, rather from across the seas, if you will, what about the amount of expense? What does that do to the price of the goods?"
+  },
+  {
+   "speaker": "MR. CONDE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 6213.972,
+   "end": 6226.31,
+   "text": "It has a substantial increase in the cost there because it's not just California, but there's also similar European regulations that are out now that are making it extremely difficult to be a global company."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6226.76,
+   "end": 6271.485,
+   "text": "Well, I appreciate it. Ms. Ferguson, I'm coming back to you. Thank you for being here today. You highlighted the significant investment in technological advances in cleaner equipment than motor coaches now utilize. For instance, you mentioned that, quote, since 2000, nitrogen oxide emissions from motor coaches have declined by approximately 98%, which is a significant industry achievement compared to previous decades, however. Certain state regulations, talking about California, now we're going to move over to New York City, for example, continue to alter those very standards that y'all are aiming for. What does the future hold for y'all's industry? That's a Texas word, y'all. What does the future hold for y'all's industry if there's no uniformity and found with respect to motor coach emissions?"
+  },
+  {
+   "speaker": "MR. FERGUSON",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 6272.91,
+   "end": 6319.54,
+   "text": "Well, a modern motor coach, you know, you all may not know, it's a $650,000 piece of equipment. Highly technological, highly innovative, and not cheap. And to procure vehicles, to manage your fleet, you need significant capital at your disposal. And to deploy your capital, you need long-term certainty. And what's happened with CARB in California is different engine model year requirements have gotten out of whack, where we have an EPA standard that requires one set of capital expenditure plannings that California, through some of their regulations, have completely changed. And California, similar with shipping, is a huge market for motor coaches."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6320.02,
+   "end": 6322.822,
+   "text": "Okay, I appreciate that. Madam Chair, I yield back."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6325.257,
+   "end": 6332.92,
+   "text": "The gentleman yields. The Chair now recognizes Mr. Pallone for his five minutes of questions."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6333.961,
+   "end": 6358.387,
+   "text": "Thank you. My questions are of Ms. Garcia. A number of the bills considered today, I believe, would actually drive up expensive fuel use while undermining critical Clean Air Act public health protections, as I said in my opening statement. First question, Ms. Garcia, what do higher fuel prices mean for Americans, and how are these costs rippling through our economy, if you will?"
+  },
+  {
+   "speaker": "MS. GARCIA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 6360.208,
+   "end": 6476.507,
+   "text": "Thank you for the question. As I mentioned in my testimony, since February, President Trump's war has caused a massive increase in the price of gasoline. Drivers are dreading the trip to the gas station and calling it pain at the pump. Today, on average, gas is over 4.26 per gallon and diesel is about 5.41 cents per gallon. The persistent fuel price increase has had a ripple effect across the economy impacting the widespread market for manufactured goods such as cars, medical supplies, clothing and household items. Even more troubling, Big Oil is using geopolitical chaos as cover to drive prices up and deliver massive windfall profits. their shareholders from groceries to housing to rising fuel costs and utility payments families are paying more for everything and transportation is the second highest household expense after housing in much of the country The cost of transportation is determined by the necessity of owning and paying for fuel, insurance, and maintenance. And these expenses are adding up every year, placing a significant burden on working families. And I'll note, earlier in the year, EPA initiated a rulemaking to roll back the CAFE standards, the fuel economy standards. This is actually making it so drivers are paying more per gallon per mile that they drive. And so at a time when fuel costs are skyrocketing and many people would choose to pay less for gas, they would choose to buy more fuel-efficient vehicles, they would choose to have an electric vehicle, it's actually harder for them because manufacturers are not delivering on that demand."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6477.27,
+   "end": 6498.396,
+   "text": "But Republicans have, you know, I say they've waged a war against homegrown clean energy policies and technologies that lower costs for Americans. So, I mean, you know, look no further than the repeal of all clean vehicle standards, which you've already talked about. So let me ask you, how do these, how do strong clean vehicle standards and incentives help cut costs for Americans?"
+  },
+  {
+   "speaker": "MS. GARCIA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 6498.916,
+   "end": 6543.058,
+   "text": "Yeah, thank you for the question. Essentially, when The previous administration initiated the stronger regulations, the regulations that were in place starting in 2021 that actually encouraged manufacturers to steadily increase the amount of fuel-efficient vehicles and even electric vehicles. At that point, The people that are buying electric vehicles and are driving plug-in hybrids, they're spending less for getting around town. They have less maintenance costs and generally have more money saved at the end of each week instead of this pain at the pump that we're seeing today."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6543.859,
+   "end": 6599.053,
+   "text": "So, I mean, my point that I keep making is that You know, consumers save money if they're using clean vehicles. Meanwhile, prices keep going up because of the Iran war of the Trump administration. And I think it's important to reduce Americans' dependence on fossil fuels in general because of the geopolitical risks of cleaning up our air. And you know, we should be working to restore and expand common saints measures like you know, what you mentioned with clean vehicles, just for the, not only for cost purpose, but for the sake of health and of our community. So unfortunately, many of the Republican bills discussed today go in the opposite direction, in my opinion, and I fear that Americans are going to pay the price. So thank you for your testimony. I yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6600.754,
+   "end": 6607.418,
+   "text": "The gentleman yields. The chair now recognizes Mr. Joyce from Pennsylvania for his five minutes of questions."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "low",
+   "start": 6608.014,
+   "end": 6707.077,
+   "text": "Thank you for holding this important hearing today and to our panel for testifying. During the Biden administration, we saw unprecedented attacks on consumer choice in vehicles, putting into place emission requirements so stringent that they created de facto electric vehicle mandates. In addition, California attempted to use their unique Clean Air Act waiver to require a phase out of internal combustion engine vehicles. Americans across our country in states that followed California's standard were faced with California bureaucrats attempting to ban them from purchasing affordable, reliable vehicles based on radical principles rather than the reality of what the consumer wanted and what the consumer could afford. Thankfully, Congress successfully blocked these efforts with three CRAs, including my legislation disapproving of California's advanced Clean Cars 2 standard. However, there is ongoing concern that future administrations and regulations could once again impose unrealistic standards that harm consumer choice. Mr. Ferguson. In your testimony, you speak about how motor coaches provide transportation service in rural areas, rural areas like I represent in central Pennsylvania, where rail or air options are often not the first choice. Do you agree that electric vehicle mandates applied to motor coaches would rather further limit transportation options specifically in rural areas?"
+  },
+  {
+   "speaker": "MR. FERGUSON",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 6708.287,
+   "end": 6725.348,
+   "text": "I do agree. You know, the running cost for an electric motor coach is about double the cost of a regular motor coach. Who's going to incur that increased cost? Well, local business owners and ultimately their customers. And you know, the primary\u2026 Is that going to potentially limit their ability to take a motor coach ride?"
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "low",
+   "start": 6725.568,
+   "end": 6727.909,
+   "text": "Maybe to get on a coach and come to Washington, D.C.?"
+  },
+  {
+   "speaker": "MR. FERGUSON",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 6728.089,
+   "end": 6769.293,
+   "text": "Well, you have the kind of the theoretical and the cost, but the reality is operating interstate motor coaches, you know, you're not on a closed loop, you're not in an airport circuit, you're not on even a transit route where charging can be more predictable. You know, when you have 55 passengers in the back and you're stopping for food, you know, where are you going to charge up? And how long is that charging going to take? And how long can your passengers wait as they're trying to get to field trips and school events and sports games? What are they going to do while you're, you know, filling up? So I don't think our industry is anti-electric vehicle. In fact, there's a lot of alternative propulsion technologies that we're interested in. It's all about that lead time of adoption."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "low",
+   "start": 6770.033,
+   "end": 6771.576,
+   "text": "It's about the cost as well."
+  },
+  {
+   "speaker": "MR. FERGUSON",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 6771.897,
+   "end": 6780.035,
+   "text": "Absolutely, and I think costs over time can become more predictable and manageable, but the market needs to dictate those decisions, not government."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "low",
+   "start": 6780.905,
+   "end": 6802.34,
+   "text": "Mr. Ferguson, do you agree when jurisdictions like New York and like California impose these mandates that it has an impact across state lines, impeding the ability for what you were just talking about for motor coach operators to provide that necessary transportation, those sporting event trips, those field trips, does this impede that?"
+  },
+  {
+   "speaker": "MR. FERGUSON",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 6802.8,
+   "end": 6824.414,
+   "text": "We've got current research that shows 35% of East Coast motor coach operators, including many in Pennsylvania, are reducing trips into New York City because of the cost of complying with their regulatory regime. On average, it's about $50,000 in new costs that our small businesses are having to either swallow themselves or pass on to their customers."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "low",
+   "start": 6824.841,
+   "end": 6839.646,
+   "text": "Mr. Condi, you discussed the successful bipartisan efforts to block California's EV mandate. In your opinion, did the successful passage of these CRAs do enough to prevent future attacks on consumer choice?"
+  },
+  {
+   "speaker": "MR. CONDE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 6840.586,
+   "end": 6873.278,
+   "text": "It's a very helpful start, and we appreciate Congress's action there, but it is not sufficient. I know that if there is a second Biden 2.0 administration, they're going to try the same moves again. We're going to see the same capital misallocations and the same regulatory history happen once again, unless the Supreme Court clears up this issue, which we will ask it to do. But if the Supreme Court does not definitively decide this issue, we could use legislation to clear up and make sure that the next administration can't try the same move again."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "low",
+   "start": 6874.743,
+   "end": 6892.871,
+   "text": "This Committee has already taken positive steps to protect consumer choice and to push back on the burdensome regulations, and the bills under consideration today represent a much-needed modernization of the Clean Air Act. Thank you. With the remaining time, I yield back."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6893.992,
+   "end": 6899.474,
+   "text": "The gentleman yields. The Chair now recognizes Mr. Reeves from California for his five minutes of questions."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6900.674,
+   "end": 7084.645,
+   "text": "Thank you. I represent California's 25th congressional district, the Coachella Valley, Imperial Valley, San Jacinto Valley, Pass area. These are communities where public health is a daily emergency, quite honestly, with the contamination of the air. Because according to the American Lung Association's State of the Air report, Imperial County ranks 13th in the nation for ozone pollution and 18th for annual particular particulate matter. The Coachella Valley Riverside County often gets a grade of F during their report cards as well. The Imperial Valley is one of the most polluted areas in the country. The Calexico central Hebrew corridor is already failing federal air quality standards and in some stretches particulate level runs 10 times higher than what the federal government considers safe to breathe. Diesel trucks on the I-10 and the State Route 111 Cargo traffic through the Calexico port of entry and dust blowing off farm fields have pushed pollution to levels that are not marginal violations. They are a public health emergency. As of 2019, asthma-related pediatric emergency room visits and hospitalizations in Imperial County were double the California state average, and the county's overall asthma hospitalization rate has remained nearly twice the statewide rate ever since. Imperial County also records amongst the highest rates of childhood asthma hospitalizations and emergency department visits anywhere in California. So I have to be honest about what I see in the bills before us today. Several of these proposals, including the Choice and Automobile Retail Sales Act and the State Emissions Authority Act would undermine California's longstanding, congressionally granted authority to set vehicle emission standards stronger than the federal floor. California has held this waiver authority since the original Clean Air Act was signed into law more than 50 years ago. It exists because California's air quality challenges are unique due to its geography, the population, the traffic, and the suffering of communities. These bills would be a step backward for public health at exactly the moment we need to be moving forward. I'm also concerned about the proposals that provide blanket exemptions under the Clean Air Act for requirements of inducement-related diesel engine derates and to create carve-outs for engine idling restrictions. Diesel exhaust is a known carcinogen. The health costs of diesel pollution fall disproportionately on low-income communities, rural communities, and communities of color, communities that I represent. Rolling back the tools manufacturers, states, and localities use to reduce diesel pollution is not modernization like my Republican counterparts push for, it is regression. Ms. Garcia, the communities I represent bear some of the worst pollution burdens in California, and as I just outlined, many of these bills would lead to increased diesel pollution. What would that mean for the health of frontline communities like those in the Imperial and Coachella Valleys?"
+  },
+  {
+   "speaker": "MS. GARCIA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7087.261,
+   "end": 7150.025,
+   "text": "Thank you for that question, Congressman. I'm glad you mentioned, I know that you were a doctor and health is very, very important to you and to all parents. When my son was one, we were living here in DC and he had a severe fever and difficulty breathing. We took him to the emergency room and he had RSV. It was so scary because he was born a preemie and as I was holding him, I was terrified, and the doctor gave him a breathing treatment at that time. And I do this for a living. I advocate for the Clean Air Act and for strong standards and for moving forward on holding manufacturers accountable. And I truly feel that no parent should feel helpless as their child is struggling to breathe. So that is the reason why California was given the authority to set stricter standards than the federal government."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7150.125,
+   "end": 7213.109,
+   "text": "If I may, communities that live near high pollution in high pollution areas next to I-10s live on average 10 years less This is not a joke. This is not theoretical. This is not about political partisan messaging around these fake so-called mandates that don't exist. This is about people living 10 years less on average. That's the public health impact, the impact on people's lives. And I can tell you many folks on both sides of the aisles would rather live 10 years more with their grandchildren and their family than deal with these cuts in protections to their health. Thank you and I yield back."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7215.132,
+   "end": 7220.79,
+   "text": "The gentleman yields. The Chair now recognizes Mr. Carter of Georgia for his five minutes of questions."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 7221.35,
+   "end": 7304.124,
+   "text": "Thank you, Madam Chair, and thank all of you for being here. This is an extremely important hearing and talking about modernizing the Clean Air Act in respect to the mobile source pollution sources. Let's face it, the Clean Air Act is a significant piece of legislation. It's historic, landmark piece of legislation, and it was certainly needed in the 1960s. but it hasn't been updated since then and it needs to be updated. We know that we've learned that there needs to be some real changes made to it because it is showing its age. We don't have leaded gasoline anymore. We don't have vehicles without catalytic converters or oxygen sensors and all of that has changed and changed the situation that we live in now, so we need to update this Since 1970, smog forming emissions have been reduced by 99% and that's significant and we need to update the Clean Air Act to meet those standards that are there today. Mr. Condie, let me ask you, in your testimony, you discussed the need to clean up Title II to outdated provisions and programs that were designed for vehicles and fuels from decades ago. What are the consequences if we don't do that? What are the consequences if we leave Title II as they are?"
+  },
+  {
+   "speaker": "MR. CONDE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7305.265,
+   "end": 7319.335,
+   "text": "There's a lot of confusion, so a lot of attorneys are going to be making a lot of money pouring over pages that are no longer relevant to the actual public. So it has a lot of costs to businesses who are just trying to figure out what the law is and what it means. Good."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 7320.308,
+   "end": 7353.213,
+   "text": "Mr. Ferguson, you brought up some pretty interesting points in your testimony, particularly regarding the challenges of bus operators that they face in places like New York City. Routine operational activities that are needed for passenger safety and even ADA compliance are now being weaponized and expanded through predatory citizen complaint programs. similar to what you just referred to. Mr. Ferguson, what can we do in Congress to ensure that bus operators are not taken advantage of for simply doing their job and working to keep passengers safe?"
+  },
+  {
+   "speaker": "MR. FERGUSON",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 7354.243,
+   "end": 7383.222,
+   "text": "Well, the Bipartisan Buses Act, which has been spearheaded by Mr. Langworthy and Mr. Gottheimer, is a great place to start. It gives operators the framework to complete their pre-trip safety inspections to allow time to get the systems, the sensors, the lifts, everything up and running as it should, which promotes and encourages safety in the operation of a motor coach, which on average takes about 35 individual cars off the road. Is this the Bus Idling Act that you're referring to?"
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 7383.362,
+   "end": 7383.702,
+   "text": "Yes, sir."
+  },
+  {
+   "speaker": "MR. CONDE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7384.278,
+   "end": 7384.524,
+   "text": "Good."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 7385.719,
+   "end": 7396.443,
+   "text": "It seems to me like some of these oppressive policies stem from our outdated Clean Air Act and may actually lead to less bus travel and put more cars on the road. We could shoot ourselves in the foot."
+  },
+  {
+   "speaker": "MR. FERGUSON",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 7396.463,
+   "end": 7416.963,
+   "text": "Wouldn't you agree? Absolutely. And we've seen 35% of our operators in the East Coast are reducing trips into New York City because of this idling enforcement program, which, as I stated in my testimony, does not apply to transit or other movers of people such as taxi cabs or ride shares. Only the private motor coach industry is targeted under this program."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 7417.443,
+   "end": 7425.828,
+   "text": "Are there any other type of real-world impacts that out-of-touch local anti-addling standards are having on motor coach operators?"
+  },
+  {
+   "speaker": "MR. FERGUSON",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 7426.448,
+   "end": 7466.799,
+   "text": "Well, I think the long-term predictability of regulation allows, in the case of the motor coach industry, to see 90, 98% reductions in NOx and other particulate matter. It's happened over a long period of time through public-private partnerships. And so I think the message is predictability, partnerships, being able to understand the rules of the road, allow us to innovate and to use the power of the free market to solve some of these problems. And that's what we've seen thus far. There's a new engine year coming out in 2027 where you're going to see continued improvements in the sustainability and efficiencies of these engines."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 7467.377,
+   "end": 7508.84,
+   "text": "Well, you know, I would agree and I would submit that, you know, I'm somewhat offended that you would think that we don't want clean air. We all want clean air. But we want to be smart about this and we want to have policies in place that apply to today and are applicable to today as opposed to 1960 when they were written. So I thank all of you for being here and I thank you Madam Chair for this opportunity to address a very important issue and that is you know we want to come up with new policies but at the same time we need to be looking at these existing policies and how we can make them better and smarter. Thank you and I yield back."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7510.381,
+   "end": 7515.445,
+   "text": "The gentleman yields. The chair now recognizes Mr. Peters of California for his five minutes of questions."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 7516.713,
+   "end": 7706.619,
+   "text": "Thank you, Madam Chair. Since the passage of the Clean Air Act, the emissions of common air pollutants have dropped 77%, while GDP and job growth have grown by 200%. And the Environmental Protection Agency has estimated that the central benefits of the law exceed its costs by a factor of more than 30 to one. It's a key example of our ability to balance economic growth and still have environmental protection. And I just want us to be conscious that throughout the history of this bill, These conversations were had by folks who said, you know, we really can't make these restrictions or we will suffer great economic harm. And I think these trades have been proven that they not only supported economic prosperity, they supported innovation and supported better health. So I want to keep that in mind. And Ms. Garcia, you referred to the Clean Air Act as a bedrock environmental law. I just want to say that I often hear every law referred to as a bedrock environmental law. There are two. They are the Clean Water Act and the Clean Air Act. These are the bills that actually substantively prohibit the emission of pollution into the environment that can risk public health and safety. And I think we should really keep that in mind. These are really important. And yet, like all the environmental laws, they didn't come to us from Moses on tablets. We have to look at them and we have to revise them and modernize them. And so a couple of you have made points I think are good. I think, Mr. Ferguson, your point about a minimum idling time is something we should look at. The only thing is I want it to be enforceable. It seems to me that these drafts take some of that away, but I think we could probably close that gap. I thought your point, Ms. Gelb, about death was something we should take seriously. and we could work out an answer around that. But I just wanna keep in mind that everybody's been complaining for decades that we can't possibly comply and it often works out that we can. So let's work together on real fixes that I think we can tailor and that can meet our moment. I do wanna say that there are other issues that we ought to be able to address too. Over the past year, while they were waiting for a grid connection, Elon Musk's XAI data center in Memphis, Tennessee was powered by over 30 gas turbines, none of which had a single clean air permit. That's enough energy to power over a quarter million homes. At their second data center in South Haven, Mississippi, they now have 40, and they seem to continually truck in new turbines that have not been permitted. These turbines emit up to 2,000 tons of harmful air pollutants into the atmosphere annually, operating with no transparency, no restrictions, and flouting the Clean Air Act entirely because XAI was somehow able to categorize these turbines as mobile sources because they were on trailers, but they're connected to a fixed supply of natural gas, meaning that they're absolutely not mobile. And the EPA guidance came out this year that reiterated that these types of turbines are not mobile sources. Ms. Garcia, how much clearer does the law need to be on this issue? Are we seeing this in other parts of the country?"
+  },
+  {
+   "speaker": "MS. GARCIA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7707.839,
+   "end": 7746.095,
+   "text": "So as you mentioned, the generators are absolutely not mobile sources, and they're not temporary sources either. Conveying them as either mobile or temporary does a real disservice to the Clean Air Act, and as we saw, causes real harm to the communities around those data centers that are looking to flaunt the law. The law is very clear in this aspect, but we need actual enforcement, something that many states and this EPA is just refusing to do. No one should get a free pass to violate the law and pollute the air. Endangering the lives of the people right next door is unacceptable."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 7746.455,
+   "end": 7815.65,
+   "text": "Yeah, I do also want to just talk for a minute about innovation. In the history of consumers, we've talked about this in the context of methane, are tired of the regulatory ping-pong between Republican and Democratic administrations. It's impossible to invest without clear laws to create newer, cleaner, and smarter products. And I would just call out the CARS Act for one example would block EPA from finalizing vehicle mission standards that would mandate the use of specific technology or, quote, result in the limited availability of new motor vehicles. That is so broad and vague that it could hamper EPA's ability to promulgate any future rules in the future. Now, none of these bills are going to get 60 votes in the Senate. So the administration will be forcing them unilaterally, and then a Democratic president will unwind them. I do think we should work in this room on real fixes. And meanwhile, with respect to cars, China is building 20 electric vehicle dealerships in Canada and looking to open car manufacturing plants in Mexico. All this talk about dissing in electric vehicles is ignoring that that is where the world is going, and we should be leading, not giving it away, and I yield back."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7816.686,
+   "end": 7823.269,
+   "text": "The gentleman yields. The chair now recognizes the gentlelady from Iowa for her five minutes of questions."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_12",
+   "confidence": "low",
+   "start": 7823.309,
+   "end": 7911.13,
+   "text": "Thank you Madam Chair for holding this important hearing and I also want to thank our witnesses for being here today. It's interesting to hear my colleagues speak so I agree with Representative Buddy Carter that we have regulations that were put in place almost half a century ago and need to be modernized and I also agree with Representative Peters that sometimes we hear that a regulation will be so onerous that it will eliminate an industry and so I think that what we're hearing is that there's actually bipartisanship here on Capitol Hill. So America's farmers rely on dependable vehicles, equipment, and transportation networks to plant, harvest, and deliver food, fuel, and fiber to consumers across the country. Yet many of the clear acts mobile source regulations were developed decades ago, as was iterated, and have become increasingly complex, costly, and disconnected from the realities of modern agriculture. Requirements related to emissions controls, engine technologies, and vehicle standards can increase equipment costs, reduce reliability in challenging operating conditions, and create unnecessary downtime during critical planting and harvest seasons. And when your profit margin is next to nil, all of these small changes are important and critical to being able to protect the environment while ensuring regulations are tailored to minimize costs on consumers and producers."
+  },
+  {
+   "speaker": "MR. CONDE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7912.607,
+   "end": 7924.572,
+   "text": "So I think codifying the recent guidance on DEF by the EPA administrator would be a very good place to start. I know we represent a lot of farmers and that's a big issue for them."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_12",
+   "confidence": "low",
+   "start": 7925.193,
+   "end": 7942.16,
+   "text": "Well, speaking of DES, Ms. Schell, the cost of farm equipment is something that impacts farmers across my state and the nation. How might current proposals on diesel emissions fluents or DEF impact the cost of farm equipment and what would happen if we eliminated the DEF requirement for farm equipment?"
+  },
+  {
+   "speaker": "MS. GELB",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7942.607,
+   "end": 8012.627,
+   "text": "Thank you for the question. So, as I've said, manufacturers have been investing in this technology, validating this technology, and to the point that you made earlier, that it's in the forefront of the manufacturer's mind, making sure that equipment works for their customers. We do not like our equipment to fail. We know how important our equipment is to our customers with making sure that it's working for their business for them. We've been working on this technology for so long, it now is fully integrated into that system. So the pure elimination of death can impact the operation of that system as well as the emissions side of it. So we wanna make sure that when we're looking at where can we make sure that we have the robustness for that technology to work, that we're balancing making sure the system is gonna be protected, because we don't want a situation where have catastrophic failure at all for our equipment. Our customers make an investment in this equipment for them and so we want to make sure it's going to work for them, that it holds its value, but want to make sure that they have a positive experience from the operator side and that really is trying to understand what's making sure their equipment works."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_12",
+   "confidence": "low",
+   "start": 8013.147,
+   "end": 8032.695,
+   "text": "And the EPA January 2026 guidance clarified that temporary repair procedures may be used when necessary to diagnose or repair equipment, provided the equipment is returned to proper functioning before being returned to service. Has that clarification improved the ability of farmers and technicians to diagnose and repair equipment?"
+  },
+  {
+   "speaker": "MS. GELB",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 8033.269,
+   "end": 8073.037,
+   "text": "It has, and I'd also look at the other two guidances that EPA has put out as well. The August guidance from last year, which is now starting to be implemented and available to our customers from our manufacturers, is really trying to make sure of what you spoke about, the severe D rates, making it so that they don't get stuck in the field in the middle of planting season or halving season, as well as for trucks too. We don't want them stranded on the side of the road. It's making sure that they're notified that there's a potential inducement here, but they're able to get back, finish the job, and get back to a safe place with that equipment so it can be serviced and put back into operation."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_12",
+   "confidence": "low",
+   "start": 8073.415,
+   "end": 8097.172,
+   "text": "And farmers have asked for greater ability to diagnose and repair equipment in the field, to your point. EPA's approach gives them more practical repair flexibility while preserving the same equipment architecture, financing assumptions, and resale value expectations that support today's equipment market. Is that balance equipment owners have been seeking? Is that the balance they've been seeking? Or does more need to be done?"
+  },
+  {
+   "speaker": "MS. GELB",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 8097.593,
+   "end": 8116.763,
+   "text": "You know, from our standpoint, we want to make sure that they're able to make sure that equipment works for them. They're able to address it quickly. And from our standpoint, we see the EPA guidance being able to provide the flexibility from the manufacturer side to address it, but also making sure that it's improving that operator experience."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_12",
+   "confidence": "low",
+   "start": 8117.804,
+   "end": 8118.944,
+   "text": "Thank you so much. I yield back."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 8120.605,
+   "end": 8128.375,
+   "text": "The gentlelady yields. The chair now recognizes Ms. Berrigan for her Five minutes of questions."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8128.395,
+   "end": 8217.705,
+   "text": "Thank you, Madam Chairwoman. I represent the Port of Los Angeles and I'm proud of the standards that we put in to help protect our community and help clean up the air there. One of my colleagues on the other side want to go after the port. I would welcome them to come to the port and see what we're doing. They want to talk about higher costs. We should look at the policies that they're supporting that are resulting in higher costs across the country. It is true that in the Port of L.A., we have had an effective regulation to reduce ship pollution at the ports, and that's the plug-in system. And so I'm proud of that. And there's other ways that ships can come into our port, even if they haven't put in the technology he mentioned. They can also install devices to capture their emissions in the long term. These ships are actually saving money from all of the fuel they would be burning, just idling there. So it's something that I support. Ms. Garcia, in communities across my district, which includes the port, parents can see and smell freight pollution from nearby rail operations. California has been working to clean up rail emissions because no child should have to breathe that dirty air. just because they live near a railyard. How would the Locomotives Act undermine those efforts and affect public health in communities like mine?"
+  },
+  {
+   "speaker": "MS. GARCIA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 8219.205,
+   "end": 8306.408,
+   "text": "Thank you for the question. This proposal would give industry a pass at modernizing their technology and the efforts to reduce emissions from decades old outdated rail technology. And in fact, Sierra Club has been pushing for cleaner trains for many, many years. We have shined a light on the inexcusable delay for updating rail technology. And one of the things that is clear to me, doing a landscape of where rail technology is around the world, this is not an issue of technology. This is an issue of prioritization, and this is a prioritization challenge. If we were to invest in updating rail technology, and electrifying rail that would have huge benefits for populations that are living around rail yards, and particularly the rail yards and the corridors between the ports and throughout the Los Angeles region. We can deploy electric rail. And we strongly, strongly endorse moving and advancing and modernizing rail. And in fact, the International Energy Agency endorses electric rail to reduce fossil fuel consumption."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8307.259,
+   "end": 8323.722,
+   "text": "Yeah, in my district, we have a Pacific Harbor Line. They've been a national leader in deploying zero emissions locomotive technology at the ports of Los Angeles and in Long Beach. So I mean, what does this tell you about potential for cleaner rail operations when companies have the right incentives and support?"
+  },
+  {
+   "speaker": "MS. GARCIA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 8325.535,
+   "end": 8347.184,
+   "text": "Yeah, absolutely. And there was incentives in the Inflation Reduction Act. There's been incentives and grants that are part of DERA that have updated and modernized locomotive equipment. So the technology is there. We just need to prioritize and push the industry to advance."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8347.564,
+   "end": 8396.075,
+   "text": "Great, thank you. Ms. Garcia, the discussion draft bill on bus idling would stop state and local governments from enforcing bus idling limits for up to 15 minutes. The other side is for states' rights when it's inconvenient for them, but not on this one. I can understand Mr. Ferguson's point about certain situations where commercial buses need to idle for a limited amount of time, but I believe that it is up to state and local governments to strike the right balance based on specific situations they deal with. I know that in California, we have actually exemptions in our idling. There are no exemptions at all in the bill we're looking at. Even Utah has. idling law and they have exemptions as well. This federal one we're looking at has nothing. Does that make any sense to you?"
+  },
+  {
+   "speaker": "MS. GARCIA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 8396.896,
+   "end": 8439.157,
+   "text": "It does not make any sense and I think there can be an approach to take a smarter approach to fixing the issue. We certainly agree that, as Mr. Ferguson said, buses are the most sustainable mass transit option and we certainly want to encourage more people to take buses But this is the wrong approach. And in fact, when I look at idling, I think about the folks that are waiting at the bus terminals, the bus depots. Mr. Ferguson mentioned that in the bus, there's protections for the people that are waiting on the idling bus, but certainly not outside of the bus. Great, thank you. I yield back."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 8441.818,
+   "end": 8447.86,
+   "text": "The gentlelady yields. The chair now recognizes Ms. Leah Florida for her five minutes of questions."
+  },
+  {
+   "speaker": "REP. LEE",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 8449.411,
+   "end": 8521.729,
+   "text": "Thank you, Madam Chair. We can all agree that clean air and clean water are non-negotiable, but our regulations are intended to be a means to an end, not an end in themselves. And every regulation should be grounded in reality and tied to a clear environmental objective. We should also review them regularly to ensure that they remain current and relevant to the contemporary landscape. And so I thank all of you for being here today to help us in that endeavor. Mr. Conde, I'd like to start with you. I'd like to go back to the discussion of California's waiver authority and the kind of impact that that is having on the national market would manufacturers essentially have to build or manufacture to California specs and the effect that that has on regulatory costs in other states. So I am from Florida and we are the third largest auto market in the country with 23 million residents, millions of vehicles purchased every year. Can you help us understand what repealing that waiver authority would mean economically for states like Florida?"
+  },
+  {
+   "speaker": "MR. CONDE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 8522.739,
+   "end": 8563.105,
+   "text": "Yeah, so there's no question that since California began its regulatory push to electrify everything in about 2012, car prices have exploded. They've increased by 50%. The median car prices have increased by 50% since 2012, while incomes have only increased by half as much. So cars are becoming increasingly less affordable as automakers have to invest in sort of failed electrification policies. I think if California was out of the picture, consumers would be able to buy the cars they want and they would become more affordable. We've already seen that. In fact, prices have started to fall because of President Trump's deregulation. So I think cars would become more affordable to average middle class Floridians."
+  },
+  {
+   "speaker": "REP. LEE",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 8564.67,
+   "end": 8619.176,
+   "text": "Thank you and Mr. Ferguson I'd like to follow up on your testimony about motor coaches and in particular there too this is an important industry in my state according to the American Bus Association Foundation data Florida's motor coach industry generates 7.5 billion in economic output and supports 43,000 jobs. Now of course we don't have a regulatory system like New York and it's doubtful that we ever would, you know, particularly in a state like mine where not maintaining a climate-controlled environment can much of the year be very dangerous. But I'm interested in you describing for us what this kind of limitation on idling, what this kind of regulatory burden has, not just on the motor coach operators but also on the affordability of motor coach service for passengers."
+  },
+  {
+   "speaker": "MR. FERGUSON",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 8619.652,
+   "end": 8698.177,
+   "text": "Yeah, it's important to highlight that motor coaches are regulated by the federal government. So the crux of the problem is the federal regulations require operators to do certain things. It doesn't matter if they're in New York or Florida. There's certain baseline things they have to do to promote safety, such as a pre-trip inspection, that takes more than zero minutes, takes more than one minute, takes more than three minutes, takes about 15 minutes. And in certain localities, we are unable to complete those pre-trip inspections without violating a local ordinance. And so for operators, many of whom are based in New York and maybe come to Florida or come from Florida and go up to New York, They're crossing state lines. They're going into different jurisdictions. The ability to comply with federal requirements and local requirements is a conflict. And so how do we resolve that? And that's what the bipartisan buses act would do. And ultimately we are focused on passengers, the drivers, and in the grand scheme of things, taking cars off the road. Because when people are traveling by bus, there's up to 35 less cars, and the innovation in these engines are extremely advanced. And so that is why buses, as was just noted by the Sierra Club, are the most sustainable way of traveling in mass transportation."
+  },
+  {
+   "speaker": "REP. LEE",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 8701.493,
+   "end": 8727.793,
+   "text": "That's an important point for us to highlight about your testimony is that while certainly it cheers, it illuminates the challenge of an overly burdensome regulatory landscape, both for industry and for passengers, you also have highlighted that we are undermining an industry that supports good, clean transportation methods at the same time. Isn't that right?"
+  },
+  {
+   "speaker": "MR. FERGUSON",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 8728.277,
+   "end": 8756.102,
+   "text": "And the reality is operators who are having to comply with the New York example. You know they're based in New York, but they're also based in Florida, and you know when when dollars are going to to fines and to pay the citizen bounty program. That's fewer investments in their own workforce. Academy Bus is a great example where in one day in New York, they had $120,000 in fines, and they're a great operator from New York all the way down to Florida."
+  },
+  {
+   "speaker": "REP. LEE",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 8756.162,
+   "end": 8759.923,
+   "text": "Thank you, Mr. Ferguson. We welcome them in Florida. Madam Chairwoman, I yield back."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 8761.384,
+   "end": 8765.025,
+   "text": "The gentlelady photo from Florida for his five minutes of questions."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_09",
+   "confidence": "low",
+   "start": 8766.188,
+   "end": 8859.35,
+   "text": "Thank you so much. You know, modernizing the Clean Air Act to me means achieving meaningful progress in protecting clean air. According to EPA, the transportation now, 28% of most of the most of any sector for greenhouse emissions, but I also think it has the greatest potential to continue to bend the curve. We see in Florida, we've had extreme hurricanes and heat as a result of rising amount of greenhouse gases. Gas is nearly $4 right now in Central Florida, which is a dollar more than it was a year ago, and diesel rose to $5.80. So, Mr. Ferguson, sorry for what you're dealing with there, with the diesel prices there, among others. You know, gas-powered vehicles are going to be available for the foreseeable future, and so will diesel. Nonetheless, there are many reasons for us to encourage more hybrid and electric vehicles, hydrogen powered trucks and more so that we can continue to clean our air and give Americans more opportunities to be able to buy electric or hybrid vehicles and manufacture these vehicles in the nation. You know, in the Sunshine State, 20% of the new vehicles purchased were hybrids or EVs last year. It's something that shocks a lot of people. But we can do better on that over time. Ms. Garcia, we saw the EV incentives lapse. How important is it to get those EV tax credits back? And what do you think about adding hybrids as part of it?"
+  },
+  {
+   "speaker": "MS. GARCIA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 8863.474,
+   "end": 8900.592,
+   "text": "So I think it's extremely important to get those incentives back and And there are incentives for EVs and plug-in hybrids. And this actually brings up a previous point that I wanted to make. In terms of the regulations in California, as well as the previous federal regulations, those were not a mandate. They actually did include plug-in hybrids, and they were common sense approaches to transitioning from all fossil fuel vehicles over to cleaner vehicles."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_09",
+   "confidence": "low",
+   "start": 8901.373,
+   "end": 8947.303,
+   "text": "Thank you, Ms. Garcia. My time is limited. I appreciate it. And I think that's the idea that we want to incentivize these things while giving Americans options. A few years ago, I went to Korea and drove a hydrogen-powered vehicle. And one of my colleagues drove a tractor trailer that was hydrogen-powered. We see Hyundai has a 250-mile range vehicle, 20-minute recharge. Toyota announced with High Road last year to deploy hydrogen fuel cell trucks. Volvo's in road testing and Daimler is working with Cummings and Freightliner in Indiana and Oregon on new hydrogen-powered trucks. Ms. Gelb, how far away do you think we are as we get to the next 10, 20 years and see more hydrogen-powered truck, both engines and on the road?"
+  },
+  {
+   "speaker": "MS. GELB",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 8948.084,
+   "end": 8975.451,
+   "text": "Thank you for the question. The big issue of just any technology transition for our industry, no matter what it is, whether it's a new clean diesel engine, battery electric, hydrogen fuel cell, hydrogen ice, you know, from the standpoint it's making sure that that technology is going to meet the operational needs for our customers, but also when we start talking about alternative technology, battery electric, hydrogen, making sure the infrastructure. is in place."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_09",
+   "confidence": "low",
+   "start": 8975.491,
+   "end": 8980.475,
+   "text": "Sure, and Hydrogen's really probably has much more promise for the tractor trailers it looks like at this point."
+  },
+  {
+   "speaker": "MS. GELB",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 8980.835,
+   "end": 8994.204,
+   "text": "It offers an opportunity to be able to go a longer distance. We have manufacturers members that are looking at it that are doing the research to see if it's something that they could bring to the market that the market and our customers would like."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_09",
+   "confidence": "low",
+   "start": 8994.764,
+   "end": 8997.706,
+   "text": "Sure, this is progress over time. I appreciate it and I yield back."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 9000.268,
+   "end": 9138.405,
+   "text": "The gentleman yields. The chair now recognizes herself. for five minutes of questions. Thank you all for being here today, and thank you, Chair Guthrie, for including one of my bills in the hearing, the bill which advances efforts to ease pressures on farmers, manufacturers, and truckers across the country. I agree with others who have stated that the Clean Air Act, the Clean Water Act, those are non-negotiable. Those are bipartisan issues. And I'm very proud to say that my state of North Dakota is one of only a handful of states that have never violated the national ambient air quality standards, never. And that's despite being the third largest oil and gas producer in this country, a leading producer of electric power and exporter, and a producer that leads in 13 different ag products in this country. So we are very much a deliverer of products and we still meet the ambient air quality standards. My constituents insist on it, but in my state where agriculture drives our economy and long haul trucking connects our communities, regulatory burdens on diesel engines have real consequences and costs for my constituents. Today's hearing includes bills to protect North Dakota families by providing more flexibility for emissions regulations. And I think that this is long overdue and very appropriate that we're looking at these things. These are not fictitious mandates. These have very real consequences. I just recently met with a whole group of North Dakota farmers who sat in a round table discussion with me And each one of them could talk about examples of being stuck in the field with the tractor that was turned off, derated to that point. They really couldn't move because of the DEF emissions issues and the sensor issues. So, Mr. Gelb, can we talk a little, Ms. Gelb, can we talk just a little bit about what some of these regulations are doing? What are some of the issues encountered from the use of DEF and how has the administrator, Zeldin and EPA, taken a pragmatic approach to fixing these."
+  },
+  {
+   "speaker": "MS. GELB",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 9139.025,
+   "end": 9178.117,
+   "text": "Sure, thank you very much for the question. You know, I would say before the EPA guidance had been published last year, you know, our customers, you know, your farmers in your district would run into issue to where that equipment, if they had received an inducement, a notification of that there was an issue with a sensor, low DEF quality, not enough DEF, in the sense of, you know, they could run into a place, exactly what you said, the equipment would stop running for them, it would shut down, and it would happen pretty quickly. It would be a severe de-rate of what we call it for the industry. Post the August guidance."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 9178.617,
+   "end": 9178.898,
+   "text": "Go ahead."
+  },
+  {
+   "speaker": "MS. GELB",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 9179.018,
+   "end": 9213.671,
+   "text": "I was gonna say with EPA's August guidance, they've been able to take the approach and we were very supportive of this as the manufacturers where it gives a slower ramp down into that ability for the equipment to shut down. It gives more notices. They have longer periods of time now to where it doesn't happen in a short period of time. They aren't going from, let's say, from a place of where they were in the middle of planting their crop, and then suddenly it stops. They're able to finish that job, and they're able to get that equipment back home to be able to be serviced."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 9214.352,
+   "end": 9227.138,
+   "text": "Thank you. What are the practical risks of leaving these guidance documents un-codified? And what would statutory clarity mean for diesel engine users and manufacturers moving forward?"
+  },
+  {
+   "speaker": "MS. GELB",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 9227.617,
+   "end": 9254.83,
+   "text": "Absolutely, so Mr. Ferguson has mentioned this a couple of times, but it's the most important thing for our customers and for manufacturers is regulatory certainty. So being able to design to something that we know that standard is going to be in place, but that also gives certainty to our customers, to your constituents of making sure that they know what's gonna be the requirement for tomorrow is the same requirement for today."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 9255.61,
+   "end": 9264.312,
+   "text": "Thank you, Ms. Gale. I yield the ring of my time, and the chair now calls on my friend Mr. Carter from Georgia for his five minutes of questions."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 9265.893,
+   "end": 9266.834,
+   "text": "Louisiana this time."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 9267.074,
+   "end": 9268.635,
+   "text": "Louisiana, sorry, Mr. Carter."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 9268.955,
+   "end": 9410.085,
+   "text": "Thank you, ma'am. Thank you, Madam Chair, and thank you to our witnesses for joining us today. I represent Louisiana, where some of our communities are breathing some of the nation's most polluted air. Parts of our state already bear disproportionate burden of industrial emissions. and vehicle pollution add to that toxic load every day. Diesel trucks, aging cars, and inefficient engines pump nitrogen oxides and fine particulate matters into the air that our children breathe. This isn't just a Louisiana problem. Right now, nearly half of all children in America live in areas with unhealthy levels of air pollution. These kids face higher rates of asthma, reduced lung development, and long-term cardiovascular harm conditions that follow them for their entire lives. Strong vehicle pollution standards are one of the most effective tools we have to change that. They cut the tailpipe emissions driving those health crises. Vehicle emission standards have saved families money at a time when the President's reckless war in Iran has sent gas prices skyrocketing. Since the Clean Air Act, vehicles' efficiency requirements took effect, Americans have saved hundreds of billions of dollars in fuel costs as cars and trucks have become dramatically more fuel efficient, meaning every trip to the gas station costs less than every tank of gas goes further than would have before the standards took effect. Cleaner vehicles mean healthier kids and lower fuel costs. Weakening those standards doesn't hurt just doesn't hurt the environment, it hits our families in their lungs and in their wallets. Ms. Garcia, one of our witnesses on today's panel claimed that the Biden-area clean vehicle standards would have delivered negligible improvements in air quality. What does that even mean? Negligible? Does that mean just a little bit better? Is it a little bit better? better than a little bit worse. So should we have a race to the bottom or should we try to always improve air quality even if it's incremental? What would you like to say about that statement?"
+  },
+  {
+   "speaker": "MS. GARCIA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 9411.407,
+   "end": 9492.78,
+   "text": "Thank you, Mr. Congressman. So I think one of the things that we're seeing with the EPA and these rollbacks, these severe rollbacks, is that when they actually do the math and they're looking to see how this would affect the economy, how this would affect business, they aren't actually taking into account what this would mean for health. And in fact, President Trump does not even care about Americans in the fact that the EPA has removed health benefits from even being a part of the equation. So when EPA does its analysis, it doesn't look at how many lives would be saved, how many fewer hospital visits would occur after this rollback is implemented. So as you mentioned, Children are the most vulnerable of our population. They're exposed to toxic veal pollution every day. For example, when they go to school, many of the buses are diesel. And when they're walking and playing and exercising outside, they're exposed to these poisonous fumes. So I wholeheartedly agree. And I think the EPA should be taking into account health benefits when they're analyzing these rollbacks for the sake of our children."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 9493.787,
+   "end": 9532.738,
+   "text": "My district is home to some of the largest ports in America. I'm very proud of that. While we're thankful for these jobs the facilities provide, the trains, trucks, and industrial equipment needed to move the cargo every day also have air quality impacts. Diesel engines can also operate for 30 hours or more, leaving millions of older, dirtier engines in use. Can you talk about how programs like the Diesel Emission Reduction Act provides both health and economic benefits for communities like mine. Because we shouldn't have this as an either-or proposition. We can have both. We can have economic viability while still promoting healthy communities."
+  },
+  {
+   "speaker": "MS. GARCIA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 9533.977,
+   "end": 9580.748,
+   "text": "Absolutely. And part of the preparation for this hearing, I did evaluate many years. There's a legacy of DERA grants that have helped communities switch from diesel transport refrigeration units to all-electric units, to switching from switch locomotives to Tier 4 locomotives. and replacing dirty diesel school buses to electric buses. And so across the country, we are seeing the benefits. And what that means for communities, it's less fuel costs and it's more modernized transportation options. So all in all, DERA is a great solution for moving this forward."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 9581.129,
+   "end": 9582.51,
+   "text": "Thank you very much. Madam Chair, you."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 9583.664,
+   "end": 9588.547,
+   "text": "The gentleman yields. The chair now recognizes Mr. Evans of Colorado for five minutes of questions."
+  },
+  {
+   "speaker": "REP. EVANS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 9589.588,
+   "end": 9772.424,
+   "text": "Thank you to the chair, ranking member. Thank you of course to our witnesses for coming today to talk about this and let's talk about unintended consequences. I'm gonna read from a CBS News story here. Again, CBS, not Fox News, CBS from two months ago talking about gas prices in California. The story says, it's talking about why are gas prices higher. The headline is, California gas prices are the nation's highest, but there's no proof of price gouging. Here's why. And then when you read the story, it says, state officials say they have found no evidence of illegal price gouging. Instead, two refineries shut down, taking nearly 20% of the state's refining capacity. California is now outsourcing to Asian refineries to make more of California's special blend gas. And I want to come back to that point. Environmental standards aren't as strict in Asia, and then the refiners have to ship that gas back to California halfway around the world, which the story says here. In addition to increased pollution, transporting the gas across the Pacific can take weeks, which results in higher costs and greater volatility. And so I wanted to read that to kind of level set about what we're talking here, which one of the specific pieces of legislation, the Locomotives Act, talks about yet another one of these loopholes by which states like California, or in my case, Colorado, try to dictate national standards around the environment and do those California standards, the special gas blend here that we talked about designed to reduce emissions. Do they actually reduce emissions or do they have the unintended consequence of actually increasing emissions while also increasing costs? And so my first question to Ms. Gelb is going to be to you. Colorado, my home state, sixth most heavily regulated state in the nation, coming in closely behind California. I've seen the results that this heavy regulatory burden has on the economy of Colorado and people's ability to make a living. We've seen, we just read what these California regulations, the impact it has on California. And so the Locomotives Act that we're talking about closes yet another loophole by which blue states like California and Colorado can try to force rail carriers to comply with California standards. And so Ms. Gelb, the question to you is, Does that actually, would these California standards projected across the nation, would that actually protect the environment? Or does that have the potential to result in what we just talked about, more unintended consequences that actually increase pollution? by driving transportation manufacturing in the economy out of the United States to, as it says here, places like Asia where the environmental standards are lower, you get more emissions, more pollution, and we still lose the economy. So I know that's a long question, but does closing this loophole help us actually protect the environment by preventing these negative unintended consequences?"
+  },
+  {
+   "speaker": "MS. GELB",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 9773.285,
+   "end": 9819.882,
+   "text": "Thank you for the question. I can tell you in the space of our industry, we actually are a very small industry in regards to how many engines and equipment that we sell. Trucks being one of them, agriculture being another one there. But from our standpoint of when we always work on our regulations, we want a national standard. Trucks are a prime example of that. Those trucks cross state lines multiple times a day. Your state has one of the toughest inclines for a truck, an on-highway truck, to be able to move our nation's freight. So the ability to have a standard to where it's one national standard or something that we always strive to make sure for our industry we have the certainty, but also it's something that works best for our customers."
+  },
+  {
+   "speaker": "REP. EVANS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 9821.045,
+   "end": 9844.704,
+   "text": "Thank you for that. So sounds like having that one national standard and not allowing states like California and Colorado to make a patchwork is going to be able to save consumers money, be able to make sure that the economy isn't strangled under regulatory burden. And again, as we read in the story, potentially has the ability of actually decreasing emissions by keeping that stuff in the United States where we have better environmental standards."
+  },
+  {
+   "speaker": "MS. GELB",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 9845.084,
+   "end": 9850.829,
+   "text": "We always like harmonization for our regulations, whether in California or EPA. So we have one standard for our industry."
+  },
+  {
+   "speaker": "REP. EVANS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 9851.234,
+   "end": 9877.661,
+   "text": "Thanks for that. I got 37 seconds here. Mr. Conde, this last one will go to you. Does things like restricting engine idling for school bus, does that actually move the needle on air quality or should we look at other things like maybe preventing wildfires and reforming the exceptional events under the Clean Air Act to actually follow the science and find ways to actually reduce air pollution? 10 seconds."
+  },
+  {
+   "speaker": "MR. CONDE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 9878.122,
+   "end": 9891.007,
+   "text": "I think preventing wildfires is huge. Just to give you a data point there, light duty vehicles only account for 1% of PM emissions, while wildfires account for a much bigger portion of PM emissions. So I think it's very important."
+  },
+  {
+   "speaker": "REP. EVANS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 9891.848,
+   "end": 9893.468,
+   "text": "Thank you for that. I'm out of time and yield back."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 9895.349,
+   "end": 9902.232,
+   "text": "The gentleman yields. The chair now recognizes Mr. Landsman from Ohio for five minutes of questions."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 9902.272,
+   "end": 9974.282,
+   "text": "Thank you, Madam Chair. I'll be quick because we got to go vote. My wife and I have two kids. They're 14, 16. They use the public transit system now. But obviously when they were younger, I guess not obviously, but they used a private company that worked with the school district. So they've been on both. And the idling question is, You know, one that I think about in the context of my kids and everyone else's kids, right? You know, and we wanna make sure that we're being smart about these policies, and so I appreciate the bipartisan hearing. Hopefully we get to a bipartisan place. These buses are, for the most part, diesel engines. And you got kids sitting on the buses, including mine, and the time in which the bus is idling, they are, breathing in the air. And so, the idling rules, Mr. Ferguson, you represent these bus companies, you'd agree that the idling rules are good. Generally speaking."
+  },
+  {
+   "speaker": "MR. FERGUSON",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 9975.422,
+   "end": 9980.684,
+   "text": "Operators do not want their drivers idling endlessly, because that's also money going out the door as well."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 9980.824,
+   "end": 10018.502,
+   "text": "Right, it's more fuel. Also bad in terms of the asthma. It just costs riders more and it costs families more. A kid with asthma, it's very expensive. It's also heartbreaking. And then the school districts, they pay more. The question is, are these idling laws extreme or are they putting folks out of business? This isn't a leading question, I swear. Do you have companies in some of these states that you're frustrated with where buses are or bus companies are going out of business where it's becoming too expensive?"
+  },
+  {
+   "speaker": "MR. FERGUSON",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 10019.603,
+   "end": 10032.956,
+   "text": "It's becoming an operational challenge for the driver because the question becomes, do I pay attention to the federal regulation that requires this or do I follow the state ordinance which requires that?"
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 10033.602,
+   "end": 10043.589,
+   "text": "But it's not that complicated, because they just do the state, right? Whatever requires them to idle less, that's what they're going to do, no?"
+  },
+  {
+   "speaker": "MR. FERGUSON",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 10044.13,
+   "end": 10067.045,
+   "text": "In the case of the federal regulation, their operating status, their ability to operate is granted by the feds. And if they're doing things that harm their federal compliance, that could jeopardize their long-term future as an operator. So it's clarity is what we're looking for. And unlimited idling, as I said in my testimony, is not what we're here to have."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 10067.065,
+   "end": 10086.195,
+   "text": "Very bad, we don't wanna do that. And it does seem to me that the choice would be I'm gonna idle less because one, it's better for my own health, it's better for my company, it's better for the kids, and I suspect that's where most of them are. But there's no companies going out of business because of this."
+  },
+  {
+   "speaker": "MR. FERGUSON",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 10087.159,
+   "end": 10106.074,
+   "text": "What's happening is fewer trips in the case of New York, fewer companies going into New York, and the cost of compliance is going up. And so I think taken against the basket of higher diesel costs, higher insurance costs, all of those collection of hits, that could absolutely put companies out of business."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 10106.134,
+   "end": 10149.947,
+   "text": "But they haven't yet. No one's gone out of business yet. I hear what you're saying. But this isn't a question of whether or not it's really undermining these businesses. I think there's a question of how how do we wanna manage this so that we're protecting these kids and the drivers. Ms. Garcia just, as it relates to the idling rules and kids, I mean, the asthma piece is a big deal. I mean, how expensive, if we were to pull back and just say, you know, we're gonna have this one standard and we're not gonna just have states be able to decide because each state is a little different, the asthma rates go up or down."
+  },
+  {
+   "speaker": "MS. GARCIA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 10151.875,
+   "end": 10152.716,
+   "text": "asthma rates would go up."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 10153.096,
+   "end": 10155.697,
+   "text": "And that, you know, much more expensive."
+  },
+  {
+   "speaker": "MS. GARCIA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 10156.938,
+   "end": 10162.682,
+   "text": "Yeah, well, are you talking about the health cost of asthma? Yes, absolutely. The health, the health cost would go up."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 10163.702,
+   "end": 10195.597,
+   "text": "I think the challenge for me is, and I think Mr. Peters said this, I think there is an opportunity to figure out a path forward. It's going to require Democrats and Republicans sitting in a room and having these conversations, which does not happen that often. And it's folks on this committee that have to sit in a room and say, okay, what is gonna make the most sense? I hope that's the direction in which we go. That said, I'm gonna always think about Mike, as anyone, we're gonna think about our kids first. That's gonna be the biggest priority. Thanks, I yield back."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 10197.222,
+   "end": 10234.008,
+   "text": "Thank you. All time has expired on the floor for votes, so we are going to have to draw this hearing to conclusion. I would like to thank our witnesses for being here today. Members may have additional written questions for you. I'll remind members they have ten business days to submit additional questions for the record, and I ask that the witnesses do their best to submit responses within ten days upon receipt of the questions. I ask unanimous consent to insert in the record the documents included on the staff hearing documents list. Without objection, that will be the order. Without objection, the subcommittee is adjourned. Thank you all."
+  }
+ ]
+}

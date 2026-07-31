@@ -1,0 +1,1921 @@
+{
+ "key": "house_ec_commerce_20250612_231eff",
+ "title": "Commerce, Manufacturing, and Trade Subcommittee: \"Winning Off the Field: Legislative Proposal to Stabilize NIL and College Athletics\"",
+ "chamber": "house",
+ "committee": "energycommerce/commerce",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 24,
+ "n_turns": 196,
+ "n_speakers": 23,
+ "unknown_word_share": 0.0,
+ "roster": {
+  "people": [
+   {
+    "name": "Gus Bilirakis",
+    "label": "REP. BILIRAKIS",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Commerce, Manufacturing, and Trade",
+    "affiliation": "Florida, Republican",
+    "evidence": "\"Chairman Bilirakis, Vice Chairman Fulcher, Ranking Member Scacchi...\" and \"The chairman recognizes himself for five minutes for an opening statement.\""
+   },
+   {
+    "name": "Jan Schakowsky",
+    "label": "REP. SCHAKOWSKY",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Commerce, Manufacturing, and Trade",
+    "affiliation": "Illinois, Democrat",
+    "evidence": "\"the chairman now recognizes the ranking member, Ms. Schakowsky, for five minutes for her opening statement\""
+   },
+   {
+    "name": "Lori Trahan",
+    "label": "REP. TRAHAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Massachusetts, Democrat",
+    "evidence": "\"I wanted to yield now to Congresswoman Trahan\" / \"I'm a former D1 athlete\""
+   },
+   {
+    "name": "Yvette Clarke",
+    "label": "REP. CLARKE",
+    "role": "member",
+    "title": "",
+    "affiliation": "New York, Democrat",
+    "evidence": "\"I yield to Congresswoman Clark\" and later \"Now we'll yield to Mrs. Clark, her five minutes of questioning\""
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "REP. GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "Kentucky, Republican",
+    "evidence": "\"I will yield to the chairman, Representative Guthrie, from the great state of Kentucky, for five minutes for his opening statement\""
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "New Jersey, Democrat",
+    "evidence": "\"Mr. Chairman of the Bilirakis, before we begin... I am very concerned that the Trump administration is trying to destroy American higher education\"; witness greets \"ranking members Pallone and Schakowsky\""
+   },
+   {
+    "name": "Sharika Montgomery",
+    "label": "MS. MONTGOMERY",
+    "role": "witness",
+    "title": "Commissioner",
+    "affiliation": "Big South Conference",
+    "evidence": "\"Our witnesses today are Sharika Montgomery, and she's a commissioner for the Big South Conference.\""
+   },
+   {
+    "name": "Ramogi Huma",
+    "label": "MR. HUMA",
+    "role": "witness",
+    "title": "Executive Director",
+    "affiliation": "National College Players Association",
+    "evidence": "\"My name is Ramogi Huma. I'm a former UCLA football player and executive director of the NCPA\""
+   },
+   {
+    "name": "William King",
+    "label": "MR. KING",
+    "role": "witness",
+    "title": "Associate Commissioner for Legal Affairs and Compliance",
+    "affiliation": "Southeastern Conference",
+    "evidence": "\"My name is William King. I'm Associate Commissioner for Legal Affairs and Compliance at the Southeastern Conference.\""
+   },
+   {
+    "name": "Ashley Cozad",
+    "label": "MS. COZAD",
+    "role": "witness",
+    "title": "Former swimming student-athlete; former Division I SAAC Chair",
+    "affiliation": "University of North Florida",
+    "evidence": "\"My name is Ashley Cozad. I am a former swimming student athlete at the University of North Florida\""
+   },
+   {
+    "name": "Diana Harshbarger",
+    "label": "REP. HARSHBARGER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Tennessee, Republican",
+    "evidence": "\"Now I yield five minutes to Ms. Harshberger, who's wearing her Tennessee orange today.\""
+   },
+   {
+    "name": "Darren Soto",
+    "label": "REP. SOTO",
+    "role": "member",
+    "title": "",
+    "affiliation": "Florida, Democrat",
+    "evidence": "\"Now I yield five minutes to Mr. Soto from the great state of Florida.\""
+   },
+   {
+    "name": "Russell Fry",
+    "label": "REP. FRY",
+    "role": "member",
+    "title": "",
+    "affiliation": "South Carolina, Republican",
+    "evidence": "\"now I recognize Mr. Frye from the great state of South Carolina\""
+   },
+   {
+    "name": "Kevin Mullin",
+    "label": "REP. MULLIN",
+    "role": "member",
+    "title": "",
+    "affiliation": "California, Democrat",
+    "evidence": "\"Now we'll ask Mr. Mullen to go ahead and proceed with his five minutes of questioning.\""
+   },
+   {
+    "name": "Craig Goldman",
+    "label": "REP. GOLDMAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas, Republican",
+    "evidence": "\"Now I'll recognize Mr. Goldman for his five minutes.\""
+   },
+   {
+    "name": "Debbie Dingell",
+    "label": "REP. DINGELL",
+    "role": "member",
+    "title": "",
+    "affiliation": "Michigan, Democrat",
+    "evidence": "\"Now I recognize Representative Dingell from the great state of Michigan\""
+   },
+   {
+    "name": "Gabe Evans",
+    "label": "REP. EVANS",
+    "role": "member",
+    "title": "",
+    "affiliation": "Colorado, Republican",
+    "evidence": "\"now recognize representative Evans from the great state of Colorado\" / \"in a previous career I was a cop\""
+   },
+   {
+    "name": "Marc Veasey",
+    "label": "REP. VEASEY",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas, Democrat",
+    "evidence": "\"Mr. Vesey, you're recognized for five minutes for questioning\" / \"there was a kid in the Dallas-Fort Worth area\""
+   },
+   {
+    "name": "Thomas Kean Jr.",
+    "label": "REP. KEAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "New Jersey, Republican",
+    "evidence": "\"Now I recognize Mr. King from the great state of New Jersey\" / \"in the New Jersey State Senate, I voted to advance NIL rights through the New Jersey Fair Play Act\""
+   },
+   {
+    "name": "Julie Fedorchak",
+    "label": "REP. FEDORCHAK",
+    "role": "member",
+    "title": "",
+    "affiliation": "North Dakota, Republican",
+    "evidence": "\"I'm Julie Fedorchak. I represent the entire state of North Dakota\""
+   },
+   {
+    "name": "Kat Cammack",
+    "label": "REP. CAMMACK",
+    "role": "member",
+    "title": "",
+    "affiliation": "Florida, Republican",
+    "evidence": "\"Now I recognize my fellow Florida Gator, Ms. Cammack, for her five minutes of questioning.\""
+   },
+   {
+    "name": "Russ Fulcher",
+    "label": "REP. FULCHER",
+    "role": "member",
+    "title": "Vice Chairman",
+    "affiliation": "Idaho, Republican",
+    "evidence": "\"Now I'll recognize the vice chairman of the full committee for his five minutes of questioning\"; witness greeting: \"Chairman Bilirakis, Vice Chairman Fulcher\""
+   },
+   {
+    "name": "Buddy Carter",
+    "label": "REP. CARTER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Georgia, Republican",
+    "evidence": "\"I'll yield to my good friend from the great state of Georgia, Mr. Carter, Chairman Carter, for his five minutes of questioning\" / \"Go Dawgs\""
+   }
+  ],
+  "presiding": "REP. BILIRAKIS",
+  "notes": "Diarization split Rep. Guthrie's opening statement and Rep. Pallone's opening statement across two clusters; Pallone is identified by his reference to being the full committee ranking member addressing 'Mr. Chairman... Bilirakis' and by witnesses greeting 'Ranking Member Pallone.' The New Jersey member recognized as 'Mr. King' is distinct from witness William King; the surname is best supported as Kean (former New Jersey State Senator). 'Congresswoman Clark' is spelled as heard; the member is Yvette Clarke. The vice chairman recognized late in the hearing is identified as Fulcher from the witness's opening greeting."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "UNASSIGNED",
+    "speaker": "UNKNOWN",
+    "confidence": "high",
+    "evidence": "Pre-gavel room noise/crosstalk ('We'll be right back'), no identifying content"
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. BILIRAKIS",
+    "confidence": "high",
+    "evidence": "Presiding chair: 'will come to order. The chairman recognizes himself for five minutes', 'without objection so ordered', recognizes members throughout, mentions his open-door policy with Ms. Trahan"
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. SCHAKOWSKY",
+    "confidence": "high",
+    "evidence": "Opening statement yielding time to Congresswoman Trahan, emphasizes athlete health and safety, questions Mr. Huma \u2014 matches ranking member"
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. TRAHAN",
+    "confidence": "high",
+    "evidence": "'I want to thank the ranking member for yielding' and later responds directly to the chair's remark about meeting with her: 'I look forward to getting on your calendar'; asks Ms. Cozad about her swim meets"
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "REP. CLARKE",
+    "confidence": "medium",
+    "evidence": "Thanks 'my dear colleague and the Ranking Member' for yielding time in openings, then a separate five-minute questioning round thanking Ranking Member Schakowsky \u2014 matches the member yielded to after Trahan"
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. GUTHRIE",
+    "confidence": "medium",
+    "evidence": "Single opening-statement turn thanking 'Chair Bilirakis' for his work, jokes about the congressional baseball game, Republican full-committee-chair framing, immediately before Pallone"
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "'Mr. Chairman of the Bilirakis, before we begin... I am very concerned' about higher education; notes Democrats lost the baseball game \u2014 matches full committee ranking member"
+   },
+   {
+    "cluster": "SPEAKER_20",
+    "speaker": "MS. MONTGOMERY",
+    "confidence": "high",
+    "evidence": "Opening greeting 'Chairman Bilirakis, Vice Chairman Fulcher, Ranking Member Scacchi', 'former women's basketball student athlete', speaks for Big South Conference member institutions"
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "MR. HUMA",
+    "confidence": "high",
+    "evidence": "'My name is Ramogi Huma. I'm a former UCLA football player and executive director of the NCPA... The NCPA is opposed to the SCORE Act'"
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "MR. KING",
+    "confidence": "high",
+    "evidence": "'My name is William King. I'm Associate Commissioner for Legal Affairs and Compliance at the Southeastern Conference'"
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "MS. COZAD",
+    "confidence": "high",
+    "evidence": "'My name is Ashley Cozad. I am a former swimming student athlete at the University of North Florida'; describes Division I Board and SAAC service"
+   },
+   {
+    "cluster": "SPEAKER_19",
+    "speaker": "REP. HARSHBARGER",
+    "confidence": "medium",
+    "evidence": "First questioner after the chair; 'You got to represent if you're SEC' (Tennessee), 'you go girl' to Commissioner Montgomery"
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "REP. SOTO",
+    "confidence": "medium",
+    "evidence": "Congratulates the Gators, 'We're always happy to have a Floridian here' to Ms. Cozad, Democratic framing on unions and Alston \u2014 Florida Democrat questioning after Harshbarger"
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "REP. FRY",
+    "confidence": "high",
+    "evidence": "Later cluster says 'Like Mr. Frey, I have many more questions'; this cluster just before it complained of a ton of unasked questions and time expiring, urging inclusion of all three committees"
+   },
+   {
+    "cluster": "SPEAKER_22",
+    "speaker": "REP. MULLIN",
+    "confidence": "medium",
+    "evidence": "Democratic member questioning after Fry: 'stabilizing for whom?', focus on predatory agents and protecting students; matches the order of recognition for Mr. Mullin"
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "REP. GOLDMAN",
+    "confidence": "medium",
+    "evidence": "Many short interjecting questions right after Fry ('Like Mr. Frey, I have many more questions, but my time is over'), digging into Big South and SEC NIL percentages \u2014 matches Mr. Goldman's slot"
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "REP. DINGELL",
+    "confidence": "high",
+    "evidence": "'I'm proud to represent both the University of Michigan, yes, go blue, and Eastern Michigan University'"
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. EVANS",
+    "confidence": "high",
+    "evidence": "'in a previous career I was a cop', bail bondsman/agent registration analogy \u2014 matches Rep. Evans"
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. VEASEY",
+    "confidence": "high",
+    "evidence": "Turn begins with the chair's recognition then the member speaks about how students were treated academically before NIL; roster ties Veasey to this recognition and Dallas-Fort Worth references"
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "REP. KEAN",
+    "confidence": "high",
+    "evidence": "'Mr. King, in the New Jersey State Senate, I voted to advance NIL rights through the New Jersey Fair Play Act'"
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "REP. FEDORCHAK",
+    "confidence": "high",
+    "evidence": "'I'm Julie Fedorchak. I represent the entire state of North Dakota'; hockey reference"
+   },
+   {
+    "cluster": "SPEAKER_21",
+    "speaker": "REP. CAMMACK",
+    "confidence": "high",
+    "evidence": "'I'm very proud to represent the Gator Nation up here', teases the Georgia Bulldog colleague \u2014 the chair's 'fellow Florida Gator'"
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. FULCHER",
+    "confidence": "medium",
+    "evidence": "Late questioner apologizing for 'dueling committees', thanks the chair and 'Mr. Carter... for your patience' immediately before Carter speaks \u2014 matches the vice chairman recognized just before Carter"
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "REP. CARTER",
+    "confidence": "high",
+    "evidence": "'We're gonna make the Georgia boy go last', 'parents are pharmacists like me', closes with 'Go Dawgs'"
+   }
+  ],
+  "notes": "SPEAKER_13's turn opens with the chair's recognition line ('Mr. Vesey, you're recognized for five minutes') bleeding into Veasey's own remarks \u2014 brief Bilirakis leakage into a Veasey cluster. No two clusters appear to be the same person otherwise; the chair (SPEAKER_10) is cleanly separated."
+ },
+ "turns": [
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "high",
+   "start": 999.217,
+   "end": 1033.813,
+   "text": "We'll be right back. Yeah. Yeah."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1084.739,
+   "end": 1300.905,
+   "text": "will come to order. The chairman recognizes himself for five minutes for an opening statement. Good morning, everyone, and welcome to our legislative hearing on name, image, likeness, and college athletics. I want to thank our witnesses for being here today. Your experience and insight are critical as we navigate what is arguably one of the most transformative moments in the history of college sports. In recent years, we've seen a dramatic shift in college athletes engaging in their sports, their schools, and their personal brands. The recent House versus NCAA settlement represents more than just a court decision. It marks a fundamental change in how college athletes, athletics will operate going forward. The timing couldn't be more appropriate for legislative action, in my opinion. That's why I'm leading the SCORE Act, the Student Compensation and Opportunity Through Rights and Endorsements Act, a comprehensive, common sense discussion draft that reflects months of dialogue with student athletes, athletic directors, conference leaders, and the NCAA. This is not just another proposal. It's a targeted solution designed to bring predictability, fairness, and long-term balance to a system that has rapidly evolved without structure. The SCORE Act is built around three core principles. Clarity, by establishing a national standard that replaces the current patchwork of state laws. Stability by setting reasonable guardrails around the transfer portal and NIL deals to protect both athletes and programs. And support by ensuring benefits like scholarship protections and financial literacy programs are not optional but expected. For far too long, student athletes have operated in a gray area, empowered in some ways but exposed in others. The current model lacks the transparency and consistency that both athletes and institutions need. The SCORE Act brings that balance, in my opinion. And while today's hearing is just the beginning of a broader tri-committee process, with the committees on judiciary and education and workforce, so the two committees, it's an important step. So three committees total, including this one, and seeing the best committee in Congress, by the way. We're not here to micromanage college sports. We are here to put forward a framework that strengthens it, that ensures athletes can succeed on the field without losing sight of their future off of it. I'm proud of the work this subcommittee has done on this issue, and I look forward to working with my colleagues on both sides of the aisle to get this across the finish line. Oh, and by the way, it's great to be a Florida Gator. All right, so the chairman now recognizes the ranking member, Ms. Schakowsky, for five minutes for her opening statement."
+  },
+  {
+   "speaker": "REP. SCHAKOWSKY",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 1307.028,
+   "end": 1373.175,
+   "text": "Thank you, Mr. Chairman. I'm happy to be here today, and in part, I believe that there is a role for the Congress. but not necessarily the one that we're looking at today. And I am looking forward to working on it further and hearing the testimony on what we really need to make sure for me, the health and welfare of the students is the most important thing. But we have a real expert among us on all of the, someone who's been involved in sports, all of her growing life. And I wanted to yield now to Congresswoman Trahan, and also after that, if she would yield to Congresswoman Kelly. Oh Clark, I'm sorry, Clark, of course."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 1373.195,
+   "end": 1495.709,
+   "text": "Thank you. I want to thank the ranking member for yielding. I'm deeply disappointed for the second year in a row, Republicans on the committee are advancing a partisan college sports bill that protects the power brokers of college athletics at the expense of the athletes themselves. This legislation was crafted behind closed doors with no input from Democratic members on the Energy and Commerce Committee, the Judiciary Committee, or the Education and Workforce Committee. In fact, we didn't see a draft of this bill until late last week, not because our Republican colleagues shared it with us, but because lobbyists and the members of the media got it first. I'm a former D1 athlete, and I'm deeply I care deeply about the future of college sports so that when I asked the chairman about the rumored hearing today, he said he'd be happy to discuss the proposal with me beforehand. Sadly, that meeting never happened. What makes this all the more frustrating is that there is bipartisan agreement on serious problems in college sports that deserve congressional action. International athletes are being denied the same NIL rights as their teammates. Women are being left out of roster spots due to Title IX loopholes. We could be working together on solutions. Instead, the SCORE Act uses the approval of the House settlement as justification to slam the door on future progress for college athletes. Proponents claim the system is broken, but the fact that three separate antitrust cases are being settled proves otherwise. We have a system where the NCAA conferences and their member institutions set rules. Athletes can challenge them. And if the rules are unfair, courts can intervene or a deal can be struck. This bill rewrites that process to guarantee that people in power always win, and the athletes who fuel this multi-billion dollar industry always lose. I oppose the legislation as written. I look forward to hearing from our witnesses, and I yield to Congresswoman Clark."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 1496.67,
+   "end": 1621.441,
+   "text": "I thank my dear colleague and the Ranking Member Tchaikovsky for yielding some time, and thank you to our panel. of witnesses for joining us today. The landscape of college sports has undergone a rapid transformation over the last decade, including with the recent settlement of landmark House v NCAA lawsuit. But one thing remains, the enduring popularity of college athletics. College football remains the second most watched sport in America behind the NFL. And this year's men's basketball final four was the most watched since 2017. Women's basketball has experienced an exponential growth in popularity in recent years due to stars such as Angel Reese, Katlyn Clark, and Juju Watkins. The point is, is that the so-called Wild West environment that is often used to describe college sports in this committee is an unfair characterization for far too long. College sports prioritize some antiquated definition of amateurism, that provided cover to allow the billions of dollars created by the labor of college athletes to flow to coaches, athletic departments, conferences, and the NCAA. Just about everyone was getting paid except for those whose efforts created all these streams of revenue, the players, primarily black and brown young people. So to call this the Wild West or the NIL era is ridiculous. Let's call this what it really is, the era, of athletes' empowerment. We should embrace that, not seek to rein it in just because the job of the college athletic director got a little harder. There may be a role for Congress to play in protecting college athletes and providing clarity in certain areas, but it is incumbent on us not to screw this up by giving undue authority back to the remnants of the previous power structure that exploited athletes for decades by keeping them unpaid and subject to restrictions we would not allow in any other industry. I look forward to today's discussion, and I yield back. Thank you."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1625.823,
+   "end": 1699.696,
+   "text": "Back, and Ms. Schakowsky yields back. So anyway, I just want to address a couple things, Ms. Trahan. And you know that I have an open-door policy, and I did agree to meet with you. And I don't think anybody reached out to my office to make the appointment, but I'll be happy. I'll be happy to to meet with you anytime and also to remind the committee that this is a discussion draft. It's not a bill so it's not finalized and that's why we're here today to to make the bill even better or at least make the discussion draft which will become a bill even better. So and at some of these the comments that were made by other members at this time so far Read the discussion draft. I urge you to do that and also read the settlement, which addresses some of the issues that concern all of us. So we appreciate it very much. And with that, I will yield to the chairman, Representative Guthrie, from the great state of Kentucky, for five minutes for his opening statement."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 1700.643,
+   "end": 1769.859,
+   "text": "Thank you, thank you, uh, Chair Bill Rawkinson. Thank you for your hard work on this, and good morning to our witnesses, and thank you all for being here. And before we dive in, uh, we need to look at name image and likeness agreements with our own ethics laws, because I believe August Fluger, after his great play at third base last night, is going to be open for opportunities for his, uh, I don't know if anybody saw his diving play on third base. All joking aside, this is a serious issue, but he did do well. But I look forward to a thought-provoking discussion that we've already started today on the ways Congress can more Specifically, this committee can help stabilize the current system, and this subcommittee has deeply engaged on this issue. Just this year, we've had numerous hearings, roundtables with student athletes, coaches, athletic directors, conference leaders, and the NCAA, and the work has accumulated in a discussion draft, the SCORE Act, a legislative proposal to bring stability and clarity to the NIL arena. Last week, the approval of the House litigation settlement marked a historic shift in college athletics. Since the NCAA changed their NIL rules in 2021, the NIL ecosystem has operated without meaningful guardrails."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 1769.879,
+   "end": 2042.117,
+   "text": "I mentioned I enjoyed the game last night. I don't know if all of you know in the audience, but we had our congressional baseball game last night. In August, I did see the play with August And the only thing I would say is I know the Democrats lost, but we did better than we did the previous year. So I hope we're on the upswing, is what I'm going to say. I do have to say though, Mr. Chairman of the Bilirakis, before we begin, and I don't mean to take away from this hearing, but I am very concerned about the fact that, you know, in order to have college sports, you have to have colleges, right? And I do believe that the Trump administration is trying to destroy American higher education every day, every day. And we should be having hearings on those aspects of his destruction of America's universities and colleges that fall within the jurisdiction of the committee. You know, I am very concerned that some of our best universities like Harvard and Columbia, for example, are really going to go under or really suffer greatly because of this administration. I mean, we see elimination of research projects, which is within our jurisdiction. We see trying to tax endowments to the point where there essentially won't be any endowments. Taking away accreditation. Can you imagine that the president is trying to take away the accreditation of Harvard and Columbia? To me, this is so extreme I can't even imagine that someone would suggest it. Prohibiting foreign students. You talk about international athletes, he doesn't want any. international students at any university. So what are we talking about here? And of course the abolishment of the Department of Education. So my point is you can't have college sports if you don't have colleges, and we should be talking about his effort to destroy colleges and universities, not just the sports programs, but the colleges themselves. Now getting to the issue at hand, we've heard countless, we've had countless hearings about college sports over the last few years, and in every hearing we've heard that for decades the National Collegiate Athletic Association failed to put the interests of college athletes first. Every witness we've heard from has agreed that finally allowing college athletes to profit from their name, image, and likeness is a good thing and represents a long overdue change in college sports. And changing the rules so that college athletes can now profit from name, image, and likeness was a hard-fought change won by college athletes not by congressional action. We can pat ourselves on the bat, but it wasn't us. It was through state legislatures and the court system. Just last week, a court approved a historic settlement in House v. NCAA that allows schools to pay college athletes, subject to a salary cap of $20.5 million per school. This is the first time the NCAA will allow colleges and universities to pay college athletes for the talents those athletes bring to their institutions, conferences, and the NCAA. Instead of celebrating progress made by college athletes, the Republican majority has called a hearing today on a legislative draft that would bring this progress to a dramatic halt. The legislation grants the NCAA a broad exemption from legal liability and seemingly limitless and unchecked authority to govern how college athletes can get paid, transfer schools, or be represented by an agent. Rather than offering college athletes new strong and forcible protections, The Republican bill simply codifies recent NCAA health and safety rules, but leaves college athletes no way to enforce violations of these protections. The bill does not offer any meaningful protections to help ensure college students don't hire bad actors as agents, and it does not provide pathways to relief if they do. Instead, it simply allows the NCAA and the conferences to require agents to register with those institutions. This act of registration with a third party will do little to help college athletes and could create a false sense of security regarding the integrity of registered agents. So, as we discuss this bill, I believe it's important that we don't do anything that stifles the progress being won by the students that the NCAA is supposed to represent. The landscapes of modern college sports is well on its way to being developed by these recent court decisions, and Congress should allow that work to play out. And instead, this committee should be focused on the very real issues facing colleges and universities as well as everyday Americans. Because the bottom line is not going to be any college sports if there are no colleges, or if there are no colleges that have no money and don't have any ability to function. And that's where we're headed. That's where we're headed with the Trump administration. Thank you, Mr. Chairman. I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2042.952,
+   "end": 2139.084,
+   "text": "The gentleman yields back. This concludes opening statements. The Chair would like to remind members that pursuant to the Committee rules, all members' opening statements will be made part of the record. I want to thank all of our witnesses here today. Thanks for taking the time to testify before this subcommittee. Our witnesses today are Sharika Montgomery, and she's a commissioner for the Big South Conference. Welcome. And then next we have, let's see, Ramoji Huma. Is that right? The executive director of the National College Players Association. Welcome. We have Mr. William King, Associate Commissioner of Legal Affairs Compliance at the Southeastern Conference. Welcome, sir. And we have Ms. Ashley Kozat, swimming student athlete and Division I SAC Chair at the University of North Florida, Class of 2024. Welcome. So per committee custom, each witness will have the opportunity, five minutes, for an opening statement, followed by a round of questions from members. The light on the timer in front of you will turn from green to yellow when you have one minute left. So let's start with Ms. Montgomery. You're recognized for five minutes for your opening statement."
+  },
+  {
+   "speaker": "MS. MONTGOMERY",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 2139.524,
+   "end": 2439.467,
+   "text": "Thank you so much. Chairman Bilirakis, Vice Chairman Fulcher, Ranking Member Scacchi, and distinguished members of the subcommittee, thank you for the opportunity to speak with you today. It is truly an honor to speak on an issue that I care deeply about, the evolving landscape of college athletics. As a former women's basketball student athlete, I know firsthand the tremendous and invaluable impact of a prominent student athlete experience. It is not hyperbole to say that an orange basketball changed the trajectory of my life and professional career. College athletics provided me with a pathway to higher education and an opportunity to compete on the Division I level. Nearly 15 years later, I have united in an eight advocacy for optimal student-athlete experiences and served in transformative leadership. I turned my avocation into my vocation. With a background in NCAA governance and compliance, I have served at all three levels of college athletics, a college campus, three Division I conference offices, and the NCAA national office. The Big South Conference includes nine member institutions in three continuous states. That's North Carolina, South Carolina, and Virginia. The Big South Conference sponsors 19 championship sports while providing supreme academic experiences and highly competitive athletics to nearly 3,400 student-athletes. For over 40 years, The Big South Conference has been unwavering in its commitment to fostering the academic, personal, social, athletic, and leadership development of its student athletes. During the 23-24 academic year, the conference achieved a league record of nearly 74% of eligible student athletes earning a 3.0 grade point average or better. Even more impressive, a total of 1,399 student athletes earned a 3.5 grade point average or better. During the 24-25 academic year, our top athletic accomplishments included 18 victories over A4 indoor power conferences in seven different sports, ranked number 18 out of 31 in net rankings in the sport of men's basketball, three notable All-Americans in volleyball, men's and women's track and field. Former UNC Asheville men's tennis player and three-time student athlete player of the year Henry Patton won the 2025 Australia Open men's double in January of 2025 and won the 2024 Wilmington doubles championship of 2024. For the last two decades, the Big South Conference has annually sponsored a leadership conference, which I'm proud to say I am an alum of, that 60 student athletes are able to come and focus on their development as people. As you can see, we are committed to developing the next generation of leaders through meaningful and yet transformational student-athlete experiences. Yet very few, if any, of our student-athletes receive the level of NIL that makes headlines. None of our programs generate a large sum of revenue. All of them depend on the assistance of institutional support to fill those competitive 19 programs we just spoke about. The experience of our members and student athletes is the norm for the majority of student athletes who compete at the Division I level across the United States. One thing we all can agree on is that the college athletic landscape is that for Big South member institutions and similar institutions to continue to provide life-changing experiences, clarity and stability is essential. In the last two years, the NTA and its member institutions have evolved and adopted warranted enhancements focused on meeting the needs of our student-athletes, establishing the core guarantees that I know you all are familiar with. Despite the positive and impactful change made thus far, there are areas that can only be addressed with the leadership of Congress. Those areas are affirming student-athletes or not employees, providing safe harbor from select liability complaints, and preempt state law. As previously noted, significant process has been made surrounding the evolution of athletics, but we are not done. As Chairman Bilirakis' opening statement, as he stated in his opening statement of the March 4, 2025, move in the goalpost, how NIL is shaping college athletics, the absence of preeminent uniform standard has led to a Wild West environment here, where sadly our student athletes are put into a vulnerable position where they can easily be exploited by those who do not have their best interests in mind. As a former student athlete and current commissioner, I want to enable our student athletes to succeed on the field, in the classroom, and financially. We appreciate the introduction of SCORP Act 2025 and commend your aim to bring federal clarity to NIL frameworks. I look forward to working with each member of the committee to ensure that schools such as those in the Big South are able to continue to compete and thrive. Thank you for your visionary leadership and consideration of legislation to ensure student-athletes are winning on and off the field for generations to come. Thank you."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2439.768,
+   "end": 2447.55,
+   "text": "Thank you so very much. Appreciate it. Now we'll ask Mr. Huma, your recognizer, for your five minutes."
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 2449.66,
+   "end": 2731.785,
+   "text": "Good morning, and first I'd like to thank Chairman Guthrie and Bilirakis and ranking members Pallone and Schakowsky for inviting me to testify today. My name is Ramogi Huma. I'm a former UCLA football player and executive director of the NCPA, the National College Players Association. The NCPA has served as a primary advocate in support of NIL laws in over a dozen states and has helped craft state and federal bills seeking broad-based reform. The NCPA is opposed to the SCORE Act. College sports is in crisis, but it's not because of NIL collectives and transfer portals. College sports is in crisis because NCAA sports is a predatory industry that exploits college athletes physically, sexually, and economically. The NCAA and conferences refused to enforce safety standards or impose any consequences for athletic personnel who kill an athlete in a hazardous workout, sexually abuse an athlete, or force an athlete with a concussion back into the same game. Just ask the parents of Calvin Dickey Jr. and Jordan McNair, football players who died preventable deaths at Bucknell University and the University of Maryland, or former San Jose State gymnast Amy LeClair, who along with her teammates survived sexual abuse from their athletic trainer. In surveys, Division I athletic trainers report about 20% of coaches return athletes to play who are deemed medically ineligible, and more than one in four college athletes report being sexually assaulted or harassed by a campus authority figure. The NCPA is advocating that Congress refrain passing any federal legislation that does not mandate the enforcement of safety standards by a third party and other key protections. The SCORE Act does not address these critical issues and is instead modeled heavily after the unjust House versus NCAA settlement. The SCORE Act would exclude college athletes from equal rights under antitrust and labor law. This would prevent unionization, which could otherwise help bring forth key safety protections. The SCORE Act would give the NSA power to ban all athlete pay from colleges. If pay was allowed, it would be optional, and the SCORE Act would directly impose a low athlete compensation cap of 22% instead of the 48 to 50% of guaranteed revenue pro athletes earn thanks to their unions. The SCORAC's 22% cap would yield different maximum compensation amounts from one school to the next. The total athlete payouts could max out at $10 million at Virginia, but $15 million at North Carolina and $20 million at Florida State, for example. Athletes have no way of knowing whether their pay from a university would exceed the compensation limit, which could subject all athletes to that team on that team to punishments. The SCORE Act would permanently eliminate about $2 billion in athlete NIL pay by gutting NIL collectives, which are booster-funded organizations that are labeled associated entities in the SCORE Act. The SCORE Act would allow universities to prohibit athlete pay conducted during athletes' free time if dictated by a school's contract. The SCORE Act would allow the NCAA and conferences to continue to eliminate athlete roster spots and cut entire Olympic sports. The SCORE Act would give the NCAA absolute power to eliminate all transfer freedoms even when athletes are being abused. The SCORE Act is silent on its application of private equity firms if they ultimately operate athletic programs or replace an athletic association. And notably, the athlete compensation and benefits included in the SCORE Act are not a net gain for athletes because these provisions already exist under state NIL laws and NCAA rules. The SCORE Act gives athletes no recourse if a university, conference, or the NCAA breaks the law at the athlete's expense. And just to be clear, the current language in the SCORE Act would hurt college athletes, not help them. Much of this bill chases the myth of creating a level playing field among college athletic programs. And the truth is that there's never been a level playing field. Rich programs and boosters have always spent money to give their athletic programs a competitive advantage. If a level playing field was a goal, the bill would cap coaches' salaries and require schools to share revenue evenly amongst themselves. Instead, the SCORE Act allows the same rich athletic programs and boosters to keep competitive advantages by spending unlimited amounts of money on coaches, recruiting budgets, and lavish facilities. To gain competitive advantage, rich athletic programs and conferences are ruthlessly poaching the most valuable athletic programs from less prominent conferences to gain higher TV revenue and continue their dominance. Congress shouldn't pass legislation to deny college athletes billions of dollars so that the NCAA and conferences can pretend a level playing field exists. Finally, the NCAA is supportive of a transfer structure that's less chaotic, but we point out that the athletes didn't adopt unlimited transfer freedoms and scheduled transfer portals in the middle of the football postseason and spring football. The NCAA did. I look forward to your questions. Thank you."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2736.43,
+   "end": 2744.514,
+   "text": "The gentleman yields back. Now I'll recognize Mr. King for your five minutes of testimony. Thank you again for being here."
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2745.355,
+   "end": 3019.81,
+   "text": "Good morning, Chair Bilirakis, Chair Guthrie, Ranking Member Schakowsky, and Ranking Member Pallone and distinguished members of the subcommittee. On behalf of the Southeastern Conference and its 16 members, Thank you for the opportunity to share my views on these important issues in college athletics today. My name is William King. I'm Associate Commissioner for Legal Affairs and Compliance at the Southeastern Conference. Prior to joining the SEC nearly 10 years ago, I spent 25 years in private law practice where I specialized in representing universities, coaches, and occasionally student athletes in NCAA infractions matters. I represented universities throughout the country, often working to help athletes stay or get back on the field or court to play their sports. Over the past year, I have spent most of my time working with my colleagues to be prepared to successfully implement the exceptional changes in college sports reflected in the House versus NCAA settlement, which includes a new revenue share model between institutions and their student athletes. This implementation must be done in a manner that preserves the attributes that make college sports such a unique and special part of American culture. My one remaining professional goal is to help create a solution that provides stability for college sports, treats all college athletes fairly, and allows schools to continue to sponsor a broad range of sports that create opportunities for athletes to earn college degrees when otherwise they might not have attended college. Timing for this hearing is especially good after the court's approval of the House settlement on Friday night, as the court's decision helps frame the issues for discussion today. I will focus on these remarks on why congressional action is needed now more than ever after the settlement approval to provide stability for the future of college sports. Federal legislation is needed to codify the key elements of the settlement. That's revenue sharing with student-athletes and reasonable NIL regulation. These key tenets are needed in federal legislation because they are not included in and could not be achieved in the House Settlement Agreement. Only Congress can do that. First, we need preemption of state laws governing name, image, and likeness and compensation of college athletes. The current environment in state legislatures has devolved into competitive lawmaking intended to give universities in a particular state meaningful advantages in recruiting and competition, and in some states even prevent enforcement of national rules related to name, image, and likeness. We need a federal law that creates a uniform national standard with meaningful enforcement and preempt state laws that conflict with the federal law. Next, we need liability protection or safe harbor for conduct that complies with the federal law. We do not seek broad antitrust exemption or blanket antitrust immunity. What we seek is more limited than that, protection from lawsuits that challenge conduct and regulations that are consistent with or codified in a federal law passed by Congress. Third, Congress needs to address the issue of college athletes as employees. The SEC athletes we speak with, we have four leadership councils, they tell us they do not want to become employees of their universities. Putting aside their views, which should not be put aside, the financial impact of employee status for college athletes would be devastating, enforce many Division I schools to abandon athletics altogether, while those with greater resources would likely reduce the number of sports they offer or otherwise alter the student athlete experience. We're the only country in the world where elite athletes do not have to choose between education and their sports, but instead can use their athletics ability to receive a college education for free while pursuing their athletic goals at the same time. College athletics programs are the Olympic development program for many sports, and the United States Olympic development model is the envy of many countries. I am concerned this system is at risk if Congress does not act. Now that the settlement has been approved and the transformative model for college athletics is being implemented, even as we meet today, there will never be a better opportunity for Congress to act to provide the structure and stability to ensure the future of college athletics. Thank you for the opportunity to share my views on these topics, and I look forward to a productive discussion today. Thank you."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3020.89,
+   "end": 3027.772,
+   "text": "Thank you, Mr. King. Appreciate it very much. Next, we have Ms. Cozad. You're recognized for five minutes for your opening statement."
+  },
+  {
+   "speaker": "MS. COZAD",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3029.752,
+   "end": 3294.371,
+   "text": "Good morning, Chairman Bilirakis, Ranking Member Schakowsky, and distinguished subcommittee members. My name is Ashley Cozad. I am a former swimming student athlete at the University of North Florida, more simply known as UNF. As a freshman walk-on, I was hopeful of proving myself to my coaches and peers in and out of the pool. Over the course of the five years that I attended UNF, I earned three degrees in athletic scholarship and held numerous leadership positions and advocacy roles. As a freshman, I quickly became involved with the Student-Athlete Advisory Committee, or SAC, and held numerous positions at the institutional, conference, and national level. I was nominated in June of 2022 to serve as the Atlantic Sun Conference Division I SAC representative. After two years of service, I was elected chair of the Division I group for a one-year term. Serving as the collective voice for over 190,000 Division I student athletes changed my perspective on the importance of advocacy and sharing individual stories. Being one of two student athletes that served on the NCAA Division I Board of Directors, I understood how important it was to share both my own perspective in addition to the thoughts and concerns of the student athletes I represent around this nation. Throughout this experience, two continual issues always resurfaced in my conversations, name, image, and likeness, or NIL, and employment. In July of 2021, the NCAA removed their bylaws regulating NIL and ultimately gave student athletes the right to capitalize on their name, image, and likeness. While it is evident that NIL has had positive impacts on student athletes, the lack of transparency and the lack of uniform regulation due to differing state laws has created an unstable environment. In the process of writing my testimony, the House versus NCAA settlement received final approval. This approval will positively change college athletics in numerous areas, including NIL. In addition to allowing schools the option to direct new financial benefits to student athletes, part of the agreement of the settlement is the NIL Clearinghouse. Student athletes will be required to report any NIL deal and or earnings over $600 to the Clearinghouse This will create much needed transparency for institutions and student athletes across Division I. However, the hodgepodge of state laws remains a nightmare for student athletes who are often unsure of what rules apply where and to whom. It is imperative that Congress take action to establish federal guidelines surrounding NIL so that student athletes are on the same playing field across institutions over state lines as to diminish the confusion and competitive advantages created by conflicting state laws. While student athletes are capitalizing on their NIL, the conversation surrounding employment status is routinely discussed. While classifying student-athletes as employees may seem logical because of the time we pour into our sports, it would be incredibly detrimental for the majority of student-athletes. Most institutions would not be able to afford an employee model and would only have the funds to sponsor a football or basketball team. This model would decimate opportunities for athletes like me and thousands of others throughout the country. Congressional action to affirm the non-employee status is vital for preserving the collegiate model and guaranteeing a future for Olympic and non-revenue generating sports. We have entered a new era of collegiate athletics whereby student athletes can benefit from both NIL and revenue sharing from their institutions. These opportunities have both transformed and are continuing to transform the landscape of college sports for the benefits of student athletes. Thank you for giving me the opportunity to testify before you today. I am hopeful that through continuous conversations and collaboration, we can create an environment where student-athletes will not only compete, but thrive."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3296.092,
+   "end": 3349.113,
+   "text": "Thank you, Ms. Kozak. I appreciate it very much. I want to thank all the witnesses today for their testimony, and I'll begin questioning and recognize myself for five minutes. Mr. King, I'd like to start with you. Over the last several years, we've seen the pendulum swing dramatically when it comes to the transfer portal. What began as a mechanism to give student-athletes more flexibility and control over their futures has in many cases created instability both academically and athletically. Does the SCORE Act help provide stability to the transfer portal? And should we consider including a one-time unrestricted, again, I want to emphasize unrestricted transfer rule or other rules in federal legislation?"
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3351.814,
+   "end": 3445.657,
+   "text": "Thank you, Chair Bilirakis. And you certainly picked a timely issue to start with. And your description, I would agree with. is to the current environment. Where the NCAA is now is it is unable to regulate this space. There are unlimited transfers. Some athletes you're seeing transfer three, four times. We'll talk about the educational consequences later. Let's just talk about the competitive first. We need the ability to regulate in this area. Your suggestion of a one-time exception, that's where the NCAA approach was prior to a court injunction that enjoined the rule and opened the door for unlimited transfers. I think that is a good place to start the conversation. I agree with you. In addition to creating a system where there is greater stability in the system, where athletes know who their teammates are going to be and it's not a constant turnover semester after semester, There's definitely an educational component that sometimes is left out of the conversation. We know statistically that transfers, especially multiple transfers, are less likely or will take longer to graduate. And what I've heard directly from athletes myself is they go in the portal, they transfer, and only after they're at their new school do they find out that many of their credits did not go with them. And that also is a setback from the standpoint of the ultimate goal of earning a degree."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3447.613,
+   "end": 3474.688,
+   "text": "Thank you very much. Ms. Montgomery, the SCORE Act has a section codifying core guarantees, which include protections for scholarships and post eligibility degree completion. How does this give student athletes across all sports programs more stability and assurance as they complete their degrees?"
+  },
+  {
+   "speaker": "MS. MONTGOMERY",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 3475.707,
+   "end": 3519.955,
+   "text": "Thank you so much. I think it does exactly that. It provides that guarantee. Student-athletes are no longer looking to see is this an NCAA policy? Is this a state law? Where does this assurance come from? So being able to codify that I do think will assist student-athletes and knowing that it is exactly that, it's a core guarantee. I think furthermore, making sure the student-athletes are well informed. and they're educated. I think that that's one of the issues as Mr. King just alluded to, the burden that is placed on student-athletes currently of not knowing where information is coming from, if it is coming, is it legit, is it accurate. So I think the codification of the already existing and adopted core guarantees will only provide that additional insurance and assurance for student-athletes."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3520.612,
+   "end": 3553.678,
+   "text": "Thank you. Ms. Kozak, as a student athlete in a non-revenue sport like swimming, you have an important viewpoint to our hearing, and thank you so very much for your testimony. Much of the national NIL conversation has focused around football and basketball, as you know, but athletes like you are very much affected. Can you speak on how NIL opportunities and guardrails in the SCORE Act can support student athletes in sports like yours?"
+  },
+  {
+   "speaker": "MS. COZAD",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3554.779,
+   "end": 3583.578,
+   "text": "Thank you for your question. I think guardrails that are level across all sports are imperative, especially when it comes to educating student athletes. Oftentimes we all receive the same education and it just when you talk to one student athlete versus another, one says one rule, one says another, that just creates more confusion across the board. So having the level playing field would benefit all student athletes so that we know what the rules are, whether we're in the state of Florida, the state of Georgia, wherever it may be. Thank you."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3583.638,
+   "end": 3604.961,
+   "text": "Thank you very much. Well, you know what, I've got 25 seconds left. Is there anything else anyone wants to add with regard to that? I will tell you, we want to emphasize, we want to protect the Olympic sports and swimming is definitely one of them. Does anyone else want to make a comment? Yeah, briefly, sir."
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3606.121,
+   "end": 3616.463,
+   "text": "I think that's one area we all agree in, and it needs to be put in the law. The power of schools through the settlement are cutting the sports, not preserving them. So I think that's an area of agreement we should all be able to support."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3616.963,
+   "end": 3625.324,
+   "text": "Thank you, sir. Appreciate it. All right, I'll yield back, and I'll recognize the ranking member of the subcommittee, Ms. Schakowsky, for her five minutes."
+  },
+  {
+   "speaker": "REP. SCHAKOWSKY",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 3627.524,
+   "end": 3690.062,
+   "text": "I want to thank the witnesses for being here. We are talking about a piece of legislation that I have a lot of concern about because I don't think it catches what I feel most about. So the SCORE Act I think is certainly just the beginning. And I want to say once again that the health and safety of the athletes is number one to me. And that seems to me to call on us to do something to make sure that we really do protect our athletes. And so, Mr. Suma, I wanted to ask you what you think we should be doing to make sure that we protect our students."
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3691.184,
+   "end": 3795.935,
+   "text": "Well, thank you very much for that question and your concern and all that you've done for college athletes and advocated for over the last number of years. You know, the NCAA's position is that it has no duty to protect college athletes. You know, if you talk to the parents whose kids either die or abused, they're shocked that NCAA sports does not enforce safety standards. So if they don't do it, who does? And from our perspective, these are institutions that receive federal funds, obviously, as a matter of public policy. We need a referee. We need a third party. Congress can do that. And I'd say we fought very hard for every avenue of protection for our athletes, whether it be an avenue towards collective bargaining, even. But there are athletes that would not necessarily have the same leverage, even if they wanted to start a union. You have athletes dining in community colleges, NAIA, all different levels of schools. So they need protections, too. And it doesn't cost money to not kill someone in a hazardous workout. It takes accountability. It takes people following the rules. So Congress, what we advocate for is to ensure that safety standards, which are abundant, You know, the pro leagues have safety standards, the National Athletic Trainers Association, even the NCAA has great guidelines, none of which are enforced on the college level. We need a mandate that these standards are identified and enforced by a third party, because right now you have a bunch of guidelines the NCAA says, hey, our school's self-police. And the schools, there's no accountability. So the athletic trainers, the coaches, they're really uninformed. And that can create deadly situations. So self-policing is a recipe for disaster. And we don't want to see that. So Congress definitely has a role to play."
+  },
+  {
+   "speaker": "REP. SCHAKOWSKY",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 3797.056,
+   "end": 3804.409,
+   "text": "So do you think there has to be something universal that should be brought into the Congress and into law?"
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3805.15,
+   "end": 3861.774,
+   "text": "Absolutely. For instance, concussion protocols, that should be at every level. From community colleges up to the top, preventing heat illness, death from heat illness, rhabdomyolysis. There are simple solutions. There's just a lot of uninformed people. And so we don't want to see more deaths. This is something that, you know, when our organization started that very year back in 2001, there were three deaths in college football. And actually, as I look at you two ironically, Northwestern in Illinois and two in Florida, Florida and Florida State, all within the same year. A few months later, I testified in this very committee asking Congress to do something. And that didn't happen. A few years ago, I asked for this very committee for Congress to do something. That didn't happen. And since then, and I mentioned Calvin Dickey Jr., he died after all of the information was out there. So a lack of action from Congress will guarantee more deaths. Calvin Dickey Jr. could be alive today if Congress would have acted. And those are the stakes."
+  },
+  {
+   "speaker": "REP. SCHAKOWSKY",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 3863.195,
+   "end": 3881.724,
+   "text": "So let me ask one more question, Mr. Huma. Do you think that athletes should be able to sue in any case the NCA when there are situations."
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3882.625,
+   "end": 3929.799,
+   "text": "Absolutely. Liability, exemption, you know, that's kind of described in this bill is a detriment to athletes. Being able to sue does a number of things. One, it can provide recourse. Some of these athletes have lifelong injuries. You know, a loss of a family member is irreplaceable, but it also works to be punitive as a deterrent as well. And in some cases, like in the Dickey's case and several others, the schools won't even give information. about a child's death to the schools without signing an NDA. The Dickey's have said that even after signing the NDA, that they still don't have information. So suing gives you the ability to have discovery and subpoena power and get information critical for as a parent or surviving family member that you have to be able to try to make sense of something."
+  },
+  {
+   "speaker": "REP. SCHAKOWSKY",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 3930.799,
+   "end": 3934.88,
+   "text": "Great. Until my time is up, I yield back. Thank you for your testimony."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3935.442,
+   "end": 3947.427,
+   "text": "I thank the General Lady. Now I yield five minutes to Ms. Harshberger, who's wearing her Tennessee orange today. I yield you five minutes for questioning."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 3947.707,
+   "end": 3974.852,
+   "text": "Okay. Thank you, Mr. Chairman. Thank you to the witnesses for being here today. You got to represent if you're SEC, so that's what I'm doing. I'll start with you, Mr. King. You hear stories about shady agents pretending to be college athletes on the phone or cases where star quarterbacks get bad advice, they lose out on great NIL deals. How do you see agent registration changing the landscape for college athletes?"
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3977.613,
+   "end": 4043.061,
+   "text": "Thank you for the question. It is an area that I hear anecdotally from our campuses that when they from time to time see a contract that an athlete will share with them, ask for their input, some pretty unscrupulous practices, the agents trying to take advantage. So, absolutely I agree that this is an area where regulation is needed. The discussion draft provides for that. The real solution, however, lies in the process for discipline and consequences to encourage agents to not even engage in that conduct to begin with, to not take advantage. And then I think as part of registration process, I think in the past it has been difficult, but to have meaningful criteria that must be met, not too much, but that some general showing of aptitude to represent athletes in these matters, and then when they take advantage of them to have Very meaningful consequences."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 4043.181,
+   "end": 4064.265,
+   "text": "Okay, thank you, sir. Ms. Montgomery, I read that Judge Wilkins said herself that the House settlement is still open to antitrust issues. Do you anticipate that colleges and universities could be the subject of such lawsuits, and do you think there's room for liability protections for schools as well? Thank you so much for the question."
+  },
+  {
+   "speaker": "MS. MONTGOMERY",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4064.905,
+   "end": 4109.244,
+   "text": "You're exactly right. Even with the health settlement being recently approved, not only, not even a week ago, tomorrow, we've already seen some concerns that have been voiced with regards to challenging some of the aspects. One specifically is Title IX, which we know that that's an area continued to be of concern. Albeit, I think it goes back to not complete. liability protections, but there are some areas that I think would be appropriate so that the NCAA, its member institutions, as a national organization, has an opportunity to not only create but enforce rules to not prohibit or restrict student-athletes, but more so to protect. But to answer your question in short, I do see that there will continue to be some areas of liability and or litigation."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 4109.264,
+   "end": 4132.272,
+   "text": "Yes, very good. I'm going to continue with you, ma'am. As a former student-athlete and now Commissioner of the Big South Conference, you go girl, okay? I'd love to know your thoughts on the future of these agreements between schools and student-athletes, and do you think these revenue sharing agreements will bring stability to college athletic rosters? Yes, and thank you for the question again."
+  },
+  {
+   "speaker": "MS. MONTGOMERY",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4132.572,
+   "end": 4172.109,
+   "text": "I do think that it will bring a level of stability That is one of the reasons and specifically member institutions of the Big South Conference, not all nine of us are opting in to those opportunities for various reasons, but of the four who have decided to opt in thus far, that's one of the primary reasons. It's being able to bring in some of those collective actions, some of those opportunities that we've seen previously in-house to make sure there is no nefarious activity going on, student-athletes aren't being promised things that an institution will not be able to commit to, So I think with contracts and with more institution and student-athlete engagements and agreements there will bring a level of stability."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 4172.229,
+   "end": 4189.602,
+   "text": "Okay. You talked about Title IX. It doesn't appear the legislation addresses the topic of Title IX. Aren't there pending or expected Title IX lawsuits related to the topic of NIL? And should Congress address these questions as we develop a national solution?"
+  },
+  {
+   "speaker": "MS. MONTGOMERY",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4190.222,
+   "end": 4214.917,
+   "text": "Yes, as a former women's basketball student athlete who I've benefited tremendously from Title IX. I think this is an area that we as leaders both within our association as well as the leaders of Congress should continue to give a significant amount of attention to. Obviously we're only a week out so there's still a lot of questions about the application and the implications of Title IX, but I would 100% support continued attention given to this area."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 4215.518,
+   "end": 4226.72,
+   "text": "Thank you, ma'am. Mr. King, I've got about 30 seconds left. Can you talk to us about the financial viability of SEC athletic programs and the difference between revenue and non-revenue programs?"
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4230.262,
+   "end": 4295.912,
+   "text": "Absolutely. So, generally speaking, there are two sports that generate the vast majority of the revenue. No surprise there, football and men's basketball. And the funds from those sports are used to support the other sports. In our conference now, obviously we are fortunate to be in the position that we're in, but I hear regularly from our people on campus just how difficult it is to try to make everything work in this current environment, in many ways unregulated, and that with the additional expenses from the settlement, which we're very glad the settlement was approved, look forward to implementing it, that that job will become even more difficult. And we've already alluded to this, that there have been and will be difficult decisions to make. If we are unable to get some certainty in some areas through federal legislation, those decisions will expand and be even more difficult."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 4296.553,
+   "end": 4299.155,
+   "text": "Okay, thank you, sir. My time is up, so I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 4299.735,
+   "end": 4307.463,
+   "text": "Thank you. Appreciate it very much. Now I yield five minutes to Mr. Soto from the great state of Florida. You're recognized, sir."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 4307.703,
+   "end": 4370.444,
+   "text": "Thank you, Mr. Chairman, and it's a great time to congratulate the Gators once again on a basketball national championship. We know we, as Americans, love college sports. That's why we're here. That's why we're all so passionate about this. We also know it's a huge business, which is why in Alston v. NCAA, no one was surprised that There was a unanimous decision regarding antitrust and making sure that students have economic rights, that the financial straitjacket is lifted. We also see in all major professional sports leagues, they have players unions. All Americans have a First Amendment right to form a union. All Americans also have a right to representation by an agent. And our college athletes deserve those same rights Mr. Chairman, would you mind, since it's a discussion draft, yielding to a question about college players' unions? Just because there's not a lot of information in Section 8, does this discussion draft ban college players' unions or does it just simply regulate them?"
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 4370.925,
+   "end": 4382.955,
+   "text": "This particular discussion draft does not. We don't have jurisdiction. So this is clearly E&C jurisdiction as far as this draft is concerned."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 4383.288,
+   "end": 4396.536,
+   "text": "Okay, thank you. Yeah, just because it's kind of general in Section 8 right now. And then the only other question, does it regulate transfer portal in any way? I didn't see anything in there, but I've heard some of the witnesses talk about it."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 4399.338,
+   "end": 4412.477,
+   "text": "Yeah, yeah. Well, at this particular time, it allows the creation of rules with regard to transfer portals. I have some suggestions and I'd be happy to talk to you. about that as well, Mr. Soto."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 4412.857,
+   "end": 4439.728,
+   "text": "I'm sure we all have opinions about the transfer part. Absolutely. That's not a shock. Thank you, Mr. Chairman, for yielding. That was very helpful. Mr. Hume, you had mentioned in your testimony you thought that because it exempts from labor laws our college sports that it would violate unions. Can you go into that or prevent unions? Can you go into that a little more even though some of that may be beyond the committee's jurisdiction?"
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4440.261,
+   "end": 4464.425,
+   "text": "Sure. So the draft states that college athletes would not be defined as employees under any federal law. That includes the National Labor Relations Act. That's a federal law. And the right to organize falls under that law. So if college athletes are not employees under any federal law, that would capture the National Labor Relations Act as well. Therefore, they would have no rights to organize or collectively bargain."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 4465.233,
+   "end": 4477.703,
+   "text": "And so even beyond that, there still might be a First Amendment issue with this legislation because the right to unionize is protected by the First Amendment. So what could that mean as far as trying to resolve this issue?"
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4478.673,
+   "end": 4514.37,
+   "text": "Well, I think, in general, honestly, college athletes deserve equal rights under the law. We're not asking for favors from Congress. We're just asking that Congress allow athletes to have equal rights. And we believe that, currently, college athletes would qualify. Depending on their situation, we focused our organization. Football and basketball, in our opinion, clearly fall under the National Labor Relations Act right to organize. They would be employees and then have the right to organize. So in a sense, you know, our North Star is to ensure that college athletes are treated equally under the law, the same law that governs every other American, including labor law."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 4515.571,
+   "end": 4539.375,
+   "text": "And we're all concerned about safety. We heard our ranking member talk about that, as well as a lot of other college leagues that aren't the big revenue makers, but are absolutely essential to to college sports, what do you think are some of the ways we can protect some of the, beyond college football and men's and women's basketball, some of the other sports that are so important for college life?"
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4540.292,
+   "end": 4569.891,
+   "text": "It's gonna take Congress. It's gonna take a mandate from Congress. You know, we've had a lot of experience going state to state, trying health and safety, trying NIL. NIL catches on, the economics always catch on, the states love to compete. But unfortunately, when it comes to health and safety standards, they don't compete. And recruits aren't very aware about the differences in life and death situations or what it would mean from state to state. That's gonna take Congress. And athletes from community college on up, from non-revenue sports to revenue sports, they all deserve the same protections."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 4571.171,
+   "end": 4584.282,
+   "text": "Ms. Cozette, welcome. We're always happy to have a Floridian here. There's a lot of us on this committee. How important is it for you that we make sure there is some revenue sharing so all these sports that are currently in existence get to continue onward?"
+  },
+  {
+   "speaker": "MS. COZAD",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4585.523,
+   "end": 4609.659,
+   "text": "Thank you for your question. It is so important because if we go to an employee model, I wouldn't be here. There would not be any more non-revenue generating sports. the protections surrounding Olympic sports would be, we need protections for Olympic sports. You would not see NCAA college athletes representing us for Team USA. So it is imperative. Thank you."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 4609.859,
+   "end": 4611.84,
+   "text": "Well, thanks so much. I appreciate it and I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 4614.56,
+   "end": 4619.801,
+   "text": "The gentleman yields back and now I recognize Mr. Frye from the great state of South Carolina."
+  },
+  {
+   "speaker": "REP. FRY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 4620.561,
+   "end": 4732.851,
+   "text": "Thank you, Mr. Chairman. Thank you to the witnesses for being here. You know, I'm struck, obviously, with the NCAA versus House settlement. I mean, I think that clarifies certain things, but I think it also leaves intentionally vague the future of college sports and where we're going to go. What we've seen throughout the country are states carving out specific protections for their in-state schools. And as our student-athlete has talked about, it becomes an untenable situation. an unmanageable situation on how we go about governing or playing college sports when you don't know the legal framework with a 50-state patchwork of laws. And so Congress, I think, has authority here. I also worry a little bit too about how much that authority goes. There's a framework, I think, that Congress has a role in, but do we go too far? I think those are questions that I still have in my mind, both about this discussion draft and also Congress's role in this. You don't want to go too far and create more problems than you solve. But I think we're on the right track. I think this committee, I think the Judiciary Committee has a unique role here, and of course Ed and Labor as well. Mr. King, I want to discuss just briefly the settlement and the litigation. The NCAA and conferences have the ability to govern college athletes, but it's been diminished. You can't create rules. You can't enforce the rules. that you create. We have heard the term Wild West a lot by folks at this table and in other hearings too. Can you explain the SEC's ability to regulate and govern its member institutions, particularly on matters related to NIL, just briefly?"
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4735.791,
+   "end": 4831.815,
+   "text": "Thank you for the question. And I guess we'll kind of start where you started is that there needs to, In order to have national competitions, you need to have uniform standards nationally. And as a reminder, naming image and likeness started in state legislatures. It did not start with an NCAA rule. The NCAA rules had prohibited before, then state legislatures got involved. And once it became a state law question rather than a governing association question, then the ability to govern nationally Obviously it's impacted, and as we've seen, the state lawmaking in this area in particular has become a competitive endeavor where it's, some call it a race to the bottom, with each state legislature trying to give its universities some type of leg up. So it has, this approach has severely limited the ability of anyone to regulate, including the SEC, and is, highlighted the need for preemption. And you mentioned the House settlement. The fact that there is a structure coming out of this settlement that was negotiated by the leading plaintiffs antitrust lawyers in the nation, was approved by the court as fair, reasonable, and adequate, that provides revenue share of 22% of certain revenues on a national average, which would be over $20 million per year in year one, and it'll go up every year."
+  },
+  {
+   "speaker": "REP. FRY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 4832.396,
+   "end": 4866.513,
+   "text": "Mr. King, and I hate to, I'm gonna cut you off, I've got a ton of questions here, so I want to bounce around if that's okay. Mr. Huma, you brought a case to the NLRB on behalf of USC football players to have them deemed employees, but you quickly withdrew that case, possibly because of a change in administrations. So I'm curious a little bit, do you now agree that the best, and you've said that some of the things within the House lawsuit, do you agree that some of those, from that settlement, is it important to codify some of those settlement terms in a future bill?"
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4868.094,
+   "end": 4871.897,
+   "text": "Yes, and thanks for that question. Actually, it's also through the lens of state laws."
+  },
+  {
+   "speaker": "REP. FRY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 4872.197,
+   "end": 4899.773,
+   "text": "Well, let me ask you this, too. So I'm a little bit perplexed because you also called the settlement terrible, despite it including things that you've long advocated for, like revenue sharing and extended health benefits. So I'm a little bit I mean, is this just about unionization? I mean, is this ultimately what your goal is? Because we've heard from our student-athlete today, but we've also heard from several other student-athletes, they don't want employee status and they don't want unionization. So why are you pushing something that student-athletes don't want?"
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4900.237,
+   "end": 4938.11,
+   "text": "So the settlement in terms through the lens of state law, the settlement actually reduces freedoms for athletes. It imposes caps on direct compensation. The state laws already, many, many states allow that already. The steps that are good about the settlement is the NCAA admitted college athletes should be paid and schools admitted they should be paid. That was what we were referring to. The state laws are really important to hold the door open, whereas the settlement tries to shut the door on NIL Collective's $2 billion and cap at a low percentage optional compensation paid to college athletes. Those are some of the reasons why we oppose the settlement, including cutting 5,000 rosters across Division I sports."
+  },
+  {
+   "speaker": "REP. FRY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 4938.81,
+   "end": 4967.038,
+   "text": "Thank you. I see my time has unfortunately expired because I have a ton more questions, but Mr. Chairman, thank you for the time, and I do hope that as we discuss the discussion draft, And as we move forward between all three committees of jurisdiction, that we're inclusive of members, that we're making sure that Congress is taking the right approach, that we're not overreacting to a problem, and that we have significant buy-in from all the members that serve on all the different committees. But I appreciate that and I yield back. Agreed."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 4967.399,
+   "end": 4975.865,
+   "text": "The gentleman yields back. Now we'll ask Mr. Mullen to go ahead and proceed with his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_22",
+   "confidence": "medium",
+   "start": 4977.188,
+   "end": 5088.39,
+   "text": "Thank you Mr. Chairman and thank you to our witnesses for being here today. There is no denying that the college sports landscape is shifting rapidly. The amount of money flowing through this ecosystem from media deals to NIL agreements is staggering. But for all the talk about stabilizing the system, I think we should be asking stabilizing for whom? Because from where I sit a lot of what's happening right now, conference realignments, Rush rule changes and patchwork policies seems to prioritize institutions and revenue over the athletes themselves. We've seen conferences chase bigger media deals at the expense of athletes who now have to fly across the country just to compete in a conference game. That may make sense on a spreadsheet, but does it make sense for a 19-year-old balancing practice, travel, and a full course load? I'm concerned that the SCORE Act, as drafted proposes a framework that is more focused on regulatory certainty for schools and on protections for college athletes. It caps how much athletes can earn, carves them out of labor protections, gives broad enforcement powers to the NCAA, the athletic conferences, and this new college sports commission that has been created to administer the financial parts of the recent settlement. but it doesn't include clear enforceable standards when it comes to healthcare, safety, or operational fairness and transparency. So my question, Mr. Huma, in your testimony, you point to several real risks athletes face. Medical bills, for example, after injuries, lack of recourse and abusive situations, and a little protection when bad actors enter the picture. So what tools do athletes currently have to protect themselves when things go wrong? And would the SCORE Act take any of those things away or give athletes due process in such instances?"
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5088.41,
+   "end": 5167.886,
+   "text": "Well, thank you for that question. The SCORE Act does nothing to advance athletes' positions in those situations. There's no enforcement whatsoever. And I think the enforcement of anything that Congress looks at to protect athletes, there needs to be third-party enforcement. I've helped athletes in situations where their schools were supposed to provide medical coverage, they're still stuck with the bill, but they have the athletes behind closed doors. There's a big power dynamic, right? And they're dangling their scholarship and telling them to look the other way. Or if they're trying to medically retire, but the schools are putting extra conditions on them, and they aren't supposed to be allowable. And you have, right now, even the broader sense, this whole settlement, We mentioned the state NIL laws. Just taking the Big Ten alone. Ten of the schools fall under states with NIL laws that don't even allow their schools to comply with the House settlement. They would be breaking their own state law. And now you have conferences trying to strong arm the schools to force them to break state NIL laws. It's been reported throughout the media. to break the law. So if they're willing to break the law of state lawmakers, Congress needs to consider who they're dealing with. They're dealing with schools and conferences that are increasingly engaging in lawless activities. So it needs to be very sound enforcement from a third party, not the schools, not the NCAA."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_22",
+   "confidence": "medium",
+   "start": 5169.827,
+   "end": 5215.762,
+   "text": "Thank you for that. So the SCORE Act includes a requirement that agents register with athletic associations, but a name on a list doesn't necessarily protect a student from a predatory contract or a bad actor with hidden conflicts of interest. Similarly, while the College Sports Commission created by the House Settlement will monitor NIL deals, it's not set up to protect students from predatory practices. If we're serious about protecting these young athletes, especially those with little support at home, we need to do more than just track who's in the room or how much the deal is worth. We need to make sure someone is looking out for the athletes. So with my minute left here, Mr. Huma, what kinds of guardrails should Congress be thinking about to ensure college athletes aren't being pressured or misled by the people around them?"
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5216.4,
+   "end": 5264.022,
+   "text": "Well, I think there's definitely a need for an agent certification program. Congress can do that. It needs to be completely independent from the NCAA, the conferences, and the colleges. Those are the very entities that never wanted athletes to have agents in the first place. And under the House settlement, kind of enshrines a complete conflict of interest that allows the schools to serve as exclusive agents for the athletes, if you can believe it. So the athletes are supposed to negotiate with schools' NIL deals, yet the schools can pressure the athletes into granting them the power to be the exclusive agent. So you can see where that goes. Huge conflicts of interest. It needs to be a third party. Similar to the NFLPA, the NBPA, they certify agents because they have the best interests of the athletes and not so much the leagues."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_22",
+   "confidence": "medium",
+   "start": 5265.703,
+   "end": 5267.924,
+   "text": "Appreciate that, sir. With that, I'll yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5271.005,
+   "end": 5276.85,
+   "text": "The gentleman yields back. Now I'll recognize Mr. Goldman for his five minutes. Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 5277.07,
+   "end": 5292.762,
+   "text": "Thank you to all the panelists here today. Ms. Montgomery, thank you for your very good testimony. I'm interested in digging a little deeper in the Big South. How many of your student athletes receive NIL money?"
+  },
+  {
+   "speaker": "MS. MONTGOMERY",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5294.304,
+   "end": 5303.286,
+   "text": "I would say this past academic year. out of our 3,400, I would say maybe five to 600 student athletes in some level of NIL opportunities."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 5303.306,
+   "end": 5305.708,
+   "text": "Do you know what the largest NIL payment was?"
+  },
+  {
+   "speaker": "MS. MONTGOMERY",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5307.33,
+   "end": 5311.634,
+   "text": "And this is anecdotal, but I would say around the 17 to 18,000."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 5312.654,
+   "end": 5318.6,
+   "text": "17 or 18,000 to play. And was that only in football, I assume?"
+  },
+  {
+   "speaker": "MS. MONTGOMERY",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5319.369,
+   "end": 5330.391,
+   "text": "Specifically basketball, the Big South, yes, Big South Conference. We do have two football member playing institutions. We're in a great partnership with Ohio Valley Conference, but basketball would be the sport I'm alluding to."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 5330.671,
+   "end": 5345.855,
+   "text": "Okay, so several hundred students receiving thousands of dollars to play basketball. And so NCAA has oversight over you all? Correct. What services do they provide? What does the NCAA do for the Big South?"
+  },
+  {
+   "speaker": "MS. MONTGOMERY",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5345.875,
+   "end": 5377.209,
+   "text": "So following student athletes being able to receive name, image, and likeness opportunities. The education, obviously, was their information as it relates to student-athletes being informed. I think the NCAA does a really good job of supporting that. From a conference perspective, we do the best that we can, but as we know, student-athletes receive information differently. Also, from an engagement perspective, obviously, that's something that is continuous on the dockets and the agendas of commissioners. and industry leaders, but I would say for the most part, it is definitely the education piece."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 5377.59,
+   "end": 5381.833,
+   "text": "When you played, did you receive NIO money? I did not. What did you receive?"
+  },
+  {
+   "speaker": "MS. MONTGOMERY",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5383.774,
+   "end": 5386.376,
+   "text": "I received a full scholarship."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 5387.297,
+   "end": 5388.318,
+   "text": "Great education, huh?"
+  },
+  {
+   "speaker": "MS. MONTGOMERY",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5388.378,
+   "end": 5407.289,
+   "text": "I did see great education, but I will say I was a transfer student athlete. So when I was at the University of Memphis, I did receive what I'll call additional benefits outside of my scholarship, and this was just a part of our package, if you will. When I came to Cardinal Webb University, that was a slight difference, but it was essentially my scholarship."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 5407.309,
+   "end": 5409.231,
+   "text": "So you were in the portal before the portal was cool?"
+  },
+  {
+   "speaker": "MS. MONTGOMERY",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5410.773,
+   "end": 5441.327,
+   "text": "Do we have time for that? I say that respectfully, and I just won't go down a rabbit hole, but when I transferred, that was essentially my foot into the door of NCAA. I could not believe for the life of me as a women's basketball student athlete, I had to sit out. whereas there were 83 other sports at that time that did not have to sit out. It was at that point I was implored to understand my student-athlete experience outside of the classroom, off the court. What is this NTA? What are these bylaws that I'm governed by? We've seen that change, but there was no portal when I transferred."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 5441.468,
+   "end": 5442.909,
+   "text": "I understand you did have to sit out a year."
+  },
+  {
+   "speaker": "MS. MONTGOMERY",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5443.089,
+   "end": 5444.29,
+   "text": "I did serve a year in residence."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 5444.43,
+   "end": 5449.275,
+   "text": "Great point. Thank you very much. Thanks for being here. Mr. Umesh, should athletes unionize?"
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5450.099,
+   "end": 5488.677,
+   "text": "I think they said the option. You know, I think it varies on their preference from school to school, situation to situation. There's some schools that, you know, and I'll say, you know, obviously in terms of leverage, the higher revenue athletes might have more leverage. But even Grambling State, you know, not necessarily a higher revenue school, several years ago, the athletes had real issues on safety standards. And they threatened to boycott and everything else. You know, obviously there were things that beyond money they needed to have addressed. And so I think it needs to be an option, an avenue that they have a choice to pursue, just like every other American in similar situations."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 5489.017,
+   "end": 5491.799,
+   "text": "Should we ban agents from representing student athletes?"
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5491.859,
+   "end": 5518.282,
+   "text": "Not at all. Not at all. Agents. It's really important. One reason why college sports has evolved this way is because athletes have never had proper representation. It was banned. I mean, murderers have representation. you know, in this country. They have the right to representation, but you have 17-year-olds coming from homes that, you know, they may not have had a college degree in the house, and they're having to negotiate or just take whatever a multi-billion dollar industry gives them."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 5518.302,
+   "end": 5530.606,
+   "text": "But you certainly agree that there's some people taking advantage of these student-athletes who are acting as agents. Absolutely. Okay, thank you. Mr. King, SEC, do you know what percentage of student-athletes receive NIL funds?"
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5533.665,
+   "end": 5539.088,
+   "text": "I do not know the percentage. I would think it would be higher than five or 600."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 5539.368,
+   "end": 5548.893,
+   "text": "Well, let's put it this way. 90%, 80%, 90% of the college football athletes in the SEC, do they receive NIL funds? You know, rough estimate?"
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5549.093,
+   "end": 5555.036,
+   "text": "Yeah, I don't have a rough estimate, but I would not be surprised if the number you quoted is accurate."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 5555.056,
+   "end": 5558.838,
+   "text": "You know what the largest payment is to one individual athlete?"
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5559.498,
+   "end": 5565.586,
+   "text": "I do not. The agreements are not reported to the conference office. Right now, they're not reported anywhere."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 5565.606,
+   "end": 5567.987,
+   "text": "And overall, was the NCAA due for the SEC?"
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5569.667,
+   "end": 5577.43,
+   "text": "It certainly provides structure. It provides excellent championships. It's provided oversight."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 5578.13,
+   "end": 5580.171,
+   "text": "Excellent revenue-producing championships?"
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5581.852,
+   "end": 5595.209,
+   "text": "Some, not all. And also, obviously, enforcement and rulemaking. But with the House settlement, Issues related to that will be handled differently as part of the College Sports Commission."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 5595.249,
+   "end": 5599.914,
+   "text": "Like Mr. Frey, I have many more questions, but my time is over. I yield the rest of my time. Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5601.436,
+   "end": 5608.563,
+   "text": "Thank you. Appreciate it. Now I recognize Representative Dingell from the great state of Michigan, and you're recognized for five minutes for your questioning."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 5609.003,
+   "end": 5916.667,
+   "text": "Thank you, Mr. Chair, and thank you to the witnesses for being here today to speak on I know some people don't think this is a critical issue, but for where all of us are, it is. Especially as the House settlement was approved just last week, formalizing a new era and college sports. College sports are the lifeblood of so many communities across the nation, and they sure are in Michigan. I'm proud to represent both the University of Michigan, yes, go blue, and Eastern Michigan University, two very different schools with very different athletic programs. I've seen firsthand how these programs can inspire, educate, and uplift college athletes. And I've also seen how some of this may endanger athletics at smaller schools and a broader range of college sports across athletic departments. Many now say college athletics are becoming indistinguishable from professional sports. While this may be true for a small number of athletes at a few schools, it doesn't reflect the reality. for most athletes. And people are asking, why do we need federal rules? Shouldn't we just let the House case play out or the House settlement play out? As you all have pointed out today, states are already considering laws that will distort the system and risk the promise of fairness and creating what I worry about, a race to the bottom. We need a national framework with clear and real enforcement mechanisms. We must stay focused on protecting the athletes themselves, supporting the educational opportunities and programs they value, preserve the broad range of sports that colleges offer, and upholding the spirit of what college athletics has been, is, and should continue to be across the country. I know I'm naive, but I want college athletics to be college athletics. As we look ahead, Title IX must be front and center. We cannot allow new compensation models to widen the gap between men's and women's sports. That's why gender equity and strong protections must be built into any federal framework. For most Power Four schools, about 90% of the total athletic revenue comes from football and basketball men's teams. That revenue isn't just supporting those teams, it's supporting the rest of the athletic departments. At the University of Michigan, for instance, this revenue helps to support 27 other varsity sports. their training programs, the facilities, and the opportunities they provide to athletes, including all the non-revenue sports that have produced Olympians like Michael Phelps, Tom Dolan, and Greg Meyer. These non-revenue and Olympic sports face uncertainty and possible like they may not be. And we don't realize in this country that the way that our Olympians get training is through this. We don't support them in other ways. And let's not forget that while there are approximately 70 powerful institutions that generate major revenue in the football and men's basketball programs, there are more than a thousand other schools that offer college sports that don't. Across all the divisions, there are 500,000 college athletes and less than 2% of college athletes ever become professional. College athletics are not just pipelines to the pros for a lucky few. College athletics are supposed to be pathways for a good education, degrees, leadership, and lifelong opportunity. And that's why federal legislation must include real athlete representation for both revenue and non-revenue sports from large and small schools. Athletes must have a voice in the decisions that affect their futures, and they need protections around issues like medical coverage for serious long-term injuries, academic support, and how they are going to get to fight for what's good for them. We must also bring increased transparency and accountability to third-party affiliates, like collectives and boosters. Their activities should be reported, regulated, and aligned with fairness and equity, not market manipulation. And as we consider any kind of antitrust exemption, we must ensure it's narrow and justified. The goal here is to preserve athletes' rights and ensure the long-term viability of college sports. This is a pivotal moment. We have the chance to build a system that reflects the full diversity of college athletics and protects what makes it so special. It means ensuring athletes are supported, not exploited. It means preserving Olympic sports. It means honoring Title IX. And we owe it to the athletes to get right. And I'm out of time, Mr. Chairman, so I have about 1,000 questions I'll submit for the record."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5917.672,
+   "end": 5926.221,
+   "text": "Thank you. I appreciate the gentlelady yields back now recognize representative Evans from the great state of Colorado. You're recognized for five minutes."
+  },
+  {
+   "speaker": "REP. EVANS",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5927.183,
+   "end": 5963.113,
+   "text": "Thank you, Mr. Chairman ranking member and of course thank you to the witnesses for coming. Mr. King just wanted to lead off with a question to you. In this conversation, some folks have proposed the creation of a federal self-regulatory organization or some other sort of independent body to oversee college sports, including NIL. So just curious in your view, do you think this is necessary or unnecessary? What mechanisms are already in place? And how do we ensure fair play and athletic protection, athlete protection, without creating a new layer of bureaucracy? Or do you think we need a new layer of bureaucracy in this space?"
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5964.974,
+   "end": 6023.323,
+   "text": "Thank you for the question. And it's certainly one that's been front of mind over the past few months. I do not think that we need a federally created commission. You've heard talk about the College Sports Commission, which arises out of the House settlement. Now that it's approved, it is actually in existence and up and running. And the way it is structured is it will handle the regulation implementation of the settlement around revenue share, around review of NIL agreements other than with the university to try to weed out or identify, pay for play or fake NIL. And so I believe that structure will serve its role well in that area. It will have a separate enforcement arm, it will be not an additional layer of bureaucracy. We don't need that. It will be a new approach to these issues related to the House settlement."
+  },
+  {
+   "speaker": "REP. EVANS",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6024.524,
+   "end": 6083.692,
+   "text": "Thank you and kind of following up on that in a previous career I was a cop which meant that I worked with a lot of bail recovery agents and once I became a supervisor and had to kind of sort out these things on the streets from my perspective as a police officer, a police sergeant, I learned there's actually in my state there's bail bondsmen and bail recovery agents. The bondsmen have to be registered. The agents don't. And so I kind of use that as an analysis to how do we have the appropriate level of regulation in this space for agents that are representing student athletes to make sure that they're doing the right things. And we don't have a Wild West situation that's going on, which unfortunately, sometimes I saw in the unregulated component of interacting with bail recovery agents in my state. So I know we've talked about it a little bit. Can you just talk about how the previous bodies you've discussed would have the ability to have that appropriate regulation to make sure that we're taking care of our student athletes without an additional layer of bureaucracy?"
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 6085.753,
+   "end": 6086.654,
+   "text": "Yeah, thank you."
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6087.855,
+   "end": 6142.323,
+   "text": "I think we've all talked about that there is absolutely a need for meaningful regulation of agents as a way to protect student athletes. given where we are in college athletics now, the question of whether athletes need agents or not, that's gone. We all agree that they should have the right to have that representation and that we need to know who they are, we need to know that they meet minimum qualifications, and then we need to know when they don't fulfill their professional obligations to their clients, we need to know that so that they can be the appropriate consequences. And the draft discussion provides a mechanism to at least require them to identify themselves, but I think that's a conversation that needs to continue to the next level to the issues you raised about how do we most efficiently, effectively regulate with the least amount of bureaucracy."
+  },
+  {
+   "speaker": "REP. EVANS",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6143.273,
+   "end": 6170.689,
+   "text": "Thank you and switching to Miss Cozad. Student athlete, we wanna make sure that student athletes are at the table, that your voices are heard when we're having these conversations about the sports because ultimately you all are the central focus of this whole conversation. So can you just share a little bit more about how you were able to make an impact in this space as a student athlete, especially when you were serving on a board in the NCAA?"
+  },
+  {
+   "speaker": "MS. COZAD",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6172.099,
+   "end": 6223.339,
+   "text": "For sure, thank you for that question. I served on the Division I Board of Directors for a one-year term. I actually rolled off like 10 days ago. And before that, I served on three separate NCAA committees. A majority of NCAA committees have student-athlete representation. And as we speak right now, the NCAA is undergoing governance structure changes that will increase student-athlete representation in the future. During my time, my biggest goal was to advocate for student-athletes, making the House settlement digestible for your everyday student-athlete that is not an attorney and that does not understand the weeds of all the specific pieces. And that was something that I really, really pushed for back in October in our in-person meeting when student-athletes were scared of what was happening within the House settlement and we wanted to make it as digestible and understandable as possible. Thank you."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 6224.04,
+   "end": 6230.163,
+   "text": "Got it. Thank you. Yield back, Chairman. The gentleman yields back now. I recognize Ms. Trahan for her five minutes of questioning."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 6230.939,
+   "end": 6264.288,
+   "text": "Thank you, Mr. Chairman. I also want to thank you for emphasizing that this is a discussion draft. I look forward to getting on your calendar and working with you to ensure that this legislation is bipartisan. Thank you. Ms. Cozad, when fans went to your meets, who were they cheering for? Sharon, for your coach, your university president, your conference commissioner, or do you believe it was you and your teammates?"
+  },
+  {
+   "speaker": "MS. COZAD",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6266.049,
+   "end": 6278.851,
+   "text": "Hi, thank you for that question. I definitely feel it was for me and my teammates being from a non-revenue generating sport. The fans was my mom and my family members, and those were the people there watching this."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 6280.272,
+   "end": 6328.796,
+   "text": "I believe you're right. And I want to thank you for answering the question and for being on the panel. And look, I ask that question because too often in this conversation, we lose sight of who actually drives the value, the fans, the excitement of college sports. It's not the coaches, it's not the administrators. It's the athletes. Mr. Huma, I'd like for you to indulge me for a moment. I'm going to describe a few provisions of this bill and I would love for you to tell me in your expert opinion whether each one strengthens or restricts the rights of college athletes. You can simply respond with strengthen or restrict so we get through it. First, a blanket antitrust exemption for the NCAA in conferences that eliminates athletes' ability to sue over eligibility, NIL, and compensation rules."
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6329.556,
+   "end": 6330.037,
+   "text": "Restricts."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 6330.857,
+   "end": 6338.18,
+   "text": "A provision banning college athletes from ever being permitted to collectively bargain regardless of their sport or the revenue they generate."
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6338.7,
+   "end": 6339.12,
+   "text": "Restricts."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 6340.2,
+   "end": 6353.668,
+   "text": "Language allowing schools or the NCAA to block NIL deals that conflict with existing contracts. A preemption of all state NIL laws, even those that currently expand and protect athletes' rights."
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6354.528,
+   "end": 6354.968,
+   "text": "Restricts."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 6355.829,
+   "end": 6377.12,
+   "text": "Thank you, Mr. Huma. So, from what I'm hearing, this bill imposes significant new restrictions on college athletes, but let's look at what, if anything, it gives them in return. Mr. Huma, in your reading of the legislation, does it strengthen Title IX enforcement to ensure more women can play college sports or ensure that they benefit fairly from the House settlement?"
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6377.54,
+   "end": 6377.66,
+   "text": "No."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 6378.548,
+   "end": 6390.292,
+   "text": "Does it include any provisions to help international athletes, like Alex Condon, who helped lead the chairman's beloved Florida Gators to a men's basketball title this year access their NIL rights?"
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6390.733,
+   "end": 6390.953,
+   "text": "No."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 6392.293,
+   "end": 6403.518,
+   "text": "So I just want to get this straight. This committee is considering a bill that would constrain or roll back athlete rights, block further progress, and give them little in return?"
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6404.278,
+   "end": 6404.658,
+   "text": "Correct."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 6408.909,
+   "end": 6433.605,
+   "text": "I think we can do a lot better. It's athletes' talent, labor, and courage that have forced the changes we've seen. Not because the college sports executives wanted it, but because young men and women across the country demanded it. Congress should be standing with the athletes who are unafraid to advocate for themselves, not undermining them. I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 6436.138,
+   "end": 6441.16,
+   "text": "I thank the general lady and I think we're gonna go with Mr. Vesey."
+  },
+  {
+   "speaker": "REP. VEASEY",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6441.86,
+   "end": 6720.092,
+   "text": "Mr. Vesey, you're recognized for five minutes for questioning. Mr. Chairman, thank you very much. I wanted to point out something and I'm gonna change my comments here because I heard something that kind of really, really bothered me. And it was about the protection of the student athletes from an academic standpoint. And I want people to just remember how students were treated before NIL, the transfer portal, when it came to academics. A lot of these programs would do whatever it took, whatever was necessary to keep players eligible. And I can tell you stories. about young people back in the 80s, 90s, 2000s that were pushed into remedial classes and they thought they were getting ready to graduate from college their senior year and there was a kid in the Dallas-Fort Worth area that was a first round draft pick and he had about 90 hours and none of them counted towards anything. That's what was happening before the transfer portal, before NIL. And I want people to know that it was Wild West before then. It wasn't anyone looking out for the student athletes before all of this happened. I talked to one player who had a great career in the NFL, absolutely loves his coach, would do anything in the world for his former coach. And he told me, he said, You had to decide at this university that I went to, if you wanted to be a student or if you wanted to be an athlete, if you wanted to be a student, they would move you down the depth chart. You had to decide. And if you took certain classes, you would get moved down the depth chart. So there wasn't anyone looking out for the students before all of this happened. What I would like to see, and don't get me started on the low dismal black student-athlete graduating rates, black male graduating rates in football and basketball, if you go back and you can easily Google some of these articles, some of these football programs and basketball programs, they would have 19, 20, 30 percent black male graduating rates out of these programs. So the schools want to try to put together something that looks more like the past. And I'm telling you, the past was not perfect. The past was jacked up and these kids were being exploited. And so now they have a chance to get some of this money. Kids that were pushed into remedial classes were threatened to be moved down the depth chart. Now there's starting to be some equal footing here. And I don't want to take that away from future student athletes. I think that that will be terrible. And when you start talking about tinkering with the transfer portal, that is exactly what you will do. I do think that there needs to be some rules. I thought it was crazy that kids were transferring during the March Madness during NCAA. I did not like that at all. Like, that's the type of thing that needs to be fixed, right? I think that's something that we can can all agree on. Protecting some of these players that are getting into these risky contracts with people and they have absolutely no idea what they're doing. I remember when my brother was getting all the letters when he went D1 and we had coaches and recruiters coming in and out of our house and, you know, I was having to try to figure out a lot of that for him and I was barely 23 years old myself, right? And so these kids, there needs to be some protections for them. Gervin Dexter was recruited to play football at Florida, signed with an agent, and agreed to pay this agent 15% of his future NFL earnings. And now, as a second round draft pick, he owes this agent $1 million. These kids and these families need to be able to get in and out of these contracts with much more ease than that. And so those are the type of things that I think that we need to fix. And we need to simplify a lot of this in this bill. And in the remaining time that I have left, I wanted to ask Mr. Hooman if he could elaborate on whether NIL legislation should guarantee student athletes the freedom to transfer without administrative hurdles. Because I think that that's the biggest piece of all of this. My personal opinion, because college football coaching was closed to so many black coaches, I don't think that a Deion Sanders, my son's a freshman at CU, I don't think a Deion Sanders ever gets a chance. to coach big time college football without this transfer portal deal. Please, if you could talk about the question that I just asked you, that would be great."
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6720.512,
+   "end": 6763.03,
+   "text": "Sure, I think it's important to protect the transfer opportunities, as you mentioned. Schedule them at different times, you know, and the NCAA can do that right now. They don't need to schedule them during postseason. playoff games and championships and spring football. So I think that's something they can do as well. I think an important part, and you're talking about graduation rates, one thing that shifted when players got these freedoms, prior to that, if a player wanted to transfer, the school couldn't take their scholarship away just for saying, hey, I'm interested. Now that when they gave athletes the freedom, they say if the moment you step foot in that portal, you can cut your scholarship and close your opportunity. And players are being blamed for a lot of this. Many of these players are being forced into these portals because the coaches are running them off. And players need to be protected from that as well."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 6767.734,
+   "end": 6776.121,
+   "text": "Gentlemen yields back, appreciate it. And we have now I'll recognize Mr. King from the great state of New Jersey for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. KEAN",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6776.802,
+   "end": 6822.596,
+   "text": "Thank you, Mr. Chairman, and thank you to our distinguished witnesses for being here today. As we look at supporting student-athletes around the country, it is important that we provide a consistent legal framework that allows our student-athletes to thrive. Federal NIL legislation is an important step towards this end. Mr. King, in the New Jersey State Senate, I voted to advance NIL rights through the New Jersey Fair Play Act. This bill ensured that New Jersey student athletes could receive compensation for use of their NIL. Could you share how the SCORE Act would ensure that students have equal opportunities for NIL rights, not just in New Jersey, but across this country?"
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6824.557,
+   "end": 6882.258,
+   "text": "Yeah, thank you for the question. And as we've talked about the House settlement, the draft discussion incorporates some of the key parts of the House settlement. And one of those is regulation of NIL agreements other than with the university, outside or third-party NIL. And the settlement and the draft discussion, as I read it, both have the common goal of no limit on student-athlete compensation with one exception, and that is if it is not NIL. It's fake NIL or pay-for-play, and that's the and it involves a payor, a company that is associated or affiliated with the university. Other than that, and I'm sorry, I'm not familiar with the New Jersey law, but other than that, an athlete's ability to earn NIL income from people outside the university remains the same. Thank you."
+  },
+  {
+   "speaker": "REP. KEAN",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6882.978,
+   "end": 6889.603,
+   "text": "Ms. Montgomery, is there anything that you would like to add on the important impact of federal legislation protecting NIL rights"
+  },
+  {
+   "speaker": "MS. MONTGOMERY",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 6890.895,
+   "end": 6918.17,
+   "text": "The only thing I will add is, and I think you alluded to this, is the importance of how this will benefit our student athletes and being able to be informed and being educated as they make these life-changing decisions. A federal framework will now, regardless if you're being recruited by an institution in the state of New Jersey or an institution in the state of Georgia, student athletes now know what that standard is instead of having to deem which one is appropriate and or the competitive that starts there."
+  },
+  {
+   "speaker": "REP. KEAN",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6919.527,
+   "end": 6939.253,
+   "text": "Thank you. Ms. Kozak, as a student-athlete yourself, you know firsthand the importance of maintaining academic integrity while allowing students to receive reasonable compensation for their name, image, and likeness. Could you share how this legislation would benefit student-athletes like yourself?"
+  },
+  {
+   "speaker": "MS. COZAD",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6940.873,
+   "end": 6968.435,
+   "text": "Thank you for that question. Legislation of this nature would benefit student athletes like me because I'm the type of student athlete you don't hear about on the SEC Top 10. And yet there are hundreds of thousands of us out there that are just as capable on capitalizing on NIL and doing a really great job at it. So having universal NIL rules would create that environment where we could all capitalize equally and move forward. Thank you."
+  },
+  {
+   "speaker": "REP. KEAN",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6969.173,
+   "end": 6985.842,
+   "text": "Thank you. Ms. Montgomery, it's important that higher education institutions can ensure academic integrity while supporting their student athletes' NIL rights. What provisions are important to ensure academic integrity is maintained?"
+  },
+  {
+   "speaker": "MS. MONTGOMERY",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 6987.162,
+   "end": 7015.784,
+   "text": "Thank you again for that question. I think first and foremost, the ability from an NCAA perspective to maintain our academic eligibility standards. That is something that keeps college athletics at its core, and that's the academic component. When it comes to the name, image, and likeness, I look at this as an enhancement for our student athletes, but it's important that regardless of the framework and the direction that removes for higher education and academic and the current eligibility status remain prominent."
+  },
+  {
+   "speaker": "REP. KEAN",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7017.565,
+   "end": 7017.945,
+   "text": "Thank you."
+  },
+  {
+   "speaker": "MS. MONTGOMERY",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 7018.306,
+   "end": 7018.646,
+   "text": "Thank you."
+  },
+  {
+   "speaker": "REP. KEAN",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7019.506,
+   "end": 7026.41,
+   "text": "Thank you all to every one of our witnesses here today, and I yield back. Thank you, gentlemen."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 7026.43,
+   "end": 7035.473,
+   "text": "Yields back. Now I recognize Ms. Fedorchak, who has waved on for this particular subcommittee. You're recognized for five minutes of questioning."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 7035.893,
+   "end": 7096.331,
+   "text": "Excellent. Good morning, all of you. It's still morning. I'm Julie Fedorchak. I represent the entire state of North Dakota, which includes both the University of North Dakota and North Dakota State University, two Division I FCS schools. So we're very proud of our schools, but they are probably the exact size school that's going to be particularly challenged in this new environment. So I really appreciate you all sharing your expertise and your experiences here today and just have a couple questions for you. Mr. King, given the wide disparity in budgets and resources among Division I institutions, from 10 million to 300 million, how can we ensure that national NIL policies don't disproportionately benefit the Power Five programs while effectively marginalizing non-autonomy conferences like the Big South or institutions like the University of North Dakota or North Dakota State?"
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7099.471,
+   "end": 7149.613,
+   "text": "So from a national standpoint, as opposed to 50 different state laws, having uniformity is obviously important. And then allowing as much freedom as possible for the student athletes while achieving the goal of having some regulation, some structure, rather than just completely unregulated, which is where we basically are now. The House settlement, which if it is codified as part of federal legislation, maintains that, but it provides structure in that the NIL agreements will be submitted and reviewed to make sure that they're not pay-for-play and that they're not fake NIL. I'm speculating, but I would imagine that that is less of an issue at North Dakota and North Dakota State, although I will note that you have really, really good football."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 7150.914,
+   "end": 7155.734,
+   "text": "And hockey, don't forget our hockey. It's been a little down lately, but it's coming back."
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7156.034,
+   "end": 7177.738,
+   "text": "We don't do hockey, so I'm not as familiar, but I know you're good in football. And that the type of regulation I'm talking about would make it more difficult for someone to come to one of your players and say, please transfer, we have this deal to give you, which is not really NIL, it's fake NIL. That sort of regulation would be uniform."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 7179.25,
+   "end": 7211.631,
+   "text": "Thank you. Ms. Montgomery, thank you for your honesty today and your great testimony. You've raised concerns about the current lack of regulation around denial agents. and the risk of roster tampering. That's also a concern that our institutions have expressed. Can you provide examples of how this is affecting student athletes or smaller schools' ability to retain talent and what would be some of the solutions for addressing those issues?"
+  },
+  {
+   "speaker": "MS. MONTGOMERY",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 7212.271,
+   "end": 7260.719,
+   "text": "Thank you so much for that question. I'll probably pick up where Mr. King left off and the uniformity of those laws. While it will not completely abolish Tampering, I do think it could curtail that aspect that is a very real concern. An example of that is if you were to have a football student athlete that decided they would like to reopen their recruitment process, they're now going to be able to confirm that the NIL opportunities that they are being offered and received are actually legitimate prior to making that decision. So I think that that is one example of how uniformity in the name, image, and likeness space will once again not abolish tampering, but it can curtail it from a standpoint of student athletes being able to ensure they are considering legitimate opportunities instead of nefarious activity and or pay for play."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 7261.44,
+   "end": 7291.906,
+   "text": "Okay, thank you. And then do any of you have concerns about this governing commission that was established in the settlement and thoughts on what needs to be done to clarify their roles and responsibility, their oversight authority, how we're going to have some enforcement through that group or whoever else is going to be enforcing these new rules and regs? Mr. Houma?"
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 7292.207,
+   "end": 7318.482,
+   "text": "Houma, thank you. Thanks for that question. I think in the context of Congress, if Congress looks to a third party enforcement mechanism, it should not be one where the conferences solely select. It should be neutral, number one. And it shouldn't just focus on whatever the parameters may be economically. It needs to focus on safety standards, any of the benefit protection that athletes have. The athletes need a referee, because otherwise they'd be taken advantage of."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 7319.076,
+   "end": 7322.097,
+   "text": "Thank you, I have 15 seconds. Anybody else, thoughts on that?"
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7323.098,
+   "end": 7376.633,
+   "text": "I tried to get in ahead of Mr. Huma, but failed. The College Sports Commission has been created to bring life to the settlement, to create a mechanism nationally to regulate and monitor institutional revenue share, to make sure that people don't exceed the limit, to regulate NIL, as I talked about, to ferret out pay for play or fake NIL and make sure that it's legitimate and to enforce, to create rules and enforce those. It has already created rules to bring to life the specifics of the settlement and then there will be rules made in the future to try to prevent people from circumventing or getting around the settlement. So absolutely, I'm very confident in the ability of that commission to regulate in this area effectively moving forward."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 7377.304,
+   "end": 7378.826,
+   "text": "Okay, thank you. I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 7379.947,
+   "end": 7387.095,
+   "text": "I thank the gentlelady. Now I recognize my fellow Florida Gator, Ms. Cammack, for her five minutes of questioning."
+  },
+  {
+   "speaker": "REP. CAMMACK",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 7389.177,
+   "end": 7445.875,
+   "text": "Thank you, Mr. Chairman. He did do it because you are a Georgia Bulldog. He's just much nicer than I am. Thank you to our witnesses for being here today. Obviously, college athletics is something that is all very near and dear to our heart. I'm very proud to represent the Gator Nation up here in our nation's capital. and appreciate everyone's contributions to this hearing today. I'm just going to start with you, Mr. King, talking about the SCORE Act and how the IIAA enforces rules on revenue sharing and NIL disclosures. Now, you flagged the risk of constant litigation any time the rules change. However, should we be thinking about how to structure the IIAA oversight to avoid these future lawsuits, For example, through transparency mandates or safe harbor triggers that are built into the federal law itself."
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7448.116,
+   "end": 7528.106,
+   "text": "Yeah, thank you for the question and you really hit on some of the key issues. So the IIAA, we'll just call it the College Sports Commission or CSC, has been created to regulate in this area. You are correct that one of the concerns that I raised earlier, one of the needs in the legislation is to preempt the state laws, codify the rules coming out of the settlement, and provide protection so long as schools follow those rules, conferences, associations, that they will not be subject to liability. We need that structure to give this a chance to work. It is a really good settlement. I want to be respectful of your time, but it is contrary to Mr. Hume's views. There are some incredible positives in this settlement for athletes. that I think no one 10 years ago would have ever thought. Things that were requested or put forth in legislation four or five years ago that have now been done, they need to be codified, revenue share, medical guarantees, post-participation, codify those things and create a structure where this commission can enforce them, give them a chance to succeed and see what happens rather than immediately being in lawsuits left and right while trying to start this new system."
+  },
+  {
+   "speaker": "REP. CAMMACK",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 7528.726,
+   "end": 7570.219,
+   "text": "Okay, I appreciate that. Now, of course, the bill would also require that student-athletes disclose NIL deals over $600, as we've talked about a couple times here today, and it allows interstate intercollegiate athletic associations to collect and share aggregated data. My question is this. Now, under the framework of the SCORE Act, how do we ensure that the data collected through the process actually gets turned into useful, accessible, comparative information, both for schools looking to maintain compliance for student-athletes trying to understand if fair market value is there or what oversight or reporting should Congress be considering to make sure that this isn't a one-way data collection exercise."
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7570.94,
+   "end": 7651.284,
+   "text": "So the data collection is an issue that really has not been talked about a lot, but I think it will be a huge advantage for athletes, for people on campus, but it will be respectful of the athlete's privacy. So it will be aggregated. It will be anonymized. You will not be able to learn specifically what Joe Jones gets from his university or he gets from this deal. That will be protected. But Joe Jones will be able to know what an average at his position for an autonomy for school or for an SEC school, what is the average in NIL or in institutional rev share, those sorts of things. Likewise, their agents will have access to that information, as will the university, so it will be a much more candid discussion. Now, we're still working out the details on how that will be shared and with whom it will be shared, how public will it be, but respecting the athlete's privacy while giving everyone involved in this new system the information they need to make informed decisions, I think is a real benefit. And then obviously there's some legal concerns about how the information is shared as well, and we're obviously monitoring and aware of those, but I think it will be a huge positive for everyone when this information is shared."
+  },
+  {
+   "speaker": "REP. CAMMACK",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 7651.863,
+   "end": 7730.164,
+   "text": "Excellent. Well, in going completely in a different direction here, in talking about Section 3 of the SCORE Act, it says that under this legislation, it affirms the right of student-athletes to enter into NIL agreements which cannot be restricted by their school, the IAA, or the conference. And exceptions exist for schools that can restrict deals that, one, violate the Student Code of Conduct or to conflict with the school's existing contracts. Now, I know I'm built for comfort, not for speed these days, but back in the day, I was actually cheering as an undergrad, and there was a situation where several of my teammates engaged in Foxy football. It got into a gray area of the school's code of conduct. Under this, is there a preemption that should be required in this legislation because school code of conducts are all over the map. Is there something that you see being potentially problematic moving forward where maybe there's a bit of a gray area, maybe adult content that students may be engaging in while lawful and legal that could potentially become problematic moving forward? I'd like to open this up to the entire panel. I'll start with you, Ms. Montgomery. I'm sorry, quickly, because I got 30 seconds."
+  },
+  {
+   "speaker": "MS. MONTGOMERY",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 7731.335,
+   "end": 7752.32,
+   "text": "Yes, I do think that that could be problematic. Not only is this written here, but I think there's also currently an expectation when it comes to name image and likeness opportunities that they do not fall outside of the expectation code of conduct with institutions. With the example that you specifically raised, I do see that potentially being a gray area, one of concern. Thank you, Ms. Ruma."
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 7753.647,
+   "end": 7771.01,
+   "text": "You know, I think a baseline good test could be if the school's not partnering with these types of industries for moral reasons and reputational reasons, that might be a good balance. But I think right now as written, it's very, very broad restrictions that really need to be reeled in. Mr. King."
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7772.071,
+   "end": 7821.473,
+   "text": "I just looked at the language quickly. It says an institution may not shall restrict. So it's left to the campus. And I would imagine that in some parts of our country, what would be objectionable behavior to let's say, an institution with a religious affiliation might not be a problem at all at others, so those can be made at the campus level based on institutional values. And also between the university and the athlete, depending on the circumstance, we've already seen very high-profile athletes sign shoe deals with companies other than the company their university is using. So it's, I think this, rather than, View this as, boy, this is a stonewall. There's no way that athlete, this will be handled at the campus level, I would imagine, maybe in some areas, a policy, but otherwise on a case-by-case basis."
+  },
+  {
+   "speaker": "REP. CAMMACK",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 7822.254,
+   "end": 7825.517,
+   "text": "And finally, and I know I'm way over time, she's gonna go real fast, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 7825.617,
+   "end": 7826.437,
+   "text": "Very fast."
+  },
+  {
+   "speaker": "MS. COZAD",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 7827.178,
+   "end": 7845.209,
+   "text": "Thank you. I would echo Mr. King. Our institutions are so unique and so different. I come from a mid-major school that is very much smaller than the University of Florida. And what is OK in our university is probably different than what is OK at a big Power Five school. And so it's really important that it's left in the institution's hands."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 7845.589,
+   "end": 7858.8,
+   "text": "And I will say that your school has a great reputation. I have quite a few constituents and family members that attend your school. OK, now we'll yield to Mrs. Clark, her five minutes of questioning."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 7860.261,
+   "end": 8089.814,
+   "text": "Thank you, Mr. Chairman. And I thank our ranking member, member Schakowsky, holding today's hearing. I want to thank our expert witnesses for bringing your expertise to the table this morning. The topic of NIL and college sports is one this committee has been grappling with for years, and with the recent settlement in House v. NCAA, it is more important than ever that we reach some consensus on what exactly our role is here. Unfortunately, in its current form, the discussion draft before us today is something I cannot support. I appreciate Chairman Bilirakis' good faith attempt to create a national standard for NIL deals and desire to create a more level playing field for athletic programs while providing athletes more clarity moving forward. But I have some real concerns with the current iteration of this bill, as well as some of the provisions of the settlement of the House lawsuit. First and foremost, let me state that even though this may not be within our Committee's wide jurisdiction, I am extremely hesitant to grant any kind of liability limit on antitrust exemptions. At this stage, given that antitrust lawsuits are the driving factor in bringing about this long overdue era of fair compensation for college athletes. Major universities have made clear their belief that these athletes should not be classified as employees, and I'm sensitive to that, especially because it could be an existential threat to HBCUs if such a classification were to be made. However, the House settlement and the discussion draft before us today make clear to me that there needs to be some kind of legitimate collective bargaining between college athletes and the NCAA and its member institutions. It makes no sense to me to give rules laid out by the NCAA, the institution originally responsible for the decades-long exploitation of college athletics, the power of law as a response to a growing number of antitrust lawsuits challenging that exploitation. You don't protect young people by putting into law the rules regarding their exploitation and providing no mechanism to ensure them are properly and fairly administered. Further, If we're going to arbitrarily allow conferences to cap the amount that schools can directly pay through revenue sharing their college athletes, we should not put up additional barriers around NIL collectives that supplement this income for deserving young athletes. There's more than enough money to go around in college sports, but it seems the NCAA and many universities want to make sure that that money once donated directly to their programs to enrich themselves and their coaches and administrators rather than the college athletes. That's not about a level playing field. That seems like greed to me. So Mr. King, do you know how much money the athletic departments of the 15 public universities in the SEC spent in fiscal year 2024 on severance for coaches they fired? According to one report, the number is over $72 million. And again, that's just for last year. This is part of the reason I'm not particularly sympathetic to any arguments in favor of capping the amount of money players can receive. Mr. Chairman, I ask unanimous consent to enter an article I have on severance pay from AL.com into the record."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 8090.894,
+   "end": 8092.696,
+   "text": "Without objection, so ordered."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 8093.095,
+   "end": 8118.933,
+   "text": "Thank you very much. Mr. Humor, thank you for joining us once again. It's great to see such a forceful advocate for college athletes before this committee once again. Can you tell this committee where you think the House settlement and discussion draft of the SCORE Act falls short and could be improved? And is there anything we can do to strengthen health protections for college athletes, for example?"
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 8119.646,
+   "end": 8196.007,
+   "text": "I think number one, you mentioned the boosters. They want to shut down boosters' ability to pay players. It's just to re-monopolize it. As you mentioned, boosters before, they could only pay the schools. Once the athletes had their freedom, the boosters can make a decision, and some of that money was flowing to the players. It's now being demonized as fake NIL and this is bad. The schools just want their money back and they want to monopolize it. And they're actually excluding, in this draft, they exclude the booster money from being shared with the players. This is just a money grab. Two billion dollars back in their pockets and they pay maybe, what, 1.3 on the way out to revenue share if they max out. They actually make money in this situation. And as you mentioned, unless they're gonna cap coaches' salaries, facilities, and share evenly, I know there was a question about North Dakota, why would they support something like this? This benefits the richer, most powerful conferences. So we can't fantasize and pretend that's not happening, and in that situation, college athletes should not be the only people excluded from the free market. That's what this model is, it's a free market model, and that's okay if that's gonna be the model. If it's gonna be something different, then let's talk about revenue sharing with Florida and Florida Atlantic and everyone else in between. But that's not the discussion, it's only about how to hammer the players and re-monopolize that money."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 8196.616,
+   "end": 8201.517,
+   "text": "And could you tell a little bit about the health protections for college athletes? Absolutely."
+  },
+  {
+   "speaker": "MR. HUMA",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 8201.657,
+   "end": 8224.523,
+   "text": "From our perspective, Congress has a duty. They have a duty to help make sure that athletes, not just at the places where maybe there could be collective bargaining and players have the leverage to protect their athletes, but North Dakota athletes need protections as well. No matter what level, community colleges all the way up, everyone needs protections. Congress is you or no one. And if this is going to be that moment, then let it be that moment."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 8225.044,
+   "end": 8226.948,
+   "text": "Very well, Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 8228.913,
+   "end": 8243.774,
+   "text": "The gentlelady yields back. Now I'll recognize the vice chairman of the full committee. for his five minutes of questioning and I'm sorry buddy I'm not doing this on purpose I promise you. You're my SEC partner so I wouldn't be doing that to you."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 8244.375,
+   "end": 8295.069,
+   "text": "Thank you Mr. Chairman and for your understanding and to the panel thank you for being here and please understand that some of us have dueling committees it's not a rudeness thing did not get to hear my predecessor's questions but I did get a chance to look at some of the written testimony and so if this is a duplicate please forgive me about a question for Mr. King. In regard to the transfer portals my understanding that there's really no requirement in there that takes into consideration as student-athletes credits. And personally, I'm concerned about this thing that colleges and universities are supposed to ultimately serve the purpose for, and that's an education. And so should there be a inclusion of what happens to a student-athlete's credits when they make a transfer through the portal?"
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8298.043,
+   "end": 8371.571,
+   "text": "It is something that was discussed previously, but not framed the way you did, and you framed it exactly the way I would, so thank you for that. So right now, basically unlimited transfers. You can transfer as many times as you want, and the focus has been entirely on tampering and competitive and rebuilding rosters, and really no one talks much about what you raised, and that is, what does it do to the education? And the truth is is that the vast majority of the athletes well over 90%, are not gonna play professionally when they finish, and the education must remain front and center in this. And I have talked directly with athletes on our campus who found out after they transferred from somewhere outside in that some of their credits didn't come with them, and it was gonna take a semester or a year longer to graduate, maybe beyond their eligibility. So it's absolutely something that we need to be tracking on. And what I don't have to share with you is because we're two, three years into this actually really a year and a half into unlimited transfers. We don't have the data yet, but I fully expect that you will see that the athletes who enter the portal, especially multiple times at their rate of success academically will be significantly lower."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 8372.096,
+   "end": 8400.278,
+   "text": "And that's my concern. So thank you for that thoughtful answer. And I believe that's something that we need to consider from our perspective as well. So thank you for clarifying that follow-up question to you. And this is in regard to collectives. Is there anything in the House settlement that limits a collective from giving directly to a school? And would you see that as an important component to keeping a program competitive or perhaps helping fund those programs that aren't self-sufficient?"
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8402.494,
+   "end": 8461.116,
+   "text": "So there is nothing in this House settlement specific to collectives because that was not at issue there, the collective specifically in the lawsuit. But from a regulation standpoint, and this is applies to everyone, not just collectives, third party agreements with entities or individuals associated with an institution and that's defined and it's set forth in the draft discussion as well, that those will be subview review to make sure they're real, that they're actual NIL and not pay for play. Other than that, there's really nothing coming out of the settlement that would specifically relate there to your question about the donation. There's nothing that would limit a collective's ability to gather money and then give it to the school. I think many people believe that if the settlement goes forward and works as it should, that the individuals who have donated to the collectives in the past might redirect money or decide to give money directly to the school."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 8463.913,
+   "end": 8496.437,
+   "text": "I'm going to thank you for that. I've only got a minute left so I'm going to abbreviate this. Hopefully it will make sense, but it's along that same line. Personally, I've been concerned about some of the transparency and some of these NIL deals and the potential bad actors that get involved as agents or taking advantage of students. And in terms of the revenue sharing model, you mentioned the pay-for-play. Are you confident that a future revenue sharing model will prevent that pay-to-play thing? And who is the appropriate channel to oversee that?"
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8499.179,
+   "end": 8534.381,
+   "text": "So the settlement agreement gives the conferences and the NCAA, but the conference's ability to create a structure to make rules and enforce to implement the settlement. And the four conferences have created an entity called the College Sports Commission. It went live after the settlement was approved, but it's been months in the planning and making that will enforce the rules to make the settlement work. And so that, yes, that is already, that is in place and will be a work in progress in the coming months, but it exists now."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 8535.915,
+   "end": 8543.62,
+   "text": "Thank you, Mr. King. Mr. Chairman, I again appreciate your patience and the same to Mr. Carter. Thank you for your patience and I yield back. Thank you, sir."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 8543.8,
+   "end": 8553.666,
+   "text": "I appreciate it. Now I yield back to my good friend, I mean I'll yield to my good friend from the great state of Georgia, Mr. Carter, Chairman Carter, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 8553.857,
+   "end": 8628.729,
+   "text": "Well, thank you, Mr. Chairman. We're gonna make the Georgia boy go last, I guess, but I really appreciate all of y'all being here, and sincerely, Mr. Chairman, appreciate your work and this subcommittee's work on this most important issue. It's very impressive, not only for a member of Congress to put in that much work, but a member of the Florida Gator Nation, but nevertheless, thank y'all for being here. One thing I want to talk to you about real quickly, particularly you, Mr. King, is the walk-on situation. I know that y'all just recently, or the NCAA just recently removed the scholarship limits and put in roster limits to allow more flexibility, particularly for schools that are funding non-revenue sports. And this is of concern if you'll remember back when the University of Georgia, Go Dawgs, won the national championship back-to-back, we had a walk-on quarterback. And that's very important. I have a lot of, I know a lot of people who walked on and played in in college as walk-ons. And I'm just concerned, and I'd like to ask you, Mr. King, if you'd comment on what you think is the impact of this is gonna be if we have the availability of walk-on opportunities limited."
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8630.25,
+   "end": 8703.858,
+   "text": "Yeah, thank you. That's a really important question, so thank you for raising it. So for those of you who've been following the House, actually for those of you who have not been following it, One of the issues that's addressed in the settlement is it eliminates scholarship limits under NCAA rules. So for example, baseball has had a scholarship limit of 11.7, and it was the only sport that had a roster limit before the settlement, and the roster limit was 34. So the coaches had to spread 11.7 over 34 players. After the settlement, those limits are gone, but each sport now has a roster limit. And I believe baseball would stay at 34 for my recollection. So Georgia can offer 34 full scholarships provided in baseball if it chooses. So where in the past, some of the athletes on the baseball roster would have been walk-ons because they didn't receive scholarship aid, now they'll be able to. And that's true across all sports. So the ability of walk-ons to be a part of the program is still there. It's just they may not be a walk-on anymore. They may be on scholarship, right? with one. Two, let's just focus on football because you mentioned Stetson Bennett. The football roster."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 8703.878,
+   "end": 8709.301,
+   "text": "Who, by the way, is from my district and whose parents are pharmacists like me. I just wanna make sure I got that in, I'm sorry."
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8709.321,
+   "end": 8767.396,
+   "text": "Yeah, good plug in. The roster limit will be 105. Scholarship limit is 85 before, so any school has the ability to go up to 105 scholarships. They also have the ability to have more than 105 athletes in their pre-season camp, They just have to reduce the roster to 105 before the first game. Three, as part of the settlement, Judge Wilkin really did not like the fact that some athletes, primarily walk-ons, were going to lose their roster spot. And so she asked us to address that and we did. So any athlete who was going to lose their roster spot is given a special status designated as designated student athlete where they don't count. So you'll be able to go to the roster limit and keep any walk-ons or other athletes above that number. And if you have that designated tag, you can transfer anywhere and it goes with you where you don't count."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 8767.496,
+   "end": 8810.175,
+   "text": "Okay, so maybe it looks worse than it's actually going to be, is what it sounds like. The rest of it, we've got about a minute and a half here left, although I believe my Florida counterpart gave two minutes. I'm not counting, I'm just saying. Mr. King, another thing. I know that this has been a long hearing and I couldn't help but hear the question from my colleague on the other side of the aisle about the number of coaches in the SEC who had been fired and how much we're paying. I just wanted to give you an opportunity if you want to respond to that or anything else that's been said today because, correct me if I'm wrong, but most of that's coming from one school, from Auburn. It is."
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8811.639,
+   "end": 8941.86,
+   "text": "You know you can't put me on the spot. I'm sorry. There have been a number of things that I've, this format does not lend itself well to jump in and say, wait a minute, particularly around the area of medical care for athletes, I'm not in any way denigrating or downplaying any of the instances Mr. Huma talked about, but the way he describes healthcare is just in college athletics is completely contrary to what I see on our campuses. He also omitted that, I've been coming to DC for over five years now. And in the first draft bills, particularly in the Senate, Senator Booker and Senator Blumenthal, thank them very much for their continued work as well as Senator Cruz. But those bills included revenue share and they included guaranteed healthcare beyond the athlete's career. Well, the autonomy conferences were already doing that. In this five-year period, now the NCAA is doing it for Division I, II, and III, out of pockets covered for two years. So it's submitted in that conversation that these things are already happening now. And so I just wanted to make that clear. The new scholarships in-house, we've touched on it. I would love to walk through the house settlement, but I know we don't have time. but the scholarship limit's going away. is it's just not a real sizzle issue. People don't want to talk about it. But the benefit of that change, particularly for the non-revenue sports, is really hard to quantify. And every scholarship that is offered to a male athlete must be matched for a female athlete. So if someone decides to go all in on baseball and add 20-plus scholarships, then they have to do it across the board. And several schools have already come out and said, these are higher-resource schools. that they're going to do it for every athlete. That is an incredible benefit as part of this settlement. And I would love to talk about more about the collective bargaining issues there. I'm getting the gavel here, so I'll have to go."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 8941.92,
+   "end": 8943.702,
+   "text": "But one last thing. Go Dawgs."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 8947.244,
+   "end": 8975.206,
+   "text": "I will thank you very much and I'm glad you cleared up that the roster because I know that was a sticking point at the end with regard to the settlements concern too. So I understand a lot better. Thanks for asking that question, buddy. I appreciate it. And listen, this was a great hearing, I thought. Very informative. And I know we're going to follow up with some questions. I tell you, you were outstanding. And yes, anybody, you need something?"
+  },
+  {
+   "speaker": "MR. KING",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8975.646,
+   "end": 8975.826,
+   "text": "No?"
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 8976.086,
+   "end": 9033.242,
+   "text": "OK. I was going to give her the opportunity to speak. But I know I'm going to follow up with questions. Thank you. But great testimony and cleared up a lot of issues. So I ask unanimous consent that the documents on the staff document list be submitted for the record. without objection so ordered. I'd like to thank all your, thanks for your patience and thanks for asking, answering all the questions. Members may have additional written questions for all of you. I remind members that they have 10 business days to submit questions for the record, and I ask the witnesses to respond to the questions promptly. Members should submit their questions by the close of business day on Friday, June 20th. So, if there's nothing further, without objection, the committee is adjourned."
+  }
+ ]
+}

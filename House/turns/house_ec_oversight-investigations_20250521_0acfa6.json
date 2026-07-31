@@ -1,0 +1,1911 @@
+{
+ "key": "house_ec_oversight-investigations_20250521_0acfa6",
+ "title": "Oversight and Investigations Subcommittee: \"Examining Ways to Enhance Our Critical Mineral Supply Chains\"",
+ "chamber": "house",
+ "committee": "energycommerce/oversight-investigations",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 21,
+ "n_turns": 199,
+ "n_speakers": 21,
+ "unknown_word_share": 0.0,
+ "roster": {
+  "people": [
+   {
+    "name": "Gary Palmer",
+    "label": "REP. PALMER",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Oversight and Investigations",
+    "affiliation": "Alabama, Republican",
+    "evidence": "Thank you Chairman Palmer, Ranking Member Clark, Congresswoman DeGette and members of the subcommittee."
+   },
+   {
+    "name": "Yvette Clarke",
+    "label": "REP. CLARKE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Oversight and Investigations",
+    "affiliation": "New York, Democrat",
+    "evidence": "The chair now recognizes the ranking member of the subcommittee, the gentlelady from New York, Ms. Clark, for five minutes for her questions."
+   },
+   {
+    "name": "Troy Balderson",
+    "label": "REP. BALDERSON",
+    "role": "member",
+    "title": "Vice Chairman of the Subcommittee",
+    "affiliation": "Ohio, Republican",
+    "evidence": "The Chair recognizes the gentleman from Ohio, Mr. Balderson, the Vice Chairman of the Subcommittee, for five minutes."
+   },
+   {
+    "name": "Diana DeGette",
+    "label": "REP. DEGETTE",
+    "role": "member",
+    "title": "",
+    "affiliation": "Colorado, Democrat",
+    "evidence": "The chair now recognizes the gentlelady from Colorado, Ms. DeGette, for five minutes for an opening statement."
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "REP. GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "Kentucky, Republican",
+    "evidence": "The Chair now recognizes the Chairman of the Full Committee, Mr. Guthrie, for five minutes for his question."
+   },
+   {
+    "name": "Neal Dunn",
+    "label": "REP. DUNN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Florida, Republican",
+    "evidence": "Chairman, I recognize this gentleman from Florida, Dr. Dunn, for his questions for five minutes."
+   },
+   {
+    "name": "Paul Tonko",
+    "label": "REP. TONKO",
+    "role": "member",
+    "title": "",
+    "affiliation": "New York, Democrat",
+    "evidence": "The Chair now recognizes the gentleman from New York, Mr. Tonko, for five minutes for his questions."
+   },
+   {
+    "name": "Randy Weber",
+    "label": "REP. WEBER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas, Republican",
+    "evidence": "The chair now recognizes the gentleman from Texas, Mr. Weber, for five minutes for his questions."
+   },
+   {
+    "name": "Alexandria Ocasio-Cortez",
+    "label": "REP. OCASIO-CORTEZ",
+    "role": "member",
+    "title": "",
+    "affiliation": "New York, Democrat",
+    "evidence": "The Chair now recognizes the gentlelady from New York, Ms. Ocasio-Cortez, for her questions."
+   },
+   {
+    "name": "Russ Fulcher",
+    "label": "REP. FULCHER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Idaho, Republican",
+    "evidence": "The Chair now recognizes the gentleman from Idaho, Mr. Fulcher, for five minutes for his questions."
+   },
+   {
+    "name": "Lizzie Fletcher",
+    "label": "REP. FLETCHER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas, Democrat",
+    "evidence": "The chair now recognizes the gentlelady from Texas, Ms. Fletcher, for five minutes for her question."
+   },
+   {
+    "name": "Michael Rulli",
+    "label": "REP. RULLI",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio, Republican",
+    "evidence": "The chair now recognizes the gentleman from Ohio, Mr. Ruley, for five minutes for his question."
+   },
+   {
+    "name": "Rick Allen",
+    "label": "REP. ALLEN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Georgia, Republican",
+    "evidence": "The chair now recognizes the gentleman from Georgia, Mr. Allen, for five minutes for his questions."
+   },
+   {
+    "name": "Dan Crenshaw",
+    "label": "REP. CRENSHAW",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas, Republican",
+    "evidence": "The chair now recognizes the gentleman from Texas, Mr. Crenshaw, for five minutes for his questions."
+   },
+   {
+    "name": "Kathy Castor",
+    "label": "REP. CASTOR",
+    "role": "member",
+    "title": "",
+    "affiliation": "Florida, Democrat",
+    "evidence": "The chair now recognizes gentlelady from Florida, Ms. Castor, for five minutes for her questions."
+   },
+   {
+    "name": "John Joyce",
+    "label": "REP. JOYCE",
+    "role": "member",
+    "title": "Vice Chairman of the Full Committee",
+    "affiliation": "Pennsylvania, Republican",
+    "evidence": "The chair now recognizes the vice chairman of the full committee, the gentleman from Pennsylvania, Dr. Joyce, for five minutes for his questions."
+   },
+   {
+    "name": "Abigail Hunter",
+    "label": "MS. HUNTER",
+    "role": "witness",
+    "title": "Executive Director",
+    "affiliation": "SAFE Center for Critical Mineral Strategy",
+    "evidence": "My name is Abigail Hunter and I serve as Executive Director for SAFE Centre for Critical Mineral Strategy."
+   },
+   {
+    "name": "Katie Sweeney",
+    "label": "MS. SWEENEY",
+    "role": "witness",
+    "title": "Executive Vice President and Chief Operating Officer",
+    "affiliation": "National Mining Association",
+    "evidence": "Ms. Katie Sweeney, Executive Vice President and Chief Operating Officer at the National Mining Association"
+   },
+   {
+    "name": "Alexander Hergott",
+    "label": "MR. HERGOTT",
+    "role": "witness",
+    "title": "President",
+    "affiliation": "The Permitting Institute",
+    "evidence": "Mr. Alexander Hergott, President of the Permitting Institute"
+   },
+   {
+    "name": "Casey Hammond",
+    "label": "MR. HAMMOND",
+    "role": "witness",
+    "title": "Principal",
+    "affiliation": "Capital Pillar LLC",
+    "evidence": "My name is Casey Hammond. I'm a former staffer from the Committee on Natural Resources, and during President Trump's first term, I worked at the Department of the Interior."
+   },
+   {
+    "name": "David Howell",
+    "label": "MR. HOWELL",
+    "role": "witness",
+    "title": "Director of Strategy",
+    "affiliation": "Battery Advocacy for Technology Transformation (BAT) Coalition",
+    "evidence": "I'm Dave Howell. I'm the strategy director for the BAT Coalition."
+   }
+  ],
+  "presiding": "REP. PALMER",
+  "notes": "Ranking member's surname is rendered 'Clark' in the transcript; she is the gentlelady from New York, i.e. Yvette Clarke. The witness introduced as 'Alexander Hergott' of the 'Permitting Institute' also appears as 'Hurgot/Hargott/Hergo' and refers to his group as the 'Permian Institute' \u2014 treated as one person. Rep. Fletcher was briefly recognized out of order before her actual turn."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "REP. PALMER",
+    "confidence": "high",
+    "evidence": "Opens the hearing ('Good morning and welcome to today's hearing'), introduces witnesses, recognizes members, closes with unanimous consent requests \u2014 presiding chair, many short turns across whole hearing."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. CLARKE",
+    "confidence": "high",
+    "evidence": "Second speaker, delivers the minority opening statement ('Thank you, Mr. Chairman... my colleagues across the aisle'), then a five-minute question block as ranking member; also responds to the chair's tribute to Jerry Connolly."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. BALDERSON",
+    "confidence": "medium",
+    "evidence": "'my opening statement is on behalf of Chairman Brett Guthrie' \u2014 delivered by the Vice Chairman of the subcommittee, followed by his own five minutes of questions on permitting timelines, ending 'Mr. Chairman, I yield back.'"
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "REP. DEGETTE",
+    "confidence": "high",
+    "evidence": "'I'm here sort of the Democrats utility player this morning filling in for Mr. Pallone' \u2014 the senior Democrat given an opening statement slot; later asks about MSHA mine safety offices and battery manufacturing funds."
+   },
+   {
+    "cluster": "SPEAKER_19",
+    "speaker": "MS. HUNTER",
+    "confidence": "high",
+    "evidence": "'My name is Abigail Hunter and I serve as Executive Director for SAFE Centre for Critical Mineral Strategy.'"
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "MS. SWEENEY",
+    "confidence": "high",
+    "evidence": "Witness opening 'Good morning, Chair Palmer, Ranking Member Clark' speaking for mining member companies ('We've had member companies... over 90 permits'), answers the Stibnite/antimony lessons-learned question directed to Ms. Sweeney."
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "MR. HERGOTT",
+    "confidence": "high",
+    "evidence": "'As president of the Perm[itting] Institute... a nonpartisan pro-development trade association founded in 2021'; discusses his time as Trump administration permitting lead."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "MR. HAMMOND",
+    "confidence": "high",
+    "evidence": "'My name is Casey Hammond. I'm a former staffer from the Committee on Natural Resources... I oversaw the Bureau of Land Management.'"
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "MR. HOWELL",
+    "confidence": "high",
+    "evidence": "'I'm Dave Howell. I'm the strategy director for the BAT Coalition'; answers on IIJA battery grants and DOE recycling projections."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "REP. DUNN",
+    "confidence": "medium",
+    "evidence": "Five-minute block on Chinese price setting, dumping, countervailing duties and a deterrence strategy; Ms. Hunter's answer refers back to 'these market manipulations that you laid out, Dr. Dunn.'"
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. GUTHRIE",
+    "confidence": "medium",
+    "evidence": "Arrived late from 'the Rules Committee over in the Capitol', missed testimony, mentions eulogizing Connolly 'in our Full Committee', and defers to 'Mr. Palmer' chairing this subcommittee \u2014 the full committee chairman."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. TONKO",
+    "confidence": "medium",
+    "evidence": "Champions 'the TRACE Act' battery passport/digital identifier legislation; Ms. Hunter answers 'Congressman, thank you for the question and your leadership on this issue... the TRACE endeavors.'"
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "REP. WEBER",
+    "confidence": "high",
+    "evidence": "'my district, 14, has seven ports, more than any member of Congress' \u2014 Texas 14th; jokes with 'our great chairman' about rare earth mines."
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. OCASIO-CORTEZ",
+    "confidence": "medium",
+    "evidence": "Thanks the chair for kind words about 'Ranking Member Connolly'; five-minute block on grid storage and domestic battery recycling investment, Democratic framing."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. FULCHER",
+    "confidence": "high",
+    "evidence": "'in Idaho, the Stibnite Mining District became active during World War I' \u2014 Idaho member asking Ms. Sweeney a lessons-learned question about Perpetua/Stibnite permitting."
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "REP. FLETCHER",
+    "confidence": "low",
+    "evidence": "Female-pattern Democratic member thanking 'Chairman Palmer and... Ranking Member Clark' for the hearing and stressing bipartisan potential on this subcommittee; only remaining unassigned subcommittee Democrat by elimination and timing."
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. RULLI",
+    "confidence": "high",
+    "evidence": "'I know in the state of Ohio, a company from West Virginia, Infinity, was granted the right to drill on state lands' \u2014 Ohio member questioning Sweeney and Hammond on siting factors."
+   },
+   {
+    "cluster": "SPEAKER_20",
+    "speaker": "REP. ALLEN",
+    "confidence": "low",
+    "evidence": "Republican five-minute block asking Sweeney about U.S. mining capacity and Hunter about China's 1980s-90s market takeover ('we've got to get off the dime'); assigned by recognition order among remaining Republicans."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. CRENSHAW",
+    "confidence": "low",
+    "evidence": "Republican block framing minerals as 'the backbone of a modern economy and a modern military... advanced weapons systems' and discussing judicial review jurisdiction; placed by order among remaining Republicans."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. CASTOR",
+    "confidence": "medium",
+    "evidence": "'Congressman Rob Whitman and I led a critical minerals working group out of the Select Committee on Countering the Chinese Communist Party'; presses on DOE's Manufacturing and Energy Supply Chains Office oversight."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. JOYCE",
+    "confidence": "medium",
+    "evidence": "Late Republican block praising 'Under President Trump... with cooperation from Energy and Commerce' and asking Mr. Hammond about the reconciliation bill's de-risking compensation program \u2014 fits the full committee vice chairman speaking last."
+   }
+  ],
+  "notes": "Cluster count (21) exactly matches the 16 members plus 5 witnesses on the roster, and each cluster's shape fits one person, so no merges were needed. SPEAKER_18 (Hergott) contains a little leaked crosstalk from members addressing him ('Mr. Hergo, did I pronounce that correctly?', 'Mr. Herget, you want to?'), and SPEAKER_07 (Howell) contains a brief interjected question ('30 to 40 percent?'); these are diarization bleed, not separate speakers. SPEAKER_12's first tagged turn ('I'm sorry, I'm sorry' at 92:37) sits immediately before SPEAKER_14's turn, so it may be stray crosstalk; the Fletcher assignment rests mainly on elimination and should be treated as tentative. The Dunn/Guthrie assignments (SPEAKER_05 at 66:01, SPEAKER_08 at 76:10) run opposite to roster order but the content is decisive for each."
+ },
+ "turns": [
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 544.928,
+   "end": 782.317,
+   "text": "Good morning and welcome to today's hearing, entitled Examining Ways to Enhance Our Domestic Material Supply Chains. Today's hearing addresses the crucial challenges that the U.S. is facing, how to decouple and de-risk ourselves from China and other foreign adversaries, and build critical mineral supply chains within the U.S. Our country has been blessed with abundant natural resources and the world-changing technology needed to harness those resources. Unfortunately, However, we have become over-reliant on other nations to supply and process critical minerals. Today's hearing is an opportunity to examine how to increase capacity and resilience in American critical mineral supply chains again. Critical minerals are used in items we use every day like smartphones, computer hard drives, televisions, batteries, and light bulbs. They are also used in elements of our electrical grid and have defense applications. The United States used to be the leading producer and refiner of many critical minerals, including rare earth elements. By the late 1990s, however, most of this industry dissolved and moved overseas. According to a review in the United States Geological Survey Mineral Commodity Summaries 2024, the United States was 100 percent import-reliant for 12 of the 50 critical minerals on the 2022 critical minerals list, and more than 50% import-reliant for an additional 29. This predicament we find ourselves in is not a new problem, but a problem that has been many years in the making. So how did we get here? It's a combination of things, including burdensome permitting and other regulations, uncertainty in commodity pricing, market manipulation, and an increasingly litigious society. This has made our domestic environment unattractive to investors and companies as a result. For example, getting domestic processing and refining facilities up and running is an extremely long process. It can take 10 to 20 years for new processing plants and smelters to become operational. That is in addition to the lengthy mine development process in the U.S., which is the second-longest mine development timeline in the world. Because of this burdensome red tape, companies have not incentivized to invest domestically, so instead they invest abroad. Moreover, even when U.S. companies operate mines in the U.S., the hesitancy to invest in domestic processing and refining facilities has put us in a position where foreign adversaries monopolize other parts of the supply chain. For example, in 2019, one rare earth mine in the U.S. sent 98 percent of its raw materials to China because the U.S. lacked the capacity to process those minerals domestically. As a result, we must import our own product back from China after it is processed. But China's recent export bans on several rare earth elements critical to the U.S. make this nearly impossible. I cannot convey the seriousness of this issue enough. This is an economic issue and an issue of national security. We as a nation must ensure that we have access to these materials and the ability to process them without reliance on foreign adversaries, including China. I want to applaud President Trump for declaring a national energy emergency on day one of his presidency, emphasizing that the U.S.'s identification, production, and refining of critical minerals are inadequate to meet domestic needs. Since then, President Trump has signed several executive orders related to critical minerals, including ordering immediate measures to increase American mineral production. We look forward to working with the Trump Administration on the mission to increase the capacity and resilience of domestic critical mineral supply chains. I also want to thank our witnesses for joining us today to share their expertise and guide our discussion about the challenges in building domestic critical mineral supply chains and the opportunities we have to improve our domestic supply chains moving forward. I now recognize the ranking member of the subcommittee, Ms. Clark, for her opening statement."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 783.437,
+   "end": 1113.477,
+   "text": "I thank you, Mr. Chairman, and good morning to our panelists. This is a very important issue and one that in the past was precisely the kind of hearing that was appropriate for congressional oversight and debate. However, this is not the past. Today is different. Last week, my colleagues across the aisle showed what they care about, and it's not investing in critical mineral supply chains. They showed how far they're willing to go and the countless communities they're willing to betray just to give their billionaire donors even more money. It is truly upsetting. The American people are calling out to Congress for help, and Republicans seem determined to ignore them. As ranking member of this subcommittee, I'm deeply committed to keeping our nation safe, for the ability of families to make ends meet, for the preservation of our environment, and for holding this administration accountable. I share my colleagues' concern about the state of our domestic critical mineral supply chains. These core elements are necessary to some of the biggest industries in the United States. Our technology, energy, transportation, defense sectors all heavily rely on the materials that, for the most part, we are forced to import from other countries. And this is not sustainable. The global race for critical minerals like lithium, cobalt, rare earth minerals, and nickel is intensifying. These valuable resources are the building blocks of modern technology and the clean energy economy. Electric vehicle batteries, wind turbines, and semiconductors all depend on these minerals, and that dependence is only growing. Not only is the United States forced to rely on foreign sources for these minerals, often they come from or processed in countries that are our adversaries. This dependence makes us vulnerable and exposes us to risk too big to bear. To remain competitive and secure, we must enhance our own ability to supply critical minerals, starting with enhancing our responsible mining abilities, scaling up refining and processing, and expanding recycling and reuse. Democrats enacted the historic bipartisan infrastructure law and the inflation reduction act, two historic pieces of legislation that, among other things, funded domestic mineral processing capacity and supported research and development. The IRA, which was passed without a single Republican vote, invested over $350 billion in clean energy manufacturing and critical mineral development. It provided tax credits to companies that sourced materials either domestically or from allies and created thousands of good paying union jobs. and reduced emissions. This progress and these gains are under threat from Republicans who are trying to repeal or defund these vital programs. These successful investments are being destroyed by the short-sighted push from Republicans to give giant tax cuts for billionaires and large corporations. Their obsession with rewarding Trump's friends undermines our ability to fund critical programs that support the clean energy transition infrastructure development, and domestic manufacturing. We know overcoming the climate crisis will demand bold, creative solutions to the challenges that lie ahead. As co-chair of the Smart Cities Caucus, I believe technology that often relies on critical minerals can make communities more sustainable, resilient, and livable. We must continue investments that incentivize innovation in clean and critical mineral technologies. particularly those that minimize environmental and community impacts. We must also invest in workforce development and support historically underserved communities. So let me be clear. Tax cuts for billionaires do not strengthen our supply chains. They do not help build battery factories or lithium processing plants or rare earth recycling facilities. They do not train workers for the green jobs of the future. They do not reduce our dependence on foreign regimes for vital resources. What they do is starve the government of the revenue we need to make smart, strategic investments in America's future. Instead of supporting clean energy innovation and domestic supply chain resilience, Republicans are fighting to extend and expand tax breaks for the wealthiest Americans at the expense of investments in climate, jobs, and national security. I call on my colleagues across the aisle to abandon this reckless agenda of tax breaks for billionaires and instead support investments in a strong, secure, and just clean energy future. The American people deserve leadership that puts the long-term strength of our economy and planet above short-term political gains. We must continue to invest in our domestic minerals supply chains, support innovation and equity, and reject the failed tax policies that undermine our progress. Our national security, our climate, and our prosperity depend upon it. I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 1114.358,
+   "end": 1119.62,
+   "text": "Thank you. The Chair now recognizes the Vice Chairman of the Committee, Mr. Balderson, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_02",
+   "confidence": "medium",
+   "start": 1120.921,
+   "end": 1363.686,
+   "text": "Thank you, Mr. Chairman, and my opening statement is on behalf of Chairman Brett Guthrie. Chairman Palmer, thank you for holding this hearing on critical minerals. This is an important opportunity to discuss a path forward to end our over-reliance on foreign adversaries for critical minerals, including ways we can create comprehensive and resilient domestic supply chains for critical minerals. The U.S. imports at least half of its supply for 41 out of 50 critical minerals on the U.S. Geological Survey's 2022 critical mineral list, and nearly a quarter of those 50 minerals are entirely imported. The U.S. reliance on foreign nations for critical minerals, mainly China, is not a new issue, and the Committee held hearings on critical minerals last Congress. However, given recent events by the Chinese Communist Party, CCP, government, this dire situation continues to escalate. Specifically, in August and October 2023, the People's Republic of China began restricting the export of graphite, gallium, and germanium to the U.S., and in July 2024, announced a state-run database to ensure that extraction, export, and use of all rare earth resources are strictly controlled by China. Most recently in December 2024, the PRC banned exports of three rare elements, anemone, gallium, and germanium to the US. Then as recently as February of this year, the CCP restricted the export of five additional critical minerals, including tungsten, which is used in artillery shells and armor plating and indium, which is used in phones, televisions, and semiconductors. Just last month, the PRC put seven more rare earth elements that are virtual to the American economy and national security on the export control list, including samarium, which plays an essential role in nuclear reactors. These export controls and bans are significant, especially given that China has monopoly on critical mineral processing and refining particular for rare earth minerals. Specifically, China refines up to 90% of the world's supply of rare earth elements and other critical minerals, including graphite, lithium, cobalt, and copper. Additionally, the heavy rare earth elements on the PRC's export control list are only refined in China. China's monopolization of critical mineral supply chains combined with the increasing number of restrictions they have placed on critical mineral exports will have a significant effect on our national, economic, and energy security. If we want to assure our national security, energy dominance, and the U.S. as a leader in technology innovation such as AI, we must prioritize our critical mineral supply chains. Because of these developments, it's essential that we decouple from China and create resilient and robust critical mineral supply chains that are separate from foreign adversaries. One pathway towards this is to develop domestic capabilities across all elements of our supply chain. The volatile nature of geopolitics makes our over resilience on other countries, even friendlier ones, an unstable strategy. This is why we need to shift our focus on domestic mining and midstream process. While the U.S. used to have more robust critical mineral supply chain over time, the American critical minerals industry has become unappealing to many investors due to burdensome regulations as well as financial and political uncertainty. It's time to address these issues and break free from China's stronghold. President Trump has already signed executive orders to boost American critical mineral supply chains to remove bottlenecks and relieve unnecessary red tape to operationalize critical mineral companies. Now it's Congress's turn to step in and help identify remaining challenges and opportunities to strengthen America's critical mineral supply chains. I want to thank the witnesses for being here today, and I look forward to your testimony. I also want to thank the subcommittee chairman, Mr. Palmer, for his interest and leadership on this important issue. I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 1366.748,
+   "end": 1373.012,
+   "text": "Thank you. The chair now recognizes the gentlelady from Colorado, Ms. DeGette, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 1373.538,
+   "end": 1603.19,
+   "text": "Thank you so much Mr. Chairman. I'm here sort of the Democrats utility player this morning filling in for Mr. Pallone. All of us agree that securing our energy future and reducing reliance on China's critical mineral supply chain are urgent. However, my Republican colleagues' legislative priorities lead me to wonder whether they seriously care about this issue or are just using it as yet another talking point. Actions speak louder than words. And unlike our Republican counterparts, Democrats have actually passed legislation to make the investments necessary to build a strong supply chain for critical mineral extraction and processing. The Bipartisan Infrastructure Law and Inflation Reduction Act passed in the last Congress invested hundreds of billions of dollars to reshore American manufacturing jobs and build momentum towards durable domestic supply chains. These investments are critical to ensure we are competitive players in booming clean energy industries so we can once and for all end our reliance on China for critical minerals. These investments also supported downstream manufacturers so that the critical minerals extracted and processed in the United States are used to fuel domestic manufacturing and create jobs for American workers. These laws provided the Department of Energy with resources for programs that invest along the entire supply chain while expanding existing programs with a proven track record. DOE's Loan Programs Office is a great example of how democratic investments are a win-win for Americans. The Loan Programs Office was set up to invest federal tax dollars in cutting-edge projects that reduce our reliance on imports and create jobs for American workers while generating billions of dollars of net profit for taxpayers. And yet, not one Republican on this committee supported either of those laws, despite the laws making investments predominantly in Republican districts. And with the bill that passed this committee last week, the GOP tax scam, Republicans are giving up on investing in domestic energy supply chains, manufacturing, and clean energy, all so they could give giant tax breaks to billionaires who don't need them. That bill will kill jobs, hurt domestic businesses and manufacturers, and drive up Americans' energy bills. And now that bill could be on the floor as early as today. Friends, we were starting to see democratic investments pay off. The bipartisan infrastructure law, the Inflation Reduction Act, and the Chips and Science Act were creating hundreds of thousands of jobs across the country in both Democratic and Republican districts. DOE programs created and expanded by these laws were financing first-of-their-kind mineral processing and advanced manufacturing projects across the country. Meanwhile, other programs such as DOE's Office of Manufacturing and Energy Supply Chains were investing in projects to reshore manufacturing jobs and provide skills training so American workers would be ready to take the jobs that the democratic investments were creating in their communities. But now, all of that's being undone by a reckless and rudderless administration and a compliant Republican Congress. Clearly, my friends across the aisle are not serious about solving problems with supply chains, and I look forward to talking to this entire panel today about these challenges and issues. With that, Mr. Chairman, I yield back the balance of my time."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 1604.495,
+   "end": 1716.35,
+   "text": "Thank the gentlelady. That concludes member opening statements. The chair would like to remind members that, pursuant to the committee rules, all members' written opening statements will be made part of the record. We want to thank our witnesses for being here today and taking time to testify before the subcommittee. You will have the opportunity to give an opening statement followed by a round of questions from members. Our witnesses today are Ms. Abigail Hunter, Executive Director at SAFE Center for Critical Mineral Strategy, Ms. Katie Sweeney, Executive Vice President and Chief Operating Officer at the National Mining Association, Mr. Alexander Hergott, President of the Permitting Institute, Mr. Casey Hammond, principal at Capital Pillar LLC, and finally Mr. David Howell, director of strategy at the Battery Advocacy for Technology Transformation Coalition, otherwise known as the BAT Coalition. We appreciate you being here today and I look forward to hearing from you. You are aware that the committee is holding an oversight hearing and when doing so has the practice of taking testimony under oath. Do any of you have an objection to testifying under oath? Seeing no objection, we'll proceed. The Chair advises you that you're entitled to be advised by counsel pursuant to House rules. Do you desire to be advised by counsel during your testimony today? Seeing none, please rise and raise your right hand. Do you promise to tell the truth, the whole truth, and nothing but the truth, so help you God? Seeing the witnesses answered in the affirmative, you are now sworn in and under oath, subject to the penalty set forth in Title 18, Section 1001 of the United States Code. With that, we will now recognize Ms. Hunter for five minutes to give an opening statement."
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 1722.715,
+   "end": 2019.014,
+   "text": "Thank you. Thank you Chairman Palmer, Ranking Member Clark, Congresswoman DeGette and members of the subcommittee. My name is Abigail Hunter and I serve as Executive Director for SAFE Centre for Critical Mineral Strategy. Thank you for the opportunity to testify today. SAFE is a nonpartisan nonprofit. We work with retired military leaders, Fortune 500 executives, and technical experts to offer actionable recommendations on energy security and economic resilience. Let me start first with why this matters. What enables an AI data center to compute at massive scale? Gallium-based semiconductors and rare earth magnets. What enables trucks to haul more freight with less fuel, advanced aluminum components, and nickel-based super alloys for light weighting? What keeps a military drone operational in a contested aerospace? A lithium-ion battery. Minerals are not just inputs, they are strategic assets. And getting these minerals is just step one. Whether the United States get minerals from our own subsoil, partner countries, the seabed, recycled sources, all of them must be transformed before they can be used in advanced manufacturing. But China realized this early, through subsidies, cheap capital, predatory pricing, and overseas investments. It built a dominant position in the midstream. Today, China possesses 65% of global lithium refining, over 70% of battery grade nickel and cobalt, and more than 90% of graphite and rare earths processing. Their grip extends through global facilities run by state-owned entities and proxies, forcing American firms not to compete with the market but with a foreign government. And Beijing has shown consistently its willingness to use that dominance coercively. In just the past two years, it's imposed export controls on gallium, germanium, graphite, rare earths, and more, specifically targeting the U.S. defense and technology sectors. This is not market competition. It is strategic leverage. Beijing understands that controlling processing means controlling the pace, price, and availability of next-generation manufacturing. Now, when we talk about processing, it's not just one step. It's dozens. Different feedstocks must be crushed, milled, separated, refined, and in many cases, chemically converted to achieve the purity, specification, and form required for manufacturing. That's why policy cannot stop at extraction. It veils the technical aspects of processing as well as the opportunities that alternatives and recycling present. Second, the economics matter. Some minerals, like zinc, are primary products. But others, like germanium and antimony, are byproducts, only recovered when we refine larger metals. Byproduct economics rarely justify investments alone. So if we don't have midstream capacity for zinc, we lose a source of access to germanium and antimony. Third, market maturity varies. While metals like aluminum trade on open exchanges, emerging and obscure minerals don't. They often lack transparent price discovery and are far more susceptible to manipulation. The effectiveness of tariffs, price supports, and stockpiling strategies will vary depending on the market maturity and opacity. One size fits all won't work. While processing varies by minerals, some barriers are shared. First, no processing project survives without buyers. If there is no U.S. demand, producers are either forced to sell to China or compete with Chinese suppliers abroad, often at a disadvantage. Second, costs are a major barrier. U.S. projects face higher capital costs from equipment and construction, and frequent cost overruns, especially for first-of-a-kind projects, as well as regulatory compliance and expensive inputs like energy driving up operating costs. We can't compete with China's subsidized model without de-risking the investment. Finally, policy must match market reality. If restrictions like tariffs or sourcing rules outpace available supply, we risk undercutting US manufacturing rather than strengthening it. The U.S. cannot secure its minerals supply chains without fixing the processing bottleneck. This is where strategic risk, economic barriers, and national security converge. But it's also where smart, well-sequenced policy can have the greatest impact. To meet this moment, we must anchor minerals policy in midstream choke point realities without processing domestic upstream extraction and downstream manufacturing will still rely on an adversary. Tailor strategic strategies by materials, accounting for key differences in processing technologies, market structures, qualification requirements, as well as opportunities in alternatives and recycling. Align trade, sourcing and incentive policies with infrastructure and commercial readiness so as not to outpace market viability. Make U.S. processors and recyclers competitive with financial tools that lower the cost of capital, attract investment, and mitigate regulatory and impulse costs disadvantages compared to China. And collaborate with allies to source interim feedstocks, expand non-Chinese capacity, and create resilient rules-based trade networks capable of resisting coercive market manipulation. Say thanks to subcommittee's leadership in highlighting these issues and stands ready to support in your efforts to strengthen American mineral security. Thank you."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2021.342,
+   "end": 2025.864,
+   "text": "Chair now recognizes Ms. Sweeney for five minutes for her testimony."
+  },
+  {
+   "speaker": "MS. SWEENEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 2026.424,
+   "end": 2347.725,
+   "text": "Good morning, Chair Palmer, Ranking Member Clark, members of the subcommittee. Thank you for the opportunity to discuss one of the most pressing issues we face as a nation, how we secure our domestic mineral supply chains. The complexity of the issue is extraordinary, but the urgency to act is unprecedented. It is not an overstatement that secure mineral supply chains will help determine world order in the future. Our economic and national security and the ability to innovate are absolutely reliant on access to minerals, both the ability to get them out of the ground and to process them into final products. Given the committee's jurisdiction, my testimony primarily focuses on our lack of processing capabilities, and for simplification, I use the word processing as shorthand for any of the steps that come after getting the ore out of the ground, such as smelting and refining. Importantly, extraction and processing must scale together to create a secure, mineral supply chain, simply producing more ore that must be exported to China or other countries for processing, or building more processing capacity without the domestic ore to feed it, solve little. Fortunately, the right policies can address both of these potential points of failure. The world faces unprecedented mineral demand growth, and China's long-term global mineral strategy includes billions of investment in projects across the globe that have enabled the country to exert its mineral dominance. China controls roughly 85 percent of the mine-to-metal processing capacity, over 73 percent of the world's cobalt, 59 percent of lithium, 68 percent of nickel, 85 percent of rare earths, 90 percent of graphite, and nearly all of the germanium, gallium, and tungsten. Copper is following the same trend. In 2024, China processed approximately 44 percent of the world's total copper compared to the U.S.'s 3 percent. And China's not the only foreign adversary exerting such control. Russia and allied countries dominate the uranium supply chain. How did we go from one of the world's leading producers in the post-World War II era to the over-reliance on foreign sources? A major reason, complacency. We've woken up periodically and rattled our sabers when China has flexed its muscle over rare earths or other minerals, but then accepted short-term solutions or called for further studies. Now that there is widespread and bipartisan acknowledgment of the undeniable scope of the problem, we can act decisively to institute solutions. We can successfully de-risk and decouple our mineral supply chain from foreign adversaries. We have significant advantages in the United States \u2013 a vast mineral endowment, skilled workforce, world-leading safety, labor, and environmental standards, existing energy and transportation infrastructure, and renewed administration and congressional focus. Solutions should include federal investments and incentives to accelerate U.S. efforts to break free of China's hold on the mineral supply chain. such as acceleration of private and public capital investment in domestic mineral production projects. tax credits, additional use of Defense Production Act funds, leveraging of Export-Import Bank programs, preferred loans, incentives for domestic sales, and price support for domestic producers, other needed solutions, permitting reform to reduce bureaucratic and judicial delays, research and development investments to improve recovery rates for mining, mineral processing, recycling, and from unconventional sources such as tailings or coal waste, friendshoring while the U.S. rebuilds capacity and when necessary to supplement U.S. capacity, facilitation of workforce development through educational grant programs, to support mining and trade schools and training. Our nation's future as a global leader depends on secure mineral supply chains. The need for these minerals, processed materials, and the end-use products is not going away. It is clearly not a question of if, but where, and the where matters. Producing minerals here at home as opposed to countries such as China ensure that these activities will be conducted in accordance with world-leading environmental labor and safety regulations while simultaneously creating vast economic benefits. Through misguided land management, regulatory, and tax policy, we incentivize the offshoring of these critical supply chains. And recognizing the grave vulnerability we created, we have moved with alarming complacency to confront it. We now have a unique and urgent opportunity to turn the tide. The National Mining Association appreciates the committee's prioritization of these issues and is eager to help craft solutions. Thank you."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2349.358,
+   "end": 2352.741,
+   "text": "Chair now recognizes Mr. Hargott for five minutes for his opening statement."
+  },
+  {
+   "speaker": "MR. HERGOTT",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 2354.002,
+   "end": 2686.18,
+   "text": "Chairman Palmer, Ranking Member Clark, thank you for the opportunity to testify. As president of the Permian Institute, it should be no surprise that I'll be talking about permitting today, a nonpartisan pro-development trade association founded in 2021. Our mission is urgent and unapologetically practical. Every month, a permitting delay increases project costs, erodes investor confidence, and strengthens foreign control over sectors vital to American industrial leadership. Sectors dependent on secure, integrated mining processing and refining supply chains have been failed by Congress for more than 20 years. Even under ambitious World War II-style industrial realignment, I need to be clear, we have already lost. Building a domestic supply chain will take at least 20 years. It is not realistic for us to do that. The uncomfortable truth, our chance to compete with China on critical mineral processing closed in the 1990s. Our viable goal now is simply to remain economically relevant in a race that we are far behind in. TPI was founded not merely to critique broken systems, but to actively collaborate with developers, federal and state agencies, Congress, and communities to deliver real permitting reform. Our members represent billions in investment across energy, pipelines, transmission, mining, transportation, include practitioners who authored the largest, most impactful permitting laws we have in this country, executed them, and navigated them through the White House. After 15 years in the US Senate, as Associate Director of White House Council on Environmental Quality and the first Executive Director of the Federal Permanent Council, which pushed through the largest wind and solar facilities and mining facilities in the country. I founded TPI to prove a core principle. We can deliver legally sound project approvals or denials within a year without compromising environmental, cultural, or historic protections. The idea that faster means weaker environmental reviews is absolutely false. Our cornerstone environmental laws, on average of the 63 that govern infrastructure, were written 40 years before the creation of the internet. the Green New Deal, Waxman-Markey, McCain-Lieberman, the Clean Power Plan, even going back to the inconvenient truth, all of those climate plans were modeled after Denmark, Norway, and Germany. Those countries simultaneously to changing their clean energy ambitions also have permitting regimes that permit dirty mines, oil and gas facilities, and drilling within six months. In 10,000 pages of the Clean Power Plan, the Green New Deal, IRA, all of those climate bills, not one mention of permitting or critical minerals in any of those bills. It is frustrating to listen. to discussions about IRA and 45Z and money and commitment. And the reality is, is that moving to an entirely different sector without having the industrial supply to allow for that to be built is nonsense. We have put ourselves in an untenable position where we put ourselves entirely dependent on China. In 2001, China produced less than 30% of the refined rare earth elements. It only took them 10 years to command more than 80% of the rare earth processing taking over aspects of Indonesia and Africa that we will never get back. This dominance is deliberate. While we were fighting over coal versus natural gas versus wind versus solar and during the fracking revolution, China made their dominance a deliberate geopolitical exercise. They made mineral processing a choke point for American economic and security ambitions. And for someone that has been to China and a hard rock behind multiple occasions, which many of Congress actually haven't, Our permitting gridlock is now a national vulnerability that China exploits as they laugh at us while we debate about whether or not funding an IRA or whether or not actions in various bills to speed up permitting actually made a difference. The biggest misconception in critical minerals discussions is that mining is the hardest part. It's not. The choke point is processing and refining. Consider graphite one in Alaska, capable of supplying the entire U.S. graphite demand while China floods global markets with synthetic graphite, we move too slowly, unforced error of immense proportions. Similarly, South 32, Hermosa could be America's sole significant source of battery-grain manganese, vital for technology and defense, yet has been dragged along and could be sped up and permitted in operation later this year, yet faces unnecessary hurdles with agencies that are not coordinated. These are things that are easily fixable, but we can't get out of our own way. And then I take us to New Range, the nickel-copper project in Minnesota, representing one of the largest copper-nickel deposits in the United States, has faced years of delay after EPA abruptly reversed its progress, allowing China additional time to secure resources in places like Mozambique and South Sulawesi, Indonesia, Each project has immense potential but remains hampered by litigation and bureaucratic efficiency. Symptoms of a permitting system needing modernization but facing the entrenched political ideologies that somehow opening up bedrock environmental statutes means that we are going to deliberately impact communities, whether it be an environmental justice community or whether it be my friends in the tribal communities in Arizona and the West. The reality is that we're going to need to build this stuff. There is always a balance between human activity and the natural environment. And we either stop using iPhones, we stop using elements that we absolutely need, or we fix the problem."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2686.22,
+   "end": 2695.725,
+   "text": "And one last thing is\u2014 The gentleman's time has expired. You can cover that in the Q&A. The chair now recognizes Mr. Hammond for five minutes for his opening statement."
+  },
+  {
+   "speaker": "MR. HAMMOND",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2697.135,
+   "end": 2994.162,
+   "text": "Mr. Chairman, members of the committee, thank you for the opportunity to testify. My name is Casey Hammond. I'm a former staffer from the Committee on Natural Resources, and during President Trump's first term, I worked at the Department of the Interior. In that role, I oversaw the Bureau of Land Management, which is responsible for our public lands, including mining and mineral development. Since leaving the administration, I'm helping others navigate the federal permitting process. When he was my boss, former Interior Secretary Ryan Zinke developed a graphic to demonstrate a few reasons why fixing our mineral dependence must be a priority. The attachment to my testimony demonstrates the different pieces of equipment carried by a Navy SEAL. the different minerals needed for the equipment, and more importantly, how dependent we are on foreign sources, notably China, for those minerals. The graphic highlights that we are 50% or more dependent on foreign sources for at least 23 minerals carried by a Navy SEAL. Now imagine how this graphic might look for jets, missiles, satellites, and even simple rounds of ammunition. As a House staffer, I'd hoped that the federal permitting process was administered by impartial civil servants diligently and fairly applying the rules, immune to the political pressure from Washington. However, I learned that significant decisions rarely occur without the direct involvement of political appointees. I recall being very frustrated early in my time at Interior to find out after the fact that a project had frantic proponents waiting for our review, but those who knew of the project and its urgency withheld such information from those of us who might act. Fortunately, I worked for secretaries who installed strict time limits that they personally tracked and such hide-the-ball game playing was virtually eliminated. Unfortunately, this is not always the case. About a year ago, I became aware of a critical mineral project that had been waiting three years for an environmental assessment to conduct exploration. For context, when I was at Interior, our internal rule mandated that we must complete an EA in 90 days. Exploration is simply an early investigation with minimal intrusion on to the environment. How do you convince a company to invest hundreds of millions of dollars to develop a mine when it takes three years for permission to drill small holes from the back of a pickup truck? To address our critical mineral supply challenges, we must instill confidence in the mining community. Project proponents should be assured that if they follow the law, they will be fairly considered and will receive an unbiased and timely decision. The EPA, with its expertise in water and air analysis, is a cooperating agency when it comes to permitting mines. However, a solitary EPA analyst decides to interject themselves into a project after the NEPA comment period that can pollute the administrative record and deter project proponents from moving forward. This could apply to the Fish and Wildlife Service, actions taken by historic preservation officers, and others putting projects at risk by unilateral actions of those without accountability. Congress must direct that all requisite agency reviews are done in parallel. Addressing mineral dependence also involves a judiciary. A new mine could be fully operational, employing hundreds of people, but then a district court judge rules that the decision to approve the mine was arbitrary and capricious. shutting down the mine for months or years. The appropriate role and scope of judicial review must be addressed. We must also address domestic minerals processing. Consider copper. Currently, there are only three primary smelters in the US, but they aren't always operating. That means, incredibly, if you opened a copper mine tomorrow, it is likely that you would plan to send your product to China for processing because they have capacity and is less expensive than doing it here. In that case, it doesn't matter how quickly you permit a mine, you're still sending the mineral to a potential adversary. I'm encouraged by the swift action taken by the president thus far. Secretary of the Interior Burgum responded to the president's directives, blazing a new path to decrease review times for environmental assessments from an average of over a year down to just 28 days. I also spoke with career officials within the agency that are now welcoming mining projects in their jurisdictions. They want this work. and that attitude matters. It makes a distinct impression on potential developers. I want to offer a few suggestions to this Congress. First, narrow the scope of NEPA reviews, lay out clear certain requirements for project applicants, encourage investment through a motivated, responsive, and efficient loan program office at DOE, create a mobile and responsive agency workforce, and create an environment of accountability. We have an opportunity to fundamentally change the way we engage with the mining industry and generate domestic prosperity. Thank you, Mr. Chairman. I'm happy to take any questions the committee may have."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2995.263,
+   "end": 2998.965,
+   "text": "Thank you. The chair recognizes Mr. Howell for five minutes for his opening statement."
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3000.525,
+   "end": 3018.478,
+   "text": "Chairman Palmer, Ranking Member Clark, and distinguished members of the subcommittee, thank you for this opportunity to provide an update on the BAT Coalition's efforts to establish and secure the domestic upstream manufacturing supply chain for lithium-based battery materials. I'm Dave Howell. I'm the strategy director."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3018.498,
+   "end": 3021.278,
+   "text": "Mr. Howell, would you pull your microphone closer, please?"
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3021.878,
+   "end": 3022.178,
+   "text": "Yes, sir."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3022.399,
+   "end": 3022.739,
+   "text": "Thank you."
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3023.599,
+   "end": 3280.157,
+   "text": "I'm Dave Howell. I'm the strategy director for the BAT Coalition. Our 15 members provide a collective voice of the battery upstream supply chain in extraction, synthesis, and processing to produce battery-grade and critical materials. The BAT Coalition supports implementation of a comprehensive legislative and federal agency policy strategy that will maximize the market incentives and trade protections necessary to grow this critical industry in the U.S. and promote long-term resiliency. The domestic high-capacity battery supply chain is at a tipping point. Battery demand in the U.S. is expected to grow in the coming years. High-capacity batteries like lithium-based batteries are critical for defense systems like drones, portable power, personal wearable batteries, and almost every major weapon system, and commercial applications like electric vehicles, grid storage, and consumer electronics. These markets all utilize many of the same materials supply chains and typically only differ in cell design and format, which is why these markets are inherently interconnected. This is a critical area for U.S. energy dominance and innovation as well as presents an urgent national security imperative to establish a strong supply chain free of Chinese influence. The main supply chain concerns exist in the upstream materials market, where China maintains an over 70% global market share of almost all battery materials from refined precursors to finished products. And in certain cases, China controls well above 90% of the global market for some critical lithium battery materials. Chinese state backed firms continue to build infrastructure for current and future battery materials demand. It is important to point out that battery materials and processing can represent over 70% of the value of lithium battery manufacturing, making the upstream portion of the supply chain critical to our domestic economy and supporting manufacturing jobs. Policy actions are vital to building and protecting the domestic upstream battery material supply chain. BAT members encourage Congress to pursue policy remedies such as the recently introduced bipartisan Critical Minerals in Manufacturing Security Act, CMMSA, by Dr. Raul Ruiz from California and Congressman Gabe Evans from Colorado. It represents an important first step in establishing favorable tax policies to this critical domestic industry. Specifically, CMMSA increases IRA 45X advanced manufacturing production tax credit for battery electrode materials production to 25 percent of production cost, and it also includes the cost of the raw materials. It includes foreign entity of concern restrictions to prohibit FEOCs from accessing U.S. government tax credits. It adds North American Free Trade Agreement material sourcing requirements to the eligibility rules and expands electrode active material definition to include precursor materials, binders, and solid-state electrolytes. BAT also strongly encourages action in additional measures. The Congress continues to support full funding and timely execution of the Department of Energy's Battery Materials and Processing Manufacturing Program, funded through Section 40207 of the Infrastructure Investment and Jobs Act. to support competitive cost-shared grants to establish domestic manufacturing of batteries and the refining and processing of battery materials. That Congress continues to support funding and timely execution of the Department of Energy's loan program. And that the DOE loan program prioritizes applications that support critical materials production. And that Congress supports federal agency funding to advance innovative solutions to support the upstream materials supply chain. In closing, we appreciate your leadership and consideration of these vital federal initiatives. The coalition stands to be a resource on these critical material matters. On behalf of the BAT Coalition, I appreciate the opportunity to provide testimony before you today. Thank you, and I look forward to your questions."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3281.398,
+   "end": 3290.924,
+   "text": "I thank all of the witnesses for their testimony. We will now move to questioning. The Chair recognizes the gentleman from Ohio, Mr. Balderson, the Vice Chairman of the Subcommittee, for five minutes."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_02",
+   "confidence": "medium",
+   "start": 3293.103,
+   "end": 3331.966,
+   "text": "Thank you, Mr. Chairman. Thank you all again for being here. My first question is directed for Mr. Hergott and Ms. Sweeney. The U.S. has the second longest timeline for a mine to be approved, and we've heard anecdotes of projects waiting decades for approval to break ground or begin operations. Why is it that approvals of projects in the U.S., whether it be a mined or a processing, refining, or recycling facility for critical minerals, take so long in the U.S.? Mr. Herrod, I'll let Ms. Sweeney go first, please. Ladies first."
+  },
+  {
+   "speaker": "MS. SWEENEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 3332.687,
+   "end": 3372.347,
+   "text": "Thank you so much. One of the main reasons is lack of coordination amongst the various agencies that are involved in the permitting process. Most mining projects will require a variety of permits. We've had member companies that have had mines that require over 90 permits. So there's a lot of coordination. I think another problem is we have The statute of limitations for NEPA is six years. It's way too long. The litigation component adds decades or can add decades to the permitting process."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_02",
+   "confidence": "medium",
+   "start": 3372.967,
+   "end": 3373.867,
+   "text": "Thank you. Mr. Hergott."
+  },
+  {
+   "speaker": "MR. HERGOTT",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 3377.268,
+   "end": 3482.188,
+   "text": "Too many decision makers spread across too many parts of the country that are not equipped to deal with the modern technological advances and projects that we're dealing with today. The bottom line is that Many of the laws that govern these projects create obstacles that then create litigation footholds for anyone that opposes the project to use rhetorical legal process to dispute the inherency of whether they like the project or not. You should not be able to use the law to stop a project that you otherwise disagree with on the merits. On balance, 80% of the projects that are sued in this country end up winning in court, but they're abandoned because they're seguinated from capital. Anyone that's throwing capital in to build a pipeline, a mine, or any type of energy generation has got to be crazy at this point in the country. We do not reward that. Meanwhile, the rest of the world is building things 10 times faster than us while we allow for projects to languish in a debate. The other reality is, when I walked into the Department of Interior under the last administration and talked to my good friend Tracy Stone Manning and Secretary Haaland and I asked, how many environmental impact statements do you have moving through Department of Interior, whether it be at BLM or BOEM? It took four weeks for them to come back with an answer and even that was inaccurate. We have no transparency in this black box of a system. We're using legacy paper-based system to deal with some of the most complicated projects the world has ever seen. If Keystone Pipeline was 2.7 billion, the average project size now is about six, seven billion, and we're still using a calculator to deal with things that we should be using AI and technology for. I could go on and on, but I don't want to waste any more of your time."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_02",
+   "confidence": "medium",
+   "start": 3482.208,
+   "end": 3494.073,
+   "text": "Well, and thank you. You answered part of my follow-up question, and Ms. Sweeney, I'll let you also answer my follow-up. Excuse me. How does this compare to other developed nations with similar labor and environmental standards?"
+  },
+  {
+   "speaker": "MS. SWEENEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 3496.989,
+   "end": 3513.59,
+   "text": "It is not a good look for the United States when it comes to comparing to other major mining countries with similar standards. Australia and Canada, for example, do the permitting in at least half the time that the US does."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_02",
+   "confidence": "medium",
+   "start": 3514.402,
+   "end": 3529.693,
+   "text": "Thank you. Mr. Hurgot, does the current complicated and burdensome permitting process and wide scope of judicial review for critical minerals production, processing, or refining make it difficult for smaller companies to also thrive in the U.S.?"
+  },
+  {
+   "speaker": "MR. HERGOTT",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 3531.525,
+   "end": 3591.076,
+   "text": "Absolutely, absolutely. In fact, the abandonment rate for a small mid-cap company to invest and explore on a mining facility, you've already spent close to $200 million before you even submit an application to the federal government, just on technological feasibility. The only people that are going to be able to fund that are sovereign wealth funds or people that like to lose money. I mean, at this point, there has been so much cast aside on the regulatory uncertainty on building anything in this country, let alone the fact that most of what we fight about is how we move and generate electrons. When it comes to critical minerals, when I talk about how we've lost the war with China, it is because we have failed to realize and connect the dots that 90% of the materials in this room are from China. We have not, and I had this debate with Mr. Grijalva, the late Mr. Grijalva, about the fact that he would malign and demagogue the mines that were being built in the United States, but at the same time failed to appreciate that if China yanked the cord, Congress would cease to operate."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_02",
+   "confidence": "medium",
+   "start": 3591.096,
+   "end": 3594.017,
+   "text": "All right. Thank you very much. Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3595.857,
+   "end": 3635.756,
+   "text": "In your mentioning of the late Mr. Rahava, I should have done this at the very beginning. Just learned this morning that my friend Jerry Connolly passed last night. And I want to extend condolences to Mr. Connolly's family and to my Democratic colleagues and to many of my Republican colleagues. Jerry was genuinely a friend. He was one of my favorite people to work with. We rarely agreed on anything. And he would absolutely destroy your arguments, but he didn't destroy the people. And we're going to miss him. Jerry now recognizes the ranking member of the subcommittee, the gentlelady from New York, Ms. Clark, for five minutes for her questions."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 3637.636,
+   "end": 3666.524,
+   "text": "Thank you, Mr. Chairman, and likewise Jerry indeed was a very special colleague with an ability to debate and to get his points across without being mean-spirited, so we will dearly miss him. We hold his family in our prayers. Critical minerals are essential to every\u2014 Oh, sorry."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3667.305,
+   "end": 3675.747,
+   "text": "Would you start the clock back at five minutes? I don't want to count her comments on Mr. Connolly as part of her gentlelady's recommendation."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 3677.387,
+   "end": 3738.36,
+   "text": "Thank you, Mr. Chairman. Critical minerals are essential to everything from cell phones and solar panels to the weapons and kit our military uses to protect our national security. That is why our reliance on imported critical minerals is so concerning. China dominates the global supply chain for critical minerals, critical mineral processing. Relying on China for critical minerals undermines our national security and puts us at a competitive disadvantage. This is one reason why Democrats made comprehensive investments to bolster the domestic supply chain for critical minerals through the bipartisan infrastructure law. an inflation reduction act. Mr. Howell, in your testimony, you say that there cannot be an industrial base for defense critical systems without a robust industrial base for commercial battery materials. How are the defense and commercial supply chains for critical minerals interconnected, as you stated?"
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3741.12,
+   "end": 3782.29,
+   "text": "Thank you, Congresswoman. Yes, the Department of Defense and DOE commercial batteries are essentially the same, particularly for critical materials and components of those batteries and lithium-based batteries, particularly. So the cathode is typically the same. It's either a combination of a nickel, cobalt, aluminum-type cathode or manganese, or on the anode side, it's graphite. both the commercial applications, EVs, stationary storage, consumer electronics, and defense application needs these high capacity batteries. So they're definitely interconnected."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 3783.651,
+   "end": 3826.878,
+   "text": "Very well, thank you. And it is clear that these challenges aren't going to solve themselves. When Democrats held the majority, we acted to reshore manufacturing and invest in domestic supply chains for critical minerals. Now that Republicans are in charge, it seems like They are more interested in canceling critical mineral investments to pay for billionaire tax cuts than building on the investments in America that Democrats made over the last four years. Ms. Sweeney, are federal investments in critical mineral processors and other manufacturing that is downstream from critical mineral mining projects a necessary part of building a robust and sustainable critical mineral supply chain?"
+  },
+  {
+   "speaker": "MS. SWEENEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 3829.527,
+   "end": 3841.091,
+   "text": "One of the recommendations that we have is to look at a variety of federal investments to help support our getting away from China as our main source of critical minerals."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 3841.871,
+   "end": 3858.817,
+   "text": "Very well. We can serve as a catalyst for sure. Ms. Hunter, what would happen to critical mineral projects that are just getting started if the federal government abruptly pulled back from BIL and IRA investments in domestic critical mineral extraction and processing?"
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 3860.499,
+   "end": 3903.972,
+   "text": "Thank you for the question. In my written testimony, I talk about the importance of leveraging demand drivers so that we can source alternatives sources of supply, encourage alternative sources of supply to come online. Unfortunately, today, the market in most cases is at equilibrium for many of these minerals, but in some cases, it's actually at overcapacity, so we do have to centre ourselves around new demand from robotics, AI, from clean energy technologies to encourage manufacturers to reorient these supply chains. I'm hopeful with the executive branch, with President Trump's leadership on these issues, the prioritization that we'll see this come together. Critical minerals policy demands certainty. And given it's a bipartisan issue, I'm optimistic that we'll get there."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 3904.893,
+   "end": 3953.035,
+   "text": "Absolutely. Hope springs eternal. We cannot address our dependence on China for critical minerals and national security area without building a robust supply chain supporting our commercial needs. That means maintaining critical investment in clean energy vehicles, chips, and there are many other products made with critical minerals that Americans use every day. Republicans say that they want to end our reliance on China for critical minerals and support American workers, but they have rejected and attacked every single policy aimed at accomplishing that goal. Democrats fought to end independence on China for critical minerals and support American workers when we control the Congress, who will keep fighting to protect investments in American workers, domestic manufacturing, and clean energy. With that, Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3954.592,
+   "end": 3960.497,
+   "text": "Chairman, I recognize this gentleman from Florida, Dr. Dunn, for his questions for five minutes."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 3961.058,
+   "end": 4111.721,
+   "text": "Thank you very much, Mr. Chairman. To ensure the U.S. has a robust supply of critical minerals, private entities and the government have to navigate many market complexities, and that includes the upstream extraction, midstream processing, and downstream manufacturing. If we can't compete with China on this, and they're doing all these price setting, export controls and whatnot, the U.S. is simply not going to have the industry or the economy needed to produce these critical minerals. So we have to create an immediate need for every level of that supply chain. For example, in order to have reliable minerals, we need to have qualifications and purity standards, which we don't seem to have a set, set off right now. Florida State University is in my district. It's home to the National Magnetic Field Laboratory, the largest, most powerful magnet lab in the world. I'm proud of that. The lab creates about $700 million a year in US economic output. And these high magnetic fields are leading to discoveries in complex materials. The researchers are working to develop US-based rare earth supplies in Florida. FSU and industry partners are currently working on new ways to remove, we think, over 30 billion dollars worth of rare earths in minerals that are in Florida's phospho gypsum stacks, what they call the chip stacks. These are the old phosphate mines. This would create a US supply of critical minerals needed to unleash American technology and energy needs. and reduce our dependence on China. What we discovered in Florida is that these chip stacks have enormous reserves of rare earths in them. And if we could separate them, we think we have decades and decades of supply. It's alarming that the United States must rely on China to acquire the 50 most important minerals, rare earth minerals that we work with. Something that hasn't yet been mentioned is that 27 of those 50 critical minerals can be found in the state of Florida. And the only two that are currently being mined are zirconium and titanium. Mr. Chair, I would like to submit for the record a report from the FSC National Mag Lab It's entitled Florida's Potential as a production center for rare earths, critical minerals, and industrial byproducts."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4113.417,
+   "end": 4114.718,
+   "text": "Without objection, so ordered."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4114.918,
+   "end": 4141.341,
+   "text": "Thank you so much. Ms. Hunter, you very clearly laid out America's market risks and the need for secure, qualified end products you noted to justify execution and high risk. Firms typically will require market pricing, strong demand signals over time. Given these factors, how would you suggest the US government expand its commercial base for these critical materials and execute a deterrence strategy against China?"
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4143.538,
+   "end": 4207.312,
+   "text": "First, I want to recognize that different types of American ingenuity coming out of the national labs, universities, to find alternative pathways, substitutes, different processes, even from biology is very critical for us to explore as we decrease dependence on adversaries for these sources. In terms of how the U.S. can help, both creating more alternative sources of supply at home, but then contending with these market manipulations that you laid out, Dr. Dunn, Congressman, I think we have to take kind of a two-pronged approach. First, dealing with the competitive disadvantages U.S. processors face, the many different costs in CapEx and OpEx that are higher in the United States compared to different parts of the world that I outlined in my written testimony, Additionally, looking at partnership with allies so that we can make sure there's no circumvention of U.S. unilateral policies like tariff sourcing provisions through third-party markets so that our producers can compete on a level playing field. These will be critical to ensuring American competitiveness."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4207.712,
+   "end": 4232.617,
+   "text": "Thank you for that. Ms. Hammond, China uses predatory tactics to block the U.S. ability to develop commercially and globally competitive domestic mining and production. We're suffering the consequences of decades of that and underinvestment, frankly, on our own part. Does China's mineral dumping intentionally harm the development of U.S. industries? And if so, what actions should we be taking? Is this a straightforward countervailing duties and anti-dumping case?"
+  },
+  {
+   "speaker": "MR. HAMMOND",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 4238.74,
+   "end": 4282.26,
+   "text": "Oh, thank you. Well, that's one of the many challenges we face, right? How are we going to compete with China? And in my view, the strongest case we have is making it more attractive to develop here. We have to create an environment where mining companies feel that this is the best place for the investment. Alex said earlier, he used the word crazy. You'd have to be crazy to develop here. And I've actually had a mine owner tell me that exactly when I asked him. I was like, you gotta be crazy to be doing this here. And he said, well, in some other places it's worse. And the mineral's here, so we're gonna try here. This is after he'd been locked up in court for a while. But in my view, yeah, that's our number one, has to be our number one priority is making this an attractive place to invest."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4283.28,
+   "end": 4287.502,
+   "text": "Thank you very much. My time is elapsed. Thank you very much, Mr. Chair. I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4288.667,
+   "end": 4293.51,
+   "text": "Thanks, gentlemen. The Chair now recognizes the gentlelady from Colorado, Ms. DeGette, for five minutes for her questions."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4293.59,
+   "end": 4327.428,
+   "text": "Thank you so much, Mr. Chairman. Recently, we had a hearing in the Energy Subcommittee on the grid, and all of the witnesses at that hearing agreed that the energy sector is increasingly moving towards renewable energy. And so I'd like to ask all of you, as we move towards renewable technologies like wind, solar, and battery storage, that's going to require materials like cobalt, copper, graphite, and other rare earth minerals, correct, Ms. Hunter?"
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4330.145,
+   "end": 4337.509,
+   "text": "Yes, renewable energy sources typically depend on a multitude and variety of critical mineral resources."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4338.49,
+   "end": 4352.258,
+   "text": "Ms. Hunter, in your testimony, you noted that the advanced manufacturing production credit made possible by the IRA would help to offset domestic critical mineral mining costs, is that right?"
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4353.139,
+   "end": 4374.597,
+   "text": "Within the 45x production tax credit, there is a 10% for critical minerals production, including critical mineral inputs and indirect inputs. That can help with the distorted playing field that American processors currently compete on, insulating them also from the price manipulations that we've seen that have been used nefariously with certain minerals by the PRC."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4375.333,
+   "end": 4401.927,
+   "text": "Thank you. I'm sorry to say that my Republican colleagues are trying to cut that funding along with $500 billion in clean energy incentives that would support American business. So, Mr. Howell, I want to ask you, in your testimony, you pointed that IIJA's $6 billion investment in battery manufacturing is necessary to compete with global competitors like China. Is that correct?"
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4402.167,
+   "end": 4402.847,
+   "text": "That is correct."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4405.285,
+   "end": 4422.637,
+   "text": "So the president previously froze this IIJA funding stream and proposes to cut $15 billion in IIJA funds. So that's not gonna help to help us become independent with these productions, is it?"
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4423.398,
+   "end": 4437.524,
+   "text": "It will not and do recognize that many of those programs are actually first of a kind production facilities in the United States. the federal government helping to buy down that risk is very important for private sector investment."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4438.425,
+   "end": 4448.318,
+   "text": "And building out a successful critical mineral supply chain domestically is also going to require upholding the highest mine safety standards, is that right?"
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4449.84,
+   "end": 4450.24,
+   "text": "Yes ma'am."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4450.461,
+   "end": 4451.342,
+   "text": "And why would that be?"
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4452.52,
+   "end": 4453.6,
+   "text": "the highest mine safety."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4453.62,
+   "end": 4475.424,
+   "text": "Yeah, why would you, if you're gonna build out the network, some of your fellow witnesses here have suggested that we just, and none of us think we should have unreasonable delays in permitting or anything like that. But at the same time, as you're gonna develop more domestic production, you still have to keep high standards, is that right?"
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4475.504,
+   "end": 4485.875,
+   "text": "That is correct. And we have examples around the world. Australia is a great example of having very high environmental standards for mining and accelerated permitting."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4486.216,
+   "end": 4518.5,
+   "text": "So it can be done. You don't have to sacrifice standards for speed. That's correct. Okay. Now, unfortunately, President Trump and Elon Musk's Doge proposed eliminating more than 30 mine safety and health administration offices where mine safety experts inspected over 17,000 sites last year. I'm wondering if, Mr. Howell, if you could tell me whether closing mine safety offices would mean there would be less oversight over mine safety practices."
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4521.004,
+   "end": 4550.284,
+   "text": "I think that there could be less oversight. I do think there's lots of room for improvement in mine safety inspection. AI was mentioned before, but bringing together federal agencies like the Department of Interior, Department of Defense, Department of Energy, and using the expertise that we have that's already located in those agencies could accelerate mine permitting and increase safety."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4550.593,
+   "end": 4563.359,
+   "text": "I think that would be a splendid suggestion. And if you have any further thoughts on that, if you could supplement your testimony, that'd be really helpful to this committee as we try to develop bipartisan legislation. I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4565.841,
+   "end": 4570.544,
+   "text": "The Chair now recognizes the Chairman of the Full Committee, Mr. Guthrie, for five minutes for his question."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 4570.604,
+   "end": 4656.211,
+   "text": "Thank you, Mr. Chair. Thank you for having this. Sorry, I've been in the Rules Committee over in the Capitol building most of the night, so I miss your testimony, so I apologize. And first, I want to just bring up, I know I think everybody probably heard that our dear colleague, Jerry Conley, passed away. And I mentioned to him in our Full Committee, he was one of my dear friends here, he and his wife, Smitty. And now as I told a story about where he brought her the wrong valentine gift last time this one he. He was studying to be a priest. He was in the seminary. He was right before vows, and she had been a nun, his wife, and they met at a nonprofit thing later. They both, she had left, anyway, I was telling a, we were on a NATO committee, telling a friend of ours in Europe, I said, well, Jerry was about to be a priest, and he married a nun, and he came to me, and he goes, you make it sound like I was trolling the convent. You better tell it, you better tell that like it really is. I didn't think about that, the story of it, but anyway, so gosh, what? what a man what a wonderful person so I'm sorry we're gonna all lose we've lost him um getting back to the thing and thank Mr. Chairman for doing this critical minerals as we know it we saw during the tariff issues when China was going to start restricting that and the leverage they had and so uh Miss Hunter how critical are How are critical minerals and particularly rare earth elements for the reliability for energy and also to being competitive with China for AI, which is part energy as well? You want to talk about that?"
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4656.351,
+   "end": 4707.216,
+   "text": "Thank you for the question, Chairman. Rare earths are a really good example here of the importance across energy infrastructure, ensuring American energy dominance, and then also supporting new growing technologies like the AI revolution. They get a lot of attention, rare earth elements, for their application in permanent magnets, specifically used to propel wind turbines, also to use in electric motors for EVs, but their utilization across society is really outsized. When we're putting in place these new AI data centers, they have to remain cool. It is the rare earth magnets that actually keep the fans going in these data centers, so critically important there as well. Another good example, besides where Earth is copper and aluminum, for their conductivity, they're used not only in transmission infrastructure, but also in these data centers to make sure they can have that high level of computation."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 4707.556,
+   "end": 4757.16,
+   "text": "Okay, thanks. And so, Ms. Sweeney, or Ms. Hunter, and also Ms. Sweeney, the issue right now is China. Well, we need them anyway, but the issue right now is China. And so, did you talk about, I'm sorry, Ms. Sweeney and Ms. Hunter could talk about it too. I think my question for you, what are the economic implications of not having our own supply, Ms. Hunter? And then Ms. Sweeney, if you'll talk first and talk both of it is, my understanding is that China has tried to kind of drum up opposition in the United States for us to develop our own critical minerals and rare earth elements, not only mining, but processing as well. I mean, how does China try to use market manipulation, any type of thing to prevent us or discourage us from developing this industry, which makes us more dependent on them. Can you give us some examples of that?"
+  },
+  {
+   "speaker": "MS. SWEENEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 4757.58,
+   "end": 4791.974,
+   "text": "Yes. A great example, I think, is the Gervois cobalt mine in Idaho. They were just about to open. They were fully permitted. And China dropped the price of cobalt, manipulated the market, dumped excess cobalt onto the market, and Chirac had to choose between operating a loss or closing, and they closed that facility."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 4793.915,
+   "end": 4806.942,
+   "text": "But that's a prime target for trade action, as it should be. So Ms. Hunter, what are the national security implications if China keeps doing this and we don't have our own supply?"
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4807.904,
+   "end": 4839.159,
+   "text": "There are very clear national and economic security implications if we don't find alternative supplies to China. Again, rare earths is a great example. With the most recent export controls that we've seen that have been somewhat de-escalated, we heard, you know, it's covered all over the news about how manufacturers who keep you around 45 to 60 days of inventories are lacking alternative sources of supply, particularly for heavy rare earths that we have to get processing online for. Last year, the USGS documented a lot of things."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 4839.219,
+   "end": 4869.502,
+   "text": "I'm just about out of time, but we have the biggest proponent of rare earth minerals chairing this committee right now, Critical Minerals, Mr. Palmer, and we're gonna all turn him loose and ourselves loose. Turning ourselves loose and having a game plan, two different things. I know he has a game plan. I'm trying to learn from him. So what do you, anybody, I'll just start with you guys, suggest, what does Congress need to be doing? What's the biggest impediment that Congress can help you solve to get rare earth and critical mineral processing in our nation? Stateside, start with Ms. Hunter and go down."
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4869.542,
+   "end": 4873.186,
+   "text": "Permitting reform and helping with the cost of disadvantages for U.S. processors."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 4874.487,
+   "end": 4876.249,
+   "text": "Ms. Hunter, Ms. Sweeney?"
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4876.289,
+   "end": 4876.65,
+   "text": "Ditto."
+  },
+  {
+   "speaker": "MR. HERGOTT",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4877.23,
+   "end": 4904.077,
+   "text": "Mr. Herget, you want to? Capital being put at risk, there's a 30% premium the United States spent on unnecessary permitting costs. The IRA, all it did was offset half of that, so if we sped up mining projects, we would see close to a trillion dollars of foreign direct investment pour into the United States, and you wouldn't need Keynesian style federal money. Now I'm not going to tell my members that are going to slap me that they don't like the free money, but at the end of the day, we need to change the way we think about it."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 4904.477,
+   "end": 4908.379,
+   "text": "That's what Mr. Palmer says, a trillion dollars, so you're saying he's right."
+  },
+  {
+   "speaker": "MR. HERGOTT",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4910.532,
+   "end": 4926.883,
+   "text": "We have a narrow window where China is at the end of its useful life on what it built 20 years ago. It can no longer meet the purity standards that are required for AI, semiconductors, cathodes, and the rest. So we have about a two, three year window where we need to get out of our own way and we might be able to catch up a little bit to China."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 4926.923,
+   "end": 4934.408,
+   "text": "I'm not gonna get to the other two of you, but I will say that the time to act is now, and so it's time for us to, we're gonna put some action into this. Thank you very much, appreciate it."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4935.145,
+   "end": 4939.606,
+   "text": "I thank the gentlemen. The Chair now recognizes the gentleman from New York, Mr. Tonko, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 4939.966,
+   "end": 5025.594,
+   "text": "Thank you, Mr. Chair and Ranking Member. Today's hearing feels profoundly out of touch given the ongoing effort by my Republican colleagues to fund programs that invest in our ability to catch up and develop much-needed domestic critical mineral supply chains. Critical minerals are key to U.S. national security and economic prosperity. are required for technologies like cell phones and optics, aircraft, and EV batteries. And their use is only growing. The market for critical minerals was some $320 billion in 2022, which is double the size it was only five years earlier. While we cannot lose sight of the challenges in developing critical mineral supply chains, it is just as essential that the minerals we rely upon are sourced in a transparent and ethical manner. Last year, I sponsored the Critical Material Trace Act, which would bring much needed transparency and accountability to critical mineral supply chains. This bill would establish a DOE program that supports the development and adoption of digital identification systems for imported technologies, including EV batteries. Better monitoring and reporting would allow us to develop critical mineral supply chains with partners that prevent human rights violations and environmental harms. So Mr. Howell, what are the biggest gaps in current data and reporting systems for tracking the origin, processing, and trade of critical minerals?"
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5026.915,
+   "end": 5031.717,
+   "text": "The biggest gaps of data, Congressman, for tracing?"
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 5032.097,
+   "end": 5039.141,
+   "text": "Gaps in current data and reporting systems for tracking the origin, processing, and trade of critical minerals."
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5039.891,
+   "end": 5070.714,
+   "text": "So at this point, there's really no consistency in the type of data that's gathered. And so bringing consistency to the important data characteristics of sources and refined products and tracking those materials, not only through extraction, but refining and end uses. And then also, you could also add in recycled materials as well. And so you could develop a circular economy with many of these materials."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 5071.235,
+   "end": 5078.221,
+   "text": "So then, Mr. Howe, how would legislation like the TRACE Act that I identified help address these gaps in data and reporting systems?"
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5078.921,
+   "end": 5095.435,
+   "text": "Well, it would provide a structure for agencies like the Department of Energy or the Department of Defense to actually start building out that database and informing industry in the requirements for the traceability of materials."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 5095.808,
+   "end": 5103.214,
+   "text": "Thank you, I appreciate that. Ms. Hunter, do you agree that the TRACE Act would help increase transparency in global critical mineral supply chains?"
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 5104.515,
+   "end": 5152.052,
+   "text": "Congressman, thank you for the question and your leadership on this issue. Transparency and standards have to go hand-in-hand on this. Transparency without standards lacks legitimacy. Standards without transparency lacks consequence. If those are the goals we're searching for, then traceability is the mechanism. We need to be able to strengthen existing policies like the weaker Forced Labour Prevention Act, We support, obviously, the TRACEX endeavors here, and we also, especially with all of the 232 investigations and critical minerals, need to make sure that our harmonized tariff schedules actually reflect the different types of minerals along these complicated processing lines that I've talked about in my testimony, so we can be more concerted in making sure that we're encouraging manufacturers to, you know, buy domestic, buy allied, buy higher standard sources of supply, and play on a level playing field for these minerals."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 5152.663,
+   "end": 5182.703,
+   "text": "Thank you. And the TRACE Act would create a digital identifier or battery passport that acts as a digital label for batteries, allowing end users to trace the origin of battery materials and components. These identifiers could help facilitate the transfer of information on stakeholders, including mining companies, original equipment manufacturers, recyclers, consumers, and regulators. So Mr. Howell, do you agree that a traceability system could strengthen the U.S. national security and create economic resilience?"
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5183.203,
+   "end": 5183.483,
+   "text": "I do."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 5184.664,
+   "end": 5193.885,
+   "text": "And Ms. Hunter, same question. Will a traceability and accountability system help strengthen our national security and improve the economic resilience of our critical mineral supply chains?"
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 5194.725,
+   "end": 5204.767,
+   "text": "We need to shine a flashlight on these opaque supply chains, so anything we can do on traceability that can help us show that we're where we're getting materials now and then move away from adversaries is a very helpful step forward."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 5205.165,
+   "end": 5230.037,
+   "text": "Thank you. While digital battery identifiers are an emerging technology and concept, there are several private and public companies and consortia pursuing this important work, and I hope to see it continue. So I thank all of our panelists for their attention to these important matters, and we have to do more to bridge the gap and ensure our nation's economic resilience and security is there for the future. So with that, Mr. Chair, I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5230.663,
+   "end": 5236.264,
+   "text": "Thanks to the gentleman for his questions. The chair now recognizes the gentleman from Texas, Mr. Weber, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5237.005,
+   "end": 5304.887,
+   "text": "Thank you, Mr. Chairman. Mr. Hunter, I'm going to come to you first, and Ms. Windy, you're not off the hook yet either, so I'll get to you second. Of the 50 critical minerals identified in 2022, 49 are essential to the energy sector. You may or may not know about my district, 14, has seven ports, more than any member of Congress, lots of energy, three energy plants that could go on and on. 49 of those in the central energy sector, and we rely on China for 26 of them, do that math. The US once led the world in producing and refining rare earth elements, but ceded that position to China in the 1980s. Today, China controls roughly, I'm telling Noah about the flood here. Today, China controls roughly 90% of global rare earth processing, and has already demonstrated a willingness to restrict exports, and thus, as one of y'all mentioned, affect the market. This leaves the U.S. dangerously exposed. If China were to halt exports entirely, think of that scenario, where would we turn to secure the materials vital to our energy infrastructure and national security? I'll go with you first, Ms. Hunter."
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 5306.148,
+   "end": 5343.502,
+   "text": "So a total export ban would be devastating to the U.S. economy. We would need to rely on domestic sources if we can get them online and then have them be processed into the final products that need to be qualified by manufacturers. to turn to allies as much as possible, countries with which we share national security priorities, we have free trade agreements with, and also working with producing countries at scale. It takes a lot of time. Everyone on this panel is noted to build a mine, set up a processing facility, and connect it to downstream buyers. So you need to look to existing producers at scale, as well as allied countries with expertise in the sector to be able to fill the gap."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5344.161,
+   "end": 5361.896,
+   "text": "Would it be a good policy if the thought just occurs to me to actually have a buildup of those minerals excess, especially when you're talking about national security are great fighting men and women. Is there a policy that we can build up excess materials that we get from China or do we just buy them as we need? Do you know?"
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 5362.538,
+   "end": 5388.111,
+   "text": "We do have a national defense stockpile that sources these materials for defense purposes. And it has, obviously, a national security mandate, not an economic mandate for the energy minerals you've talked about. It's important to take into consideration things like shelf life, qualification, the ability to distort the market by oversupplying it when you're considering this. So I'm sure others have thoughts on this, but it's something that exists that we could certainly strengthen and consider, but it's not the end all be all."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5388.272,
+   "end": 5393.096,
+   "text": "But shelf life could be dealt with if you rotated your products through. Agreed?"
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 5393.577,
+   "end": 5404.766,
+   "text": "As long as you're working with processors and downstream buyers of the material so that we're making it in the manner and fashion that they need it to. But you need that midstream and downstream demand to be able to justify many of these economics."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5405.307,
+   "end": 5406.388,
+   "text": "You agree with that, Ms. Sweeney?"
+  },
+  {
+   "speaker": "MS. SWEENEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5409.075,
+   "end": 5446.323,
+   "text": "I do, but going back to the beginning of your question, I think that some of the other sources of minerals, if China completely cut us off, we could look to Japan and Korea for some of the rare earth minerals, as long as they also weren't cut off from China, which China has threatened Japan numerous times in the past and actually did implement a brief export ban on rare earths to Japan. So we'd have to be looking at who else China is cutting off."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5447.023,
+   "end": 5460.196,
+   "text": "Well, although he didn't take the oath and didn't agree to testify, I'm going to go back to our great chairman, because I think I have heard the chairman say that there's nine rare earth mines and China has eight of them, is that right?"
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5462.28,
+   "end": 5472.986,
+   "text": "There's not a single major refinery for rare earth elements in the Western Hemisphere. There's only nine in the world, eight are in China. The other one's in Malaysia. It's owned by Linus, I believe is the name of the Australian company."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5473.546,
+   "end": 5513.873,
+   "text": "Thank you, Mr. Chairman. Now, do I get extra time? No. This leaves the U.S. dangerously exposed, what we're talking about. I think we all agree on that. So understanding there's a more thorough, I understand that there's a more thorough mapping of the U.S. is ongoing. Are we in the United States gonna have the natural resources to be able to produce those critical minerals if we could get the permitting quick? If we had to go to this quick, is that a feasible scenario? I'm not talking about having stuff stored on the shelf. Yes, ma'am, Ms. Sweeney, I see you chomping at the bit."
+  },
+  {
+   "speaker": "MS. SWEENEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5513.993,
+   "end": 5538.906,
+   "text": "I am chomping at the bit. We have vast mineral resources here. A lot of people do not understand how much we actually have, about 6.2 trillion that are known. The U.S. Geological Survey says that more is going to be found than we've already discovered to date, and they have identified 800 sites for potential critical mineral resources in the U.S."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5539.566,
+   "end": 5541.047,
+   "text": "Thank you for that, Mr. Chairman. I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5543.317,
+   "end": 5547.418,
+   "text": "I might have been a little lax there if you'd kept going, but I thank the gentleman."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5547.438,
+   "end": 5549.179,
+   "text": "All right, then I'm going to come to you, Mr. Harkness."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5550.86,
+   "end": 5557.322,
+   "text": "The Chair now recognizes the gentlelady from Texas, Ms. Fletcher, for five minutes for her questions."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_12",
+   "confidence": "low",
+   "start": 5557.402,
+   "end": 5560.783,
+   "text": "I'm sorry, I'm sorry."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5561.243,
+   "end": 5568.306,
+   "text": "I got it out of order, my bad. The Chair now recognizes the gentlelady from New York, Ms. Ocasio-Cortez, for her questions."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_14",
+   "confidence": "medium",
+   "start": 5568.586,
+   "end": 5723.473,
+   "text": "Thank you so much, Mr. Chairman, and thank you as well for the generous and kind words you had to share about Chairman Connolly, or Ranking Member Connolly. And he'll be very missed, and we will all miss his demeanor and his humor as well. So thank you. I'm glad that we are here talking about our domestic critical mineral supply chain today, because it is an area that I do believe could be ripe for bipartisan collaboration. The truth is, whether it's for our vehicles, our smartphones, or our national security, our economy does rely on having access to these minerals. And because the cars and smartphones of tomorrow may rely on different mineral compositions than they do today, it is important that we in Congress continue to plan for resilient and reliable supply chains. As the former ranking member on the House Natural Resources, Energy, and Mineral Resources Subcommittee, I can say that the urgency behind these issues is something I've been grappling with up close for years. Now, we've heard a lot about how crucial tax credits and low-cost lending are to our domestic critical mineral supply chain, all while Republicans today are slashing those very same programs in their reconciliation bill. In the Rules Committee, not too far away from here, we are marking up legislation that actually draws down a lot of the financial tools that both allow demand to be at the level necessary in these markets and also the lending that's required to allow these supply chains to flourish. But hearing the debate today, I would also like to focus on the solutions that I believe my colleagues on both sides of the aisle can agree on, namely, grid storage and battery recycling. Very often we have this conversation about how we can increase production and how production can be aided, but we also very often don't look at the other end of this equation, which is that once batteries are in the United States, once they have been produced, once these minerals have been deployed. When they reach the end of their life, they don't have to go to a landfill. We can retain crucial elements of batteries and keep them in and make them part of our supply chain through robust recycling. Mr. Howell, in your testimony, you touched briefly on the notion of grid storage. Can you explain to people what grid storage is?"
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5724.827,
+   "end": 5748.396,
+   "text": "So grid storage is basically dispatching energy storage in timeliness, in the time that you need it. So whether it's renewable energies, whether it's conventional energies, storing that energy in some type of system, and it can be a battery, but there's other types of grid storage as well, and then dispatching that when you need it."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_14",
+   "confidence": "medium",
+   "start": 5748.736,
+   "end": 5753.598,
+   "text": "And how would investing in grid storage help us to support more reliable and affordable electricity?"
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5754.82,
+   "end": 5773.87,
+   "text": "So the grid pretty much is built for peak demand each day. And so there's a great deal of power capability overnight. And so by storing that energy overnight, you can actually reduce the number of power distribution that you need."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_14",
+   "confidence": "medium",
+   "start": 5774.09,
+   "end": 5831.625,
+   "text": "Yes, I think a lot of times folks don't, understandably, don't quite understand how our grid works. And I think a lot of people will be surprised to learn that once you generate the electricity necessary, it goes essentially right to its end use. And once that electricity is generated, it needs to be used pretty quickly. But storing it allows us to deploy it at times, produce it and then deploy it. And one area when it comes to minerals, there's often talk about competition with China. And one area that China has solidified is the area of battery recycling. In fact, by the end of 2025, China is forecast to account for 78 to 89 percent of global battery recycling capacity. Mr. Howell, why is developing domestic battery recycling important for our economic security as well as domestic supply chains?"
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5832.205,
+   "end": 5863.812,
+   "text": "It reduces our need for every critical material in the battery that we're talking about today. So our calculations when I was with the Department of Energy showed that by the early 30s, mid 2030s, that we could be actually recovering enough battery materials from recycled batteries to provide 30 to 40 percent of just about each of those critical minerals that we... 30 to 40 percent? Right. And 30 to 40 percent, and then decades later, maybe 90 to 95 percent."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_14",
+   "confidence": "medium",
+   "start": 5865.076,
+   "end": 5892.135,
+   "text": "I mean, this is something that I don't believe is being paid nearly enough attention to, where, yes, procurement of critical minerals is an important part of this process, but we will be endlessly dependent on that, and we will endlessly be scrambling on this if we don't also make investments in recycling. Going back to the topic of grid storage, how would investing in grid storage incentivize the development of domestic battery recycling plants?"
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5893.921,
+   "end": 5903.784,
+   "text": "It just basically provides that end-use market for investment in production capability of battery systems."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_14",
+   "confidence": "medium",
+   "start": 5904.204,
+   "end": 5905.745,
+   "text": "Thank you very much."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5905.765,
+   "end": 5922.07,
+   "text": "The latest time has expired. I do appreciate the dialogue on recycling batteries. We're getting a substantial amount, if not most, of our antimony from recycled batteries. The Chair now recognizes the gentleman from Idaho, Mr. Fulcher, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5924.894,
+   "end": 6069.275,
+   "text": "Thank you, Mr. Chairman. And I'm gonna, I'll give Ms. Sweeney a heads up that I'm gonna be asking her for a lessons learned question here. But before I do, I just wanna set up the reason I'm asking that question as a bit of history. So in Idaho, the Stibnite Mining District became active during World War I, 1914 to 1918, for extracting antimony and tungsten. These minerals were critical for munitions and weapons manufacturing. During World War II, Stibnite became the largest domestic supplier of antimony and provided 90% of domestic antimony used in the U.S. war effort. Following the war, demand for these minerals declined sharply. And today, in 2025, if you can believe it, the United States has no domestic antimony mine. So, Stidnite Gold Project, located in Idaho, aims to reestablish domestic antimony production. Once operational, it's projected to supply up to 35% of the antimony demand in the first six years, strengthening national security and reducing dependence on foreign sources. Until recently, China accounted for over 50 to 60% of global antimony production, and the Chinese government banned exports of antimony, gallium, and germanium to the US. This intensified the urgency to restore domestic supply, and antimony trisulfide from stibnite remains the only known domestic source capable of meeting the U.S. Department of Defense's needs for small arms, munitions, and missiles. So, fast forward to now. In April of 25, just a month ago, Stibnite Gold Project, operated by Perpetua, was designated as a priority project by the Trump administration in response to the worsening critical mineral crisis. After entering the formal federal permitting process in 2016, the project achieved a major milestone two days ago, just here May 19, in federal permitting when it received its final federal authorization, Section 404 Clean Water Act permit from the U.S. Corps of Engineers. Now with all that history, I just want to ask you, Ms. Sweeney, from your vantage point, What are the lessons learned from this project? I know this is not the only one that has gone through similar types of processes. I'd just like to get your vantage point. What's the lesson learned we can use from this?"
+  },
+  {
+   "speaker": "MS. SWEENEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6070.647,
+   "end": 6135.035,
+   "text": "So I think there are several lessons to be learned here, and thank you for the question. I think the first one is really highlighting the importance of byproduct material. So antimony is going to be a byproduct of the gold production. So if the gold production were not economic, that antimony would not be mind at all. Secondly, the permitting process clearly took a very long time for Perpetua when they really were actively going out there and cleaning up nearby old mine sailings and mine sites while they were trying to move forward. They were trying to do everything in the right way. The third is the need for litigation reform because this project is being litigated, and one of the issues that is being raised is one that could be addressed by Congress through the Mining Regulatory Clarity Act, which I know has received some bipartisan support right here in the House."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6137.056,
+   "end": 6150.219,
+   "text": "Thank you for that. I think, if I understand it correctly, although the permit was initiated in 2016, It's been about an 18-year process, something in that range."
+  },
+  {
+   "speaker": "MS. SWEENEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6150.52,
+   "end": 6163.311,
+   "text": "Absolutely. And they've spent hundreds of millions of dollars just to get to the point of putting in their permit for approval."
+  },
+  {
+   "speaker": "MR. HERGOTT",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 6163.711,
+   "end": 6219.223,
+   "text": "Mr. Hergo, did I pronounce that correctly? In my last year in the Trump administration, this is permitting lead, flew out there toward the site with Governor Little, and it's important to keep in mind that The lost revenue, the cost is going to prevent the tax revenue that will be generated from that project in the out years because of how much money it's losing on the front end. But it's important to point out that mining is entirely supported by private capital, unlike the rest of the world, had Perpetua then Midas not put the money at risk on a legacy site that is going to give us better environmental outcomes than if they had done nothing. It's important to keep in mind that that project, much like many of the other Brownfield projects in the country, are going back to legacy mines from World War II. fixing them, restoring hydrological resources, and leaving it better than when they got there, and perpetually doesn't get enough credit for that."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6219.263,
+   "end": 6231.569,
+   "text": "Thank you for that. Mr. Chairman, I'm out of time. However, I'm going to send Mr. Hergo a follow-up question having to do with the role of land management agencies, and I'd like to get your input on that as well. Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6232.269,
+   "end": 6237.572,
+   "text": "Thanks, gentlemen. The Chair now recognizes the gentlelady from Texas, Ms. Fletcher, for five minutes for her question."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_12",
+   "confidence": "low",
+   "start": 6237.985,
+   "end": 6477.771,
+   "text": "Thank you so much Chairman Palmer and thanks to you and Ranking Member Clark for holding this hearing. I really am glad to work with both of you on the important issues that come before this subcommittee and I agree with my colleague that this is an area with real potential for us to work together and find bipartisan agreements. So I also want to thank all of our witnesses who are here today sharing your insights and helping us find where we can find that agreement and understand the landscape where we're having this conversation And it does seem to me in the greater context of what's happening on the Hill this week, and what we're doing, that we seem to be talking past each other about a lot of these issues. We've already heard a little bit about it this morning, but I really think it bears repeating that The Inflation Reduction Act and the bipartisan infrastructure law that Congress passed was designed to make important investments to expand the domestic energy industry and to reduce our reliance on China and other foreign countries. and to make sure that we were manufacturing at home, that we could be energy independent, that we could expand and grow and we could be supplying the rest of the world with clean energy technologies, as well as continuing our work in traditional energy sectors. I represent the people of Houston, Texas. It's the energy capital of the world and we certainly have been exporting our expertise and knowledge in all areas of energy and see a future where that is something we can and should continue to do. But you know, as we all know, it's just hugely important that we invest in developing full domestic supply chains for critical minerals, and that that's so important as the demand for these minerals is only gonna continue to grow, and that it's important for our national security. So we need to be onshoring this process in a resilient and smart way, and we need to be talking to each other about how we do that. I think this hearing is helpful to that, but I do have to note that just last week, every Republican on this committee voted to weaken our supply chain for critical minerals when we voted on this budget bill that's making its way through the house right now and that is currently being debated and considered in the rules committee. You know this budget bill rolls back hugely important investments that we made in the inflation reduction act and in the bipartisan infrastructure law to to expand the domestic energy industry and to reduce our reliance on China and other foreign countries. So we seem to be talking past each other when we really should be thinking about all of these things holistically. And I do want to note, Mr. Hergo, I appreciated your testimony and observations on the importance of permitting reform. That is something that I support that I have been working on on this committee. And I agree that Congress should be able to get it done. We should be able to get it done on this committee. And I hope that this committee will really be able to advance that effort in this Congress. With that said, and with the time we have left, I do think it's important to understand better how some of the efforts that we're seeing in the in the administration and some of the efforts to repeal these important investments, as well as this overall kind of atmosphere of uncertainty that I'm certainly hearing about from my constituents is affecting the energy and the critical minerals industry. And so with that, I do wanna turn to you, Mr. Howell, because of your background, both in the government and in the private sector, I think you've got a great perspective here, to just share with us your thoughts on how you expect that companies in the United States that are part of the critical mineral supply chain might react in response to repealing these IRA investments and tax credits, and also how that might affect innovation and investment in more US manufacturing."
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6478.926,
+   "end": 6539.841,
+   "text": "Thank you for that question, Madam Congresswoman. Consistency and predictability are so important to the private sector, and there's lots of tools that the federal government can employ to support critical minerals and processing in the United States. We talk a lot about tariffs, but production tax credits are so important, investment tax credits, grant programs that support the buy-down of risk to the private sector are important, like the IIJA 40207 program that I mentioned. When I was with the Department of Energy, for every dollar spent, $2 of private sector investment was spent on those programs. And of course, the Loan Program Office. It's not one size fits all for our industry colleagues in our back coalition. They look for all of these levers, but specifically, they do want some consistency Transparency, they do want predictability, and their shareholders, their financial backers want the same."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_12",
+   "confidence": "low",
+   "start": 6540.322,
+   "end": 6546.148,
+   "text": "Well, thank you so much. I'm out of time, but I do have a couple more questions for you, so I will submit them for the record, and I will yield back. Thank you."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6547.709,
+   "end": 6553.015,
+   "text": "Thank you. The chair now recognizes the gentleman from Ohio, Mr. Ruley, for five minutes for his question."
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6553.808,
+   "end": 6567.157,
+   "text": "Thank you, Chairman. The question would be for Ms. Sweeney and Mr. Hammond. What factors does a company consider when they're thinking about what location in the United States of America that a processing or refinery facility would be in?"
+  },
+  {
+   "speaker": "MS. SWEENEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6570.14,
+   "end": 6571.841,
+   "text": "So what states specifically?"
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6572.514,
+   "end": 6585.397,
+   "text": "Or what? So what would be the parameters or the factors when you're looking at different locations? I mean, the continental United States is so vast in areas and every resources and highways and stuff, what factors would play into that development?"
+  },
+  {
+   "speaker": "MS. SWEENEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6586.713,
+   "end": 6617.615,
+   "text": "So certainly, ore grade would be a big factor, but we certainly, there are companies that try to avoid federal lands at all costs because the permitting process for federal lands takes so much longer. because there's more agencies involved and it almost always triggers NEPA. Whereas if you're on state or private lands, you can move your project forward that much more quickly."
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6619.016,
+   "end": 6620.276,
+   "text": "Mr. Hammond, do you have a comment?"
+  },
+  {
+   "speaker": "MR. HAMMOND",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 6620.636,
+   "end": 6646.308,
+   "text": "Sure. So echoing what Katie said, with mining you have to go where the minerals are, right? It sounds like common sense, but that's just the way it is. They're not coming to you, you have to go to them. But in particular where you choose is also going to be a matter of of where the most favorable regular where's the most favorable regulatory environment. And I agree with Katie as well for many people doing that on federal land is going to be more problem than it's worth so you look for state or private."
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6648.771,
+   "end": 6732.92,
+   "text": "Mr. Hammond, in your written statement, you said that the company decided to skip out on development opportunities on federal land when the development was written as an existing project on state or private land. I know in the state of Ohio, a company from West Virginia, Infinity, was granted the right to drill on state lands. And there was a very compassionate, very conscious acknowledgement of the preservation of the environmental impact. I think anyone that's involved with minerals, we understand that Mother Earth needs to be protected at all costs. In this case in particular, I think they decided that there was already a private piece of property that was right next to it that was already doing drilling. So they decided to use that property to pay for an additional contract with people that didn't have to, because they already had the state contract. So in all due respect to the preservation of an environment, they chose to go on the private land and do horizontal drilling into the state land so there would be no surface impact on the state property. I thought this was a logical approach to the pathway forward for the development of minerals in America, but we see that there's a big difference when you look at private land, state land, and federal land. So I think you already started the parameters of how it looks like when you're playing around with the federal land, hiccups and the road bumps that we have in place for that. Do you see a pathway forward, either one of you, on how we get past these roadblocks?"
+  },
+  {
+   "speaker": "MS. SWEENEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6736.901,
+   "end": 6779.813,
+   "text": "More efficient permitting for federal lands, I think is the direction we need to go. That means more efficient NEPA reviews, environmental assessments, environmental impact statements. You know, the Congress has already told the agencies how long it should take, and I think that there have been some projects where those deadlines have been ignored, or the companies have been told that they need to request an extension rather than trying to push those timelines."
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6780.756,
+   "end": 6781.356,
+   "text": "Excellent."
+  },
+  {
+   "speaker": "MS. SWEENEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6781.516,
+   "end": 6785.838,
+   "text": "We need people to implement what Congress told them to do."
+  },
+  {
+   "speaker": "MR. HAMMOND",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 6786.898,
+   "end": 6824.254,
+   "text": "Sure. I think Katie's right. It comes down to permitting reform. But one thing in particular that I was focused on in my testimony is concurrent review or consecutive reviews as opposed to parallel or concurrent. And that's the example I was talking about with respect to uranium where a project proponent was going through the process but then kept having new requirements dumped on them and extending out the time of the review. So, I mean, what I think will be most effective is if you tell a project proponent on day zero what exactly you're going to need to get through all the way through a permitting process, that's the fair way to do it and that's the efficient way to do it."
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6825.475,
+   "end": 6827.337,
+   "text": "Thank you so much, Chairman. I yield my time."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6831.007,
+   "end": 6835.948,
+   "text": "I thank the gentleman. The chair now recognizes the gentleman from Georgia, Mr. Allen, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_20",
+   "confidence": "low",
+   "start": 6836.969,
+   "end": 6883.227,
+   "text": "Thank you, Mr. Chairman, for holding this important hearing. I want to thank the witnesses for testifying today. Obviously, we've highlighted the importance of critical minerals in our everyday life. And while we should not be relying on China for those critical materials, and it's a matter of national and economic security that the U.S. be a leader in this critical mineral economy. Ms. Sweeney, what is the status of critical minerals mining in the U.S. and how has the U.S. capacity changed over time, particularly in the last administration?"
+  },
+  {
+   "speaker": "MS. SWEENEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6886.298,
+   "end": 6918.74,
+   "text": "So in 2022, we became our most import-reliant ever. So the trend lines have not been great. We used to be a leader of many of these supply chains. particularly directly after World War II and into the Cold War. But we have ceded that territory mainly to China. And with that, we cede all the economic value that goes with the processing of those minerals."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_20",
+   "confidence": "low",
+   "start": 6920.841,
+   "end": 6934.425,
+   "text": "Critical minerals production, processing, and refining are energy-intensive processes. Where to build up domestic energy to help supply critical materials, are there any energy infrastructure components that we need to consider?"
+  },
+  {
+   "speaker": "MR. HERGOTT",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 6936.886,
+   "end": 6956.673,
+   "text": "I think you keyed on a very important issue. In order to scale up on processing, you've got to power up, and the mining companies will pay for it if you give them the certainty on a reasonable pathway forward. You're absolutely correct, and it's not just on the energy, it's also on the rail and other infrastructure as well."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_20",
+   "confidence": "low",
+   "start": 6957.709,
+   "end": 6960.33,
+   "text": "Anybody else like to comment on that?"
+  },
+  {
+   "speaker": "MS. SWEENEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6960.41,
+   "end": 6966.231,
+   "text": "I think we need to make sure that we're considering reliable, affordable baseload power."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_20",
+   "confidence": "low",
+   "start": 6966.831,
+   "end": 6990.556,
+   "text": "Right, exactly. Ms. Hunter, when China began investing in critical mineral supply chain in the 80s and 90s, they went from a small share of the market and now they dominate the market. In 2023, the U.S. produced less than 20% of China's output. How did China end up monopolizing the market like this?"
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 6992.899,
+   "end": 7036.869,
+   "text": "This is a very concerted long-term strategy that the CCP has been laying out and implementing for decades. The Made in China 2025 plan really delineates clearly what they're trying to do with increasing imports of feedstock materials, leveraging recycled inputs, and then dominating in the processing midstream so that they can lead on advanced technologies that rely on these technically converted materials. They use illegal subsidies, direct and indirect. They use $57 billion in lending to foreign nations between 2020, 2021 to access minerals abroad. And they use market manipulation tools that have been talked about already, but dictating prices and influencing them in their favor, consolidating their market control."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_20",
+   "confidence": "low",
+   "start": 7038.269,
+   "end": 7072.932,
+   "text": "Well, we've watched this for some time, and I don't know why the alarm bells have not gone off before now. And, of course, we're dealing with, again, Congress is saying we got to get this done. And then the agencies are like, well, you know, we have to delay it further. I mean, it's critical. I mean, what lessons can we learn from this, from their monopolization of this going forward? And how do we get off the dime here?"
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7074.344,
+   "end": 7106.342,
+   "text": "I'm always reluctant to say we should take a page from the CCP's book, but their consistency on policy and then also monitoring the market dynamics and competitors to adjust as needed has been very successful in maintaining their control. So given the bipartisan nature of this issue, I think consistency in leveraging whatever we can to help American competitiveness, but also supporting a diversification of the market, will insulate us. from the undue control that they exert over us today. I agree with your assessment. We cannot continue to operate complacently."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_20",
+   "confidence": "low",
+   "start": 7107.342,
+   "end": 7123.273,
+   "text": "Well, I'm about out of time, but I've got a few more questions here that I'll submit for the record. Thank you again very much for your testimony, and obviously, we've got to get off the dime here and get with it, and I think we'll figure that out. Thank you for your help. I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7124.334,
+   "end": 7128.897,
+   "text": "The gentleman yields. The chair now recognizes the gentleman from Texas, Mr. Crenshaw, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 7129.637,
+   "end": 7249.121,
+   "text": "Thank you, Mr. Chairman. Thank you to all our witnesses for being here. Critical minerals are the backbone of a modern economy and a modern military from semiconductors to advanced weapons systems. But today the US imports between 50% and 82% of the critical minerals we need. So where are they coming from? It's been mentioned plenty of times here. They're coming from China. That's not good. Our national security, our national industrial base, our economic future dependent on supply chains we don't control from regimes we cannot trust. Why? Well, mostly because our laws and regulations have made it virtually impossible to open up new mines in this country. And even when we do mine, we still have to ship the raw materials overseas just to get them refined because we've offshored our processing capabilities. I want to commend the Trump administration for taking some meaningful steps to address this with executive action. The executive order on critical minerals was a step in the right direction by cutting red tape, but we need to codify this. This is Congress's responsibility and we're behind. China didn't dominate the space by accident. It's a long game, decades of strategic investments in resource rich nations across Africa, Asia, Latin America. In 2023, China was the top supplier for 29 out of the 50 critical minerals identified by the US Geological Survey. So that's what it looks like when a global adversary plays chess and we're still playing checkers. And I think it's time we act serious about this, start securing our supply chains, rebuilding our refining capacity and cutting the red tape that's left us dependent and vulnerable I might add, I think this is becoming more of a bipartisan issue. I think everybody starts to realize we need these critical minerals. My first question for Mr. Hammond, can you explain how, one of the problems we have is there's a lot of radical environmental groups holding up critical mineral mining and related infrastructure projects throughout the court system. I mean, it's not just critical mining, it's sometimes it's an off-ramp of a highway. How could we address that?"
+  },
+  {
+   "speaker": "MR. HAMMOND",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7250.541,
+   "end": 7288.659,
+   "text": "So that's an incredible issue that you brought up and it's a huge problem. I spoke earlier about judicial reform. What happens is you can go through, as we've talked about earlier, decades long process to get a mine off the ground. It could be approved by an agency, but an unfriendly environmental group can drop in. File litigation and tie that same project up for additional years or kill it all together Capital only has you know can wait around for only so long before it goes to another place So that's just one way that they have and their toolbox to kill our progress on mining"
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 7290.197,
+   "end": 7299.064,
+   "text": "I'm not sure it would be in our jurisdiction for judicial review, but is there any particular bills that come to mind that seek to fix this problem that we should be aware of?"
+  },
+  {
+   "speaker": "MR. HAMMOND",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7299.324,
+   "end": 7320.438,
+   "text": "So over the years, I think, likely a judiciary, but also a natural resources, they've looked at what's called EJA reform. Basically, under EJA, you can file a litigation, then go to the judge, and he can award you attorney's fees at the end. So we're basically, as a federal government financing litigation against ourselves."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 7322.199,
+   "end": 7332.124,
+   "text": "That doesn't make sense. What about unworkable environmental regulations that affect investment decisions for companies looking to develop domestic critical mining production or mineral production?"
+  },
+  {
+   "speaker": "MR. HAMMOND",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7332.905,
+   "end": 7375.321,
+   "text": "Sure, so if you are a company that's looking to get involved in this business or expand operations in this country, It's fairly intimidating to look down the barrel of the regulations that we've set forth. So what I think the solution is giving consistent and early guidance to companies what the federal government is going to require to get through a permitting process. An investor recently told me that if you want to unleash hundreds or billions of dollars in mining in the near future, tell the company that you're going to do an EIS in a year, not four years, and then they'll get really interested and money will start to flow."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 7377.203,
+   "end": 7382.228,
+   "text": "As a general question, do we have those resources here in the United States that are just untapped?"
+  },
+  {
+   "speaker": "MR. HAMMOND",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7383.035,
+   "end": 7399.307,
+   "text": "Yes, I think we spoke about that a little bit sooner, but yes, we have abundant critical minerals in this country. I think in the state of Utah alone, we have 40 out of 50 critical minerals. So now look at California, Arizona, and so on and so on. We have the potential here."
+  },
+  {
+   "speaker": "MR. HERGOTT",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7399.648,
+   "end": 7411.961,
+   "text": "Yep. I think it's important to keep in mind that we can't have a piecemeal segmented process. We need to have the mineral extraction, the processing, and the energy all at the same time or else we're or we're not doing what we actually need to do to create the integrated supply chain."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 7412.682,
+   "end": 7427.752,
+   "text": "Mike, I guess my next question, my limited time without for Miss Sweeney, China, actively pursuing all these all these projects around the world, they have the full supply chain that you just mentioned. Is there any example in the United States where we have a full supply chain for any critical mineral?"
+  },
+  {
+   "speaker": "MS. SWEENEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 7429.596,
+   "end": 7440.062,
+   "text": "Beryllium comes to mind, mined in Utah, processed in various facilities that are all under Materion Natural Resources."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 7440.262,
+   "end": 7448.326,
+   "text": "Perhaps that case study requires more of our attention, how we did that, and maybe we can be replicated. I'm out of time. I yield back. Thank you."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7449.247,
+   "end": 7454.81,
+   "text": "The gentleman yields. The chair now recognizes gentlelady from Florida, Ms. Castor, for five minutes for her questions."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_01",
+   "confidence": "medium",
+   "start": 7455.176,
+   "end": 7624.524,
+   "text": "Well, thank you, Mr. Chairman. I do believe that there is room for bipartisan cooperation and progress here over the past term in Congress. Congressman Rob Whitman and I led a critical minerals working group out of the Select Committee on Countering the Chinese Communist Party. Some of you were instrumental in helping us develop recommendations, so I highlight those to Energy and Commerce Committee. We actually hammered out a few pieces of legislation as well, but I have to admit, I'm very frustrated by this. This hearing comes, it's so inconsistent because so much of the progress that we've made over the past two administrations is being sabotaged right now. A lot of it's coming in the billionaire boondoggle bill that will take away a lot of the investments that we've made in shoring up our domestic critical mineral supply chains and strategies. Remember we invested also through the bipartisan infrastructure law at DOE for battery materials processing to help U.S. manufacturers expand what they're doing on processing and domestic. supply. The DOE loan program office, you know, you're going after that in the billionaire boondoggle belt. That is the office, loan program office that is helping the private sector make these important investments in domestic critical mineral supply chains from mining to processing to reshoring. And then we know that you have the important pieces of the Inflation Reduction Act also in your site. So you're taking the best tools we've developed over the past few years away from being able to strengthen our supply chains. And then you bring in this arbitrary tariff policy, too, where you're poking partners and allies like Canada and Australia imposing tariffs on them so how you know it's it I think my Republican colleagues in this administration have lost a strategic focus when it comes to how we build our own domestic supply chains here and incentivize the private sector to get involved. One example of Ms. Hunter, you testified in front of our critical minerals work group, thank you very much. Is the 30D Clean Vehicle Tax Credit that now is in the billionaire tax give way, they want to take that away. How will that impact our ability here in the U.S. to bolster our domestic critical mineral supply chain and how will that impact our national security?"
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7625.627,
+   "end": 7679.535,
+   "text": "So I haven't seen any of the final versions of the reconciliation text, so please take this with my need to get back and review for further comments. But a successful critical minerals policy does leverage the US demand sectors that we've talked about with policy handcuffs that encourage them to source domestically as much as possible and then also avoid sourcing from adversaries. That's extremely critical and it must be well sequenced with the market. Similarly, we have to counteract cost disadvantages at home. The 45X tax credit does help attract investment here consistently over a long period of time. And without that, we risk the continued disinterest of investors and producers looking at the United States as an opportunity to process. So I do think that we risk undermining the president's very clear agenda for unleashing American minerals and making sure we leverage domestic processing unintentionally by foregoing some of these important considerations and policy today."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_01",
+   "confidence": "medium",
+   "start": 7680.076,
+   "end": 7718.467,
+   "text": "Thank you. Mr. Hall, you did very important work at the Department of Energy's Manufacturing and Energy Supply Chains Office. Reporting at the end of 2024 suggested that DOE was considering as well how to do more to support U.S. critical minerals projects, working with all sorts of grant recipients that were struggling due to Chinese dumping and price manipulation. Where should we go from here? I mean, that's the jurisdiction of this committee, oversight of that office. What can we do to support those efforts? And I know the demand signal is important, but what do you recommend to the committee?"
+  },
+  {
+   "speaker": "MR. HOWELL",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 7720.406,
+   "end": 7778.967,
+   "text": "Thank you, Congresswoman. The IIJA Battery Manufacturing Grant Program is very important to the battery industry. It provides that high-risk, high-reward leveraging of private sector funding to install first-of-a-kind, in many cases, first-of-a-kind production capacity in the United States. And it takes time to actually launch those programs and then see production materials coming from them. So a consistent support for that, a continuation of the execution of that program is going to be so important. And for those companies that may be struggling in the near term, the 30D tax credits basically do provide that market pull for those materials that are going to be coming out of those facilities once they are actually in production."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_01",
+   "confidence": "medium",
+   "start": 7779.747,
+   "end": 7780.988,
+   "text": "Thank you very much. I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7781.709,
+   "end": 7789.576,
+   "text": "The gentlelady yields. The chair now recognizes the vice chairman of the full committee, the gentleman from Pennsylvania, Dr. Joyce, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 7790.476,
+   "end": 7904.317,
+   "text": "Thank you, Chairman Palmer and Ranking Member Clark, for holding this important hearing. And thank you for our witnesses for testifying. Critical materials, specifically critical minerals, are required in many areas of manufacturing, ranging from products simple like a sunscreen, to light bulbs, to vital energy, and to defense applications. A supply, a steady supply of critical minerals is essential to protect America's economic and our national security. Unfortunately, for decades, we have ceded our advantage in the production and refining of these materials to other countries, specifically China. Over the last few years, we have seen the consequences of this domestic inaction as China bans or severely limits exports to the U.S. of critical minerals essential to our national security. Let's be clear, we cannot continue to allow our biggest adversary to control the supply chain for these materials. That's why President Trump has taken executive action, declaring a national energy emergency and aiming to increase domestic production and the refining of critical minerals. However, executive action alone might not be enough to provide a stable environment to attract new investment in the critical mineral supply chain. Mr. Hammond, in your written statement, you discussed projects that languish indefinitely due to politics, including a permit to conduct due diligence on a potential mine that took three years under the last administration, as opposed to the standard three months. Would you please elaborate on how the priorities of an administration can affect the implementation of the permitting process? Sure."
+  },
+  {
+   "speaker": "MR. HAMMOND",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7904.518,
+   "end": 7936.142,
+   "text": "Someone can say that critical minerals is important, but if it's not a priority for an administration, you're not going to make any progress. In that case, like I said, a project stood still for three years for something that should have taken a matter of weeks. It was a project to drill sample holes from the back of a truck. So it took three years, and this was just exploration. It's not even a full-blown mine. It's just to see if we should build a mine there. Now, the rest of the story of that is even worse. They were ultimately sued, and even that project is now held up."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 7937.522,
+   "end": 7953.805,
+   "text": "Incredibly unfortunate, but revealing information you have provided with us. How can we ease companies' concerns over the instability in political environments to ensure that the forward momentum of the Trump administration remains through future administrations, Mr. Hammond?"
+  },
+  {
+   "speaker": "MR. HAMMOND",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7954.265,
+   "end": 7996.173,
+   "text": "Sure, I think this Congress needs to look, as we've said earlier, permitting reform. I don't even like the term permitting reform because it's used so generically now. So more specifically, we have to look at narrowing the scope of NEPA and looking at exactly what we require of project applicants. If you wanted to do a project in this you'd want to study the committee room, right? You might even study the Rayburn building because it will probably impact the rest of the Rayburn building. But the way things stand right now in the mining community, you're not only going to be looking at this hearing room, the Rayburn building, you're probably also looking at the Dirksen Senate building over there as well to see what the impacts are. It doesn't make any sense. You have to narrow the focus of what project proponents are required to study."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 7997.083,
+   "end": 8041.244,
+   "text": "Recognizing it's a chilling effect that you're describing on instability, how that can affect domestic investments. This committee included a provision in the reconciliation bill to establishing a de-risking compensation program at the Department of Energy. Under this program, applicants would be compensated for unrecoverable capital losses resulting from federal actions that previously federal permitting projects made unviable. How would a program that we're including in this upcoming legislation, which includes critical mineral projects as eligible applicants, how would that provide certainty to businesses and spur the investment that is so necessary when it comes to critical minerals, Mr. Hammond?"
+  },
+  {
+   "speaker": "MR. HAMMOND",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 8041.751,
+   "end": 8075.091,
+   "text": "So I think a project proponent would look at that and see that the federal government is making a commitment that would build confidence and that's ultimately what you need before you make any kind of investment decision and you're de-risking that decision. So anything we can do to build confidence through a program like that, I think the president's also talked about something similar that if a future administration comes along and yanks a project like in the case of Keystone XL, There would be compensation involved to make a future administration think twice before they just yanked a project that has already had billions of dollars invested in it."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 8075.732,
+   "end": 8104.37,
+   "text": "Under President Trump. and with cooperation from Energy and Commerce, this committee, we look to build that confidence. We must do more to capitalize on the positive progress that President Trump has achieved in such short time. And I look forward to working with stakeholders, as well as my colleagues on this committee, to take advantage of this finite opportunity. I thank you all for appearing here today. Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8105.6,
+   "end": 8142.865,
+   "text": "The gentleman yields. The chair now recognizes himself for five minutes for questions. Ms. Hunter, you said something at the very beginning that caught my attention about China's strategic leveraging in and the bottleneck that's been created. We've got access to rare earth elements here in the United States and critical minerals. We have the seventh most, the most known reserves. So when you, it's not a matter of having them, it's what we're able to do with them once we get them. So would you like to comment on that?"
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 8145.282,
+   "end": 8168.372,
+   "text": "We do have great progress, especially on the light rare earths domestically. That's something that's a bright spot. But until we can separate them, turn them into metal, things that are happening in the states that have been represented today, then ultimately we can't use them in the permanent magnets or robotic systems, defense applications, or energy solutions that we want to. So separation, metallization are key."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8170.491,
+   "end": 8199.685,
+   "text": "It's been mentioned that we could get rare earth elements from recycling products. I think we get about 18% of our antimony from recycled car batteries. We can recycle hard drives, computer equipment. There's waste that we can recycle. When I say that, we're talking about mine tailings and coal ash, things like that. Would that be sufficient to meet our needs, particularly in regard to our national security?"
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 8201.086,
+   "end": 8224.709,
+   "text": "So defense demand for these materials is substantially smaller than commercial demand. So without having the numbers, and I can follow up with your staff to validate, we could make great progress using all forms of alternatives. Another way is to decrease demand for some commercial applications through, you know, alternative abundant source non-rare earth magnets in certain applications. and definitely leveraging full value mining as much as we can."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8224.729,
+   "end": 8226.257,
+   "text": "But that reduces the quality of the product."
+  },
+  {
+   "speaker": "MS. HUNTER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 8226.985,
+   "end": 8239.892,
+   "text": "but so use it in specific applications, so not for defense applications, so that we can then leverage the higher quality and qualified material for the defense applications in certain instances. So we have to yes and all of it."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8240.092,
+   "end": 8289.852,
+   "text": "If you look at it in the context of economic security is runs parallel with national security. I don't think we can supply our needs just through recycling, but I do think recycling is a viable Mr. Sweeney, when we talk about mining, right now 95 percent of the rare concentrates that we produce in the United States are being exported to China for processing. And one of the points that I've made to the Trump administration is that the day we permit the mine, we need to permit the processing and the smelting and refining. Comment on the importance of a collaborative effort to get all this done almost simultaneously, and that doesn't mean we'll, if we start today, we'll have it tomorrow. I work for two international engineering companies. I have a pretty good idea of how long it takes to build something."
+  },
+  {
+   "speaker": "MS. SWEENEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 8290.872,
+   "end": 8327.645,
+   "text": "You know, it's really important to scale up the mining and the processing together. that has to be coordinated to really secure our supply chains. China has been able to do just that in their investments around the world and in their own country. And they get the value, the value add of the processing. And that's something we're missing out. And we import $171 billion worth of refined minerals last year alone."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8328.336,
+   "end": 8376.498,
+   "text": "Well, that's something Mr. Hergott mentioned in his written testimony that we're stalling over a trillion dollars in U.S. infrastructure investment. And there's that the extension of what it does for the economy when you have this, and it's not just the mine or the processor or the smelter or the refiner. There are other industries that are involved in that. And it's not just federal permitting, Mr. Hurgot. There are other state and local governments that are involved. Talk a little bit about how we need to address this because I do think this is not only an economic security issue, it is a pressing national security issue. Microphone, please."
+  },
+  {
+   "speaker": "MR. HERGOTT",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 8377.114,
+   "end": 8398.818,
+   "text": "where there is a federal interest, because it's entirely supported by the private sector, these backbone industries, the fact that the neodymium that is in your microphone, we give to China at a dollar, they sell it back to us at $500, and even as of this month, the architect of the Capitol is gonna ask for a waiver to buy more from China for our own hearing room."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8399.559,
+   "end": 8414.874,
+   "text": "I just noticed I'm so short on time, I have another question I wanna ask you specifically. You mentioned China's aging, processing, refining, capacity. I think that's an enormous opportunity for the United States if we will act to build these capacities ourselves. Could you comment on that?"
+  },
+  {
+   "speaker": "MR. HERGOTT",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 8414.894,
+   "end": 8460.29,
+   "text": "Yeah, very quickly. The Trump executive order is happening right at the same time that this window is opening up with China that will have a 10 to 1 impact on any money that was produced by the IRA because that certainty is multiplied by the investment that is pouring into the United States that then has a multiplier effect. of state and local income and the induced labor. So this is the window to do it. They are retooling and refabricating. They're processing, refinements, separating, and metallurgic processes that they built 20 years ago to beat us the first time. They can't reach the purity levels to meet the AI, the semiconductor, and as I mentioned before, it's gonna take them five, six years to do that because I spent too much money developing dirty extraction processes in Mozambique and Indonesia and elsewhere. This is the window to do it."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8460.791,
+   "end": 8502.303,
+   "text": "Thank you gentlemen. Just as a comment, I really do believe this is a bipartisan issue and I think everybody on this subcommittee and the full committee takes this very seriously. So I look forward to working with my colleagues. Seeing there's no further members wishing to ask questions, I would like to thank our witnesses again for being here today. I ask unanimous consent to insert into the record the document included on the staff hearing documents list. Without objection, that will be the order. Pursuant to committee rules, I remind members that they have 10 business days to submit additional questions for the record and ask that the witness submit their response within 10 business days upon receipt of the questions. Without objection, the subcommittee is adjourned."
+  }
+ ]
+}

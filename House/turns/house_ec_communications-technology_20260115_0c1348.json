@@ -1,0 +1,467 @@
+{
+ "key": "house_ec_communications-technology_20260115_0c1348",
+ "title": "C&T Subcommittee Markup",
+ "chamber": "house",
+ "committee": "energycommerce/communications-technology",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 11,
+ "n_turns": 40,
+ "n_speakers": 6,
+ "unknown_word_share": 0.374,
+ "roster": {
+  "people": [
+   {
+    "name": "Richard Hudson",
+    "label": "CHAIRMAN HUDSON",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Communications and Technology",
+    "affiliation": "North Carolina, R",
+    "evidence": "Thank you, Chairman Hudson. I am pleased the subcommittee is holding this markup of six bills"
+   },
+   {
+    "name": "Doris Matsui",
+    "label": "REP. MATSUI",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Communications and Technology",
+    "affiliation": "California, D",
+    "evidence": "I will now yield five minutes to my friend and colleague, Ranking Member Matsui, for her opening statement."
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "CHAIRMAN GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "Kentucky, R",
+    "evidence": "The chair now recognizes the gentleman from Kentucky, the chairman of the full committee, for his opening statement."
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "New Jersey, D",
+    "evidence": "I now recognize the gentleman from New Jersey, the ranking member of the full committee for his opening statement. ... Thank you, Chairman Hudson."
+   },
+   {
+    "name": "August Pfluger",
+    "label": "REP. PFLUGER",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "Texas, R",
+    "evidence": "For what purpose does a gentleman from Texas seek to be recognized? To talk in support of 7022. ... in strong support of the Bipartisan Mystic Alerts Act introduced by Congressman Pfluger"
+   },
+   {
+    "name": "Buddy Carter",
+    "label": "REP. CARTER",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "Georgia, R",
+    "evidence": "What purposes of the gentleman from Georgia ... 'the Mystic Alerts Act, which I'm proud to lead alongside Representatives Lizzie Fletcher, Buddy Carter, and Mark Veasey'"
+   },
+   {
+    "name": "Committee Clerk",
+    "label": "CLERK",
+    "role": "staff",
+    "title": "Subcommittee Clerk",
+    "affiliation": "House Energy and Commerce Committee",
+    "evidence": "H.R. 5200, a bill to direct the Federal Communications Commission."
+   }
+  ],
+  "presiding": "CHAIRMAN HUDSON",
+  "notes": "Three additional members spoke but were never named in the transcript and so are omitted: a Democratic member from California who is an emergency physician representing the Coachella and Imperial Valleys (spoke on H.R. 6505), a member from Florida representing the Cape Canaveral/Central Florida area (spoke on H.R. 7022), and a congresswoman from Florida ('the wife to a first responder') who spoke on H.R. 1519 and was thanked as 'gentlelady.' The Georgia member (SPEAKER_05) is identified as Buddy Carter by inference from Pfluger's list of Mystic Alerts Act co-leads plus the chair's 'gentleman from Georgia'; note that a different Carter (Troy Carter of Louisiana) is mentioned as a bill co-sponsor but does not speak. Rep. Bilirakis is mentioned as a bill sponsor but does not speak."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "UNASSIGNED",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Three fragments ('you', 'Aye.', 'Aye.') \u2014 voice-vote crosstalk, no identifying content."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "CHAIRMAN HUDSON",
+    "confidence": "high",
+    "evidence": "Presides throughout: 'The chair calls up H.R. 6505 and asks the clerk to report', 'Without objection... so ordered', 'the ayes have it and the bill is adopted and forwarded to the full committee', recognizes members for five minutes. Many short turns spread across the markup."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. MATSUI",
+    "confidence": "medium",
+    "evidence": "Follows the chair's opening as the second substantive speaker: 'Thank you very much, Mr. Chairman... I am proud to work with Congressman Bilirakis on two bills before us'; California-flavored references (wildfire closing in), consistent with the ranking member's opening statement."
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "CHAIRMAN GUTHRIE",
+    "confidence": "medium",
+    "evidence": "Very brief opening after the ranking member: 'Thank you for holding this mark up, and I will submit most of my texts to the record... and I will yield back' \u2014 matches the full committee chairman giving an abbreviated opening statement in the recognized order (Hudson, Matsui, Guthrie, Pallone)."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "'Thank you, Chairman Hudson. I am pleased the subcommittee is holding this markup of six bills' \u2014 matches roster evidence for the full committee ranking member's opening statement, delivered in a single ~3 minute block."
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "CLERK",
+    "confidence": "high",
+    "evidence": "Only reads bill titles: 'H.R. 5200, a bill to direct the Federal Communications Commission', 'H.R. 5201, a bill to direct the Federal Communications Commission to publish a report.'"
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Member who moves 'to strike the last word' and identifies as an emergency physician trained in Pittsburgh \u2014 not matched by anyone on the roster."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. PFLUGER",
+    "confidence": "high",
+    "evidence": "'H.R. 7022, the Mystic Alert Acts, which I'm proud to lead alongside Representatives Lizzie Fletcher, Buddy Carter, and Mark Veasey' \u2014 the bill's lead sponsor, recognized as the gentleman from Texas to speak in support of 7022."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Speaks about Central Florida, Cape Canaveral launches, and praises 'REPS Pfluger, Fletcher and others' \u2014 a Florida member not on the roster."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "'Like Congressman Pfluger, my family was directly impacted by the Camp Mystic flooding in Texas' \u2014 a Texas colleague of Pfluger, distinct from him and not identifiable from the roster."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Female member: 'as the wife to a first responder' \u2014 no roster member matches; not Carter (Georgia) or Matsui (already mapped to SPEAKER_03)."
+   }
+  ],
+  "notes": "Roster lists REP. CARTER (Georgia) as speaking, but no cluster contains a Georgia self-reference; SPEAKER_01, SPEAKER_04, SPEAKER_05 and SPEAKER_02 are all unnamed members and were left UNKNOWN rather than forcing Carter onto one of them. No two clusters appear to be the same person; the chair (SPEAKER_09) was not split."
+ },
+ "turns": [
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 623.478,
+   "end": 623.578,
+   "text": "you"
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 663.317,
+   "end": 814.999,
+   "text": "a subcommittee markup on public safety communications in the United States. We're considering several bipartisan bills that will improve public safety and communications for first responders here in this country. In December, we held a hearing to look at legislative improvements to public safety communications. This markup will be the next step in advancing the important legislation before us. Important things like upgrading our 911 call centers, improvements to our wireless emergency alerting, and improvements to our outage reporting are crucial improvements that we now look at through a legislative lens. Alongside my friend Representative Carter from Louisiana, I recently introduced the Next Generation 911 Act. This legislation would establish a grant program at the National Telecommunications and Information Administration, or NTIA, for next generation 911 technology. I would also establish a nationwide Next Generation 911 Cybersecurity Center and a Next Generation 911 Advisory Board. Upgrading our nation's call centers to NG911 technology is crucial for public safety. This internet protocol-based system will open the door for advanced tools for both the public and our first responders to use. This legislation will also enable deployment nationwide. patchwork of call centers that still have aging outdated legacy systems, risk of communication landscape that is uneven and non-interoperable. I've been a longtime supporter of NG911 deployment nationwide and I'm proud to lead the legislation that's going to finally make it happen. I do want to note that while we're taking steps to advance this legislation towards law, we are still working on finding an appropriate dollar amount to fund this grant program. It's critical we balance the need to fund this important program while making sure we maintain fiscal responsibility. This markup also includes many of my colleagues' bipartisan bills to ensure alerts for natural disasters and potential risks are received in a timely manner. I'm glad to see our subcommittee prioritizing safety and communications for all Americans. Our public safety and law enforcement officers put their lives on the line every day to help us in our time of need. And we must make sure that they have the best tools to do their jobs and best serve all Americans. I want to thank my colleagues on both sides of the aisle for their continued commitment to this issue and for their work developing these proposals. I look forward to moving these bills through the committee and onto the House floor so we can deliver results for the American people. I will now yield five minutes to my friend and colleague, Ranking Member Matsui, for her opening statement. You are recognized."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 815.42,
+   "end": 862.467,
+   "text": "Thank you very much, Mr. Chairman. I appreciate they were marking up bipartisan legislation today. to strengthen public safety communications. In an emergency, there's no time to waste, whether it's a parent trying to get help for their child, an older adult needing help after a fall, or a wildfire closing in. People deserve absolute confidence that a call to 911 will go through. That's why today's markup matters. I am proud to work with Congressman Bilirakas on two bills before us. I look forward to advancing these bills and others today, and I'm committed to continuing this work to improve public safety as a whole, from strengthening resiliency and outage reporting, to getting next generation 911 fully funded and deployed. And with that, I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 864.367,
+   "end": 869.529,
+   "text": "Thank you, gentlelady. The chair now recognizes the gentleman from Kentucky, the chairman of the full committee, for his opening statement."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 869.889,
+   "end": 886.912,
+   "text": "Thank you, Mr. Chairman. Thank you for holding this mark up, and I will submit most of my texts to the record. I really appreciate the opportunity to be here. This is a very important hearing. a very important markup and thanks for bringing this to fruition and I will yield back."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 889.112,
+   "end": 894.414,
+   "text": "Great, thank you. I now recognize the gentleman from New Jersey, the ranking member of the full committee for his opening statement."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 894.434,
+   "end": 1074.317,
+   "text": "Thank you, Chairman Hudson. I am pleased the subcommittee is holding this markup of six bills to improve our nation's public safety communications capabilities. Americans make roughly a quarter billion calls to 911 every year and the proportion of those calls that originate from wireless phones continues to rise as more households abandon landline phone service, and while wireless technology continues to progress in its ability to deliver reliable dispatchable location information to 911 centers, this trend away from landline service puts more pressure on public safety telecommunicators to obtain a caller's whereabouts from the caller directly. Whether a person calling 9-1-0 is not familiar with the area doesn't speak the same language as a dispatcher or is in a state of distress preventing them from describing their location or emergency, it is clear that there are still significant gaps in our emergency communications capabilities that delay emergency response and put more lives at risk. In each of these circumstances and many others can be improved upon in an end-to-end next-generation 9-1-1 environment. Too many emergency communications centers lack modern communications capabilities, and many communities lack the resources make these necessary investments without our help. So I commend you, Chairman and Representative Troy Carter, for the leadership in this effort and look forward to supporting its passage. I am also glad to see two bills led by Ranking Member Matsui and Representative Bilirakis included in this markup. The Emergency Reporting Act will improve processes at the FCC to assess communications failures caused by natural disasters like hurricanes and wildfires. This effort is a critical step to ensure that policymakers and regulators are equipped with detailed information to identify trends and inform efforts to address points of vulnerability in preparation for future disasters. The CARES Law Reporting Act is an important bill that follows up on legislation that came through this Committee and was signed into law in 2018. The original CARES law was prompted by the tragic story of a young child unable to reach 911 during what became a fatal domestic dispute in a hotel room because the child was not aware she needed to dial a prefix to place an external call. The victim's daughter did exactly as she was taught and correctly dialed 911. but that one digit ultimately left the victim, Carl Hunt, without access to help when it mattered most. Kyrie's law requires providers of multi-line telephone systems, which serve entities like office buildings and hotels, to reconfigure their systems to enable callers to simply dial 911 without a prefix to reach emergency assistance. Today, it is evident that providers have yet to fully comply with Kyrie's law, so the legislation before us will provide Congress and the FCC with the tools necessary to track down delinquent providers and ensure they comply with the laws so that tragedies like that of Carrie Hunt don't happen again. I appreciate the bipartisan cooperation that went into bringing these bills up today and yield back the balance of my time, Mr. Chairman."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1079.761,
+   "end": 1106.164,
+   "text": "I'd like to inform the committee that we were going to try to drive through and get through all these before votes are called at 10 o'clock. So your cooperation, that'd be appreciated. Thank you for those abbreviated opening statements. Chair also reminds members that pursuant to the committee rules, all members opening statements will be made part of the record. Are there any further opening statements? Great. The chair calls up HR 6505 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1109.408,
+   "end": 1110.169,
+   "text": "H.R."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1110.209,
+   "end": 1126.722,
+   "text": "6505, a bill to amend the national\u2014 Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. So order. Does anyone seek to be recognized on the bill? For what purposes, the gentleman from California is in secret recognition."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "low",
+   "start": 1127.683,
+   "end": 1129.485,
+   "text": "I'd like to strike the last word, sir."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1129.865,
+   "end": 1131.766,
+   "text": "You are recognized to speak on the bill for five minutes."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "low",
+   "start": 1132.807,
+   "end": 1395.84,
+   "text": "When someone dials 911, they are often experiencing the worst moment of their life. I know that. because I'm an emergency physician and answered those 911 calls doing home emergency visits, intubating, resuscitating, putting central lines inside people's homes, especially in the city of Pittsburgh where I trained. They expect that their call will go through, that the dispatcher can locate them and understand the situation and send help immediately. Unfortunately, that expectation is not always met, particularly in communities like Coachella Valley and Imperial Valley that I represent. My district first responders serve vast rural areas, agricultural communities, tribal lands, and remote desert terrain. During extreme heat events, wildfires, flash floods, or medical emergencies, reliable emergency communications are not a luxury. They're a matter of life or death. Yet many 911 centers in these regions still rely on outdated legacy systems that cannot process modern data, struggle to operate during disasters, and lack interoperability across jurisdictions. These challenges are compounded by copper wire theft, which has disrupted landline service and further undermined access to emergency assistance in already vulnerable communities. Across California, more than 440 public safety answering points handle over 28 million 911 calls annually. Yet many centers in the Coachella and Imperial Valley still rely on outdated legacy systems that cannot process modern data, struggle to operate during disasters, and lack interoperability across jurisdictions. While California has made progress with statewide planning, only about 20 PSAPs are currently taking calls over the new next-generation 911 network. This lag in implementation leaves residents in our district, where long distances and sparse infrastructure already challenge connectivity, facing critical gaps in emergency access. Next Generation 911 is essential for Imperial and Coachella Valleys. This is why Next Gen 911 is so critical for regions like my district. NG911 enables text, images, video, and precise location data to reach dispatchers. capabilities that are increasingly essential when callers cannot speak, do not know their exact location, or are relying solely on mobile devices. For rural and desert communities, these tools can significantly improve response times and situational awareness for first responders. However, technology alone will not close these gaps. Strong federal leadership is needed to ensure that funding, policy, and governance structures support full deployment and long-term reliability, particularly in rural and underserved areas. Families in Imperial and Coachella Valleys deserve the same reliable access to emergency services as residents of major metropolitan areas. Satellite-enabled connectivity offers a vital opportunity to strengthen emergency communications in areas where traditional networks are limited, ensuring connectivity even during outages and disasters in remote desert and agricultural regions. I understand this bill is yours Mr. Chairman. I fully support it. It's bipartisan and I can tell you that all first responders and the whole continuum of emergency care are in favor of this bill because it is about time that people can access their 911 and first responders can access people regardless of where they're at. This bill will save lives with efficiency. This bill will save lives in reaching the patient sooner. And we'll get them to the cath lab. We'll get them to the stroke center. We'll get them to the trauma center a lot quicker. And we know in the emergency department and emergency care, time is of the essence. And so with this, we need to make sure that everybody in America can access this and nobody's left out. work on making sure that my constituents are right there with getting these resources. Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1396.46,
+   "end": 1411.152,
+   "text": "I thank the gentleman for his passion and for your remarks and support. Is there any further discussion on the bill? Great. The question now occurs on adopting H.R. 6505. All those in favor say aye."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 1411.673,
+   "end": 1411.993,
+   "text": "Aye."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1412.213,
+   "end": 1427.924,
+   "text": "Those opposed, no. The ayes have it and the bill is adopted and forwarded to the full committee. The chair calls up H.R. 2076 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1431.527,
+   "end": 1432.387,
+   "text": "H.R."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1432.407,
+   "end": 1444.134,
+   "text": "2076, a bill to require the federal committee- Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. So ordered. Does anyone seek to be recognized on the bill?"
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1449.818,
+   "end": 1450.078,
+   "text": "Great."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1451.753,
+   "end": 1468.671,
+   "text": "The question now occurs on adopting H.R. 2076. All those in favor say aye. Those opposed, no. The ayes have it and the bill is adopted and forwarded to the full committee. Chair calls up H.R. 5200 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1471.576,
+   "end": 1476.917,
+   "text": "H.R. 5200, a bill to direct the Federal Communications Commission."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1476.937,
+   "end": 1506.124,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. It's ordered. Does anyone seek to be recognized on the bill? The question now occurs on adopting H.R. 5200. All those in favor say aye. Aye. Opposed, no. The ayes have it. The bill is adopted and forwarded to the full committee. The chair calls up H.R. 5201 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1508.707,
+   "end": 1514.595,
+   "text": "H.R. 5201, a bill to direct the Federal Communications Commission to publish a report."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1514.615,
+   "end": 1530.487,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill is open for amendment at any point. So ordered. Does anyone seek to be recognized on the bill? Question now occurs on adopting H.R. 5201. All those in favor say aye."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 1530.987,
+   "end": 1531.107,
+   "text": "Aye."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1531.707,
+   "end": 1545.853,
+   "text": "Those opposed nay. The ayes have it. The bill is adopted and forwarded to the full committee. Chair calls up H.R. 7022 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1548.985,
+   "end": 1551.706,
+   "text": "H.R. 7022, a bill."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1552.226,
+   "end": 1565.75,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. So ordered. Does anyone seek to be recognized on the bill? For what purpose does a gentleman from Texas seek to be recognized? To talk in support of 7022. You are recognized for five minutes to speak on the bill."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1566.372,
+   "end": 1686.141,
+   "text": "Thank you, Mr. Chairman, and I obviously support the bipartisan bill, H.R. 7022, the Mystic Alert Acts, which I'm proud to lead alongside Representatives Lizzie Fletcher, Buddy Carter, and Mark Veasey. And I want to thank the co-leads for working closely with us to advance this bipartisan legislation. I appreciate their partnership and commitment to strengthening public safety communications, especially for communities that are too often left behind when disasters strike. During our last public safety hearing, we heard powerful testimony from expert witnesses about the importance of strengthening the Wireless Emergency Alert System and their broadband support for the Mystic Alerts Act. Witnesses emphasized that WAAs are among the most effective tools available to protect the public, but also highlighted that coverage gaps still persist. They explained that incorporating space-based mobile broadband, as the Mystic Alerts Act does, into the WEA system would add redundancy, improve liability, and help ensure alerts reach families and first responders, even in the most challenging circumstances. Today, too many Americans lose access to alerts when cellular infrastructure is damaged, overwhelmed, or nonexistent, particularly in rural areas. And this bill helps to close that gap by ensuring emergency alerts can still be delivered via satellite when traditional networks fail. For me, this issue is personal. On July 4th, devastating floods swept through Central Texas, including the area around Camp Mystic where two of my daughters were attending camp. And when communication systems fail during moments like that, the consequences can be tragic. No families should miss a life-saving warning simply because infrastructure went down or service was unavailable. There is still work to be done to incorporate technical assistance into this legislation, but moving the Mystic Alerts Act forward is a meaningful step toward modernizing public safety communications, closing dangerous gaps in emergency alert coverage, and ensuring Americans can receive critical information when it matters the most. I urge my colleagues to support this bipartisan legislation and yield back."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1688.074,
+   "end": 1698.499,
+   "text": "Thank you, gentlemen. Is there any further discussion on the bill? For what purpose does a gentleman from Florida seek to recognize? To strike the last word. The gentleman is recognized for five minutes to speak on the bill."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_04",
+   "confidence": "low",
+   "start": 1699.179,
+   "end": 1769.441,
+   "text": "Thank you, Chairman. Central Florida is home to many rural areas, ranches, orange groves, farms, conservation lands, hunting leases. We also have the busiest spaceport in the world at Cape Canaveral, where we've had over 100 launches this year, 109 to be exact, last year in 2025. And most of those are SpaceX launching Starlink satellites. And we also saw Amazon launch a few of the Kuiper Belt satellites as well. And so I can appreciate the great bill by REPS, Fluger, Fletcher and others, the Mystic Alerts Act. And I understand the deep tragedy that this helps to prevent again in Camp Mystic. Allowing satellite companies who partner with wireless providers to deliver emergency alerts where cell phone coverage isn't sufficient is absolutely critical. We've seen cell phone service down in Florida during hurricanes and also in Puerto Rico and obviously the tragedy at Camp Mystic. So this is a critical step and I encourage all wireless companies to consider these wireless satellite partnerships to ensure seamless emergency info in rural areas and other areas during disasters. And I yield back. Thank the gentleman. Is there any further discussion on the bill?"
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1770.382,
+   "end": 1775.688,
+   "text": "What purposes of the gentleman from Georgia is he going to be recognized? Move the strike, the last word. The gentleman is recognized for five minutes to speak on the bill."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_05",
+   "confidence": "low",
+   "start": 1775.908,
+   "end": 1875.023,
+   "text": "Mr. Chairman, I rise in strong support of the Bipartisan Mystic Alerts Act introduced by Congressman Pfluger. Public safety is one of Congress's most serious responsibilities, and this bill addresses a clear and urgent gap in our emergency communication system. Like Congressman Pfluger, my family was directly impacted by the Camp Mystic flooding in Texas, a tragedy that demonstrated how quickly conditions can change and how devastating the consequences can be when people do not receive timely warnings. While we have made real progress in delivering wireless emergency alerts, recent disasters have shown that alerts can fail when terrestrial networks are damaged, overloaded, or unavailable precisely when people need them the most. The Mystic Alerts Act strengthens our emergency alerting framework by directing the FCC to establish standards and requirements that allow alerts to be delivered via satellite connectivity, ensuring redundancy when traditional networks are down. By incorporating satellite-based capabilities, this bill helps ensure emergency alerts can reach rural communities, disaster zones, and other hard to reach areas, improving resilience and saving lives during floods, wildfires, hurricanes, and other emergencies. This legislation honors the victims of the Camp Mystic flood by taking meaningful action to prevent similar tragedies and by making our emergency communication system more reliable, modern, and resilient. I commend Congressman Pfluger for his leadership and bipartisan approach, and I urge my colleagues to support the Mystic Alerts Act. Thank you, Mr. Chairman. I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1876.672,
+   "end": 1901.388,
+   "text": "I thank the gentleman. Is there any further discussion on the bill? The question now occurs on adopting H.R. 7022. All those in favor say aye. Those opposed, no. The ayes have it and the bill is adopted and forwarded to the full committee. The chair calls up H.R. 1519 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1904.507,
+   "end": 1907.709,
+   "text": "H.R. 1519, a bill."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1907.729,
+   "end": 1919.595,
+   "text": "Without objection, first reading of the bill is dispensed with, and the bill will be open for amendment at any point, so ordered. Does anyone seek to be recognized on the bill? What purpose does the gentleman from Florida seek to be recognized?"
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_02",
+   "confidence": "low",
+   "start": 1920.976,
+   "end": 1921.816,
+   "text": "Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1922.917,
+   "end": 1925.238,
+   "text": "The gentleman is recognized for five minutes to speak on the bill."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_02",
+   "confidence": "low",
+   "start": 1925.498,
+   "end": 2082.961,
+   "text": "Thank you, Mr. Chairman. I want to begin by saying that as the wife to a first responder, I know better than most that Emergency communications in times of crisis are paramount. This bill is grounded in deep respect for the men and women who rely on our communication systems every single day. First responders, law enforcement, firefighters, EMS, they are the reason why FirstNet exists and why their voices must always remain central. I want to address some of the concerns that have been raised by members of the public safety community and really clarify their confusion. This bill does not change any FirstNet governance or authorities. It does not take away authority from the FirstNet Board, it does not diminish the role of the Public Safety Advisory Committee, and it does not allow NTIA to override or delay decisions made by public safety leaders. These protections are intentional. The Public Safety Communications Act is about accountability at the federal level, not control over the network. Today, NTIA already has the responsibilities related to FirstNet and NextGen 911, but those responsibilities are not clearly defined in statute. This bill fixes that by establishing a single dedicated Office of Public Safety Communications within NTIA. It is going to be led by a career non-political official, and that ensures continuity, expertise, and, importantly, transparency. On FirstNet, the bill simply clarifies NTIA's existing management and oversight role, including conducting regular audits. Oversight does not mean interference. Nothing in this bill requires FirstNet to seek approval before investing, innovating, or responding to the needs of our first responders. and just as important, this bill strengthens federal coordination for NextGen 911, ensuring that states have a clear, accountable partner as they modernize their emergency systems. Public safety communications should never be political, fragmented, or unclear. Right now, they are. This bill, it fixes that. It keeps public safety in charge, reduces confusion, and strengthens accountability where it belongs. and I appreciate the engagement from our public safety stakeholders and remain committed to the collaboration as we move this bill forward. I urge my colleagues to support this bill, and with that, I yield."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2084.621,
+   "end": 2132.58,
+   "text": "Thank you, gentlelady. Is there any further discussion on the bill? The question now occurs on adopting H.R. 1519. All those in favor say aye. Those opposed, no. The ayes have it and the bill is adopted and forwarded to the full committee. Without objection, staff is authorized to make technical and conforming changes to the legislation approved by the committee today. So ordered. I appreciate the committee members for cooperating with getting this important work done. And I have to tell you as chair of this subcommittee, the fact that we can work together and accomplish some great things on behalf of the American people gives me a lot of pride. I wish everybody a happy weekend and we'll see you next week. Without objection, the committee stands adjourned."
+  }
+ ]
+}

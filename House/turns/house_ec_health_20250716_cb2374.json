@@ -1,0 +1,2023 @@
+{
+ "key": "house_ec_health_20250716_cb2374",
+ "title": "Health Subcommittee: Legislative Proposals to Maintain and Improve the Public Health Workforce, Rural Health, and Over-the-Counter Medicines",
+ "chamber": "house",
+ "committee": "energycommerce/health",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 25,
+ "n_turns": 207,
+ "n_speakers": 24,
+ "unknown_word_share": 0.02,
+ "roster": {
+  "people": [
+   {
+    "name": "Morgan Griffith",
+    "label": "REP. GRIFFITH",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Health",
+    "affiliation": "Virginia, Republican",
+    "evidence": "Thank you, Chairman Griffith. I congratulate you on your new role... as you lead your first health subcommittee hearing today as chairman."
+   },
+   {
+    "name": "Diana DeGette",
+    "label": "REP. DEGETTE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Health",
+    "affiliation": "Colorado, Democrat",
+    "evidence": "And I now recognize Ms. DeGette for her five-minute opening."
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "REP. GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Full Committee on Energy and Commerce",
+    "affiliation": "Kentucky, Republican",
+    "evidence": "Recognize the chairman of the full committee, Chairman Guthrie, for five minutes for his opening statement."
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "member",
+    "title": "Ranking Member, Full Committee on Energy and Commerce",
+    "affiliation": "New Jersey, Democrat",
+    "evidence": "I recognize the ranking member of the full committee, Mr. Pallone, for five minutes for an opening statement."
+   },
+   {
+    "name": "Jacqueline Corrigan-Curay",
+    "label": "DR. CORRIGAN-CURAY",
+    "role": "witness",
+    "title": "Acting Director, Center for Drug Evaluation and Research",
+    "affiliation": "U.S. Food and Drug Administration",
+    "evidence": "Dr. Jacqueline Corrigan-Curry, JD, MD, Acting Director for the Center for Drug Evaluation and Research, U.S. Food and Drug Administration."
+   },
+   {
+    "name": "Candice Chen",
+    "label": "DR. CHEN",
+    "role": "witness",
+    "title": "Acting Associate Administrator for Health Workforce",
+    "affiliation": "U.S. Health Resources and Services Administration",
+    "evidence": "My name is Candace Chen. I am the Associate Administrator of the Bureau of Health Workforce."
+   },
+   {
+    "name": "Tom Morris",
+    "label": "MR. MORRIS",
+    "role": "witness",
+    "title": "Associate Administrator for Rural Health Policy",
+    "affiliation": "U.S. Health Resources and Services Administration",
+    "evidence": "Mr. Tom Morris, MPA, Associate Administrator for Rural Health Policy, U.S. Health Resources and Services Administration."
+   },
+   {
+    "name": "Diana Harshbarger",
+    "label": "REP. HARSHBARGER",
+    "role": "member",
+    "title": "Vice Chair, Subcommittee on Health",
+    "affiliation": "Tennessee, Republican",
+    "evidence": "Recognize the new Vice Chair of the Health Subcommittee, Ms. Harshbarger of Tennessee."
+   },
+   {
+    "name": "Raul Ruiz",
+    "label": "REP. RUIZ",
+    "role": "member",
+    "title": "",
+    "affiliation": "California, Democrat",
+    "evidence": "The gentleman from California, Dr. Ruiz."
+   },
+   {
+    "name": "Gus Bilirakis",
+    "label": "REP. BILIRAKIS",
+    "role": "member",
+    "title": "",
+    "affiliation": "Florida, Republican",
+    "evidence": "recognizes the gentleman from Florida, Gus Bill rockets."
+   },
+   {
+    "name": "Debbie Dingell",
+    "label": "REP. DINGELL",
+    "role": "member",
+    "title": "",
+    "affiliation": "Michigan, Democrat",
+    "evidence": "Now recognize the gentlelady from Michigan, Ms. Dingell."
+   },
+   {
+    "name": "Earl L. \"Buddy\" Carter",
+    "label": "REP. CARTER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Georgia, Republican",
+    "evidence": "I'm pleased that two of my bills are included in today's hearing, the Improving Care in Rural America Reauthorization Act and the FDA Modernization Act... As we like to say in the state of Georgia"
+   },
+   {
+    "name": "Kim Schrier",
+    "label": "REP. SCHRIER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Washington, Democrat",
+    "evidence": "I now recognize the gentlelady from Washington, Dr. Shrier."
+   },
+   {
+    "name": "Dan Crenshaw",
+    "label": "REP. CRENSHAW",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas, Republican",
+    "evidence": "Now I recognize the gentleman from Texas, Mr. Crenshaw."
+   },
+   {
+    "name": "Marc Veasey",
+    "label": "REP. VEASEY",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas, Democrat",
+    "evidence": "Another gentleman from Texas, Mr. Veazey."
+   },
+   {
+    "name": "John Joyce",
+    "label": "REP. JOYCE",
+    "role": "member",
+    "title": "",
+    "affiliation": "Pennsylvania, Republican",
+    "evidence": "Recognize the gentleman from Pennsylvania, Dr. Joy's first five minutes of questioning."
+   },
+   {
+    "name": "Lizzie Fletcher",
+    "label": "REP. FLETCHER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas, Democrat",
+    "evidence": "now I recognize the gentlewoman from Texas, Representative Fletcher."
+   },
+   {
+    "name": "Troy Balderson",
+    "label": "REP. BALDERSON",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio, Republican",
+    "evidence": "recognize the gentleman from Ohio, Mr. Balderson, for five minutes."
+   },
+   {
+    "name": "Alexandria Ocasio-Cortez",
+    "label": "REP. OCASIO-CORTEZ",
+    "role": "member",
+    "title": "",
+    "affiliation": "New York, Democrat",
+    "evidence": "I recognize the gentlelady from New York, Ms. Ocasio-Cortez."
+   },
+   {
+    "name": "Mariannette Miller-Meeks",
+    "label": "REP. MILLER-MEEKS",
+    "role": "member",
+    "title": "",
+    "affiliation": "Iowa, Republican",
+    "evidence": "The gentlelady from Iowa, Dr. Miller-Meeks."
+   },
+   {
+    "name": "Jake Auchincloss",
+    "label": "REP. AUCHINCLOSS",
+    "role": "member",
+    "title": "",
+    "affiliation": "Massachusetts, Democrat",
+    "evidence": "I now recognize the gentleman from Massachusetts, Mr. Auchincloss."
+   },
+   {
+    "name": "Greg Landsman",
+    "label": "REP. LANDSMAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio, Democrat",
+    "evidence": "Call on the gentleman from Ohio, Mr. Landsman, for his five minutes."
+   },
+   {
+    "name": "Michael Rulli",
+    "label": "REP. RULLI",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio, Republican",
+    "evidence": "now I recognize the gentleman from Ohio, Mr. Ruhle, for five minutes."
+   },
+   {
+    "name": "Bob Latta",
+    "label": "REP. LATTA",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio, Republican",
+    "evidence": "Mr. Latta is recognized for five minutes."
+   }
+  ],
+  "presiding": "REP. GRIFFITH",
+  "notes": "Rep. Harshbarger (vice chair) presided for part of the hearing while Rep. Griffith stepped out. One additional questioner (a New Jersey member who discussed Rowan University and Hackensack Meridian Health, distinct from Rep. Pallone) was never named in the transcript and so is omitted. Rep. Auchincloss was recognized once and appeared not to be present at that moment; a later, unlabeled questioner discussing the FDA commissioner and Cali Means is most likely him. Brian Fahey (FDA/former committee staff) was mentioned as seated behind a witness but did not speak."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "REP. GRIFFITH",
+    "confidence": "high",
+    "evidence": "Gavels in ('Subcommittee of Health will come to order'), notes it is his first hearing as new subcommittee chair, recognizes members, closes the record \u2014 presiding chair, many short turns across the whole hearing."
+   },
+   {
+    "cluster": "SPEAKER_23",
+    "speaker": "REP. DEGETTE",
+    "confidence": "high",
+    "evidence": "Congratulates 'Chairman Griffith on your new role', recalls working together on the Oversight Subcommittee as chair/ranking; second speaker; long questioning blocks on Title VII geriatrics."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. GUTHRIE",
+    "confidence": "high",
+    "evidence": "Matches roster evidence verbatim: 'Thank you, Chairman Griffith. I congratulate you on your new role... as you lead your first health subcommittee hearing today as chairman'; refers to a former staffer 'in my office and on our committee' (full committee chair)."
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "Full-committee ranking-member style opening on Medicaid cuts, then 'sunscreen... at the Jersey Shore, which I represent'."
+   },
+   {
+    "cluster": "SPEAKER_22",
+    "speaker": "DR. CORRIGAN-CURAY",
+    "confidence": "high",
+    "evidence": "Witness opening statement on over-the-counter medications and OMUFA I/II, sunscreen OMORs, FDA orders on acetaminophen and phenylephrine."
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "DR. CHEN",
+    "confidence": "high",
+    "evidence": "'My name is Candace Chen. I am the Associate Administrator of the Bureau of Health Workforce' \u2014 HRSA workforce witness."
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "MR. MORRIS",
+    "confidence": "high",
+    "evidence": "HRSA witness: 'someone who's worked in rural health for more than 25 years', answers on rural health outreach grants, telehealth, community paramedicine."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "REP. HARSHBARGER",
+    "confidence": "high",
+    "evidence": "'it's an honor to be the Vice Chair'; 'As pharmacists, that makes me feel good'; later presides, recognizing Mr. Balderson and Mr. Landsman while chairing in Griffith's absence."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. RUIZ",
+    "confidence": "high",
+    "evidence": "'I represent a very rural district in Southern California and I'm an emergency physician by background.'"
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. BILIRAKIS",
+    "confidence": "high",
+    "evidence": "'Florida has a high and growing population of older Americans... two geriatric workforce enhancement programs in Florida'; congratulates chairman on chairmanship."
+   },
+   {
+    "cluster": "SPEAKER_21",
+    "speaker": "REP. DINGELL",
+    "confidence": "high",
+    "evidence": "'proud to have helped lead it with my colleague Diana DeGette'; 'As a co-chair of the Skin Cancer Caucus... Safe Sunscreen Standards Act alongside my fellow co-chair, Representative John Joyce.'"
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "REP. CARTER",
+    "confidence": "high",
+    "evidence": "Matches roster evidence: two of my bills \u2014 Improving Care in Rural America Reauthorization Act and FDA Modernization Act; 'As we like to say in the state of Georgia... I represent everywhere else.'"
+   },
+   {
+    "cluster": "SPEAKER_19",
+    "speaker": "REP. SCHRIER",
+    "confidence": "high",
+    "evidence": "'As a pediatrician... Newborn Screening Saves Lives Reauthorization Act, which is legislation that I co-lead'; Democratic critique of the bill's rural hospital effects."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. CRENSHAW",
+    "confidence": "medium",
+    "evidence": "Republican five-minute block in the expected slot after Schrier; pro-innovation FDA framing ('does not destroy the last remaining innovative industry'), questions to Mr. Morris on rural access."
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "REP. VEASEY",
+    "confidence": "low",
+    "evidence": "Single Democratic five-minute block in the expected slot after Crenshaw; newborn screening constituent story (witness answers him 'sir'). Inferred mainly from order."
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. JOYCE",
+    "confidence": "high",
+    "evidence": "'Safe Sunscreen Standards Act... my bipartisan legislation also introduced by Representative Dingell'; 'most of my time as a practicing dermatologist' \u2014 physician from Pennsylvania."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. FLETCHER",
+    "confidence": "medium",
+    "evidence": "Single ~5-minute Democratic questioning block addressed to 'Madam Chairwoman' (Harshbarger presiding) in the roster-order slot after Joyce."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "REP. BALDERSON",
+    "confidence": "medium",
+    "evidence": "'Thank you, Madam Chair. Good to see you over there' \u2014 recognized by Harshbarger, who is heard recognizing 'the gentleman from Ohio, Mr. Balderson'; Republican FDA/OMUFA questions in that slot."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. OCASIO-CORTEZ",
+    "confidence": "medium",
+    "evidence": "Democratic block on Medicaid cuts, Black maternal mortality, and the Healthy Start program; falls in the expected slot after Balderson."
+   },
+   {
+    "cluster": "SPEAKER_20",
+    "speaker": "REP. MILLER-MEEKS",
+    "confidence": "high",
+    "evidence": "'representing Iowa's first congressional district which is largely rural... having been one of the physicians who practiced in these underserved rural areas.'"
+   },
+   {
+    "cluster": "SPEAKER_24",
+    "speaker": "REP. AUCHINCLOSS",
+    "confidence": "medium",
+    "evidence": "Democratic block criticizing the HHS Secretary and the Commissioner's national priority voucher program; biotech/competition focus consistent with the Massachusetts member in this slot."
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "'New Jersey is a hub of ingenuity... a number of OTC companies have a strong presence in New Jersey'; cites Rowan University. No New Jersey member other than Pallone is on the roster, and this is clearly not Pallone's voice pattern."
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. LANDSMAN",
+    "confidence": "low",
+    "evidence": "'Thank you, Madam Chairwoman and the Ranking Member' \u2014 recognized by Harshbarger, who is heard calling on 'Mr. Landsman'; Democratic OMUFA questions about 'my constituents/my district' in that slot. Inferred from order."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. RULLI",
+    "confidence": "medium",
+    "evidence": "'It's good to see Ohio in the house'; 'proud to join as an original co-sponsor to Chair Carter's bipartisan H.R. 2493, the Improving Care in Rural America Reauthorization Act' \u2014 Ohio Republican late in the hearing."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. LATTA",
+    "confidence": "medium",
+    "evidence": "'Five years ago, I worked with my Energy and Commerce colleagues to modernize how the FDA regulates OTC medicines'; refers to 'my previous OTC modernization legislation' \u2014 the last member recognized."
+   }
+  ],
+  "notes": "SPEAKER_05 (Harshbarger) contains both her own questioning and her turns presiding as vice chair, which is why members from ~105\u2013140 minutes address 'Madam Chair'; that is one person, not two. SPEAKER_16 appears to be an unrostered New Jersey member (speaks of NJ OTC manufacturers and Rowan University) inserted into the questioning order, which is why the tail-end assignments (SPEAKER_07 Landsman, SPEAKER_03 Rulli) rest largely on order rather than self-identification. SPEAKER_15 and SPEAKER_08 are also order-based inferences with no self-identifying detail."
+ },
+ "turns": [
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 315.336,
+   "end": 673.48,
+   "text": "Subcommittee of Health will come to order, and I will take first a brief moment for a point of personal privilege. This is my first hearing as the new subcommittee chair, but I would be remiss if I didn't recognize the great work that my colleague Buddy Carter did. I understand he's trying to get a demotion and go over to the Senate, and I wish him well in that endeavor. but it made it so that he had to step aside, but that does not mean he's not going to be an integral part of the running of this committee and of the philosophies and policies that he has championed. I think we're in agreement at least 99.9% of the time, and I will look to him for help and guidance on a number of the issues. So thank you, buddy. We appreciate your service. That said, I now recognize myself for five minutes for an opening statement. Today's legislative hearing is necessary to continue essential programs that are vital to our health care infrastructure. Many of the bills before us expire at the end of this fiscal year and must be reauthorized. One of the bills that will be discussed today is H.R. 4273, the over the county monograph drug user fee amendments led by Mr. Latta and Ranking Member DeGette. The Coronavirus Aid, Relief, and Economic Security CARES Act, which passed in 2020, modernized the regulation of over-the-counter monograph drugs and products. It also created a new user fee program to support this new framework, also known as OMUFA or colloquially UMUFA. And I hope I pronounced the colloquialism right, but it's another one of those fees that we have that make things important. make important things happen. Generally, a company can market an over-the-counter drug if they either submit a new drug application or go through the over-the-counter monograph process. Prior to 2020, that involved a lengthy, burdensome, three-phase rule-making process. This led to Congress creating a new regulatory framework that allows FDA to issue administrative orders, determining a product is generally recognized as safe and effective or grace. and simultaneously establishing a new user fee program to help ensure this process is effective and is streamlined. This is the first reauthorization of OMUFA. We hope to work in a bipartisan way to address any outstanding issues to ensure this program is functioning how Congress initially intended, including minimizing regulatory burdens, supporting innovation, and increasing access to products in a safe and efficient manner. We will also consider other legislation that will help encourage the FDA to be more flexible in their review process. H.R.3686, the Safe Sunscreen Standards Act, led by Dr. Joyce and Ms. Dingell, would require the FDA to consider the use of certain real-world evidence-based and non-animal testing methods when it comes to evaluating new sunscreen active ingredients in the United States. We are behind other countries in bringing innovative sunscreens to the market. and this bill will help to bridge the gap. During our last hearing on OMUFA, we had a robust discussion about the need for more innovative sunscreens to be available in the United States, and I look forward to the discussion around these policies today. Along similar lines, the FDA must keep pace with current technological advancements, which includes greater utilization of non-animal testing methods. HR 2821, led by Representatives Carter and Barragan, would help support FDA's efforts to do just that. Congress gave the FDA the ability in 2022 when FDA modernization 2.0 was signed into law, but the FDA has failed to fully implement these practices. This legislation would require the FDA to finally update its regulations to account for non-animal testing. This bill does not require non-animal testing. It simply provides an option if companies wish to pursue less costly methods such as computer AI modeling or organ chip testing. There are also two important reauthorizations in front of us today that serve a vital role in helping our medical workforce which are the Title VII and Title VIII reauthorizations. These programs allocate resources for scholarships and educational assistance so students from underserved backgrounds who are often from rural areas can pursue medical careers and help support the medical workforce that Americans widely rely upon. It is crucial for Congress to take a close look at these programs to ensure resources are going to areas and patients who need it most. We are also discussing legislation that will continue grants for certain health care services in rural areas to help to increase the use of telehealth so patients can access care more easily. Reauthorizing the Telehealth Resource Centers grant program will support our telehealth infrastructure that has become a lifeline for both providers and patients across the country, especially in rural areas. Considering each of these reauthorizations is an important step forward to ensure the program is working as intended. I look forward to hearing from our witnesses today regarding the importance of these programs and to ensure that they are reauthorized in a timely manner. That said, I would also say that The health subcommittee has great advantages in many ways. One of those being is that when somebody is sick or needs health care, they don't look at what party they identify with or what their philosophical background is. This subcommittee has a long history and I hope to be a part of continuing that long history of doing bipartisan work for the betterment of the American people and the American patients. And I know that my colleague, the ranking member, Ms. DeGette, feels the same way. We have worked on issues over the years that I've been in Congress and I appreciate the opportunity to work with you as a ranking member. And I now recognize Ms. DeGette for her five-minute opening."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 673.684,
+   "end": 950.366,
+   "text": "Thank you so much. And I want to congratulate you, Chairman Griffith, on your new role as chair of this subcommittee. We've worked together on the oversight subcommittee with Mr. Griffith as chair, with me as chair. And most days we got along, we at least agreed on parliamentary procedure, and there's that. Absolutely. So we've worked a lot together over the years. We do have our ideological differences, which we discussed, because we represent very different constituencies. But as you heard, we do share a belief in this committee and this institution, and we believe that we must achieve good things for the American people when it works effectively. And we want our constituents to live longer and healthier lives. That's what this is about. So today, we're considering important legislation to reauthorize FDA's over-the-counter medicines program, critical health workforce development programs, and more. I'm particularly proud of our past work on over-the-counter medicines. And the chairman mentioned this briefly. Five years in, we've seen early successes. I want to thank my colleague from Ohio, Mr. Latta, I don't see him here, for introducing the legislation with me for this first reauthorization of the over-the-counter medicines program. And I look forward to seeing continued success of the program in the next five years. We were supposed to do this last week, but the Republicans postponed it because I guess they were celebrating the passage of, frankly, the worst piece of legislation, both in process and substance, that I have seen in my time in Congress. The Republicans jammed through the Big Bad Bill and its handouts to the wealthiest Americans literally under the cover of night, including in our committee, while real legislating to help our constituents was nonexistent. Between cuts to Medicaid and the Affordable Care Act and the choice not to extend tax credits for health care coverage, 17 million people will now be without health insurance. I don't see anything beautiful in that. I don't see anything that's going to help the health of Americans. I think the law rolls back much of the progress that we've made in getting people enrolled early in health care when we passed the Affordable Care Act in the first place. Medicaid expansion was a lifeline to hospitals struggling to keep their doors open, not just for poor people, but for everybody in their community. And now, faced with a financial cliff, many of those hospitals might close. So just last week during our unplanned recess, I visited a Planned Parenthood clinic in my district that can no longer serve individuals covered by Medicaid for routine, not abortions, but for routine medical exams like pap smears, breast exams. They have already had to cancel hundreds of appointments for people coming into these things, and these are people who are not going to be able to find doctors anywhere else. Frankly, these cuts are just mean. They don't save money. And my colleagues across the aisle have preached for decades about fiscal responsibility, but I guess that giving billionaires more tax cuts and kicking millions of Americans off their health care is more important. The Big Bad Bill makes our mounting national debt even worse increasing it by trillions of dollars to finance these tax cuts, and now much of it is law. Much of it won't go into effect for years, so I hope that we could work together in a bipartisan way to clean up this mess of a law before it hurts more people. And apparently so does Senator Hawley, who after voting for the law just two weeks ago, introduced a bill that would reverse many of the cuts in Medicaid that he just voted for. I pride myself in working in a bipartisan way on bills that will improve the health of our constituents and of all Americans. But I feel, and all of my colleagues on this subcommittee feel, that we've been frozen out of the work of this subcommittee from the beginning of the year, from issues that should be non-controversial to the big bad bill that we just passed a couple of weeks ago. And so let's turn a new page, Mr. Chairman. Let's have a new era in our committee and go back to what we used to do, working together in a bipartisan way. I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 950.943,
+   "end": 956.544,
+   "text": "Generally, he's back now. Recognize the chairman of the full committee, Chairman Guthrie, for five minutes for his opening statement."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 956.824,
+   "end": 1153.641,
+   "text": "Thank you, Chairman Griffith. I congratulate you on your new role and excited as you lead your first health subcommittee hearing today as chairman. And I thank all the witnesses for being here before us today. I think Representative Carter had to run up, there's two hearings kind of going on today upstairs. I just want to commend him on his excellent work. As we talked about yesterday, and point out, I wanna say this correctly, so I'm gonna be misquoted, that he was at the funeral of his granddaughter's cousin. So it was not his granddaughter's, granddaughter's cousin, who all three of them were at Count Mystic. And fortunately, his granddaughter survived, but so sad for the Hunt family and the loss of their, and all the others. But he did a great job leading this committee, and he's gonna continue to help Americans from a new role he's seeking here in Washington, D.C., and excited for him. But we're here today to discuss the reauthorization of FDA's over-the-counter monograph drug user fee program known as OMUFA, as well as several workforce and rural healthcare programs administered by HRSA, which are all set to expire on September 30th of this year. This is the first reauthorization of OMUFA, and I look forward to hearing from the FDA's Dr. Jacqueline Corrigan-Curay, I think that's correct, on the implementation of the program and outcomes of the first five years of the program. The original bill reformed the regulation of over-the-counter drugs, products that so many of us in our constituents use every day to reduce the bureaucracy, increase transparency, and allow innovation to flourish. The safety and efficacy of these products is critical, which is why reauthorizing this program in a timely manner is so important. I'm also looking forward to hearing from our witnesses about ways we can improve participation in healthcare workforce and increase access to rural care in rural areas. Rural areas like my home state of Kentucky face a unique set of challenges ranging from limited access to emergency services and specialized medical care to higher rates of chronic conditions like blood pressure, high blood pressure and obesity. It is imperative for lawmakers to understand these nuances and ensure federal support is targeted to those areas that need it the most. I'm hopeful that this hearing will provide us with an update on how these various programs are operating and any gaps that may need to be addressed to streamline and improve healthcare outcomes. And I appreciate my good friend from Colorado as she ended her opening statement saying that time for us to find opportunities to work together. I believe this is one of those great opportunities and we'll have others. Some of the great pieces of legislation that are lasting and standing came out of this committee like CURE. You worked with CURE's with our previous chairman Fred Upton and hopefully we can follow some of those pathways and and find ways to work together. When we were on the other side of this this majority well on the minority side we we had issues that we didn't support that came out in a partisan way but we found ways to work together and I know that we'll be able on other issues we'll be able to do that as well. So thank you for that and I thank the witnesses for your participation today and I look forward to today's discussion and can end the going, working together and I will yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 1154.941,
+   "end": 1159.643,
+   "text": "The gentleman yields back now. I recognize the ranking member of the full committee, Mr. Pallone, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 1160.383,
+   "end": 1438.327,
+   "text": "Thank you, Mr. Chairman. Congratulations on your new post. I've always believed that the health committee was one of our most important subcommittees. I know we're here today to discuss several pieces of health legislation, but we can't forget that Republicans just cut more than a trillion dollars from our health care system and 17 million Americans stand to lose their health insurance. That's an increase in our nation's uninsured rate of more than 50 percent. These are people who will not have access to the health care they need, who will get sicker, who will be overwhelmed with medical debt, Sadly, some may die sooner. Moreover, hundreds of hospitals, nursing homes, and home care providers will be forced to close. We heard from hospitals, doctors, the elderly, and people with disabilities who have lined our hallways and this hearing room pleading for their health care. We heard from families who are afraid of falling farther and further behind from patient groups who fear for people with cancer, substance use disorders, and countless others. Republicans ignored these concerns. They will literally do anything, including taking health care away from their own constituents, to give giant tax breaks to the ultra-rich who do not need them. With that said, we are here to discuss several pieces of legislation. First, we are considering the bipartisan reauthorization of the over-the-counter monograph drug user fee program. Congress authorized this program in 2020 because of the need to more quickly provide safe and effective over-the-counter drug products to consumers. I was vocal in my concerns at the time that the FDA OTC program was drastically under-resourced. We gave FDA the authorities and resources it needed to allow the program to keep up with evolving science and technology and introduction of new formalizations for consumers. The authorization also allowed FDA the ability to more swiftly revise or update monographs in response to safety concerns. This was critical to ensuring the products that consumers use are safe, and that is why I have concerns with the sunscreen bill. As drafted, the sunscreen bill undermines the existing bedrock safety and efficacy framework set forth in statute. However, I look forward to continuing bipartisan discussion to get to a solution that provides more options for consumers while ensuring that those options are safe and effective. We also considered today the FDA Modernization Act 3.0, which would require the agency to publish a final rule on alternative testing methods. I am pleased to hear from FDA that we will continue to see guidance come out of the agency, as we have in the past, unimpacted by Trump's 10-for-1 executive order. We will also discuss important workforce reauthorizations, including the reauthorization of many of the Health Resources and Services Administration's Title VII and Title VIII health professions development programs. We continue to face nationwide shortages in health providers, and continuing all of the Title VII programs is essential. creating a robust network of providers. Similarly, the Title VIII programs address all aspects of the nursing workforce, from education and recruitment to practice and retention. As the nursing shortage continues to grow, it is imperative that we reauthorize all of these crucial programs to support the nursing workforce. Despite their proven track record in bolstering the health workforce, some of these important programs may be eliminated by the Trump Administration because they include words like diversity and representation. In reality, what these programs are doing is helping us build a health workforce that is actually reflective of our country and is large enough to meet the needs of all of our communities. Eliminating these programs will only exacerbate health workforce shortages, and vulnerable communities will suffer the most. We are also examining a few bills that support parents and infants across the country, including reauthorization of the Healthy Start program. This program partners with local providers to improve health outcomes before, during, and after pregnancy, with the ultimate goal of reducing infant mortality and lowering rates of preterm birth, low birth weight, and maternal illness. I am pleased to see it included in this hearing and want to stress the importance of reauthorizing this program for the future. Relatedly, we are considering legislation that will reauthorize the newborn screening program. While I am concerned the Trump Administration is disbanding the Advisory Committee that supports this life-saving work. By reauthorizing this Committee and program, we will show that Congress stands with families nationwide who rely on this critical program. Thanks again to witnesses for being here. I look forward to the discussion. With that, our new Chairman of the Subcommittee, I yield back the balance of my time."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 1439.187,
+   "end": 1519.727,
+   "text": "The gentleman yields back. We now conclude with member opening statements. The Chair would like to remind members that pursuant to Committee rules, all members' opening statements will be made a part of the record. We want to thank our witnesses for taking the time to testify before the subcommittee, although it is not the practice of this subcommittee to swear in witnesses. I would remind our witnesses that knowingly and willfully making materially false statements to the legislative branches against the law under Title 18, Section 1001 of the United States Code. You will have the opportunity to give an opening statement followed by questions from members. Our witnesses today are Dr. Jacqueline Corrigan-Curry, JD, MD, Acting Director for the Center for Drug Evaluation and Research, U.S. Food and Drug Administration. Thank you for being here. Dr. Candice Chen, MD, MPH, Acting Associate Administrator for Health Workforce, U.S. Health Resources and Services Administration, and Mr. Tom Morris, MPA, Associate Administrator for Rural Health Policy, U.S. Health Resources and Services Administration. Per committee custom, each witness will have the opportunity for a five-minute opening statement, followed by a round of questions from members. The light on the timer in front of you will turn from green to yellow when you have one minute left. I now recognize Dr. Jacqueline Corrigan-Curry, for five minutes to give her opening statement. The floor is yours."
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 1520.287,
+   "end": 1794.926,
+   "text": "Thank you very much. So good morning, Chair Griffith, Ranking Member DeGette, and members of the subcommittee, and thank you for the opportunity to speak with you today. I want to talk about something that benefits nearly every American household, over-the-counter medications. These are the products that millions rely on every day, an antiseptic when your child has a scrape, antihistamines when our pollen count goes up, or an antacid after a large meal. They are trusted, they are essential, and they must be safe, effective, and up-to-date. That's where the OTC Monograph User Fee Program, or a MUFA, comes in. Prior to 2020, our ability to regulate OTC drugs hadn't been modernized in decades. It was slow, outdated, and inflexible. Reform was overdue. When Congress passed OTC Monograph Reform as part of the CARES Act, it was a bipartisan success that has brought real change. Critically, the user fees that Congress authorized from MUFA are what facilitated and supported OTC monograph reform and has set this program up for success. Now, with congressional support and timely reauthorization, we have the opportunity to realize the full potential of OTC monograph reform, ensuring a more nimble regulatory process, fostering innovation to better serve patients and consumers, and enhancing transparency and accountability from FDA and the industry. So what have we accomplished? In just five years, AMUFA has helped FDA modernize the OTC drug review process, transforming it from a paper-heavy rulemaking system to a responsive electronic one. We've delivered five key guidances. These provide clarity to manufacturers and enhance public health protection. We posted 33 final administrative orders. and five proposed administrative orders providing transparency to manufacturers on what is expected to legally market a particular OTC drug. And I want to highlight one recent proposed order because we believe it can really foster some exciting innovation for children and families. If finalized, this order would let companies create new, easier-to-take forms of OTC medications, like chewable tablets, tablets that melt in your mouth, and thin films. These would be for certain medications that currently only come as tablets and capsules and would help people who have trouble swallowing those meds. OMUFA has also helped us hire 85 dedicated staff members. These are scientists, safety reviewers, and regulatory experts who help ensure that the products on our shelves are safe and effective. And importantly, it has opened the door to more innovative products like new sunscreen ingredients through the new administrative order process. If Congress does not reauthorize OMUFA this year, that momentum will come to a grinding halt. The impact would be immediate and damaging. Engagement on development programs and activities to oversee the safety and quality of OTC monograph products would slow or stop as dozens of FDA staff and clinical quality and safety expertise would lose their jobs. Critical progress on the proposed and final orders from our FDA monograph forecasts would be shelved and these include essential updates on labeling, drug facts, ingredients, including for products intended for pregnant women and children. No new agreements from the recent commitment letter could be implemented, including important steps like improving meeting management with sponsors and more quickly assessing the quality of facilities bringing new OTC products to the U.S. market. And perhaps most concerning, we risk sliding backwards, losing the transparency, predictability, and innovation that EMUFA was designed to create. Without reauthorization, the system that was finally fixed can begin to fail. The recently negotiated agreement for the next five years of EMUFA includes smart, achievable goals. We're going to increase opportunities for industry-FDA interactions to foster innovation, improve transparency of the user fee program, invest in product quality and safety, and continue to publish the annual guidance forecasts that give industry and public health stakeholders a clear roadmap for the future. These aren't just words, they're commitment to the public, a commitment to keep this progress going. Every delay in regulation or review affects real people. Without a MUFA, innovations are stalled, safety improvements are delayed, and consumers may unknowingly continue to use products that haven't been adequately reviewed with modern science. In closing, Congress made a smart investment in 2020 when it created a MUFA. That investment is paying off, but we can't stop now. Reauthorizing a MUFA means continued modernization, supporting innovation, and most importantly, keeping American families safe. Thank you, and I look forward to your questions."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 1796.447,
+   "end": 1798.428,
+   "text": "General Lee yields back now. Recognize Dr. Chen."
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 1800.669,
+   "end": 1809.503,
+   "text": "Chairman Griffith, Ranking Member DeGette, members of the subcommittee, thank you for the opportunity to testify on behalf of the Health Resources and Services Administration. and to speak about our critical health workforce."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 1809.523,
+   "end": 1813.945,
+   "text": "You can move your mic a little closer so we can get a little bit louder. Yes, thank you."
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 1814.106,
+   "end": 2055.738,
+   "text": "Okay. My name is Candace Chen. I am the Associate Administrator of the Bureau of Health Workforce. I'm also a pediatrician, and for most of my career, I've practiced primary care in a children's health center about five miles from here in Southeast Washington, D.C. The health workforce faces significant challenges, and when communities face health workforce shortages, access to care, quality, and cost are all negatively affected. HRSA's National Center for Health Workforce Analysis is the leading federal entity that collects, analyzes, and reports on the U.S. health workforce. Our national center conducts workforce projections on over 100 healthcare occupations, the majority of which are projected to face shortages in the next 10 to 15 years. These include a shortage of over 87,000 primary care physicians, 210,000 nurses or RNs, and over 400,000 behavioral health providers. And we know this workforce is poorly distributed across the US with rural and other underserved communities experiencing the greatest shortages. HRSA's health workforce programs aim to address these shortages across the US. Through scholarship and loan repayment programs, we support the recruitment and retention of critical health care professionals in rural and underserved areas. One of our best known programs is the National Health Service Corps, which offers scholarship and loan repayment to primary care oral health and mental health professionals in exchange for at least two years of clinical service in a health professional shortage area. The program has a specific focus on supporting the substance use disorder workforce as well as rural and tribal communities, and it is in high demand. In FY 2024, the National Health Service Corps received over 14,000 applications and made nearly 7,000 awards. And due to the multi-year service commitments, the National Health Service Corps is currently supporting over 17,000 healthcare professionals providing health care in every state in the District of Columbia and in the U.S. territories. The NURSE Corps program similarly is an important scholarship and loan repayment program that supports nursing students and nurses in practice who commit to work in health care facilities and underserved communities. These include primary care clinics, hospitals, nursing home settings, many other settings. The NURSE Corps program also provides loan repayments for nurse faculty and area of the workforce that our schools of nursing have told us is particularly challenging to recruit for. but faculty are essential to train the future workforce. In FY 2024, the Nurse Corps Program received nearly 10,000 applications and made 1,200 awards. The Teaching Health Center Graduate Medical Education Program funds 81 primary care residency programs in community-based settings across the nation. 75% of Teaching Health Centers are in federally qualified health centers. And this year, the Teaching Health Center Program is supporting just over 1,200 medical and dental residents, and the program has a strong track record. 85% of graduates go on to practice in medically underserved communities. HRSA is also focusing on the critical behavioral health workforce needed to address mental and behavioral health disorders, including substance use disorders, that is rising in communities across the nation. Behavioral health workforce programs provide grants to support the training of behavioral health professionals. These programs increase the number of students and graduates, they enhance curriculums, they train for rural and underserved communities, and they promote the team-based behavioral health integrated with primary care care that is really needed. Last year, the behavioral health workforce program supported the training of over 11,000 individuals and graduated over 7,000 new behavioral health providers. I know at the start of my testimony, I shared that I'm a primary care pediatrician, but I should also share that I have personally benefited from these HRSA programs, which supported my training career. And as a health care provider and a beneficiary of these programs, I know firsthand how important Both the health workforce and these programs are to the health and well-being of American communities. I and my colleagues at HRSA are deeply committed to strengthening the health workforce, addressing the challenges and gaps, and ensuring that people in all communities across America have access to high-quality health care providers. Thank you for this opportunity and for the committee's bipartisan support for the health workforce programs. I look forward to your questions."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 2056.959,
+   "end": 2060.783,
+   "text": "Thank you very much and now recognize Mr. Morris for his five minutes for an opening statement."
+  },
+  {
+   "speaker": "MR. MORRIS",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 2063.775,
+   "end": 2306.065,
+   "text": "Chairman Griffith, Ranking Member DeGette, members of the subcommittee, thank you so much for the opportunity to testify today on behalf of the Health Resources and Services Administration, an agency within the U.S. Department of Health and Human Services. As someone who's worked in rural health for more than 25 years, I'm honored to have the opportunity to talk about the importance of reauthorizing congressional programs that provide essential services and telehealth services to rural and underserved areas, addressing important challenges like addressing chronic disease. The challenges facing rural communities are well known. We see higher rates of mortality, lower life expectancy, higher rates of chronic disease, and also challenges recruiting and retaining the needed doctors, nurses, and other clinicians in rural communities. There are also structural challenges, such as geographic isolation, limited clinical infrastructure, and higher poverty. Despite all these challenges, rural communities are amazingly resilient. and creative and innovative in leveraging the resources they have to develop innovative approaches to address their unique needs. I saw this firsthand living in rural Eastern North Carolina during the early part of my career. I've seen that same dynamic play out time and again in the many rural and tribal communities I've had the benefit of visiting during my time at HHS. I appreciate the opportunity to talk to you today about these programs. It was in the late 1990s that Congress had the foresight to create several new grant and telehealth programs, and they were really worth noting the creativity that you brought to this need in the sense that there was a lot of flexibility built into all of these programs, and I think that's really important. because you want to make sure the programs can meet the needs of the community in the Upper Midwest and Great Plains as easily as it does in the Deep South or the Mountain West. This emphasis on flexibility ensures that communities can come up with their own solutions that meet their unique identified needs. I believe the Rural Health Care Outreach Program is a real success story. This program has helped rural communities increase access to primary care, behavioral health, oral health care services, We've seen it improve outcomes for patients with diabetes, heart disease, and hypertension. We have also been able to help provide funding to help hospitals, work with local health departments, community health centers, rural health clinics, to form networks of care that better serve their rural regions. And we've also seen it be used to expand access to services otherwise not available. Examples like this include pulmonary rehab and medication assisted treatment, just to identify a few. All told, more than 500,000 rural residents across more than 300 rural communities receive services through these grants in our most recent cohort. Telehealth, as the committee knows, is also an important lifeline for rural communities. It helps bridge time and geographic distances to link rural residents to healthcare otherwise not available in their community. For more than 30 years, HRSA has been able to invest in telehealth networks thanks to Congress's ongoing support. These grants bring together all the key partners, that's including the specialists at academic health centers, working with rural hospitals, community health centers, all with an eye towards bringing care to where the patients are. I've seen this link rural residents to services such as behavioral health, cardiology, neurology, dermatology, that otherwise they would have had to drive long distances to get to. It's created telestroke programs that provide really important timely care for those at risk of serious stroke damage, and it's helped connect patients getting services in their home. I think the common link in all of these programs is a commitment towards community partners working collectively to address their unique challenges. I've seen these programs continue on well after the federal funding, and I think that's because all the partners have a stake in the ongoing success of the program. We thank you for your consideration of the reauthorization of these programs. We look forward to working with you on any questions you might have about them. And I thank you for the opportunity to be here today and look forward to your questions."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 2307.468,
+   "end": 2358.022,
+   "text": "The gentleman yields back. We'll now begin questioning. I ask that members not begin a new question to our witnesses as their five minutes is about to expire and would encourage members to use that process where they can submit written questions for the record. I now recognize myself for five minutes. Dr. Chen, in your written testimony, you mentioned our country will have a shortage of over 87,000 primary care physicians and nearly 210,000 nurses by 2037. and these shortages are not evenly distributed. They are especially acute in rural areas like the area I represent. I understand there are common challenges shared by multiple types of communities. Given this disparity that you highlighted, would it make more sense to better target our Title VII and Title VIII resources to include geographic need instead of just looking at that based on race or ethnicity as some of the programs are currently operating?"
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 2360.717,
+   "end": 2371.644,
+   "text": "Thank you for the question and it is a very good question. Particularly as I sit here next to the head of the federal office of rural health policy, rural health workforce faces significant."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 2371.664,
+   "end": 2373.325,
+   "text": "Yeah, if you could speak up just a little bit."
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 2373.385,
+   "end": 2415.847,
+   "text": "I'm sorry, significant and very unique challenges and it does take intentionality in addressing rural health workforce shortages. I would say Tom Morris is probably one of the people that I work the most with at HRSA to coordinate some of our programs. However, there are ongoing workforce challenges in urban and in suburban communities. For example, out of that 87,000 primary care physician shortage that we're projecting, well, 18,000 of that is in rural communities. 69,000 is actually in non-rural communities. And so it really does require that we consider all communities and all communities facing those challenges."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 2416.655,
+   "end": 2429.697,
+   "text": "I appreciate that. And you mentioned the National Health Service Corps and the Nurse Corps in your opening statement. And I got one of these curious questions that comes to me when witnesses are testifying. Did you grow up in the DC area?"
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 2431.898,
+   "end": 2433.458,
+   "text": "I did. Okay. Yes."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 2433.858,
+   "end": 2472.737,
+   "text": "Because one of the things I love about the, I call it the northern exposure model that the National Health Service Corps, for those who don't know, it's an old TV show where a doctor goes to Alaska because He needs to pay off his student loans and he goes up there with a five-year commitment. And it was a nice show, but it also shows how sometimes you go to another place and you end up staying. And that's why I was curious as to what area you had originally come from. I was thinking maybe you came to D.C. because of the National Health Service Corps, but we're glad you're here. That said, do you think we need to authorize more funding for the National Health Service Corps and the Nurse Corps in order to expand those opportunities for rural and underserved areas?"
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 2474.381,
+   "end": 2492.514,
+   "text": "We defer funding decisions to Congress, of course. However, as I mentioned, the National Health Service Corps is able to award about 50%. The nurse corps is only able to award about 6% of all new applications in a year. So there is a lot of opportunity there."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 2493.255,
+   "end": 2527.995,
+   "text": "And of course, this committee only can do authorization. We can't do the actual expenditure. That goes to appropriations, but I appreciate that. Mr. Morris, love you talking about telehealth. I've always loved telehealth, and in fact, I carried the House version of the telestroke bill when it first came forward. The resource centers, the telehealth resource centers, which we are looking to reauthorize in the bills today, serve a vital role across the country, especially rural areas like my district. The University of Virginia is currently the resource center for my district and all of the Mid-Atlantic. Does HRSA distribute resources based on need or are the allegations the same for each center?"
+  },
+  {
+   "speaker": "MR. MORRIS",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 2530.477,
+   "end": 2544.426,
+   "text": "For our telehealth network grant program, like many of our programs, it's a combination of those things. Certainly, need is a key factor in it, but we also want to make sure they have a viable work plan to move forward and that they have the personnel necessary to carry it out. So it's a combination."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 2544.706,
+   "end": 2568.65,
+   "text": "Okay, I appreciate that. The University of Virginia has experienced a 24% increase in telehealth visits from their program from fiscal year 24 to fiscal year 25. As we look to extend telehealth flexibilities and coverage, do you think that we need to expand the number of centers that we have, thus reducing the geographic footprint that each center serves?"
+  },
+  {
+   "speaker": "MR. MORRIS",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 2571.588,
+   "end": 2611.947,
+   "text": "Well, thank you for the question. It's interesting, we've been focusing on telehealth in rural areas for more than 30 years, and your record goes back, I think I talked to Karen Rubins yesterday, back to the mid-90s when you were advocating for this. And so with the pandemic, we saw the benefits of telehealth universally. and so the technology is getting less expensive. Each year you can now use a personal computer and so we're moving less from a hub and spoke model to a distributed and so the more access points the better. It can be in your home, it can be in the clinic. It's a continually evolving technology but it's certainly being tailored more to the patients so the more access points the more access."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 2612.707,
+   "end": 2640.383,
+   "text": "All right I appreciate that and it is We all lost friends. I lost a dear friend in the COVID crisis. The one thing that came out of that was health care providers suddenly realized that telehealth was not as alien as they originally thought and it was greatly expanded and we should continue that. I see that I'm out of time. I was about to start a question and I can't do that. I said that myself. So I yield back and now recognize the ranking member of the subcommittee Ms. DeGette for her five minutes of questions."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 2640.403,
+   "end": 2704.842,
+   "text": "Thank you so much Mr. Chairman and Dr. Karg and Curry, I want to thank you for your work on EMUFA and thank you for your testimony today. I do think that this is something we worked on on it for many years and when I would talk to my constituents about over-the-counter drugs they couldn't believe that we weren't regulating them so I'm glad the program's working in and I do think this is something that we can absolutely get moving quickly so that it can be reauthorized by the end of the year. Dr. Chen, I want to talk to you a little bit more about Title VII and the issues that we're having in training new health care workers. The Chairman talked about shortages in rural areas, and that's a real problem. But in districts like mine, my district is the City and County of Denver, We have challenges with some of our local community health centers and underserved areas as well. Is this what we see nationwide? There can be shortages everywhere."
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 2706.022,
+   "end": 2721.97,
+   "text": "No, absolutely. We are facing, as I said, significant overall shortages in a number of different occupations, but it's almost always in our rural and underserved and community health centers obviously are designed to serve underserved communities that have the hardest times recruiting and retaining."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 2722.97,
+   "end": 2762.733,
+   "text": "Yeah. I think it's about 75 million people live in a primary care shortage area in this country. So it's a real problem, is that right? Yes, that is correct. It's about 22% of the country lives in an area without a bare minimum necessary primary care physician. That's not even including the nurses or the mental health professionals, is that right? That is correct, yes. Here's my question. How many additional physicians do we need to train to eliminate the primary care shortages and to get to the bare minimum nationwide?"
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 2764.455,
+   "end": 2772.432,
+   "text": "As I shared earlier, we are projecting that for primary care physicians, By 2037, we're facing a shortage of 87,000."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 2773.612,
+   "end": 2838.094,
+   "text": "We need 87,000 by 2037. That means we've got a lot of work to do. Now I want to talk about something that's becoming even more of an issue for me and most of the people on this subcommittee. We have an acute shortage of geriatricians now, which is alarming at how fast the population is aging. Is that correct? Yes, that is correct. Okay, and that's why Title VII includes programs for education and training in geriatrics, is that right? It does. Now, the Title VII geriatrics programs support the career development of junior faculty in geriatrics, and they help train the primary care workforce on issues relating to aging, among other things, is that right? Yes, that is correct. In the 2022-23 academic year, over 67,000 health care professionals, students, patients, and caregivers received training under the Title VII geriatrics programs. Is that right?"
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 2839.574,
+   "end": 2841.195,
+   "text": "I don't know. The number is off the top of my head."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 2841.215,
+   "end": 2908.859,
+   "text": "OK. Do you know how many people received the training in the 2023-24 year? It should likely be about the same. About the same. OK. This year, the administration, instead of reporting those numbers in the fiscal year 26, congressional justification for HRSA, the administration instead proposed to eliminate Title VII geriatrics programs. And I think that's kind of the wrong way to go. I think Congress needs to double down on this work. So, Mr. Chairman, that's one thing I want to talk to you about is the geriatrics program. year 22-23, 59% of the graduates who received one of the scholarships worked or trained in medically underserved communities one year after graduation, and 30% in primary care settings. So I want to ask you, Dr. Chen, are students who go to school with this kind of a scholarship more likely to work in a medically underserved area after graduation?"
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 2910.02,
+   "end": 2921.749,
+   "text": "We do find that across our programs that students that are supported by either our grant programs or our scholarship programs are more likely to practice in high need specialties as well as."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 2921.949,
+   "end": 2936.639,
+   "text": "Yeah, I'm sorry. This is the scholarships for disadvantaged students. Okay. I'm sorry. I apologize. I skipped a line. Yes, yes, absolutely. Okay. And how many have any scholarships for disadvantaged students grants been awarded this year?"
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 2938.18,
+   "end": 2941.662,
+   "text": "We we did not award scholarship for disadvantaged grants."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 2941.842,
+   "end": 2942.503,
+   "text": "Why is that?"
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 2944.067,
+   "end": 2966.904,
+   "text": "We did have competitions that were canceled. And with those canceled competitions, we did not make those were canceled by the Trump administration. Well, the funding decisions were made across the administration between the agency, the department, OMB and Doge. I cannot speak to Doge, but OK, thank you."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 2968.397,
+   "end": 2972.585,
+   "text": "General Lee yields back. Now I recognize the chairman of the full committee, Mr. Guthrie, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 2972.605,
+   "end": 3021.123,
+   "text": "Thank you, Mr. Chair, and thank all of you for being here today and Dr. Corrigan-Curay. First, before I get started on my question, I see Brian Fahey sitting behind you. And I saw him walking around here, and I was thinking it was normal. Then he goes and sits behind you. So you realize you got one of the top healthcare staffers from Capitol Hill to join you. So I really appreciate Brian's service in my office and on our committee, and now in his role in the executive branch. So I appreciate you having great, great, he's a great, you'll enjoy working with him. He's two beautiful girls, too. So I saw him start his young family in my office. So first I wanna start with, I appreciate what FDA's done on the work to implement EMUFA over the last five years. My question, what do you think has been successful with EMUFA and then what would you like to see different?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 3025.687,
+   "end": 3155.646,
+   "text": "Sorry. Under EMUFA I, it was really let's build this program and starting from scratch and getting our electronic system, getting those foundational guidances, getting the staff who could do the work. And then by year we started to get meetings with companies to start innovation and we received our first new Omar for a sunscreen. I think a MUFA II really reflects the learnings from a MUFA I. So one is that we need to provide more opportunities for innovation. And we're going to do that by certain meetings need to go longer if it's a complex question. We're going to offer opportunities to look at protocol synopsis. We understand there's still questions about the GRAS standard, and so we're going to elicit what those questions are and do some more education. We're going to provide more clarity on when you're doing a proposed order for a new active ingredient, including some clarity on the confidentiality of the data that comes along with that and how we treat that. We also understand there's room to grow in the quality area of a MUFA and so one of the things that we're going to do is we're going to try and we're going to staff up and get those assessments and new facilities so a facility comes online and starts selling their drug and we start asking them questions and understand their facility and we're also going to release those what we call information requests or the questions we ask because that gives industry more insight into what we are expecting. And of course, any warning letters that might come out, we will. And we're going to update our risk model. So when we're deciding where to go for an inspection, it's specific to the kind of risk factors we might see in an OTC facility. Finally, a lot of transparency we have. So we got our indexing up of our older documents. We want it further. Give those documents, we're gonna have transparency not only around those who don't pay their fees, but those who do pay their fees. We're gonna give transparency around exclusivity. And we're generally going to continue to work with those companies on innovative. We have some proposed orders, as I said, the one about changing the dosage forms. So we're really hoping to move forward on that. So those are some of the examples, thank you."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3155.666,
+   "end": 3177.345,
+   "text": "Thank you, thank you for your answer. Mr. Morris, I mentioned opening statement about rural health. Can you elaborate on the metrics HRSA uses measure improve health outcomes through the rural health care services and outreach program? I'm sorry sir, can you repeat the question? Can you elaborate on the metrics HRSA uses on the health care program to measure improve health outcomes on rural health care services?"
+  },
+  {
+   "speaker": "MR. MORRIS",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 3177.705,
+   "end": 3180.085,
+   "text": "And sort of how we measure the impact of our program?"
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3180.105,
+   "end": 3181.486,
+   "text": "How do you measure the impact of that program?"
+  },
+  {
+   "speaker": "MR. MORRIS",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 3181.606,
+   "end": 3232.709,
+   "text": "Yes sir, we looked at for the rural health care outreach program, we look at three main areas. We track Do they improve health outcomes? That's one area. We also look at whether they're able to continue the project after federal funding, because these grants are essentially startup funding. They're not ongoing grants in perpetuity. The idea is we're funding an idea in a community, and the hope is that they can keep it sustainable. We find that over 90 percent of the grantees continue the project after federal funding. And we do find that like our most recent cohort, more than 90% of the grantees were able to show improved health status for the people they served. The third area we look at is economic impact, because these dollars have a secondary role in these communities. So for every dollar invested in our most recent cohort, it generated another $2 in economic activity."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3233.209,
+   "end": 3252.226,
+   "text": "Okay, thank you. And Dr. Chen, we're estimated to be over 170,000 physicians short in the next decade. Title VII and Title VIII were created to help increase participation in healthcare workforce. How can these programs be improved? They have about 30 seconds or streamlined to better meet the need. Title VII and VIII to help retract more physicians."
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3253.967,
+   "end": 3282.761,
+   "text": "I think the most important thing is that they are reauthorized. These programs have been very impactful. We find that our health profession training programs rely on them to support training that is, again, focused on areas of need, whether it's specialties and professions that are in need as well as integrating content into curriculum and training, for example, behavioral health into primary care, as well as training for rural and underserved communities. So we do find that these programs are very effective."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3283.221,
+   "end": 3285.543,
+   "text": "Okay, thank you. My time has expired and I'll yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 3286.002,
+   "end": 3290.625,
+   "text": "Chairman yields back now. I recognize the ranking member of the full committee, Mr. Pallone, for five minutes of questioning."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3290.645,
+   "end": 3361.392,
+   "text": "Thank you, Mr. Chairman. I wanted to ask a few questions of Dr. Corrigan Curry. First, starting with sunscreen, which is an important topic right now at the Jersey Shore, which I represent for the summer. Of course, everybody uses sunscreen and worries about the type. At our stakeholder hearing in April, we heard that the current review system has caused delays in getting new sunscreens to market, but we also heard the importance of ensuring safety of the product. Given those concerns, I don't think that the language in the sunscreen legislation we are considering today is the right approach. In fact, in a statement from the Environmental Working Group, They said, and I quote, that the bill would lower the bar for sunscreen safety. So, Mr. Chair, I would like to offer the statement from the Environmental Working Group on the sunscreen bill to the record. Without objection, so will I. Thank you, Mr. Chairman. So, Dr. Corrigan-Curry, from what I can tell, because they are regulated as drugs, for sunscreen products to come to market, FDA requires rigorous safety data. What are some of the harms that the agency is concerned about? briefly because I have two more questions for you."
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 3361.792,
+   "end": 3390.822,
+   "text": "Sure, thank you. The harms that we're worried about is if these products are absorbed systemically, they can have systemic effects across, so that can be the endocrine system. way your hormones and development. They can also affect cells and we could have abnormal growth or tumors. So these are the kinds of tests that any drug that reaches systemic levels we test for, whether it's an over-the-counter or a prescription drug. Those are kind of the tests that we do."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3391.402,
+   "end": 3406.686,
+   "text": "Well, thank you. So what kinds of studies does FDA need to show products are safe from these risks? In other words, has the FDA worked with manufacturers in getting data that show products are safe from these risks that you just mentioned?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 3407.547,
+   "end": 3446.237,
+   "text": "Yeah, so the first thing we had done was we published the must studies, which is the first thing you need to do and see what level these are absorbed. And then once they, you know, if they are absorbed, then we, you know, we have you know, studies including animal studies that will tell us whether there are any unexpected toxicities. And, you know, we are very much supportive of, you know, what we're doing, the roadmap that Dr. McCarry and the work that we've done to reducing or even eliminating animal studies. But at this time for some of those more complex multi-organ system toxicities, we are using animal studies. We don't have a replacement."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3446.685,
+   "end": 3451.052,
+   "text": "But are these federal studies or are these studies that the companies are doing that make sunscreen?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 3451.573,
+   "end": 3460.187,
+   "text": "These would be studies that the company would do. We did the must studies ourselves to show that they could be done and to provide sort of a roadmap for that."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3461.095,
+   "end": 3519.985,
+   "text": "Okay, well let me go to the provider workforce issue. HRSA's National Center for Workforce Analysis has said there's a projected shortage of over 187,000 physicians and a projected 6% shortage of registered nurses by 2037. However, this actually is of Dr. Chin. I'm sorry, I want to move to you. However, Dr. Chen, many of the programs within Title VII and VIII were proposed to be eliminated in the President's budget, even though health workforce shortages only continue to increase. So if I could ask Dr. Chen, if Congress reauthorizes these programs and appropriates funding for them, can you confirm that HRSA will follow the law and carry out these programs? We're always worried that we authorize things or refund things and then the administration zeroes them out or just freezes the funding. Can you comment on that?"
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3520.985,
+   "end": 3526.528,
+   "text": "What I can say is that if Congress authorizes and appropriates for these programs, we will implement them."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3526.868,
+   "end": 3578.367,
+   "text": "All right, well that's really important. I really appreciate your telling me that because I do think that these workforce programs are more important than ever in any attempt to eliminate them or you know, it's really gonna exacerbate the country's workforce shortages. You know, the other thing I would say too is I know that we have relied a lot in the past on going overseas to get doctors and to get nurses. And I mean, you know, I mean, that's fine in theory because we have such a shortage, but I really would much prefer that, you know, we train those people here and don't have to rely on other countries, because a lot of times I think it drains the doctors and the nurses in the other countries. I mean, people tell me that that's not the case, but it's hard for me to believe that it's not the case. So thank you. And thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 3579.887,
+   "end": 3586.769,
+   "text": "Chairman, he's back now. Recognize the new Vice Chair of the Health Subcommittee, Ms. Harshbarger of Tennessee."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3586.969,
+   "end": 3658.108,
+   "text": "Thank you, Chairman Griffith. I appreciate that, and it's an honor to be the Vice Chair. It's the first reauthorization of a MOFO, and it's important that we get it right. And we've made a lot of progress in the first five years of this, but I don't think we've realized the full potential of what Congress set out to achieve on behalf of consumers with this. And so we need to work through that to improve the regulatory certainty and minimize regulatory burdens where possible. and I've got a lot more questions for you. But anyway, we'll start with Dr. Chen. I represent a very rural area in East Tennessee, and I also co-chair the Congressional Bipartisan Rural Health Caucus. And we continue to hear that patients in rural areas have a much harder time accessing quality healthcare services, which is often due to a lack of providers in the immediate area, and we need to ensure that taxpayer resources or reaching the communities that need it most. And the term disadvantage is used throughout Title VII and Title VIII of the Public Health Service Act. And my question is, how does the Secretary define such a term?"
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3661.249,
+   "end": 3673.912,
+   "text": "The definition that we use in our programs often is directed by statute. And if there's a particular program that you're interested in, we can follow up with you afterwards with the specifics. Okay."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3679.9,
+   "end": 3727.537,
+   "text": "Mr. Morris. I joined Representative Emanuel Cleaver to introduce bipartisan legislation to expand the scope of rural health grants to include mobile integrated health and community paramedic grantees enabling Americans in rural communities to receive centralized mobile and preventative care through local paramedics. and it's an increasingly popular initiative in healthcare known as Community Paramedic. Currently, EMS is considered a service provider of transportation. However, EMS has progressed over the years to become a crucial part of a healthcare system. And what are your thoughts on reform of the current EMS system, and does HRSA see the value of Community Paramedic as a part of the future of EMS and healthcare as a whole?"
+  },
+  {
+   "speaker": "MR. MORRIS",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 3729.24,
+   "end": 3779.563,
+   "text": "Thank you for the question. The use of community paramedicine mobile integrated care has been growing for the last 10 years. And it's another example, I think, of the creativity that rural communities can bring to this. I think what spurred its creation was you had EMTs and paramedics with downtime between calls. somebody had the idea that they could go do blood pressure checks or home visits, and it extended a somewhat constrained workforce. So I think it's worked well. We funded a number of those programs through the Rural Health Outreach over the years, and I'm sure we're gonna continue to fund them because they really do work. I think the larger challenges are how to sustain them. There are some pathways forward where it might work well in a value-based care system, but we're also in a fee-for-service system. part of the challenge is figuring out the best way to cover those services."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3779.963,
+   "end": 3827.101,
+   "text": "Yeah, we're looking at a lot of different ways to pay for different services. Telemedicine is another. So, you know, they fundamentally believe in the right care at the right place at the right time, and that mentality means that the emergency department isn't always the best place for that patient. And often those patients can be treated in place or via telehealth. Do you see how that's not only good for the patients, but also for really the financial portfolio of the healthcare system as a whole. Dr. Corrigan-Coure, independent pharmacies are the bedrock of our communities, and can you tell us how CDER is operationalizing the OTC-ACNU pathway in order to expand the role of consumer health products in helping consumers manage their health?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 3828.142,
+   "end": 3879.079,
+   "text": "Sure, you're referring to our additional condition of use, which is a PDUFA program. Yes, there's lots of flexibility in operationalizing. A company will come in and they will establish that the usual sort of drug facts label is not sufficient for selection. And then there'll be another condition of use that will be put on, whether that would be going to a website, whether you could have something within a pharmacy, some questions, electronic kind of questions. but something that you would have to satisfy that condition of use before you access the product, and we really think that this is gonna be key to getting more of those products that we just can't get that self-selection through the label, and perhaps for chronic diseases, and so we'll be working with companies on how to innovate in this area."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3879.4,
+   "end": 3888.486,
+   "text": "Okay, that's very, very good. As pharmacists, that makes me feel good, and then there's certain things that should be kept behind the counter, but we'll talk about that later. Thank you, and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 3888.506,
+   "end": 3893.268,
+   "text": "The gentlelady yields back now, The gentleman from California, Dr. Ruiz."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3893.688,
+   "end": 3971.681,
+   "text": "Thank you, Mr. Chairman. I represent a very rural district in Southern California and I'm an emergency physician by background. So I have seen the real need for investments and improvements in rural health care systems. Patients experience unique barriers to care in rural communities like long distances to the nearest clinic and transportation challenges, long ambulance wait times that delay critical care, and provider shortages. That's why continued investments in workforce pipelines and programs to improve patients access to care and quality of care are so important. The committee is considering a bipartisan bill today that would reauthorize several programs that help strengthen health care in rural communities. HR 2493, the Improving Care in Rural America Reauthorization Act of 2025 by Representatives Carter and Schreier that I support. The bill would reauthorize three important programs, the Rural Health Care Services Outreach Program, the Rural Health Network Development Planning Program, and the Small Health Care Provider Quality Improvement Program. Mr. Morris, in what ways have you seen these programs lead to improve access to care in rural communities? And how does HRSA measure the impacts of these grants?"
+  },
+  {
+   "speaker": "MR. MORRIS",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 3972.861,
+   "end": 4000.651,
+   "text": "Thank you for the question. The programs, let me speak to the outcomes first. I noted earlier that we have three primary ways that we measure the impact they're having on our community. The first is we look at whether they're improving health status. And so our most recent cohort, which is around 90% of the grantees, were able to show improved health status for the folks they served. The second way is these are essentially..."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4000.871,
+   "end": 4002.212,
+   "text": "So, better health."
+  },
+  {
+   "speaker": "MR. MORRIS",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4002.372,
+   "end": 4024.34,
+   "text": "Yeah, better health. So, they also, you know, these are startup funds. They tend to be a four-year grant. In the case of the planning grants, it's a one-year grant. So, they're not grants that somebody gets in perpetuity, but they're just to get a good idea off the ground. So, one of the things we look at is sustainability, and typically a little more than 90% of our grantees are able to keep the project going. after the grant ends."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4025.001,
+   "end": 4026.841,
+   "text": "And then they had new healthcare services."
+  },
+  {
+   "speaker": "MR. MORRIS",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4027.041,
+   "end": 4045.986,
+   "text": "Yeah, so the federal funding got it started, but the community kept it going. And one of the ways that we do that is we don't fund a single entity, we fund a consortium of folks, so a health department coming together with a hospital or a clinic. And we find if you have more people involved in the program, they feel more vested."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4046.366,
+   "end": 4054.986,
+   "text": "So more access to care because there's more services and there's better health outcomes. What aspects of rural health do you see the greatest need for improvement?"
+  },
+  {
+   "speaker": "MR. MORRIS",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4056.787,
+   "end": 4077.095,
+   "text": "Well, I think you look at the five leading causes of death and in every state in the country you see people in rural areas are dying, tend to die at a higher rate for avoidable or excess death. So cardiac disease, diabetes, injury, pulmonary disease, diabetes, all those are high need areas."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4077.861,
+   "end": 4092.607,
+   "text": "Would access to a hospital nearby affect health outcomes in rural communities? So if a hospital would close, it would put in jeopardy the health outcomes of that community."
+  },
+  {
+   "speaker": "MR. MORRIS",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4092.667,
+   "end": 4094.648,
+   "text": "Any health care entity closes in a community."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4095.028,
+   "end": 4185.942,
+   "text": "The big ugly bill is projected to close about 20% of rural hospitals. That's a big problem that's going to take us backwards in improving the health. Also vital to the improvement of healthcare quality and access in rural communities are programs to support the physician workforce pipeline. Title VII of the Public Health Service Act promotes education and training for healthcare professionals. Title VII programs help bolster our healthcare workforce and we must ensure these programs continue to have the resources needed to help our communities. According to HRSA's own data, our health system is projected to be short by at least 187,000 physicians by 2037. As we face increased provider shortages, I'm concerned about recent actions that not only make it harder for those who want to pursue medical education. The Republicans big ugly bill capped federal student loans for professional schools at 200,000, which is far below the average cost of attending medical school and eliminated, completely eliminated the graduate plus loan program that helped them fill the gap between their loans and the cost of medical school. So this will be particularly devastating for economically disadvantaged students from underserved communities, exactly where we need the physicians the most. As we know, physicians are more likely to practice medicine where they grow up, and we need more providers in underserved communities. To make matters worse, the Trump Administration has proposed cutting numerous workforce development programs from Title VII. Dr. Chen, what impact would cutting these programs have on the healthcare workforce?"
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 4188.334,
+   "end": 4196.876,
+   "text": "Well as I've mentioned our programs definitely have had positive impacts on all the things that you're talking about and we recognize that funding decisions have impact."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4198.037,
+   "end": 4203.278,
+   "text": "So eliminating them would have negative impacts. It's okay to say yes."
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 4204.339,
+   "end": 4204.839,
+   "text": "Well yes."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4205.679,
+   "end": 4206.479,
+   "text": "Okay thank you."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 4208.32,
+   "end": 4216.261,
+   "text": "I yield back. The gentleman yields back and now recognizes the gentleman from Florida, Gus Bill rockets."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 4216.581,
+   "end": 4356.387,
+   "text": "Thank you very much, Mr. Chairman. I appreciate it. Congratulations on your chairmanship. I know you'll do a great job. So, Mr. Chairman, for the opportunity, thank you again for the opportunity to discuss a number of important reauthorizations. to support the public health workforce, rural health, of course, and over-the-counter medicines, all of which reach every aspect of our daily lives. I look forward to learning more from our witnesses on how our committee can improve these critical programs. First, I'd like to highlight the Newborn Screening Saves Lives Reauthorization Newborn Screening. is one of our nation's most successful public health programs. As you know, serving nearly four million infants each year and saving thousands of babies' lives. As co-chair of the Rare Disease Caucus, I'm acutely aware of how identifications and interventions significantly improve health outcomes for those born with rare diseases. I remain committed to strengthening the critical program while embracing innovation that allows it to keep pace with the rapid advances in diagnostic science and technology. I also am interested in learning more about the over-the-counter monograph. drug reauthorization and promoting innovation in the over-the-counter space for American consumers. So the first question is for Dr. Corrigan-Carr\u00e9. I hope I got that right. As you are well aware, ma'am, the monograph sets the conditions under which the OTC drug products are generally recognized as safe and effective, also known as GRACE. We've heard from stakeholders in our last hearing that more clarity could be provided around the standards for grace determinations. Can you provide a high-level overview of the current standards the FDA uses when making these determinations, and how do you think the FDA can clarify and improve the grace standards, please?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 4357.167,
+   "end": 4402.71,
+   "text": "Yes, thank you for that question. So, the grace standard is safe and effective, and it's a standard that's similar to what we use for drugs that aren't over-the-counter, and it's important that they be just as safe and effective, because these are drugs that, of course, are used not under the supervision of a physician. That being said, each program we look at individually, and we look at the data that we need to establish that, and we will work with a company, and we can have back and forth. That's part of our meetings, that's part of things like the protocol synopsis, so that we can have that discussion and determine what is the data that is necessary to meet that standard. And under a MUFA II, we've committed to do further education in this area and we will be soliciting from industry where their questions are so that we're most responsive to them."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 4403.751,
+   "end": 4462.456,
+   "text": "Thank you so much. Dr. Chen, as you know, Florida has a high and growing population of older Americans and can simply, you know, we need more healthcare professionals. trained in geriatrics in our state or any other state for that matter. We are fortunate to have two geriatric workforce enhancement programs in Florida that are working hard to train doctors, nurses, social workers, and caregivers on how to more effectively care for older adults, especially those with chronic conditions. and Alzheimer's disease at Parkinson's as well. Would you explain why these programs are important to our ability to provide efficient care to this population, and how effective are these programs in incorporating new and improved technologies and treatments in geriatric care?"
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 4464.257,
+   "end": 4489.282,
+   "text": "Thank you for, actually that was an excellent summary, I think, of what the geriatric workforce programs do. There are grants to organizations, healthcare organizations, who then work to train the workforce, but actually in the training of the workforce, they're also delivering care, so it is a real combination, and as you stated, the aging of our population means that this workforce is needed."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 4489.862,
+   "end": 4501.914,
+   "text": "Okay, thank you. Thank you very much. Anybody else on the panel want to add something to that? Well, I appreciate it very much and I yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 4502.094,
+   "end": 4509.342,
+   "text": "Thank you. Chairman yields back. Now recognize the gentlelady from Michigan, Ms. Dingell."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 4509.726,
+   "end": 4664.133,
+   "text": "Thank you, Mr. Chair. Thank you for holding this important hearing on a range of critical public health topics, including the over-the-counter monograph drug user fee program that's expiring this year. I'm very proud to have helped lead it with my colleague Diana DeGette and my two colleagues on the other side of the aisle in a bipartisan effort to create the program and its enactment in the CARES Act. Through discussions involving members, patients, doctors, pharmacists, and advocates, I'm glad we were able to take the first step towards reauthorizing OMUFA before it expires this year on September 30th. But as we work towards a reauthorization that will improve access to safe, effective, over-the-counter products, I'm very concerned about the ability to implement this reauthorization without a strong FDA workforce. In April, more than 3,500 FDA employees were laid off, a roughly 15 percent reduction in force. Secretary Kennedy has announced that he would reverse a portion of the broad cuts without specifying how this would occur. Firing key drug safety officials in the name of efficiency I believe is short-sighted. It's not the way that our healthcare system should be run and that it risks American safety. The Trump administration has stated that anticipated cuts to the FDA workforce will not affect product reviewers or inspectors. Even if these positions are spared from terminations, gutting the agency workforce leaves them with more responsibility and fewer resources. The idea that they will not be impacted is simply not realistic, especially when the FDA is already understaffed and behind on inspection deadlines. Dr. Khoury, I understand you can't answer questions about WIFs, so I won't put you in the position of asking you a question on that specifically. However, we do need to ensure the agency has necessary staffing to enable product evaluations without compromising FDA's dedication to scientific integrity, public health, regulatory standards, patient safety, and transparency. The user fees are central to that. So what I will ask is, is the impact on staffing if this program is not reauthorized on time? For example, what happens to staff in the workflow and availability of patients?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 4664.794,
+   "end": 4694.525,
+   "text": "Thank you for that question. You are correct. If this program was not authorized on time, approximately 44% of the scientists, reviewers, and others working in this area would have to be terminated and what would happen is we would stop meeting on development programs. The proposed orders we have out, including the one on changing the dosage forms, would not get done and delay the new sunscreen that we're trying to work. We would miss those deadlines and we would fall back on the innovation that we're working on."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 4695.245,
+   "end": 4770.794,
+   "text": "Thank you. So my colleagues, we've got to work together on this. As a co-chair of the Skin Cancer Caucus, I'd like to turn to the issue of sunscreen regulation and recognize we have skin care patients and advocates in the audience today. Thank you for being here and for your advocacy and dedication to the cause of skin cancer prevention. I have introduced a bipartisan bill, the Safe Sunscreen Standards Act, alongside my fellow co-chair, Representative John Joyce, which would streamline the FDA review process of the effectiveness and safety of new ingredients for non-prescription sunscreens. But we do want to make sure everybody is safe. Sunscreen is critical in the prevention of skin cancer, yet there are concerns that the current FDA regulations regarding sunscreen active ingredients aren't sufficient. There hasn't been an approved new active ingredient in sunscreen since 1999. You can go to Europe, you can get much better product than you can get here. Dr. Currie, I first want to get your opinion on the current situation of the sunscreen testing requirements. Do you see opportunities for Congress to act to alter the requirements on testing to increase the available active ingredient list?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 4771.693,
+   "end": 4806.146,
+   "text": "Thank you for that question. I think we're willing to work with you on legislation. We do want new sunscreens on the market. We want to make sure they're safe. We do have a new product. The first Omar was for a sunscreen, so we hope that, you know, perhaps we'll get break that 1999 record but you know we these are drugs and when we see that they're systemically absorbed at a rate that they could have systemic effects we need to to evaluate that and we're willing to look at ways to evaluate it provided we get the information that will allow us to determine it safely."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 4806.456,
+   "end": 4824.255,
+   "text": "I'm going to submit more questions for the record because I'm out of time, but I do think we've got to figure out how the FDA balances health and environmental concerns with the need to access the most updated sunscreen technology and medicine. So I'm going to have questions for the record and yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4828.444,
+   "end": 4920.482,
+   "text": "Thank you, Mr. Chairman, and thank all of you for being here. I'm pleased that two of my bills are included in today's hearing, the Improving Care in Rural America Reauthorization Act and the FDA Modernization Act. Improving rural healthcare is one of the top issues on my priority list. As we like to say in the state of Georgia, there are two Georges. Atlanta and there's everywhere else, and I represent everywhere else. So it is important, particularly in rural South Georgia. And we know that rural communities have a lot of obstacles. We know that they have workforce problems. We know that they have distance and transportation issues. That's why the Improving Care in Rural America Reauthorization Act will reauthorize the rural health care services outreach programs. And those programs fund locally driven projects that focus on improving access to care and quality improvement and things that we want to improve on. Mr. Morris, let me ask you, many rural communities have higher rates of chronic diseases like diabetes and hypertension. What specific interventions funded through the outreach program have been most effective in reducing chronic diseases in rural areas? If you'll remember when Secretary Kennedy took over at HHS, he made it clear and he's made it clear ever since then that he really wants to address chronic disease. It impacts over 26 million people in our country and it's something that he has made as a priority and we on this health subcommittee want to make his priority as well."
+  },
+  {
+   "speaker": "MR. MORRIS",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4921.897,
+   "end": 4979.578,
+   "text": "Thank you for the question, thank you for your sponsorship of the reauthorization of this program. When we review the applicants of this program, it's a good indication of where the greatest needs are because the communities are able to identify what they wanna work on and how they're gonna address it. And so we do see a lot of our applicants coming in looking at chronic disease. I think the things we've seen that have been really effective over the years are early screening, so you can identify somebody who's at risk of a chronic disease and then getting them into a care of plan. So a lot of our grantees include both screening programs and then care coordination as well. We see a lot of use of community health workers to help people pay attention to their meds and keep track of what they need to do to manage their chronic disease. These grants also can provide because they're essentially startup funding. They can also provide the initial salaries for a new doctor or a new nurse practitioner, and that can help get the project going as well."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4979.598,
+   "end": 4990.582,
+   "text": "You do anything with diets because, you know, we're known as the cardiac belt because of our diets, and we have such good food and such good cooks down south. Yeah."
+  },
+  {
+   "speaker": "MR. MORRIS",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4991.903,
+   "end": 5009.008,
+   "text": "Yeah, I miss that food, sir, but I take your point. And certainly, I know of an example in your district in Bakley, Georgia, the Appling Partners in Health, and a big part of what they're doing is looking at how to teach people how to cook more healthy foods as a way to address, you know... Yeah, but it's not as good."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5009.028,
+   "end": 5056.975,
+   "text": "I mean, it's just... Anyway, Dr. Corrigan-Curry, thank you, Mr. Morris. Dr. Corrigan-Curry, I appreciate the administration's focus on reducing animal testing and including FDA's roadmap for reducing animal testing in preclinical safety studies. We all know that millions of animals are being killed unnecessarily, and we want to do something about this. That's why I've introduced the FDA Modernization Act 3.0, which will allow for the development of safe and effective treatments and therapies without unnecessary animal suffering. We have a law for animal-free testing methods on the books, and it's time we put it at use by expanding testing options. When does the agency anticipate making updates to its recommendations or guidance on this matter?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 5057.635,
+   "end": 5085.31,
+   "text": "Thank you for that question. We are committed to doing reducing and even eliminating, if we can, animal testing. We've been successful in certain areas. We don't test eye irritation or skin irritation with animals, and we will make sure that our guidances and our rules make it clear that we're open to companies coming in with these alternative methods. We had a very great meeting with NIH. Lots of science was discussed, and I think we're really on a good road to move forward in this area."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5086.429,
+   "end": 5120.352,
+   "text": "Good. Mr. Chairman, thank you, Dr. Corrigan. Mr. Chairman, I was very pleased to see a MUFA reauthorization on today's agenda along with my FDA Modernization Act 3.0. One key tenant of the FDA Modernization Act are the provisions on non-animal testing methods for 505G are all monograph drugs. This will open the door for greater innovation and innovation products for consumers. I look forward, Mr. Chairman, working with you to include this language into the EMUFA. So thank you and I'll yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5122.273,
+   "end": 5127.815,
+   "text": "The gentleman yields back and I now recognize the gentlelady from Washington, Dr. Shrier."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 5129.947,
+   "end": 5290.686,
+   "text": "Thank you, Mr. Chairman. Thank you, ranking member. And thank you to all the witnesses for being here today. As a pediatrician, I first want to talk about newborn screening. I'm so happy that our committee is considering the newborn screening saves lives reauthorization act, which is legislation that I co lead with Dr. Morrison. The heal prick blood test that every newborn in this country gets is a simple, low-cost, effective tool to identify and treat so many rare diseases. In fact, I was recently at a food bank in my district, and one of the volunteers there was a teenager who I diagnosed when she was born with PKU, phenylketonuria. And she is doing so well and thriving in high school because of this early detection and treatment, which she's been so good about doing. And I just want to tell you that, or tell everybody that without that newborn screening and early treatment, she would not have been diagnosed until permanent developmental delays and seizures and other just terrible outcomes. So this was really a godsend for her. This is the common denominator with all these diseases. They're rare, but early detection and treatment helps these kids live totally normal lives. And sometimes that's with diet, sometimes medication, sometimes gene therapy. And I just want to emphasize the importance and say that I really look forward to working with this committee to advance this important bill. I also wanted to touch on rural health, and we've been talking about the doctor shortage and the Improving Care in Rural America Reauthorization Act, which I co-lead with Congressman Carter. My district is 10,000 square miles, and so it includes a lot of rural communities that depend on scarce providers and vulnerable hospitals, and this bill will help expand access However, I just would be remiss if I did not point out that almost all House Republicans voted to cut a trillion dollars from Medicaid just a couple weeks ago. And I just want to say that this one big ugly bill will close rural hospitals and it will impact the very communities that we're talking about helping. And so this just feels somewhat hollow to be supporting this bill and at the same time taking away with the others. I was wondering if you could just touch on in maybe 30 seconds, Mr. Morris, the impact of Medicaid cuts on rural hospitals and the already existing shortage of primary care doctors."
+  },
+  {
+   "speaker": "MR. MORRIS",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5291.827,
+   "end": 5300.294,
+   "text": "Thank you for the question. I'll defer the workforce portion of the question to my colleague. The passage of the bill, we're still reviewing that language."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5300.814,
+   "end": 5302.576,
+   "text": "Can you move the mic a little bit closer?"
+  },
+  {
+   "speaker": "MR. MORRIS",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5303.377,
+   "end": 5318.312,
+   "text": "I'll defer the primary care question to my colleague on the passage of the bill. We're still reviewing the language in the bill and obviously it will be implemented by the Centers for Medicare and Medicaid Services and we're there as a resource as they work through it."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 5318.812,
+   "end": 5408.832,
+   "text": "We anticipate the data shows that it will close one in four rural hospitals just to let you know what you will find when you look at the data. I also wanted to talk about the physician and nurse workforce because we're considering the reauthorizations of Title VII and Title VIII health workforce programs, and this ensures that we have the physicians, nurses, dentists that we need to serve particularly in rural areas and we do need a bigger pipeline and we need these programs and I support these programs and again though I just have to say that this feels hollow to hear my colleagues support for Title VII and Title VIII when they just voted to severely limit financial aid for medical and nursing students capping the amount that they can take out making it so that interest starts accumulating immediately, making them more expensive and lengthier to pay off, and that these are the exact students that we are talking about who would benefit from Title VII and VIII. In addition, the Trump administration has proposed gutting most of the nurse workforce programs within Title VIII. Dr. Chen, it's great to see you again, fellow pediatrician. What will happen to our health system if your agency loses funding for nurse workforce programs like the nurse of equity loan repayment program and the nurse education practice, retention program and and loans become more difficult to pay off?"
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 5409.918,
+   "end": 5428.493,
+   "text": "I think I can, I'll just re-emphasize that we do know that our programs are impactful, that they have made a difference in terms of workforce shortages and distribution of the workforce. I think what we realize though is that the President's budget is the beginning of the conversation, that Congress ultimately makes the final decisions. We are ready to work with you on this."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 5428.693,
+   "end": 5440.566,
+   "text": "We think so. I hope that this Congress stands up for bills that we pass in a bipartisan way and does not let this President do a run around our power of the purse. Thank you and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5440.606,
+   "end": 5444.05,
+   "text": "The gentlelady yields back. Now I recognize the gentleman from Texas, Mr. Crenshaw."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 5444.65,
+   "end": 5514.512,
+   "text": "Thank you, Mr. Chairman. We all know the FDA plays a very critical role in protecting the health and safety of Americans, but we also know some of the systems have not kept up with modern science and consumer needs. It's one of the reasons I'm proud to support the bipartisan reauthorization of the over-the-counter monograph user feed program, and it has some smart updates to it. I think it helps the FDA keep everyday medicines like allergy meds, cold remedies, sunscreen safe and up to date, but without adding red tape. It brings more transparency, scientific flexibility, and accountability to a system that over 90% of Americans rely on. OTC products help people manage their health. They avoid unnecessary doctor visits, and that's good for families, good for our rural communities, it's good for a sustainable workforce. So fixing the system, making it work better for everyone, I think is in our interest. Dr. Corrigan Caray. This legislation formally allows the use of voluntary consensus standards and alternative testing methods for monograph updates. Help us understand that. How does that change the scientific flexibility and efficiency of the review process?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 5515.253,
+   "end": 5550.895,
+   "text": "Well, I think the voluntary consensus standards using those, you know, there's They're known, they're transparent, they can be relied on, and you know, alternative standards. We have asked in a MUFA II, we want to have a new tier, what we call a Tier II proposed order so that we can update some of the outcomes. outdated tests that may be in some of the monographs. So I think we're willing to work with that and try and use how do we get, use the most up-to-date testing that gets us to the answer that we need, and of course, you know, update some of these testing standards that were in the monographs."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 5552.429,
+   "end": 5565.373,
+   "text": "You know, we were talking about over-the-counter monographs. What about applying those kind of standards to other pathways in FDA? Do you have any comments on that? I don't wanna throw you something out of left field there, but."
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 5565.933,
+   "end": 5602.6,
+   "text": "Sure, you know, in all of us, when we're looking at any alternative method to gather data, for example, you know, the alternatives to animal testing, we're gonna use those across the board. So if they can answer a question of safety in an OTC drug, and they can answer it in a prescription drug, then we're going to use it. I would mention that there are many places we don't use animal studies. For example, in our biosimilar program, when we're proving new biosimilars, most of our generics don't need animal studies. Those are a lot of medications that are used every day. But any test that's fit for purpose, we'll use across for other products."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 5603.617,
+   "end": 5656.336,
+   "text": "Yeah, and I'll reiterate over and over, and I hope one of our goals in this committee is maintaining safety standards for the American people, but making the FTA an efficient process that does not destroy the last remaining innovative industry in the world, which is in the United States. And I hope that's a goal of our administration, and I think it should be a goal of this committee. Mr. Morris, in many rural communities, access to a physician can be limited to a part-time clinic or a distant hospital. For residents in those areas, how essential is it to have reliable over-the-counter medications available for managing common health needs? And to follow up, are you hearing concerns, whether from patients, providers, states, that outdated or ineffective OTC drugs are still in circulation simply because the FDA hasn't had the resources to review them?"
+  },
+  {
+   "speaker": "MR. MORRIS",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5658.545,
+   "end": 5666.792,
+   "text": "Congressman, thank you for that question. Outside of my knowledge base, I was referring to my colleague at FDA on that. I would think the same challenge."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 5666.832,
+   "end": 5670.374,
+   "text": "Feel free to jump in if that's fine."
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 5670.755,
+   "end": 5705.386,
+   "text": "You know, we're overseeing and looking at the safety effectiveness. As you know, we have an order to update the acetaminophen safety for a rare side effect. We also have the proposed phenylephrine order we're trying to work through, which would, you know, on efficacy, the lack of efficacy there, and so we also, on our agenda, we're going to do some updates in the pediatric dosing for Acetaminophen by weight-based, as well as, you know, update NSAIDs, so, for some issues with, for pregnant women, so we're continuing to work through, and I think, you know, we're effectively making sure that they are safe and effective."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 5706.626,
+   "end": 5710.848,
+   "text": "Okay, I appreciate that, and I have more questions, I'm almost out of time, so I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5713.845,
+   "end": 5720.727,
+   "text": "Gentlemen yields back now recognized. Another gentleman from Texas, Mr. Veazey."
+  },
+  {
+   "speaker": "REP. VEASEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "low",
+   "start": 5720.747,
+   "end": 5887.405,
+   "text": "Thank you, Mr. Chairman. I want to thank the witnesses for being here today. There is one area of public health where the stakes could not be higher and that's newborn screening. Every year, nearly 4 million babies are born. in the United States, and newborn screening identifies about 14,000 babies each year with potentially life-threatening or life-altering conditions. For those children, getting an early and accurate diagnosis can mean the difference between a healthy life and irreversible harm or even death. In 2003, under President George W. Bush, the Advisory Committee on Heritable Disorders in Newborns and Childrens ACHD&C was established to save lives and spare families from suffering. Across Democratic and Republican administrations, that committee has determined which conditions belong on the Recommended Uniform Screening Panel, or RUSP, the gold standard that guides states on which conditions to screen for at birth. The RUSP is the reason 14,000 families annually can get a timely diagnosis, early interventions, and fighting and have a fighting chance for their children. Despite this progress, I was saddened to learn from a family in my district in April that HHS quietly and really abruptly dissolved. this committee. There were no hearing hearings or no warnings, no consultation with families. And this reckless decision put children's lives at risk, plain and simple. Let me tell you why. Before the committee was shut down, it was on the verge of voting to add a new condition onto the screening panel and that is Duchenne muscular dystrophy or DMD. And DMD is a very devastating genetic disease that primarily affects boys and causes muscles to generate and weaken over time. Children often appear very healthy at birth, but without early detection, symptoms like difficulty walking and frequent falls begin to happen around the age of three or four. Eventually DMD patients lose the ability to walk, their heart and breathing muscles weaken and many die in their early 20s and early 30s from respiratory or heart failure. Mr. Chairman, I would like to enter into the congressional record a NBC article that tells the story of Jennifer McNary and her two sons. And what is the organization? I know you want to enter it into the record of the committee, but I'm trying to figure out you gave initials or something. What's the organization that printed it? NBC News."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5887.625,
+   "end": 5889.647,
+   "text": "Oh, NBC News. I'm sorry, I just couldn't hear that."
+  },
+  {
+   "speaker": "REP. VEASEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "low",
+   "start": 5890.067,
+   "end": 5895.61,
+   "text": "And do you have a date on that? Yes, this article is dated April 17, 2025, sir."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5898.285,
+   "end": 5900.087,
+   "text": "Without objection, so ordered."
+  },
+  {
+   "speaker": "REP. VEASEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "low",
+   "start": 5900.387,
+   "end": 6028.855,
+   "text": "Thank you. Jennifer is a mother who has lived through both devastation and hope associated with newborn screening. Jennifer's eldest son, Austin, was diagnosed with DMD at age three when he was already circling the walk. Austin and his family bravely fought for years, but his diagnosis came too late to change the trajectory of his disease. Sadly, Austin died this past February at age 26. Jennifer's second son was born into a different world, a world shaped by newborn screening. Max was also diagnosed with DMD at birth, allowing him to receive physical therapy and steroids. and to become one of the first patients able to tolerate a new gene therapy treatment. Max walked until he was 17, seven years longer than his older brother. Now Max is 23, uses a wheelchair, needs help getting in and out of bed, but he is still alive, and he's able to live semi-independently, and he's able to go out with friends, and he's here because of newborn screening and early intervention. That's the difference this committee That's the difference that Russ makes, and that's the difference this legislation makes. This is not hypothetical. It truly is life or death for many families, and we would be striving to close that gap, not allowing the future of newborn screenings to wither on the vine. Doctors and advocates across the country warn that dissolving ACHD&C puts us at risk of returning to a patchwork system where children's chances of survival really does depend on their zip code. And our newborn screening system saves thousands of lives each year, but it cannot function in the dark. So I'm glad this hearing includes a discussion draft with the Newborn Screening Reauthorization Act of 2025. I'm going to be frank, I'm really outraged at where we stand today with no functioning ACHD&C and no road map for us for us reinstatement. This simply cannot wait. Mr. Chairman, thank you."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 6030.916,
+   "end": 6035.459,
+   "text": "The gentleman yields back now. Recognize the gentleman from Pennsylvania, Dr. Joy's first five minutes of questioning."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6035.985,
+   "end": 6141.932,
+   "text": "Thank you, Mr. Chairman, and congratulations on your new role as the Chairman of the Health Subcommittee. We look forward to working with you. I would further like to thank you for including the Safe Sunscreen Standards Act in this hearing. This is my bipartisan legislation also introduced by Representative Dingell, Representative Ross, and Representative Dave Joyce of Ohio. This represents a year-long work product from the Congressional Skin Cancer Caucus aimed at fixing a serious health crisis that we are facing each and every day in the United States. Today, nearly one in five Americans will develop skin cancer in their lifetime. Swamous cell carcinomas, basal cell carcinomas are estimated at over 5 million cases each year. In 2025, it is estimated that over 200,000 cases of melanoma will be diagnosed. And in the last 15 years, we have seen that number of new invasive melanomas diagnosed to be increased by almost 50%. We also know that the vast majority of these cancers are caused by ultraviolet damage from the sun. This means that the use of sunscreen decreases the risk of these skin cancers occurring dramatically. As a dermatologist, the best sunscreen is the one that someone will actually use. And unfortunately, this is an area that the United States has fallen behind the rest of the world in approving new sunscreen products. I know that has been stated before in this hearing, but Dr. Corrigan Curry, since 1999, it's over 25 years ago, how many new sunscreen ingredients and formulations has the FDA approved for use in the United States?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 6142.666,
+   "end": 6145.008,
+   "text": "We have not approved a new one, but we do have a new order."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6145.028,
+   "end": 6167.505,
+   "text": "That is frightening. Zero is the answer since 1999. That was most of my time as a practicing dermatologist in the United States. No new sunscreens. Mr. Chairman, I would ask unanimous consent to introduce into the record letters of support from the Skin Cancer Foundation, AIM at Melanoma, the Sun Educate Coalition, and the PASS Coalition."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6169.607,
+   "end": 6170.848,
+   "text": "Yes, sir, without objection."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6171.171,
+   "end": 6255.751,
+   "text": "Thank you. These letters represent consensus, consensus support for this bill from physician groups, from the American Academy of Dermatology, melanoma research groups, and those involved in actual day-to-day patient care. The risk for these patients is real. I worked in this area. I saw it every single day of my career as a physician. For children and adolescents who developed just one single blistering sunburn this summer, they will double their chances of developing melanoma in their lifetime. One blistering sunburn, double your chances of a potentially deadly disease. And the FDA has failed for over two decades to keep pace with innovation in this space. So while I understand the minority does have concerns on environmental issues here, the risk of cancer and ultimately death is something that must be considered in this balance. Dr. Kurigan-Kuri, other countries that regulate sunscreen ingredients as drugs have found ways to ensure high safety standards while ensuring that their populations get access to newest innovative techniques and products. This represents right now a failure at the FDA. Are you willing to commit to working with this committee and stakeholders on ways to increase access while ensuring the safety for the American consumer?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 6256.171,
+   "end": 6275.028,
+   "text": "Thank you. We are willing to work. I think we share the same goal of having additional choices. We do have very effective sunscreens. I do want to say that there are sunscreens on the market that are effective. but we understand that having additional options is important, but also understanding the safety of those options."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6275.929,
+   "end": 6312.289,
+   "text": "Thank you. Both Representative Debbie Dingell and I stand ready to work with everyone on this committee to make sure that the text of this policy meets the stated goals and have the desired impact at the FDA and account for any patient safety concerns. We respect and understand that. but American citizens are dying today as we are holding this hearing from metastatic melanoma. We can have that impact. We must take the next step to have that impact. I strongly urge consideration to this bill, and Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6314.75,
+   "end": 6320.593,
+   "text": "The gentleman yields back, and now I recognize the gentlewoman from Texas, Representative Fletcher."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_01",
+   "confidence": "medium",
+   "start": 6321.851,
+   "end": 6628.246,
+   "text": "Thank you so much, Madam Chairwoman, and thank you to Ranking Member DeGette. Thank you to all the witnesses for your testimony today. It's been very helpful, and I appreciate that all of you are public servants who care about the health and wellbeing of people across this country and have dedicated your careers to doing that, and we're here to talk about those things in your recommendations today. So I really wanna thank you, not only for your testimony, but for your work. At the same time, I have real concerns that once again, even if we reauthorize these programs, we won't have the funding or the staff to carry out these important recommendations and implement the information that we're hearing. I brought up this concern in April when we first were at our hearing on the over-the-counter monograph user fees reauthorization. And I just don't understand why why we are having another hearing on this, on reauthorizing a program that supports FDA's work while simultaneously allowing the Trump administration to gut the FDA's workforce. This applies to the program reauthorizations under consideration today in these bills that fall under HRSA as well. And if everyone doesn't know, HRSA is slated to be eliminated completely as an agency under HHS under Secretary Kennedy. We had him here a couple of weeks ago. We need to have him back here because these are hugely important questions. This is gonna be eliminated as a sub-agency and it's all part of the administration's effort to shrink government and many of the critical workforce programs that we're talking about that HRSA overseas were slashed in President Trump's budget that this Congress is considering and seeming to move through without opposition, without objection to cutting the federal workforce, to cutting these agencies, to cutting the work that's being done to help people in our communities and to keep them safe and to help them be healthy and healthier. And it's not included in the authorizations that we're talking about today, but one example of a workforce program that was eliminated in the President's budget that we talked about a little bit earlier is the Children's Hospitals Graduate Medical Education Program, the residents in children's hospitals. This has traditionally been a bipartisan program with a ton of support, and it is the only federal program dedicated to training pediatricians. And our resident pediatrician already asked her questions, but we know from people across our districts that this program helps train the doctors who take care of our children. and it is eliminated in the president's budget. It is completely eliminated. The president has decided this is no longer worthy of support. So, you know, my questions, I have questions that I'm going to ask the witnesses, but my real question is for the Republicans on this committee. If we reauthorize these programs, And in the next budget, the president eliminates them. Are you going to vote against them? Are you going to do anything to object and to fight for the programs that everyone here is saying they wanted? We're introducing bipartisan bill and bills about reauthorizing programs that we are letting the Trump administration, and when I say we, I mean half of this body, the majority in this body, over the strong objections of the people on my side of the aisle are letting the administration run roughshod, are doing whatever the president wants without question in cutting agencies, in cutting funding, in cutting staff, in saying they want to get rid of all these things. Will you vote against that? Will you object? Will you stand up for the things that we are talking about today? If we pass the over-the-counter reauthorization and there are no staff to review over-the-counter drugs, are you gonna care about firing all of the men? We can put a stop to this here in Congress. We can do that. We can say no. We can vote no. And I would like to see that happening in this committee and in this Congress. So, Dr. Chen, I took longer than I thought to ask my questions of my colleagues on the other side of the aisle. So I have a question for you that I'm going to submit for the record. You talked a little bit earlier about your experience. and talked about, in your testimony, obviously, you talked about the various programs, and I would like for you to speak about how the Children's Hospitals Graduate Medical Education Program helps address the pediatric workforce shortages as well. I'm out of time, so I'll look forward to your answer in writing in the record, and I will yield back. Thank you so much."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6631.047,
+   "end": 6640.383,
+   "text": "General Lader yields back, and now, recognize the gentleman from Ohio, Mr. Balderson, for five minutes."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 6641.184,
+   "end": 6666.316,
+   "text": "Thank you, Madam Chair. Good to see you over there. Thank you all for being here today, and my questions will be directed predominantly to Dr. Corrigan-Carr\u00e9. Thank you for being here. This committee has heard concerns that the FDA moves goalposts in regard to what is asked of sponsors during reviews. Do you believe that this has been an issue within the over-the-counter drug program as well?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 6668.277,
+   "end": 6697.463,
+   "text": "I would say we don't try to move goalposts, but when we ask for a study, you can ask for a study to answer a question, and those are scientific studies. It is possible that the study doesn't yield the information that's necessary and we need additional information, but we do our best to only ask for the information that we need and to be least burdensome in our approach to the information we're asking to evaluate for safety and effectiveness."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 6698.224,
+   "end": 6703.792,
+   "text": "Okay, thank you. Do you think the FDA can provide greater consistency and predictability moving forward?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 6704.97,
+   "end": 6713.617,
+   "text": "That is always our goal and we will take that criticism that we may not be meeting that goal and try and implement greater consistency and predictability."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 6714.077,
+   "end": 6750.721,
+   "text": "Okay. I'll follow up with you again also, Doctor. Congress has made clear its intent for the FDA to incorporate real world evidence and new alternative testing methods during its review and approval processes. However, we've heard concerns that the agency has been slow to implement these tools. Can you explain how the FDA is currently using RWE and NAT and sunscreen evaluations and what steps the FDA is taking to ensure that this aligns with both the letter and the spirit of congressional direction?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 6751.221,
+   "end": 6820.239,
+   "text": "Thank you for that question. We certainly will rely on real-world evidence when it is appropriate and it can answer the question. You know, in the area of sunscreens, it may seem somewhat counterintuitive that they're used all the time, and so there must be a lot of data, in real-world data, that we should be accessing and making our determinations. There's a couple things when you're trying to look for what we're saying causality, is there, does it cause some effect? You need to know what the exposure is, and unlike a prescription drug, where we have in medical records exactly how much you took, when you took it, When we're talking about sunscreens, they can be used over many years. It's very difficult for people to quantify or remember which sunscreen, how long, and that can be a key issue that we need, but we'll continue to look at whatever data we can. In terms of the alternative methods, as I said, we're very excited about the roadmap. We're working hard to develop the science that we can replace, reduce animal testing. We don't use skin irritation as no longer done with animals. Eye irritation is no longer done with animals, and we continue to look for other alternative methods, and we certainly will apply them to sunscreens."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 6820.72,
+   "end": 6873.421,
+   "text": "Okay, thank you. Lastly, five years ago, Congress worked with the first Trump administration to enact the OTC Monograph Drug User Fee Act Program. I know this was a critical step in modernizing the regulation of OTC products for the American people and taking key steps to empower consumers with more choices in meeting their healthcare needs. A key goal of enacting OMUFA was to improve the regulatory certainty around FDA's OTC work. But as Congress assesses what has worked well in the first five years of this program and where we have opportunities to improve it with this year's reauthorization, what suggestions do you have for how there can be more transparency with sponsors to further improve regulatory certainty when it comes to these products?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 6874.2,
+   "end": 6918.986,
+   "text": "Thank you. We certainly have learned from a MUFA I, and that's reflected in a MUFA II. We are going to provide more guidance or education on the grace standard, but we're first going to seek clarity from sponsors in terms of what are the questions they have. We know we need to provide more guidance on when you're bringing in a proposed order for a new active ingredient. more guidance on how we treat confidential data. Also on exclusivity, we're gonna do transparency on exclusivity. Transparency on fees, who's paying fees and who is not paying fees. We're going to continue to provide guidance in areas that industry needs to understand that predictability and what our expectations are."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 6919.446,
+   "end": 6923.107,
+   "text": "Okay, thank you very much. And Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 6924.856,
+   "end": 6947.305,
+   "text": "The gentleman yields back. I now recognize the gentleman from Massachusetts, Mr. Auchincloss. Okay, we didn't have that, but it's fine with me. I'm just trying to follow the rules. Okay, then I apologize, and I recognize the gentlelady from New York, Ms. Ocasio-Cortez."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 6947.325,
+   "end": 7007.66,
+   "text": "Thank you so much. Sorry about that. Thank you, Mr. Chairman, and thank you to our witnesses for being here today. Less than two weeks ago, we saw Republicans vote to completely gut Medicaid, which covers nearly half of all births in the United States. And they did this despite the fact that the United States, the richest country in the world, also has the highest rate of maternal deaths among all wealthy countries. Black women in particular in America are dying at more than three times the rate of white women in childbirth. And we also have the highest rate of infant deaths overall compared to other high-income countries. We're also the only country that doesn't guarantee healthcare as a basic human right. Dr. Chen, as a medical provider, can you speak to why the United States has such high rates of infant and maternal mortality?"
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 7013.061,
+   "end": 7023.847,
+   "text": "This is not actually my area of expertise, so I don't want to speak out of turn. Our Maternal Child Health Bureau does cover this issue very, very closely, and we're happy to follow up with you afterwards."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 7023.867,
+   "end": 7265.283,
+   "text": "I understand. Given this, I also think it's important that we talk about the Healthy Start program. The Healthy Start is a federally funded bipartisan program whose sole purpose is to reduce infant deaths and improve the health of pregnant women and new mothers. There are more than 115 Healthy Start programs across the country in both Republican and Democratic districts. In fact, Healthy Start was actually created by Republican President George H.W. Bush in 1991. Healthy Start programs, like the ones in my community in the Bronx, provide education for new parents so that they can safely care for their baby and one-on-one support through home visits. They ensure that families are connected to the services they need, like housing, food, transportation, and prenatal and postpartum care. Dr. Chen, your agency oversees the Healthy Start program, correct? Yes, in the Maternal Child Health Bureau. And as I mentioned earlier, it was created under Republican President George H.W. Bush But since then Healthy Start has been reauthorized several times on a bipartisan basis. The last time it was reauthorized was during President Trump's first administration. And that is because Healthy Start works. Women in Healthy Start receive earlier and more frequent prenatal care, fathers are more engaged, and babies are born healthier under this program. I'm proud to be leading the reauthorization of this with Representative Maliatakis and continuing the bipartisan tradition of this program. And I'd like to urge my colleagues to support this common-sense bipartisan effort to reauthorize Healthy Start. I also want to briefly turn to another bill we are discussing today about sunscreen, which was led by my colleagues Representatives Joyce and Dingell, which was spoken to earlier today. With respect to sunscreen, as skin cancer is the most common cancer in the United States, and for people who work long hours outside like farm workers and construction workers, adequate sun protection is essential. Yet the Food and Drug Administration, or the FDA, has not approved any new sunscreen filters since 1999. Yet our counterparts in Europe and Korea and many other markets around the world have been able to bring much more technologically advanced filters to the market. And the reason this is important is that it's not just a cosmetic issue. The easier sunscreens are to apply. and the more elegant these formulations are, then the easier and more commonly adopted they will be for people to use. If they are uncomfortable, if they smell bad, if they have all of these other issues, folks who work on farms, folks that work in construction, people who work in the sun are less likely to use them, and it elevates cancer risks for working people. And so I am deeply supportive of efforts within the FDA to help streamline a safe process for approving these new filters, ensuring, yes, we want to make sure that there aren't endocrine disruptions or any other kinds of issues. ensuring the safety of these, but surely we can come to a process where we don't have to wait. 25 years between filters when we're being outperformed by the rest of the world. So I want to express my support for those efforts and ensure that we can get this moving because it's just simply unacceptable. And Dr. Corrigan-Carr\u00e9, why is the United States so far behind other countries when it comes to available sunscreens?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7266.115,
+   "end": 7286.245,
+   "text": "So in some countries these are regulated as not as drugs but they're regulated as cosmetics and we regulate them as drugs and we've done some testing we know they're systemically absorbed and we need to you know look at that data. If we had that data in hand if it we would be ready to review as many as sunscreens as was submitted."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 7287.026,
+   "end": 7290.047,
+   "text": "Thank you very much and I yield back to the chair. Thank you."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 7290.727,
+   "end": 7296.407,
+   "text": "Generally yields back now recognize The gentlelady from Iowa, Dr. Miller-Meeks."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 7299.059,
+   "end": 7367.009,
+   "text": "Thank you and congratulations Chair Griffith and I thank the witnesses for testifying before the subcommittee today. I have the privilege of representing Iowa's first congressional district which is largely rural and in many cases medically underserved and having been one of the physicians who practiced in these underserved rural areas I know fully how being an advocate for rural Americans access to health care is a priority for me and I look to a productive conversation with our witnesses. Dr. Chin, the Geriatrics Workforce Enhancement Program, GWEP, is a Title VII funded program that plays a critical role in building a well-eclipped healthcare workforce that meets the challenges of an aging population. At the University of Iowa, the program has reached over 40,000 learners, spanning nearly all of Iowa's 99 counties promoting age-friendly care to address the complex needs of older Iowans and rural and underserved areas with limited access to specialized care. Can you speak to the importance of such programs as our demographics continue to shift and older adults are projected to outnumber youth by 2034?"
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 7368.824,
+   "end": 7415.476,
+   "text": "Thank you so much for the question and the focus on the geriatric puppy on the older adult population and the health care workforce that's needed to take care of it. You're absolutely right. As our population is aging. projected workforce shortages is the aging of the population. And as people get older, their need for healthcare tends to increase. And their need for healthcare also changes as they get older, becomes much more complex. And so having those specialists being able to engage in Direct care as well as, you know, working on the systems to provide better care access are important, and that is what the geriatric workforce enhancement programs do."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 7416.516,
+   "end": 7466.94,
+   "text": "Thank you. Dr. Currie, earlier this year I sent a letter to the FDA expressing concern with one aspect of the agency's then proposed rule on additional conditions for non-prescription use or ACNU. The rule went into effect in May and I'm concerned that it contains a provision in the preamble that would allow for simultaneous marketing of otherwise same prescription drug after approval of a non-prescription drug, I know it's complex, with an additional condition of non-prescription use. Historically, when all uses of a product are switched to non-prescription use, FDA has, as required by statute, determined that the prescription product must no longer be available. Would you support the FDA reconsidering this portion of the preamble to avoid consumer confusion and encourage more prescription to non-prescription switches?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7467.812,
+   "end": 7509.16,
+   "text": "Thank you for that question. It's a complicated issue, but in this case, unlike an over-the-counter without a condition of use, that over-the-counter we've determined, you know, can just be accessed at any store shelf, wherever it's being sold. With the additional condition of use, it means that there is going to be some sort of perhaps technology that is used before you obtain access. We also realize that there may be consumers who do not want to use that technology and we want to have the opportunity for them to potentially access that as a prescription drug. That is the sort of rationale underlying that."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 7511.407,
+   "end": 7562.5,
+   "text": "Thank you. Dr. Chin, in your written testimony, you state that HRSA serves as the primary federal agency for improving health care access and improving the health of Americans, particularly those in underserved areas by growing and strengthening the health care workforce and connecting skilled providers to communities in need. For three years now, I've led an annual bipartisan appropriations letter that in part advocates for the Public Health Workforce Loan Repayment Program, in addition to which I was the Director of Public Health in Iowa for several years. Infectious disease doctors Additionally, collaborate with public health departments, especially in preparation of and in response to public health threats. Do you believe that the workforce programs such as the Public Health Workforce Loan Repayment Program and the Bio Preparedness Workforce Pilot Program are worthwhile investments?"
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 7564.301,
+   "end": 7584.164,
+   "text": "Well, I can't speak on pending legislation. The workforce, obviously, is very important for a number of different reasons, both for the public health side as well as the bio-terrorism, infectious disease workforce. And if Congress were to fund those programs, we would aim to implement them."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 7584.964,
+   "end": 7599.196,
+   "text": "Since you mentioned that you can't speak on them, and my time is expiring, if you could respond in writing if there are manners in which the federal government can help with our workforce needs, that would be helpful. With that, I yield back. Thank you."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 7600.323,
+   "end": 7606.905,
+   "text": "Thank you Chairman."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_24",
+   "confidence": "medium",
+   "start": 7609.145,
+   "end": 7698.543,
+   "text": "We're having this legislative hearing on a number of bills that affect the Food and Drug Administration at a time when the FDA is under unusual and extraordinary strain from the conspiracizing and conflicts of interest of the Secretary of Health and Human Services and I'm hoping to work with the commissioner of the FDA to help insulate the career scientists at this gold standard agency from political pressures and ideology that's not evidence-driven. I've been concerned by some of his recent statements. He's praised Cali Means as a great scientific mind when I think All evidence is to the contrary. He has linked FDA approvals to pricing, which is contrary to the FDA mandate of safe and effective, and most recently has introduced this Commissioner's National Priority Voucher Program, which I don't believe has any statutory authority. And these are issues that need to be addressed because if the FDA is accommodating purges of career scientists under his leadership and breaching its statutory mandate, it's hard to have confidence in its ability to implement many of these pieces of legislation, including the FDA Modernization Act. Dr. Corrigan, could you just briefly give us your experience at the FDA over your career? How long have you worked there and what roles have you had?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7699.515,
+   "end": 7716.948,
+   "text": "I've worked there for approximately nine years. I started as the lead in the Office of Medical Policy. I then moved up into the Office of Center Director. I was Acting Director of Operations and then moved into Principal Deputy and most recently moved into the Acting Center Director role."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_24",
+   "confidence": "medium",
+   "start": 7718.209,
+   "end": 7722.853,
+   "text": "So it's safe to say that you understand the FDA's mandate and operations pretty well."
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7723.513,
+   "end": 7723.954,
+   "text": "Yes, I do."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_24",
+   "confidence": "medium",
+   "start": 7724.734,
+   "end": 7753.331,
+   "text": "And is there any part of the FDA's mandate that has to do with pricing? We do not directly address pricing, but our competition areas, biosimilars and generics, we're very aware that the more- I understand that the role for generics and biosimilars is to reduce the cost of drugs, and generics have proven very successful in doing that, biosimilars have made progress, we've got more work to do. I get why we approve those, but is your approval pathway linked to the price of the drug, or is it linked to safety and efficacy of the drug?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7753.526,
+   "end": 7757.312,
+   "text": "Our approval pathway is linked to safety and efficacy of the drug."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_24",
+   "confidence": "medium",
+   "start": 7757.352,
+   "end": 7765.845,
+   "text": "So when the commissioner says that the price of a drug is going to influence the approval pathway, does that conform to the mandate?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7767.87,
+   "end": 7772.052,
+   "text": "I'm not aware of what he said. I don't know whether he's talking about access and competition."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_24",
+   "confidence": "medium",
+   "start": 7772.072,
+   "end": 7789.4,
+   "text": "What he was talking about was the Commissioner's national priority voucher program and how he might decide to allow drugs to use this fast track. Before we get into the CNPV though, give me a brief overview of existing accelerated approval pathways. What do they do for companies?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7790.313,
+   "end": 7815.525,
+   "text": "So the accelerated approval pathway is an approval pathway, and what we do is we can approve on a surrogate endpoint that's reasonably likely. It leaves some uncertainty, and then we get the confirmatory evidence after. We also have a number of programs like Breakthrough and Fast Track, which are also programs in which we work with companies. We'll have more touch points to get them with a drug that's promising either in a preclinical or clinical basis."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_24",
+   "confidence": "medium",
+   "start": 7816.325,
+   "end": 7831.115,
+   "text": "And these programs are approved by Congress, yes? They are. In your understanding, is there anything within the FDA regulations that would allow for a commissioner to create a new approval pathway without congressional statute?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7832.243,
+   "end": 7849.581,
+   "text": "My understanding, you know, we can have various times that we approve, you know, we have goals of when we want to approve something. So, you know, we can try and approve, you know, we may say a supplement takes six months, but you know, under a breakthrough, you know, we can get rolling submissions, we could potentially get that done faster."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_24",
+   "confidence": "medium",
+   "start": 7849.601,
+   "end": 7861.749,
+   "text": "I understand that you want to as an agency, you know, you want to have a tight feedback loop. I'm saying, is there anything in the FDA's current authorizing statute that allows a commissioner to create a brand new accelerated approval pathway, subject to his discretion?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7862.369,
+   "end": 7874.056,
+   "text": "I don't think this is an accelerated approval. I think it is a challenge to us to try and move faster in certain areas where there's unmet needs, and I'm sure we could get back to you in writing with more detail on that."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_24",
+   "confidence": "medium",
+   "start": 7874.396,
+   "end": 7893.619,
+   "text": "Right, but as you said, it cannot be linked to price. And it can't be linked to anything that Congress doesn't expressly authorize. So what would be the basis for a national priority voucher program? I mean, does he just get to decide which drugs get preferred? Is it like fear or favoritism, whatever he thinks is necessary?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7893.639,
+   "end": 7906.727,
+   "text": "Well, my understanding is we're going to get more information about this in the process. You know, on our website, I think there are things like unmet medical needs, some of the areas where we typically try and move a little faster. Yeah."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_24",
+   "confidence": "medium",
+   "start": 7908.089,
+   "end": 7941.261,
+   "text": "The challenge here is the biotech companies need to be competing on safety and efficacy. And they absolutely deserve a quick turnaround time from the agency and you should give them that and PDUFA should help negotiate that. But what we can't allow to have happen is the Commissioner's pet projects or his favorites or his opinions override preclinical phase one, phase two, phase three data. And this program right here, which is without basis in congressional statute, is a fear of favoritism pathway."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 7941.982,
+   "end": 7943.283,
+   "text": "The gentleman's time has expired."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_16",
+   "confidence": "low",
+   "start": 7948.386,
+   "end": 8039.705,
+   "text": "Thank you, Mr. Chairman. New Jersey is a hub of ingenuity in many industries, including in over-the-counter drugs. A number of OTC companies have a strong presence in New Jersey. where they manufacture and they develop their innovative products. Unlike prescription drugs, Americans see these products on store shelves every day and use them for common ailments or to help their kids when they are sick. In fact, many of these products and their active ingredients have been on shelves in some case for decades. But this does not mean that these companies are not innovative. Additions of already approved active ingredients to an existing monograph can increase the effectiveness of a product, creating a more convenient route of administration for a product, and also increase a patient's adherence and therefore their overall health. Enabling innovation is one of the reasons that five years ago, Congress, industry, and the FDA worked together to reform the OTC drug approval process. Now we get the opportunity to evaluate these reforms and make any changes needed to ensure that the OTC monograph program continues to foster innovation. Dr. Corrigan-Coure, could you please give us a quick summary of the two distinct approval pathways at FDA that were established five years ago in the CARES Act and the difference between the two?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 8042.227,
+   "end": 8056.4,
+   "text": "In terms of the OTC monograph, this was really to change from sort of a rulemaking to a regulatory provision. I'm not sure the other approval pathway, I'm sorry, that you're referencing from CARES Act."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_16",
+   "confidence": "low",
+   "start": 8059.594,
+   "end": 8104.269,
+   "text": "I asked this because I've heard concerns from some OCC manufacturers that when they choose the more streamlined pathway and initiate a change to a monograph through OMER, their concern is that there's a lack of clarity at FDA on what data they need to determine whether a proposed change is of grace. and this leads to more of a drawn out and back and forth between the FDA and manufacturers that can delay the approval of innovative products. Wouldn't you agree that knowing at the beginning of the process where the guardrails and expectations are for an OMER can provide certainty to manufacturers and increase their investment in innovative ideas?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 8105.589,
+   "end": 8126.046,
+   "text": "Yes, thank you. We would and we are going to give more clarity. That's one of our objectives in a MUFA to to give more clarity about an Omar where you're bringing a new active ingredient into the market and we we definitely are also going to across the industry provide more education on the grace standard. So it's it's well understood and our expectations are understood under that standard."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_16",
+   "confidence": "low",
+   "start": 8126.801,
+   "end": 8180.882,
+   "text": "Thank you. Dr. Chen, changing gears here, I wanted to highlight one of the bills that we are considering here today to reauthorize the Title VII Public Health Workforce Programs. I recently heard from the Virtual Health College of Medicine and Life Science from Rowan University that is a recipient of this geriatric workforce enhancement program that is reauthorized in this legislation. Since there are not enough specialists in geriatrics, this college is adapting by working with educational institutions in New Jersey, like Rutgers and health systems like Hackensack Meridian Health, to educate all members of the healthcare workforce on how to effectively care for New Jersey's aging population. Can you speak to how this effort in New Jersey to broadly educate healthcare providers instead of relying solely on geriatric specialists will continue to help our seniors?"
+  },
+  {
+   "speaker": "DR. CHEN",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 8182.603,
+   "end": 8213.163,
+   "text": "Thank you for your interest, again, I think in the geriatrics programs. In taking care of older adults with complex illnesses, oftentimes multiple chronic conditions, dementia takes a real team. And it takes both the combination, I think, of specialists and people who have been trained to provide that specialized care as well as the integration with primary care and the wider health care system. And that's what the Geriatric Workforce Education Program supports."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_16",
+   "confidence": "low",
+   "start": 8214.524,
+   "end": 8215.725,
+   "text": "Thank you. I yield back."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8219.988,
+   "end": 8226.8,
+   "text": "Chairman Yule's back and I will Call on the gentleman from Ohio, Mr. Landsman, for his five minutes."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "low",
+   "start": 8228.181,
+   "end": 8321.09,
+   "text": "Thank you, Madam Chairwoman and the Ranking Member, for having today's hearing and for all of you witnesses for being here today. When MUFA was first signed into law, we got five years under our belt, it was aimed at increasing the efficiency at the FDA so that they could update the monographs more quickly, keep up with consumer healthcare needs, create a simpler pathway to the market for innovative products with safe, established ingredients. And like everybody else, my constituents rely on these over-the-counter drugs and they want to be able to have you know, a set of options, lots of options, and the most innovative and, you know, best products on the shelves when they go shopping. The challenge has been that over the course of the last five years, despite the attempt of this law to make things more efficient, there have been few sponsor initiated OTC monograph changes. There haven't been many, right? And so the questions here for you, Ms. Corrigan-Curry, as the acting director of the Center for Drug Evaluation and Research, have you seen the implementation of MUFA? I mean, are you watching this? I mean, what can you say?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 8322.109,
+   "end": 8388.103,
+   "text": "Yes, thank you for that question. And I think what we have to realize, we do have one, of course, new Omar for sunscreen, and we've also issued orders to update safety labeling for acetaminophen. We've issued an order on phenylephrine and its efficacy or lack thereof. And then when you build a program from really scratch, it's not like when we had the PDUFA, we were approving PDUFA drugs, There's a time to build, and then we started meeting our meeting goals in year three, and that's when we start to get the innovation. So there is a lag in terms of building the first program and then seeing an OMAR come to fruition. But we have on our agenda, we're going to continue to update labels. We're willing to work with companies. We've told them the data that we need to examine. and we'll continue to work on innovation, including by giving them more opportunities to interact with us. So in a MUFA II, we'll expand meetings if needed, we'll look at protocol synopsis, we'll do more education on the GRACE standard."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "low",
+   "start": 8388.904,
+   "end": 8457.83,
+   "text": "I mean, the time to build, I get three years seems like a long time, but I don't, I do this, I don't do what you do. So that piece aside, why have there been so few, or is it really just that it took you a while? I mean, you just named a few five years later. And I mean, are you expecting an explosion of approvals now? Or are there still, I mean, it would be helpful to understand, for example, if, Folks in my district have said that some of the data required for an over-the-counter monograph change is more rigorous than they would have expected for some products. You mentioned time with your staff. Is data the requirements, is that a big part of why we're seeing so few being approved?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 8459.441,
+   "end": 8484.936,
+   "text": "Well, I think one thing is that we need the data. The standard of safety effectiveness, the GRACE standard is one that needs to be rigorous because these products are over the counter. They can be bought anywhere. They're not under the provision of a healthcare provider. So we need to work with the companies so they understand what that data is. We will work on each individual case is different. We'll have that conversation."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "low",
+   "start": 8484.956,
+   "end": 8517.983,
+   "text": "Do you feel like you have the flexibility Of course, the rigorous data is really important. The question is, when does it become so much data that you're just keeping products from, there's just too much bureaucracy and it's taking too long. I mean, do you feel like you have the flexibility? in your reviews of these monographs to allow for innovation while still ensuring product safety, or do these applicants have to meet the same stringent standards?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 8518.903,
+   "end": 8528.711,
+   "text": "They have to meet the standard for safety effectiveness, but how they get there, we think we can be flexible, we can look at alternative testings, we have the ability to figure out which data is fit for use."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "low",
+   "start": 8530.134,
+   "end": 8552.645,
+   "text": "I've run out of time. I'll submit my questions and thank you and I yield back. Well can I, sorry, one of the things that would be great, I'm sorry, is to get a sense and we can follow up, but what can, what can I tell my folks that you all are going to do or are doing that will make this process what was envisioned five years ago, but I'll follow up. Thank you Madam Chair for giving me that. I yield back."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8552.665,
+   "end": 8559.032,
+   "text": "The gentleman yields back, and now I recognize the gentleman from Ohio, Mr. Ruhle, for five minutes."
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 8559.233,
+   "end": 8768.83,
+   "text": "Well, it's good to see Ohio in the house, so God bless you, sir. I just want to take a second and I want to thank Mr. Morris for all your hard work at HRSA. It means the world to us. We appreciate it. I'm proud to join as an original co-sponsor to Chair Carter's bipartisan H.R. 2493, the Improving Care in Rural America Reauthorization Act. It extends grants and helps rural residents who have trouble accessing healthcare. And I think this is a really interesting bill for myself because I think this is one of the first times that I've actually seen on the Hill versus the State House years that I did where we have bipartisan support for a cause. So I think it's really reassuring and refreshing to see such a bipartisan approach to this problem. And it is a problem. I'm gonna give two quick examples of personal tragedies that I've seen within my district in the last year. Directly north of my district in Warren, Ohio was a hospital called Trumbull Memorial Hospital, where actually my son was born. This hospital got gutted by Stewart Health out of Boston, Massachusetts for some shenanigans they were doing within their financing of the actual hospital. The hospital closed, so the biggest ER within a 45 to 50 mile radius was shut down. The problem is with that, when you live in northern Trumbull County or southern Ashtabula, Ohio, which is all in the eastern part of Ohio, You would now have to go to the Cleveland Clinic or University Hospital within the city limits of Cleveland, or you'd have to drive down to Youngstown or Pittsburgh. Some of these areas are an hour away, so if you're having a heart attack or a stroke or another medical emergency, there will not be logistic times to get you to that ER. These are the kind of problems that we're dealing with with rural hospitals. Besides that, another example is down in Marietta, Ohio, which is the very southern part of my district, almost a four hour drive from Trumbull County. These are examples of the problem within rural America that we're facing, that both parties can go across party lines and we can join hands together and fix these problems. In Marietta, they realized that there wasn't a possibility of them having a children's hospital unless you went to Nationwide, which is in the city of Columbus. That's two and a half hours away. In order to get you into Pittsburgh for another emergency is an hour and a half away. People will die. There is a major problem in this country with rural hospitals that we have to fix, and it is something that every elected official is brought onto the Hill to try to do. The reauthorization funds program that provides insulin and blood pressure medications, strengthens telehealth, and telehealth is gonna be incorporated with all this broadband work that we're doing because we have to give them the tools to actually make telehealth work, and also manage just chronic diseases. Health outcomes should never depend on someone's zip code. I think that is atrocious in a country that is the epicenter of the world that we have problems just because we are poor rural America that does not have access. On the heels of the big, beautiful historical bill, contrary to popular belief, there is $50 billion investment in rural healthcare. This is what happens when you get to the finish line of any piece of legislation and the two parties and everyone starts working together. We realized that there was a hole with the rural hospitals and we got $50 billion in investment in rural healthcare, which will have a profound impact. I'm very happy to support this legislation. I'm happy to go across the aisles. And with that, I yield my time to the chair."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 8771.065,
+   "end": 8794.89,
+   "text": "The gentleman yields back. We're gonna pause for just a minute. I believe we have some other witnesses who are expected, or some other members who are expected. The gentleman from Ohio."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 8797.397,
+   "end": 8798.318,
+   "text": "Well thank you Mr. Chairman."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 8798.438,
+   "end": 8800.439,
+   "text": "Mr. Latta is recognized for five minutes."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 8800.48,
+   "end": 8802.181,
+   "text": "Multiple things here this morning."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 8802.541,
+   "end": 8835.877,
+   "text": "Hold the clock for just a second. Let him at least get turned into his pay. I just did the same thing upstairs. I apologize to our witnesses but we have multiple hearings going on and we're trying to let every member who is interested in the subject matter ask their questions and I just ran upstairs to the environment subcommittee and asked my questions and ran back down here and I appreciate my vice chair filling in and helping me out. We both did that at some point today, but I appreciate our witnesses, and now I believe the gentleman is ready. Well, thank you, Mr. Chairman, and I appreciate your indulgence."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 8836.737,
+   "end": 8961.037,
+   "text": "And to our witnesses, thank you very much for being here today. This is a really important hearing, critical to the public health workforce, rural health, and over-the-counter medicines. The over-the-counter monograph drug user fee program, AMUFA, at the Food and Drug Administration gives consumers access to manage their own care in a safe and affordable manner. Five years ago, I worked with my Energy and Commerce colleagues to modernize how the FDA regulates the most OTC medicines with the enactment of the AMUFA program. These revolutionary changes made the 40-year-old system more efficient, transparent, and open to innovation. I'm very proud to once again be leading this reauthorization of such a critical program. The Immovable Program has drastically reduced the burden on our health care system by lowering the number of visits consumers need to make to a doctor to obtain a prescription for a simple treatment. Again, five years ago when Congress initially passed my legislation to reform OTC monographs, I entered into the record a statement of intent on data required for general recognition of safety and effectiveness for non-prescription drugs. The statement reads, general recognition of safety shall ordinarily be based upon published studies, which may be corroborated by unpublished studies and other data. Unfortunately, in the five years, I'm concerned that the FDA has not fully acted in accordance with the congressional intent. by requiring superfluous information. I'm concerned that these delays, the innovation prevents consumers from benefiting from new and improved products. If I could ask my first question to Dr. Corrigan Kure, I hope I pronounced that properly. In the last five years, how has FDA worked to improve the process for expediting the review and administrative order process for monographs?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 8961.803,
+   "end": 9028.292,
+   "text": "Thank you. In this first five years, what we've done is we've changed this from a paper-based rulemaking to an electronic communication system. We've given fundamental guidances so the expectations are very clear. We've started meeting with companies on their programs. We're meeting all those goals. We have the first Omar for a sunscreen. We've issued 33 final orders and we have five proposed orders to update some of the safety labeling as well as a new order that we're going to, proposed order that would allow innovation in terms of dosage forms. So you could go from tablet or capsule to an oral disintegrating or a chewable. And so that would allow children and those who have trouble swallowing. So we've done a lot. There's more to do. And in MUFA II, we want to provide more opportunities for interactions with the FDA and companies so they know our expectations. Looking at their protocol synopsis, we'll work on issues in quality. We'll work on transparency, transparency in exclusivity, transparency in fees and who's paying the fees and who's not paying the fees. So we think we're on a good path to continue this innovation."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 9029.533,
+   "end": 9040.063,
+   "text": "Just follow up on that. What's your timeline? Because you said there's more things to do and more to get these things through the process. Is there any kind of a timeline that you're anticipating?"
+  },
+  {
+   "speaker": "DR. CORRIGAN-CURAY",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 9040.855,
+   "end": 9088.08,
+   "text": "Well, right now we are working with companies and we're working on the proposed orders. We need to get the comments, finish the comments and put them through. The sunscreen that is in, so this would be for a new sunscreen ingredient, we're working along. with our timelines that we have in our commitment letter. The new things under MUFA II would be really to sort of continue to grow the program in a way that fosters innovation by working, providing other opportunities to interact with FDA and understand our expectations. provide more clarity and education on the grace standard, which I think is what you were saying. There may be some confusion about what our expectations are. We certainly don't want superfluous studies. We want studies that answer the question and that's all that we need."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 9089.618,
+   "end": 9135.734,
+   "text": "Thank you. And I'm interested, I believe this subcommittee would benefit from reviewing the study that was required in my previous OTC modernization legislation. So, you know, again, it's just, you brought up one of the issues out there. I know we've heard in this subcommittee for a good number of years, this is like on sunscreen. And I'm sure it came up. Some other members have already brought it up. But you know, the Europeans, they always say are so much far ahead of us on this. And so we want the United States to lead. So I look forward to working with you. And I appreciate the chairman. and for the work that is going to be done in the subcommittee. And I also just want to take a point of personal privilege and congratulate you on the gavel here in the health subcommittee. I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 9136.294,
+   "end": 9181.417,
+   "text": "I thank the gentleman for his congratulatory remarks and for yielding back. I see no further members of Congress wishing to ask questions, so I would like to thank all the witnesses for being here today. We do appreciate it. Members may have additional written questions for you all. I remind members that we have 10 business days to submit those questions for the record. I would ask the witnesses to respond to the questions promptly. That of course doesn't start till we get them to you. Members should submit their questions by the close of business on Wednesday, July 30th without objection. Subcommittee is adjourned. I ask unanimous consent before we adjourn to insert in the record the documents included on the staff hearing document list Without objection, so ordered. And the subcommittee is adjourned."
+  }
+ ]
+}

@@ -1,0 +1,941 @@
+{
+ "key": "house_ec_health_20260513_560693",
+ "title": "Health Subcommittee Markup",
+ "chamber": "house",
+ "committee": "energycommerce/health",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 14,
+ "n_turns": 91,
+ "n_speakers": 13,
+ "unknown_word_share": 0.001,
+ "roster": {
+  "people": [
+   {
+    "name": "Morgan Griffith",
+    "label": "REP. GRIFFITH",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Health",
+    "affiliation": "Virginia (R)",
+    "evidence": "Thank you, Chairman Griffith. ... Amendment in the nature of a substitute to H.R. 5347 offered by Mr. Griffith of Virginia."
+   },
+   {
+    "name": "Diana DeGette",
+    "label": "REP. DEGETTE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Health",
+    "affiliation": "Colorado (D)",
+    "evidence": "I now recognize the ranking member Ms. DeGette for five minutes for her opening statement."
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "REP. GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "Kentucky (R)",
+    "evidence": "I recognize the chairman of the full committee, the gentleman from Kentucky, Mr. Guthrie, for his five-minute opening statement."
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "New Jersey (D)",
+    "evidence": "now recognizes the ranking member of the full committee, the gentleman from New Jersey, Mr. Polon."
+   },
+   {
+    "name": "Raul Ruiz",
+    "label": "REP. RUIZ",
+    "role": "member",
+    "title": "",
+    "affiliation": "California (D)",
+    "evidence": "recognizing Dr. Ruiz for three minutes for an opening statement."
+   },
+   {
+    "name": "Kim Schrier",
+    "label": "REP. SCHRIER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Washington (D)",
+    "evidence": "I recognize the gentlelady from Washington, Dr. Schreier. ... especially Dr. Kim Schrier of Washington"
+   },
+   {
+    "name": "Troy Balderson",
+    "label": "REP. BALDERSON",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio (R)",
+    "evidence": "Amendment nature of a substitute to HR 3747 offered by Mr. Balderson of Ohio."
+   },
+   {
+    "name": "Nanette Barragan",
+    "label": "REP. BARRAGAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "California (D)",
+    "evidence": "Recognize the gentlelady from California, Ms. Baragon."
+   },
+   {
+    "name": "John Joyce",
+    "label": "REP. JOYCE",
+    "role": "member",
+    "title": "",
+    "affiliation": "Pennsylvania (R)",
+    "evidence": "Amendment in the nature of a substitute to H.R. 1703 offered by Mr. Joyce of Pennsylvania."
+   },
+   {
+    "name": "Gus Bilirakis",
+    "label": "REP. BILIRAKIS",
+    "role": "member",
+    "title": "",
+    "affiliation": "Florida (R)",
+    "evidence": "Recognize the gentleman from Florida, Mr. Bill Arrakis, for five minutes to speak on the bill."
+   },
+   {
+    "name": "Troy Carter",
+    "label": "REP. T. CARTER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Louisiana (D)",
+    "evidence": "Amendment of the nature of a substitute to HR 2715 offered by Mr. Carter of Louisiana."
+   },
+   {
+    "name": "Buddy Carter",
+    "label": "REP. B. CARTER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Georgia (R)",
+    "evidence": "gentleman from georgia mr carter is recognized to speak on the bill for five minutes ... That is why I introduced the FDA Modernization Act 3.0."
+   },
+   {
+    "name": "Committee Clerk",
+    "label": "CLERK",
+    "role": "staff",
+    "title": "Clerk",
+    "affiliation": "House Energy and Commerce Committee",
+    "evidence": "H.R. 4348, a bill to reauthorize the Kay Hagen-Tick Act and for other purposes"
+   }
+  ],
+  "presiding": "REP. GRIFFITH",
+  "notes": "Speaker labels are inferred from diarization plus recognitions by the chair. One brief line at 130:54 ('Mr. Chairman, I move strike last word') is clustered with the chair but is clearly Rep. Buddy Carter beginning his remarks. Names such as Wasserman Schultz, Tonko, Higgins, Quigley, Smith, and Buchanan are mentioned as bill sponsors but never speak."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "UNASSIGNED",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Only fragments \u2014 'you', 'Yeah', and repeated 'Aye' vote responses; likely crosstalk/room voice votes from multiple members, not attributable to one person."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "REP. GRIFFITH",
+    "confidence": "high",
+    "evidence": "Presides throughout: 'The subcommittee will come to order. The chairman now recognizes himself...', 'without objection', calls up bills and asks the clerk to report, announces vote results \u2014 the presiding chair."
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. DEGETTE",
+    "confidence": "high",
+    "evidence": "Second to speak, gives the minority opening ('pleased that we're marking up these ten bipartisan bills'), and says 'even in my western state of Colorado' \u2014 the Colorado ranking member."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. GUTHRIE",
+    "confidence": "high",
+    "evidence": "'Thank you, Chairman Griffith. Thank you so much for your leadership in marking up these bills and my good friend, the ranking member' \u2014 full committee chairman's opening, spoken third in order."
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "Single long opening statement raising 'concerns about the Trump Administration's troubling leadership of our public health' \u2014 full committee ranking member's opening, fourth in order."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "REP. RUIZ",
+    "confidence": "high",
+    "evidence": "'as an emergency physician, I've treated patients of all ages... I represent a rural underserved, medically underserved' district \u2014 Dr. Ruiz, recognized for a three-minute opening."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "CLERK",
+    "confidence": "high",
+    "evidence": "Reads bill titles and amendment designations: 'H.R. 4348, a bill to reauthorize the Kay Hagen-Tick Act...', 'Amendment in the nature of a substitute to H.R. 5347 offered by Mr. Griffith of Virginia.'"
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. SCHRIER",
+    "confidence": "high",
+    "evidence": "'in my home state of Washington... anywhere in the Pacific Northwest' and 'As a pediatrician, I've seen kids miss out' \u2014 Dr. Schrier of Washington."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. BALDERSON",
+    "confidence": "high",
+    "evidence": "Offers the amendment 'H3747 SCR Ames 01' (H.R. 3747 ANS was offered by Mr. Balderson of Ohio) and cites 'more than 236,000 Ohioans' living with Alzheimer's."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. BARRAGAN",
+    "confidence": "low",
+    "evidence": "Democratic member striking the last word on the H.R. 3747 ANS, thanking 'the gentleman from Ohio' but disappointed funding was removed; by elimination the remaining recognized gentlelady from California, but no self-identifying detail."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. JOYCE",
+    "confidence": "high",
+    "evidence": "Offers 'an amendment at the desk with the file name H1703SCAINS-01-XML' and speaks in support of H.R. 1703 \u2014 the ANS to H.R. 1703 was offered by Mr. Joyce of Pennsylvania."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. BILIRAKIS",
+    "confidence": "medium",
+    "evidence": "Speaks in support of the cord blood/bone marrow reauthorization and then on reauthorizing ACT for ALS, the legislation associated with the Florida member recognized to speak on the bill."
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "REP. T. CARTER",
+    "confidence": "high",
+    "evidence": "'my bipartisan bill with my Louisiana colleague, Representative Clay Higgins, H.R. 2715, the Destruction of Hazardous Imports Act' \u2014 Mr. Carter of Louisiana, who offered the H.R. 2715 ANS."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. B. CARTER",
+    "confidence": "medium",
+    "evidence": "Late single turn on animal testing and the FDA Modernization Act ('in 2022, I was proud...'), matching the Georgia member who introduced the FDA Modernization Act 3.0."
+   }
+  ],
+  "notes": "SPEAKER_06 (Troy Carter) also speaks in support of Buddy Carter's H.R. 2821 as a co-lead, which could be confused with SPEAKER_10 (Buddy Carter); they are distinct voices/turn shapes and the sponsor language differs ('introduced by Representative Buddy Carter, which I'm proud to co-lead' vs. 'I was proud'). SPEAKER_00's identity is inferred by elimination and is the least certain assignment. The UNASSIGNED cluster is voice-vote 'aye' crosstalk from multiple members."
+ },
+ "turns": [
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 513.841,
+   "end": 513.982,
+   "text": "you"
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 816.23,
+   "end": 1053.183,
+   "text": "The subcommittee will come to order. The chairman now recognizes himself for an opening statement. Today's markup consists of 10 bills addressing a range of important health issues. The legislation before us reflects this subcommittee's efforts to improve public health outcomes. enhance patient access, and modernize our healthcare delivery system to better meet the challenges Americans face. These bills represent thoughtful efforts from members on both sides of the aisle. Several of the bills before us focus on reauthorizing critical public health programs that support early detection and prevention that expire at the end of the fiscal year. Marking up these reauthorizations gives us the ability to continue to support these initiatives while also allowing us the opportunity to examine ways we can strengthen these programs. This includes H.R. 4348, the Kay Hagan Tick Act reauthorization, which supports and enhances programs for tick-borne disease research, prevention, and interagency coordination. We will also consider H.R. 4541, the Breast Cancer Education and Awareness requires learning young act or the early act which supports breast cancer detection and education for young and high-risk women. Additionally we will mark up the accelerating access and dementia and Alzheimer's provider act or the adapt act reauthorization which seeks to improve care through provider tools and training initiatives. I also want to highlight HR 8205 the accelerating access to critical therapies for ALS act which is before us this afternoon. Last month I had the privilege of speaking with the founders of I-M-A-L-S Brian Wallach and Sandra Abrevia and participating alongside them in a press conference held by Representative Quigley who has done great work on this issue. Their testimony before the subcommittee was both moving and insightful and I especially want to recognize that they had driven all the way from Chicago to be at our hearing and advocate for this important program to support those with ALS. We will also consider HR 5160, the Stem Cell Therapeutic and Research Reauthorization Act, which extends and funds national programs that facilitate bone marrow and cord blood transplants for patients with blood cancers and other fatal diseases. In addition, we are marking up HR 8209 legislation to reauthorize school-based health centers, which aim to strengthen school-based health services and mental health access for students. We also have a couple of FDA reform bills before us today, one of which is H.R. 2715, the destruction of hazardous imports act, which gives the FDA the authority to destroy imported products that pose a significant public health concern. The other is H.R. 2021, the FDA modernization 3.0 act, which directs the FDA to fully implement policies established under FDA modernization 2.0 to reduce unnecessary animal testing for drug development. Lastly, we will mark up two bills from our Medicare Patient Access Hearing earlier this year, H.R. 1703. The Choices for Increased Mobility Act works to expand access to titanium and carbon fiber wheelchairs for Medicare beneficiaries, while H.R. 5347, the Healthcare Efficiency Through Flexibility Act, aims to improve healthcare reporting for accountable care organizations. I am encouraged by the collaborative work that has gone into the legislation before us today. I want to thank all the members and staff who work to bring these bills to the subcommittee. I look forward to continuing to work on these policies and bringing them to the full committee and I'm eager for a production a productive markup this afternoon. Chairman now recognizes that be me. I now recognize the ranking member Ms. DeGette for five minutes for her opening statement."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1054.027,
+   "end": 1337.971,
+   "text": "Thanks, Mr. Chairman. I'm pleased that we're marking up these ten bipartisan bills today, all of which I support and I encourage my colleagues to support them as well. The Early Act, led by Representatives Wasserman Schultz and Miller Meeks, reauthorizes a critical program that helps women learn about detecting breast cancer early. which means we have a more treatable disease. The Destruction of Hazardous Imports Act, led by Representatives Higgins and Carter, will give the FDA the ability to mandate that an importer destroy an FDA-regulated product that's denied entry, keeping our communities safe from illegal vapes and unsafe food. and the Act for ALS Reauthorization, led by Representatives Quigley and Calvert, will build on the successes of the original Act for ALS, bringing promising treatments to patients who can't wait and bolstering the research infrastructure for a cruel disease that has claimed too many lives, including my own father-in-law. And the testimony at the hearing that we had on this was really, truly moving, Mr. Chairman. I could go on, and all of these ten bills are good bills we should pass expeditiously. But I'm forced to say this is only our second health subcommittee markup this Congress. And by this point, in the 118th Congress, we had had five subcommittee markups. It shouldn't be lost on any of us either that most of these bills are reauthorizations or a commitment to continuing work that is already happening and should continue to happen. But neither this committee nor this Congress seem to be intent on solving the problems that are facing our constituents. The committee's not taking up legislation to help the estimated 20 percent fewer people enrolled on the ACA exchanges who are now facing down the prospect of life without health insurance, much less the 80% of enrollees who report higher health care costs this year, all thanks to the majority's refusal to extend enhanced ACA tax credits. This committee is not taking up legislation to restore the research engine that powers American innovation at the NIH as the administration seeks to cut funding for science and sensor researchers. The committee's not taking up legislation to address the crisis facing rural hospitals and the people they serve as they await the big bad bills, Medicaid cuts, and this is really the work of a majority just intent on doing the bare minimum. This committee's work during the 119th Congress is defined by two things. Taking health care away from millions of Americans to line the pockets of the wealthy at the behest of Donald Trump, and sitting idly by as biomedical research, vaccination, pandemic preparedness, and really public health as a whole, all historically bipartisan priorities are dismantled. Right now, as of today, we have vacancies at two of our critical public health agencies, the FDA, and the CDC. Now, Mr. Chairman, you and I work well together on so many issues, and so many of my colleagues on both sides of the aisle are good friends. When we identify common goals, we do good things for the American people, and I still think we can, and I still think we can in this Congress. So I say it with the desire to work for the American people, that this committee needs to stop waiting for permission from Donald Trump to do its job. We are Article I, the first branch of government, the branch that is most connected to the people. It's our job to set policy and tell the executive branch what to do and make them do it, not vice versa. We can also work to solve these problems, which I believe everyone in this room wants to solve, Or we can just simply go through the motions. I promise you that the Democrats, when we take the majority, are not going to shy away from the big issues that our constituents care about. And we hope that we will have some cooperation on the other side of the aisle. But until then, I guess we'll have to settle for these bills today. And frankly, we do need to reauthorize these programs. We need to send them to the floor where I will work with you to make sure they pass and that the underlying programs will continue to benefit the American people. And I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 1338.631,
+   "end": 1344.494,
+   "text": "The gentlelady yields back now. I recognize the chairman of the full committee, the gentleman from Kentucky, Mr. Guthrie, for his five-minute opening statement."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1344.514,
+   "end": 1451.034,
+   "text": "Thank you, Chairman Griffith. Thank you so much for your leadership in matching these bills and my good friend, the ranking member, to get for and we'll work to move these across the floor. Today we're authorizing key programs that are making meaningful differences in the lives of Americans. These programs are helping us fight vector-borne diseases like Lyme disease and malaria. They're preventing breast cancer in young women through targeted education campaigns. They're developing treatments for ALS, giving hope to patients and families impacted by this devastating disease. And finally, these programs are improving access to care by meeting patients where they're at through school-based health centers, through the use of technology to train, advise, and support clinicians in seeking to provide specialty care and role in underserved areas. We're also working up two pieces of legislation that will improve the Medicare program for beneficiaries and providers. One bill would provide greater flexibility in quality reporting methods for providers participating in certain accountable care organizations. reducing red tape for these providers as they transition to value-based models of care. The second bill would provide additional flexibility for Medicare Part B beneficiaries to have the ability to pay for certain wheelchair upgrades. Further remarking up a bill that would allow the FDA to crack down on port shopping, a practice where foreign actors used to push illicit and dangerous products into our U.S. supply chain. This bill will approve efficiencies at our ports, and make better use of FTA's finite resources to protect the American public. All in all, these bills we're marking up today would ensure vital programs continue, they offer more flexibility to patients and providers to strengthen the foundation of our healthcare system. Where there's always more to be done, this markup is another critical step towards a safer and healthier future for all Americans. Thank you, and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 1452.494,
+   "end": 1457.097,
+   "text": "The gentleman who yields back now recognizes the ranking member of the full committee, the gentleman from New Jersey, Mr. Polon."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 1457.963,
+   "end": 1713.382,
+   "text": "Thank you, Mr. Chairman. Today we are considering bipartisan legislation to reauthorize public health programs that improve Americans' health, spur biomedical innovation, and sustain critical research. These programs are components of our public health infrastructure that help keep Americans healthy from cancer screening programs to disease surveillance networks. But before I discuss the markup legislation, I wanted to raise concerns about the Trump Administration's troubling leadership of our public health agencies. The hantavirus outbreak comes at a time when the Trump Administration has pulled the U.S. out of the World Health Organization. The CDC has lost a quarter of its staff and has no Senate-confirmed leadership. And HHS fired every full-time employee at a program to assist the cruise industry in preventing and controlling the spread of illnesses on cruise ships. The National Institutes of Health continues to drag its feet in getting critical biomedical funding out the door. Grant funding from NIH to our biomedical researchers is down 44 percent in fiscal year 2026, compared to the four-year average from 2021 through 2024. Whether the slow pace of grant disbursement results from malice or incompetence is not clear, but what is clear is this can't continue. Yesterday, the Food and Drug Administration Commissioner Mukherjee resigned after a tenure that was marked by chaos, confusion, potential corruption. And Trump and congressional Republicans are making the affordable crisis worse by cutting trillions from Americans' health care while refusing to extend subsidies that make health care more affordable for American families. Prices for basic necessities, including health care, gas, utility bills, and groceries continue to skyrocket while Republicans do nothing to deal with this. Turning back to the bills before us, I am pleased we are considering the School-Based Health Centers Reauthorization Act, led by Representative Tonko, which brings health care directly into schools. Students can access primary care, mental health care, case management, dental care, and nutrition education right at school. This reduces many barriers to care, including transportation challenges and a lack of primary care doctors. The Early Act Reauthorization H.R. 4541 led by Representative Wasserman Schultz addresses breast cancer in women under 50. About 16% of all new breast cancer cases occur in women younger than 50, where it is likely to be found at a later stage and even more aggressive and harder to treat. This program supports CDC-led education and outreach to close detection gaps, empower women to take early action, and ultimately save lives. We're also marking up the Act for ALS Act. Last month, we heard from the co-founders of IMLS, Brian Wallach and Sandra Abrayev on the importance of this law to patients, caregivers, and researchers, especially for advancing scientific understanding of ALS, another rare neurodegenerative disease. As we work towards reauthorization, We hope to address some of the concerns raised by the GAO report, including ensuring that the FDA has the funds to operate the rare neurodegenerative disease grant program. We are also considering the destruction of the Hazardous Imports Act, which would provide the FDA with important authorities to protect Americans from harmful products. This bill would grant the FDA the authority to require importers to destroy products that pose a significant public health concern, preventing them from being shipped to another port of entry. And these products have included food contaminated with salmonella, listeria, and carcinogenic unapproved animal drugs, as well as misbranded medical devices. It also includes illegal e-cigarette products that are flooding the market from places like China. Because we need to make sure that Americans are not harmed by purchasing these products and this authority will help prevent that. So we're looking into several other reauthorized public health programs to build upon and continue their success and I look forward to advancing these important bills to the full committee and I yield back the balance of my time, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 1714.043,
+   "end": 1729.01,
+   "text": "The gentleman yields back the remainder of his time. The Chair reminds members that pursuant to the committee rules, all members' opening statements will be made a part of the record. Are there any further opening statements for today? recognizing Dr. Ruiz for three minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 1729.15,
+   "end": 1873.17,
+   "text": "Thank you Mr. Chairman. I echo what the ranking member has just said regarding dealing with these important bills but not addressing the overall crisis of the cuts to Medicaid and nutritional support and all the cuts to staffing and the agencies within HHS that are responsible to making sure that we keep a healthy community. I do wanna say, though, that as an emergency physician, I've treated patients of all ages with various health conditions. I represent a rural underserved, medically underserved community, and so I've seen firsthand the needs of kids, the needs of people who go without healthcare, and they need it. I've seen patients show up in hospitals with advanced illnesses because they couldn't afford to go to the doctor sooner, or they tried, but there was no availability to get them in. So for our kids, it is especially critical to get timely and regular checkups to support healthy growth and development. That is why the school-based health center program is so important. In communities where kids might otherwise not have access to medical care, they can receive primary care, behavioral health services, and preventive screenings right at school. According to the National Association of Community Health Centers, community health centers serve 18% of all kids in my state. in California, but there's still insufficient access to primary care with nearly 30% of California's children and teens not getting a preventative checkup. Investing in school-based care is essential to closing this gap, and that's why I would like to express my support for the H.R. 8209, one of the bills considered today, the School-Based Health Centers Reauthorization Act that was introduced where my colleagues, Reps Tonko and Balderson, This program is instrumental in promoting healthy kids and healthy communities. They're a good location because, you know, the communities live around the schools, and if you can put FQHC's community health centers in schools to take care of kids, then oftentimes they're also able to take care of their parents or their grandparents. when they go and they pick up the kids with an appointment. So I support this. This is one very strong vehicle. It works. I've seen it in my district. I've seen it in the school districts and where I serve, and so I urge my colleagues to support and move HR 8209 in a bipartisan manner, and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 1873.77,
+   "end": 1894.427,
+   "text": "Jim, it was back. Are there any other members wishing to do an opening statement? Going, going, gone. All right. That said, we will now move to calling up bills and the Chair will call up H.R. 4348 and ask the Clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 1896.028,
+   "end": 1905.735,
+   "text": "H.R. 4348, a bill to reauthorize the Kay Hagen-Tick Act and for other purposes be enacted by the Senate and House of Representatives of the United States of America."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 1906.456,
+   "end": 2035.481,
+   "text": "Without objection, the first reading of the bill will be dispensed with and the bill will be open for amendments at any point so ordered. I now recognize myself for time on the Kay Hagan Tick Act. H.R. 4348 reauthorizes the Kay Hagan Tick Act, a landmark piece of legislation which developed a national strategy for vector-borne diseases, which in this bill you can read as a tick-borne disease. diseases like Lyme. Representative Chris Smith from New Jersey is the champion of this legislation and has been for years. He's done great work, and I'm glad we're continuing to move this bill. The bill is named after Senator Kay Hagan, who passed away from complications of the tick-borne virus called Powassan. This bill will continue building on the foundation that was created when the authorization of the bill was first passed in 2019. There are three critical components of this bill that will be reauthorized under the bill. First, it would require HHS to continue their public health strategy and working group to prevent and control tick-borne illnesses. Second, it would reauthorize the Regional Centers of Excellence for another five years. Third, it would continue the CDC grants awarded to certain entities to improve their efforts to combat and collect data on tick-borne illnesses. Tick-borne illnesses are spreading quickly in our country, and these diseases can have devastating impacts on people's lives. Virginia is one of the top states for Lyme disease, with Southwest Virginia having some of the highest rates of Lyme and other tick-borne illnesses. I live with one of those diseases called alpha-gal syndrome, which is from the Lone Star tick. It causes an allergic condition triggered by a sugar molecule called alpha-gal, which is found in most mammals but not in humans. There are many tick-borne illnesses and we have only scratched the surface in understanding these diseases. And with that, I yield back and I hope everybody will support the bill. Madam Vice Chair, excuse me, Ranking Member."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 2035.901,
+   "end": 2037.922,
+   "text": "Thank you. I move to strike the last word."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2040.191,
+   "end": 2043.114,
+   "text": "The gentlelady is recognized to speak on the bill."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 2043.374,
+   "end": 2115.17,
+   "text": "So, Mr. Chairman, as you accurately pointed out, Lyme is no longer a disease of just the Northeast United States, and also it's not the only tick-borne disease. Rising cases and geographical creep of tick-borne disease mean that health departments and providers across the country, even in my western state of Colorado, are facing this growing threat. The CDC plays an essential role in supporting prevention, diagnosis, and treatment of rising cases of Lyme and other tick-borne diseases. This bill gives CDC the continuing authority and the resources it needs to improve public awareness and patient care, including through the National Public Health Strategy to combat tick-borne diseases. The whole-of-government approach is a lesser-known product of the 21st Century Cures Act, which Fred Upton and I passed those years ago, and it has been integral in expanding research, improving diagnostics, and coordinating efforts across federal agencies. We have a lot of work to do in Lyme and other tick-borne diseases, and so it's really great that we're not letting it lapse. I urge support for this bill, and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2116.09,
+   "end": 2126.304,
+   "text": "General yields, the gentlelady yields back. Anyone else wishing to speak on the Kaye Hagan Tick Act? I recognize the gentlelady from Washington, Dr. Schreier."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2129.385,
+   "end": 2228.807,
+   "text": "Thank you, Mr. Chairman. I'm really happy that our committee is advancing reauthorization of this Kaye Hagan Tick Act, which improves research, prevention, diagnostics, and treatment for tick-borne diseases. Up until a few years ago, it was incredibly rare to see ticks just like ranking member to get just talked about, in my home state of Washington, so we're going even further west now, or really anywhere in the Pacific Northwest for that matter. However, due to warmer winters and climate change, we are seeing ticks expand their habitats and survive in places they hadn't before, just like we're seeing mosquitoes with mosquito-borne illnesses survive in areas where they had never before and now coming into the United States. We're even getting ticks in parts of Washington in areas like the Issaquah Alps and the Olympic Peninsula, the numbers speak for themselves in new cases of Americans with tick-borne disease have multiplied over the past 15 years. And since 1982, there's been a 25-fold increase. And that comes despite the challenge of testing for Lyme disease, where there's a high number of false negatives with blood tests at the beginning, and it's mostly clinical diagnosis. because the test for antibodies. So this bill will ensure we have the public health workforce equipped and ready to prevent and treat tick bites, that we have better testing, better funding for local and state health departments to make sure we're catching these and able to treat them. So I support this bill and urge my colleagues to also vote yes so that Americans will not have to deal with this threat. I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2229.427,
+   "end": 2257.2,
+   "text": "Channel 8 yields back. Anyone else wishing to speak? Seeing none, the question now occurs on forwarding H.R. 4348 to the full committee. All those in favor say aye. Opposed, no. The ayes have it. The bill is agreed to and forwarded to the full committee. All right, now we'll call up 4541. House Resolution 4541. Would the clerk please report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2258.899,
+   "end": 2283.5,
+   "text": "H.R. 4541 a bill to reauthorize the young women's breast health education and awareness requires learning young act of 2009 be it enacted by the senate and house of representatives of the united states of america and without objection the first reading of the bill will be dispensed with and the bill will be open for amendment at any point seeing no objection so ordered does anyone wish to be recognized on the bill"
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2290.433,
+   "end": 2317.522,
+   "text": "All right, seeing none, it's a good bill. It's one that we have bipartisan support for and I hope that all the members will support it. Anyone else wishing to speak on the bill? Seeing none, the question now occurs on forwarding HR4541 to the full committee. All those in favor say aye. Aye. Those opposed, no. The ayes have it and the bill is agreed to and forwarded to the full committee. I now call up HR3747."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2320.721,
+   "end": 2342.066,
+   "text": "and ask the clerk to report. H.R. 3747, a bill to amend the Public Health Service Act to reauthorize the Project ECHO grant program to establish grants under such program to disseminate knowledge and build capacity to address Alzheimer's disease and other dementias and for other purposes, be it enacted by the Senate and House of Representatives."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2342.086,
+   "end": 2384.648,
+   "text": "Without objection, the first reading of the bill will be dispensed with. Any objection? Hearing none, the bill will be open for amendment at any point so ordered. Does anyone seek recognition on this bill? All right, seeing no one at this moment wishing to speak on 3-4, excuse me, 3-7-4-7, I will advise the subcommittee that it's a good bill, it has bipartisan support. And there's an Ains, okay. Mr. Balderson, do you have an Ains? That would be an amendment nature substitute for those watching at home."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2385.028,
+   "end": 2385.228,
+   "text": "Yes."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2385.688,
+   "end": 2388.149,
+   "text": "Would the gentleman please call up his amendment."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 2388.65,
+   "end": 2397.033,
+   "text": "Thank you, Mr. Chairman. I have an amendment at the desk with the file name H3747 SCR Ames 01."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2401.635,
+   "end": 2417.926,
+   "text": "Clerk report please. Amendment nature of a substitute to HR 3747 offered by Mr. Balderson of Ohio. strike all after the enacting clause and insert the following section one short title."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2417.986,
+   "end": 2428.153,
+   "text": "The reading of the aims will be dispensed with without objection so ordered and the gentleman from Ohio Mr. Balderson is now recognized for five minutes to speak on the aims."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 2429.123,
+   "end": 2542.653,
+   "text": "Thank you, Mr. Chairman, for holding this markup today and moving this bill forward. Today, more than 7 million Americans, including more than 236,000 Ohioans, are living with Alzheimer's disease. As these numbers continue to rise, we need stronger provider training and better access to community-based dementia care so families can get answers sooner and connect to care earlier. The ADAPT Act helps give primary care providers the resources they need to help families get that diagnosis sooner. In rural communities, access to specialists is often limited. And for many families, their primary care provider is the first and sometimes only point of contact when cognitive decline begins to appear. Yet, too many frontline providers report they do not have the training tools or support they need to confidently identify and manage dementia-related conditions. As a result, far too many Americans are diagnosed later than they should be, after valuable time for treatment and planning has already been lost. The ADAPT Act helps address that gap by strengthening and reauthorizing the Project ECHO program, a technology-enabled training model that connects frontline providers in rural and underserved communities with specialists through virtual mentoring and education networks. This approach gives frontline providers practical training they can apply directly in their communities. The goal is simple. Patients and families need answers sooner. As new Alzheimer's treatments continue to emerge, we need a healthcare workforce prepared to identify and manage these conditions earlier. I'm proud to lead this bipartisan effort because most of us know someone who has been faced this disease and understand how difficult it can be for patients and families. Strengthening the healthcare workforce and improving access to dementia care are priorities we should all be able to support. I urge my colleagues on both sides of the aisle to support this bill. Thank you, Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2543.448,
+   "end": 2550.994,
+   "text": "The gentleman yields back. Anyone else wishing to discuss the amendment, the nature of a substitute? Recognize the gentlelady from California, Ms. Baragon."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "low",
+   "start": 2551.675,
+   "end": 2725.677,
+   "text": "Thank you, Mr. Chairman. I'm going to strike the last word. I want to also thank the gentleman for his comments in leading on this, the gentleman from Ohio. While I support this AINs, I am disappointed that it removes the targeted funding for Alzheimer's disease and related dementias that was included in the original bill. This specific allocation is critical for many reasons. Over 7 million Americans currently live with Alzheimer's disease, and by 2050, the number of people is projected to increase to nearly 13 million Americans. In 2026, Alzheimer's and other dementias will cost the nation $409 billion, and by 2050, these costs could rise to nearly $1 trillion. Nearly 13 million Americans provide unpaid care for people with Alzheimer's, valued at more than $446 billion. These are costs to our healthcare system, to the economy, and most importantly, it costs lives. As a caregiver for my mother who has Alzheimer's, I understand what's at stake, especially what a timely and accurate diagnosis can mean for families. Too often individuals are diagnosed late or not at all. Primary care providers are usually the first place families turn to Yet many of these providers report that they don't feel fully prepared to diagnose or manage dementia. 69% receive little to no dementia training in medical school, and 39% are not confident enough to make a diagnosis. Now I remember the time when I took my mother to a doctor. I thought I saw early signs of her dementia or Alzheimer's. I went and asked a doctor to say, hey, can she be assessed? Can somebody see if there's something that I can do? What advice do you have? And I remember being sent with her to somebody who asked her, do you know how you got dressed this morning? And proceeded to ask questions that she clearly could still answer. And we walked away with the advice of eat a larger Mediterranean diet. It just goes to show you that we didn't get the advice that we should have gotten, whether it was to do more puzzles, whether it was to be more active with your brain, whatever it is that wasn't given. And I think that's a disservice. And that's why I joined Representative Balderson to co-lead the ADAPT Act, which would continue access to more specialized education for our primary care providers. Investment in research has led to innovative diagnostic tools and treatment, but this means very little to patients and their families if our primary care workforce is not prepared to use them. I urge my colleagues to support this aims, but I hope we can continue to work on dedicated funding. Americans who face this devastating disease should not have to go longer without answers or support because the health care system was not prepared to meet them where they are. Thank you, and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2726.778,
+   "end": 2736.304,
+   "text": "The gentlelady yields back. I now recognize the gentleman from Pennsylvania, Dr. Joyce, for his time and five minutes to discuss the amendment and the nature of his substitute."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 2737.075,
+   "end": 2823.298,
+   "text": "Thank you, Mr. Chairman. I would like to offer my support for an important bill, HR 3737. 3747, the Accelerating Access to dementia and Alzheimer's Providing Training Act. This bill reauthorizes grant programs that enable specialists to collaborate with and support the so necessary support the primary care physicians need, as they are the primary individuals who diagnose and treat patients with Alzheimer's disease. We all know our population is aging and primary care doctors need to be equipped to care for more patients with these devastating diseases. Programs like Project ECHO that are supported by these grants can help to make sure that especially in rural areas where access to specialists is often limited, rural patients can have access to the doctors with the knowledge to offer the care that they need and the care that they deserve. In addition, these grant programs also reduce the need for unnecessary referrals and hospitalizations, which are costly and burdensome to patients, as they are forced to travel far from their homes. This bill will greatly expand the capabilities of rural health care and allow the early diagnosis for those with Alzheimer's and other forms of dementia. I had urged all my colleagues to support the AINs and the underlying bill. Thank you, Mr. Chair, and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2823.846,
+   "end": 2838.397,
+   "text": "Gentlemen yields back. Is there anyone else wishing to speak to the amendment nature of substitute? All right. If there's no further discussion the vote occurs on the amendment in the nature of a substitute. All those in favor signify signify by saying aye."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 2839.198,
+   "end": 2839.358,
+   "text": "Aye."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2839.798,
+   "end": 2860.338,
+   "text": "All those opposed nay. The ayes have it and the amendment is agreed to. All right. Any further discussion on forwarding HR 3747 to the full committee? Seeing none, all those in favor say aye."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 2860.898,
+   "end": 2861.038,
+   "text": "Aye."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2862.079,
+   "end": 2876.326,
+   "text": "Those opposed, no. The aye has it and the bill is agreed to and forwarded to the full committee. I now call up HR 8209 and ask the clerk to report it."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2877.907,
+   "end": 2887.611,
+   "text": "HR 8209. A bill to amend the Public Health Service Act to reauthorize the school-based health centers program. Thank you."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2887.751,
+   "end": 2905.165,
+   "text": "Without objection, the first reading of the bill shall be dispensed with and the bill be open for amendment at any point. Any objection? Seeing none, so ordered. Does anyone wish to be recognized on the bill? Recognize the gentleman from Ohio, Mr. Balderson for five minutes to speak on the bill."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 2906.095,
+   "end": 3035.403,
+   "text": "Thank you, Mr. Chairman. I move to strike the last word and speak in support of the bill. First, I'd like to thank my colleague from New York, Congressman Tonko, for his leadership on this legislation and working with me to reauthorize the School-Based Health Centers grant program. School-Based Health Centers help students access a broad range of age-appropriate health care services in a convenient, familiar, and trusted setting. These centers primarily serve underserved communities and play an important role in delivering primary care to children and adolescents, including preventative services, dental screenings, and mental health support. Today, more than 2,500 school-based health centers serve over 6.3 K-12 students nationwide, helping connect families to care in a setting where students already spend much of their day. Across my district in Ohio, families face real barriers to care from provider shortages and long travel distances to transportation issues and limited access to pediatric or behavioral health services. School-based health centers help close some of those gaps by bringing preventive and primary care services directly into the community environment that students rely on every day. We also cannot ignore the growing need for youth mental health services. Schools continue to see increased demand for counseling, behavioral health support, and early intervention services. School-based health centers can help connect students to care earlier and in a more coordinated way while still working alongside parents, local providers, and school personnel. Importantly, these centers operate within clear guardrails under federal law, including parental consent requirements, patient privacy protections, coordination with community providers, and compliance with state and local laws. This bill helps ensure students are healthy enough to learn, attend class consistently, and succeed in life. It also supports local communities and gives schools additional tools to support students' health needs in a practical, accessible way. I believe this legislation will help strengthen access to care for students and families in communities across the country, and I encourage my colleagues to support the bill. Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3035.503,
+   "end": 3045.067,
+   "text": "Thank you. The gentleman yields back. Anyone else wishing to speak on the bill? Recognize the gentlelady from Washington, Dr. Schrier, for five minutes."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3047.532,
+   "end": 3131.662,
+   "text": "Well, first, thank you, Mr. Chairman. I'd like to thank Representative Balderson, Representative Tonko for supporting this bill, introducing this bill, and I'm really glad the committee is taking this up today. As a pediatrician, I've seen kids miss out on both wellness and sick care simply because they didn't have a reliable way to get to a clinic. School-based health centers help eliminate these hurdles by bringing that high quality care directly to where kids are. In my home state of Washington, we have over 70 school-based health centers that have provided nearly 17,000 visits to our state's children. And the advantages of these clinics are clear. When care is accessible for kids, we see higher vaccination rates, better diabetes management, access to dental care, counseling, and early identification of illness outbreaks that might otherwise go unnoticed. We also see better academic performance for kids because they stay in school, so they have higher class attendance, higher GPAs, and fewer disciplinary incidents. So I support this bill because it provides a long-term stability necessary for millions of students who rely on these centers. We cannot expect students to focus on their futures or their academics if they are struggling with untreated physical or mental health challenges. So I urge my colleagues to support this bill to make sure every child gets the care they need. Thank you, yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3132.582,
+   "end": 3200.336,
+   "text": "Generally yields back. Anyone else wishing to speak on the bill? All right. Seeing no further discussion on the bill, the question now occurs on forwarding H, excuse me, H.R. 8209 to the full committee. All those in favor say aye. Aye. Those opposed, no. The ayes have it. The bill is agreed to and forwarded to the full committee. Chair will now call up House Resolution 5160 and ask the clerk to report. HR 5160 a bill to reauthorize the stem cell therapeutic and research act of 2005 and for other purposes be enacted by the senate and house of representatives of the united states of america all right and without objection the first reading of the bill is dispensed with and the bill will be open for amendment at any point any objection seeing none so ordered does anyone seek to be recognized on the bill Recognize the gentleman from Florida, Mr. Bill Arrakis, for five minutes to speak on the bill."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_09",
+   "confidence": "medium",
+   "start": 3201.197,
+   "end": 3331.034,
+   "text": "Thank you very much. I appreciate it, Mr. Chairman. Every year, thousands of Americans are diagnosed with devastating diseases such as leukemia, lymphoma, sickle cell disease and other inherited immune system disorders. For many of these patients, a bone marrow or cord blood transplant can provide a critical treatment option and, in some cases, a path toward long recovery. Finding a compatible donor, however, is often incredibly difficult, particularly for those who do not have a matching donor within their own family. The C.W. Bill Young Cell Transplantation Program helps make these life-saving transplants possible by coordinating donor matching, transplant resources, and patient support through a single national system. The National Cord Blood Inventory complements that work by supporting the collection and preservation of high quality umbilical cord blood units that can be used for transplantation and research. Cord blood and adult stem cell treatments have already helped tens of thousands of patients including children with rare genetic and immune disorders who otherwise may have had very little treatment options. This legislation continues federal support for these proven programs, strengthens the national transplant infrastructure, and helps ensure patients can continue accessing life-saving transplant options. I'm proud to join Representatives Smith, Matsui, Pingree, Tenney, and Mfume in introducing this bipartisan legislation, and I want to thank all that participated Again, the late great Chairman Bill Young actually sponsored this, initially sponsored this legislation. So we'll do this in his memory as well. Thank you very much and I yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3331.094,
+   "end": 3358.346,
+   "text": "Chairman yields back. Anyone else wishing to speak on the bill? All right, seeing none. The question now occurs on forwarding H.R. 5160 to the full committee. All those in favor say aye. Aye. Those opposed, no. The ayes have it and the bills agreed to and forwarded to the full committee. Chair now calls up H.R. 8205 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3360.627,
+   "end": 3371.37,
+   "text": "H.R. 8205 a bill to amend the accelerating access to critical therapies for ALS act to reauthorize the provisions of such acts through fiscal year 2031 and for other purposes."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3372.57,
+   "end": 3390.287,
+   "text": "And without objection the first reading the bill is dispensed with and the bill will be open for amendment at any point. Without objection, so ordered. Does anyone seek to be recognized on the bill to speak to the bill? Recognize the gentleman from Florida, Mr. Bilirakis, for five minutes to speak on the bill."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_09",
+   "confidence": "medium",
+   "start": 3390.487,
+   "end": 3500.666,
+   "text": "Thank you, Mr. Chairman. I appreciate it. ALS is a devastating disease that gradually takes away a person's ability to move, speak, eat, and breathe, and today there is still no cure. For many families, time is the greatest challenge. Patients living with ALS cannot afford to wait through years of, again, slow research and regulatory timelines. Congress recognized the reality when it passed ACT for ALS in 2021. The goal was to accelerate research, improve coordination, and expand access to promising investigational therapies. Since then, the program has helped strengthen collaboration between researchers, regulators, manufacturers, and patient advocates working to better understand and treat ALS. HR 8205 continues that work by extending these programs through 2031, so critical research and access efforts can continue without interruption. The bill also strengthens oversight by requiring updated FDA action plans, additional reporting, and closer review of clinical trial progress. Importantly, this legislation recognizes that advances made in ALS research may also help patients living with other rare neurodegenerative diseases. While there is still much work ahead, continuing to support research, innovation, and access to promising therapies offers hope to patients and families confronting these devastating diseases every day. So I'm proud to co-sponsor this bill and urge my colleagues to support. Thank you very much, and I yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3500.746,
+   "end": 3528.569,
+   "text": "The gentleman yields back. Anyone else wishing to speak on the bill? Seeing none, the question now occurs on forwarding H.R. 8205 to the full committee. All those in favor say aye. Aye. Those opposed, no. The ayes have it and the bill is agreed to and forwarded to the full committee. And I'm going to try to get one more in before we go to vote. So I will call up H.R. 2715 and ask the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3530.35,
+   "end": 3543.152,
+   "text": "H.R. 2715, a bill to amend the federal Food, Drug, and Cosmetic Act. to extend the destruction authority of the Secretary of Health and Human Services to articles that present a significant public health concern and for other purposes."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3543.512,
+   "end": 3562.162,
+   "text": "And without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. Seeing no objection, so ordered. And I understand we have an amendment of the nature substitute on this one. Mr. Carter, the gentleman is recognized to call up his amendment in the nature of a substitute."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3562.182,
+   "end": 3574.173,
+   "text": "Thank you, Mr. Chairman. I thank the committee for considering my bipartisan bill with my Louisiana colleague, Representative Clay Higgins, H.R. 2715, the Destruction of Hazardous Imports Act."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3575.144,
+   "end": 3579.686,
+   "text": "All right, do you want to call that up? Yes. Would the clerk please call up the amendment of the nature substitute?"
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3580.326,
+   "end": 3584.767,
+   "text": "Amendment of the nature of a substitute to HR 2715 offered by Mr. Carter of Louisiana."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3585.688,
+   "end": 3592.37,
+   "text": "All right, and Mr. Carter is now recognized for five minutes to discuss his amendment of the nature of a substitute."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3592.53,
+   "end": 3776.956,
+   "text": "Thank you, Mr. Chairman. This bill authorizes Food and Drug Administration to require an importer to destroy This bill authorizes the Food and Drug Administration required importer to destroy an FDA-regulated product refused entry into the U.S. because it poses significant public health concerns at the importer's expense. This bill also prohibits the unauthorized movement of any article designated for destruction by the FDA. This amendment, in the nature of a substitute, includes technical assistance edits from the FDA to clarify the process for ordering and destruction of hazardous shipments, including a due process provision along the owner of the articles subject to destruction to appeal. It also allows the federal government additional time to finalize regulations related to this legislation. I'd like to thank the FDA for its partnership in crafting these amendments. Our legislative hearing in March We heard from expert witnesses about the need for these reforms. Under current law, foreign exporters can ship contaminated or counterfeit products to the U.S., knowing they can withdraw the shipment if flagged by the FDA and try to simply enter at a different port, a process known as port shopping. Some imported foods, especially seafood, have been found to be contaminated with carcinogenic drugs, pesticides and other harmful impurities. This loophole puts American consumers at risk and undermines our food safety system. The problem extends beyond food. There has been a rise in exports of dangerous vape devices, e-liquids containing banned substances and excessive nicotine, as well as counterfeit drugs like GLP-1s. This threat is real and is documented. Exporters, especially Chinese exporters, have been caught resubmitting rejected shipments at different ports. This bill closes that loophole, creating a real deterrent for exporters who currently face little consequence for their ill deeds. Providing this authority has been a bipartisan priority for both the Biden and Trump administrations. The Trump administration's FDA FDA asked for this authority in its last legislative priority report. Granting the FDA these authorities has been supported for a broad group of industry organizations, including the Southern Shrimp Alliance, Louisiana Farm Bureau Federation, the Partnership for Safe Medicines, the National Association of State-Controlled Substance Authorities, and the National Consumer League, among many others. Mr. Chairman, I thank you and I urge this committee to adopt this amendment and pass this critical legislation."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3778.057,
+   "end": 3838.248,
+   "text": "Thank the gentleman for yielding back. Does anyone else wish to discuss the amendment the nature of a substitute? Seeing none, if there's no further discussion, the vote occurs on the amendment. All those in favor shall signify by saying aye. Aye. All those opposed, no. The ayes have it and the amendment the nature of a substitute is agreed to. The question now is on forwarding HR 2715 as amended to the full committee. All those in favor say aye. Opposed no. The ayes have it and the bill is agreed to and forwarded to the full committee. That said we have two more bills that we are probably going to have to recess now to go vote. We have five votes in the vote series. We will come back and do the remaining two bills. Oh, three, okay. Yep, you're right. I've only got two. All right, we'll get the three bills remaining done when we get back."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 7732.395,
+   "end": 7794.724,
+   "text": "Yeah. Yeah. Yeah. Yeah. Yeah."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7830.386,
+   "end": 7841.334,
+   "text": "Subcommittee will come back to order. We appreciate everybody's patience while we went off to vote on matters of the day. The chair would now call up H.R. 2821 and ask the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 7842.775,
+   "end": 7853.642,
+   "text": "H.R. 2821, a bill to require the Secretary of Health and Human Services, acting through the Commissioner of Food, Drugs, to publish a final rule relating to non-clinical testing methods."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7854.763,
+   "end": 7881.215,
+   "text": "and without objection the first reading of the bill is dispensed with and the bill will be open for amendment at any point without objection so ordered does anyone seek to be recognized on the bill gentleman from georgia mr carter is recognized to speak on the bill for five minutes mr chairman i move strike last word many of our families would feel incomplete without pets and animals that bring unconditional love to our lives"
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_10",
+   "confidence": "medium",
+   "start": 7882.397,
+   "end": 7979.387,
+   "text": "However, there are millions of animals in our country that are forced into inhumane testing for pharmaceutical development. Yet every year, millions of animals are still subjected to inhumane testing and development of pharmaceuticals. As policymakers, we have a responsibility to protect those who cannot protect themselves. That includes ensuring we embrace modern scientific innovation that can reduce unnecessary animal suffering while advancing medical progress. That is why in 2022, I was proud to help lead passage of the FDA Modernization Act 2.0, which for the first time allowed drug developers to use modern, animal-free testing methods as alternatives to traditional animal testing. Congress made its intent clear. We wanted to reduce outdated testing requirements and encourage more effective, humane, and innovative approaches to drug development. Unfortunately, the Biden administration failed to fully implement that law, limiting its effectiveness and leaving too many animals still at risk. That is why I introduced the FDA Modernization Act 3.0. This legislation ensures that the FDA finally carries out the will of Congress and the American people by fully embracing modern alternatives to animal testing. This bill will help reduce and replace the use of animals in nonclinical research while also improving the efficiency of the drug development process and helping bring life-saving treatments to patients faster. This is common sense, bipartisan step forward for science, for innovation, and for animal welfare. I urge my colleagues to support the FDA Modernization Act 3.0 and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7981.383,
+   "end": 7998.355,
+   "text": "The gentleman yields back. Is there any other discussion on HR 2821? We'll give Mr. Carter just a minute. He wants to speak on it, so we'll give him a minute to get set up."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8004.2,
+   "end": 8006.221,
+   "text": "Thank you, Mr. Chairman. I move to strike the last word."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8006.601,
+   "end": 8008.583,
+   "text": "The gentleman is recognized to speak on the measure."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8009.0,
+   "end": 8074.174,
+   "text": "I'm proud to speak in support of H.R. 2821, the FDA Modernization Act 3.0, introduced by Representative Buddy Carter, which I'm proud to co-lead with a bipartisan coalition of colleagues, Representative Barragan, Buchanan, DeLorean, and Harshberger. Over three years ago, the FDA Modernization Act 2.0 was signed into law, allowing the FDA to approve human drugs without requiring animal testing through modern, often more effective alternatives. However, since then, the FDA has not issued updated regulations to phase out animal testing. This legislation would force require the FDA to take those steps to modernize and transfer drug development for the 21st century and accelerating safer, more humane, more effective medical breakthroughs. Overall, it's a win for patients. It's a win for innovation. It's a win for animal welfare. I ask all my colleagues to join us in supporting this measure and voting yes. Mr. Chairman, I yield."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8077.955,
+   "end": 8104.242,
+   "text": "Gentlemen yielded. Any further discussion on the measure? Seeing none, the question now occurs on forwarding HR 2821 to the full committee. All those in favor say aye. Aye. Those opposed, no. The ayes have it and the bill is agreed to and forwarded to the full committee. Chair now calls up H.R. 5347 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 8106.744,
+   "end": 8118.53,
+   "text": "H.R. 5347, a bill to amend Title 18 of the Social Security Act to ensure the availability of appropriate collection types for quality reporting under the Medicare Shared Savings Program and for other purposes."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8120.251,
+   "end": 8142.812,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. Any objection? Seeing none, so ordered. Does anyone wish to be recognized to speak on the bill? Seeing none, is there an amendment in nature of a substitute? And I believe there is, and I have an amendment at the clerk's desk."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 8143.953,
+   "end": 8156.516,
+   "text": "If the clerk could call the amendment up. Amendment in the nature of a substitute to H.R. 5347 offered by Mr. Griffith of Virginia. Strike all after the enacting clause and insert the following."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8157.026,
+   "end": 8341.456,
+   "text": "And without objection, the reading of the amendment is dispensed with, and I am recognized for five minutes in support of the amendment in the nature of substitute. This amendment in the nature of substitute is a good one that I offer my support for, and it is the Health Care Efficiency through Flexibility Act, which was introduced by Congressman Vern Buchanan. and of which Congressman Dan Crenshaw, a member of the Energy and Commerce Committee, is an original co-sponsor. This legislation would reduce red tape for physicians and other health care providers as they transition to value-based models of care like the Medicare Shared Savings Program. H.R. 5347 would require the Secretary to maintain the availability of certain collection types for Accountable Care Organizations, or ACOs. quality reporting under the Medicare Shared Savings Program, including electronical clinical quality measures, merit-based incentive payment system, or MIPS, clinical quality measures, and Medicare clinical quality measures. The bill would also exempt ACOs from certain data submission requirements when a participant within the ACO is unable to submit quality data through the collection type selected by the ACO for a particular measure. This would only apply when the ACO would otherwise meet the data completeness requirements. These reforms will ease administrative burdens for providers participating in ACOs as providers move towards newer collection types like electronic clinical quality measures and other forms of digital quality measures. These quality measures, which can often be extracted directly from electric health records, offer promise to reduce quality reporting burdens and costs. However, some providers such as smaller physician practices may not use electronic health record systems that are able to produce the files needed to submit these types of measures. The bill will provide an additional runway or additional runways to these providers to help them continue to move toward value-based care management can manage value-based care arrangements like ACOs while limiting the quality reporting burden as these technologies and systems develop. Lastly, this legislation would establish a pilot program at CMS for digital quality measure reporting through which Medicare Shared Savings Program or MSSP ACOs would submit two measures through a digital quality measure collection type. As noted, digital quality measures are a promising way to report quality data and ideally reduce the cost and burden of quality reporting in the longer run. This pilot will help identify challenges that may need to be addressed before these measures are used across MSSP and similar programs. I urge passage of the amendment the nature of substitute and the underlying bill and I yield back. Are there others wishing to speak to the amendment the nature of a substitute? Seeing none, we will move to a vote on the amendment in the nature of a substitute. All those in favor shall signify by saying aye."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 8342.076,
+   "end": 8342.197,
+   "text": "Aye."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8342.557,
+   "end": 8354.206,
+   "text": "Opposed nay. The ayes have it. And now the question occurs on forwarding HR 5347 as amended to the full committee. All those in favor say aye."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 8354.967,
+   "end": 8355.087,
+   "text": "Aye."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8355.207,
+   "end": 8371.092,
+   "text": "Those opposed no. The ayes have it and the bills agreed to and forwarded to the full committee. And now we go to what I believe is our last bill. H.R. 1703 and would call the clerk to report the bill."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 8372.692,
+   "end": 8381.515,
+   "text": "H.R. 1703 a bill to amend title 18 of the social security act to clarify payment rules for manual wheelchairs under part b of the medicare program."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8382.56,
+   "end": 8399.747,
+   "text": "And without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. Any objections? Seeing none, so ordered. Does anyone wish to be recognized on the bill? And does the gentleman from Pennsylvania wish to seek recognition on speaking to the measure?"
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 8400.027,
+   "end": 8403.129,
+   "text": "On the amendment. On an amendment in nature for substitute? Yes, sir."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8403.349,
+   "end": 8406.09,
+   "text": "All right. The gentleman is recognized to call up his amendment."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 8406.639,
+   "end": 8416.002,
+   "text": "Mr. Chair, I have an amendment at the desk with the file name H1703SCAINS-01-XML."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8416.282,
+   "end": 8417.422,
+   "text": "And if the clerk will report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 8418.583,
+   "end": 8423.084,
+   "text": "Amendment in the nature of a substitute to H.R. 1703 offered by Mr. Joyce of Pennsylvania."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8423.944,
+   "end": 8436.299,
+   "text": "And we'll dispense with any further reading of the amendment in the nature of a substitute without objection. So ordered. And now the gentleman from Pennsylvania, Dr. Joyce, is recognized for five minutes to speak to his amendment in the nature of a substitute."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 8436.6,
+   "end": 8599.349,
+   "text": "Thank you, Mr. Chairman. I would like to offer my full-throated support for an important piece of legislation before our subcommittee today that would strengthen patient access to care. H.R. 1703, the Choices for Increased Mobility Act clarifies payment rules for manual wheelchairs under Medicare Part B and will give individuals with disabilities the opportunity to exercise their own choice when it comes to their medical equipment. Specifically, this bill will allow Medicare patients the opportunity to decide whether a titanium or a carbon fiber wheelchair is right for them. Then patients with Medicare Part B have the ability to pay out of pocket for wheelchair upgrades if they so choose. The operative word here being choosing on their own. That choice is part of this legislation. This legislation creates two new wheelchair codes and enables upgrades within an existing code, removing the current obstacles in place and offering the upgraded benefit to end users at no additional cost to CMS. In 2016, the Durable Medical Equipment Medicare Administration contractors issued a policy that severely limited access to titanium and carbon fiber wheelchairs by preventing the billing of the existing code and allowing the beneficiary to cover the difference of the upgrades. As a result, the only way to obtain a titanium or carbon fiber wheelchair is to pay the entire cost out of pocket by the patient wishing to choose that chair. This is cost prohibitive to the many beneficiaries and has detrimental effects on access to titanium and carbon fiber wheelchairs. This not only affects the patient, it affects their families who help them who lift those wheelchairs. It affects their caregivers who push and utilize these heavier wheelchairs. This subcommittee should be encouraging Medicare patients to take full advantage of their healthcare benefits and more important, giving them a say in the choice that will directly impact their quality of life. This bipartisan legislation will remove the barrier that since, unfortunately, 2016, has impeded access to lightweight, durable medical equipment for individuals who live day-to-day with mobility impairments. I would like to thank the co-sponsor of this bill, especially Dr. Kim Schrier of Washington, and urge adoption of the AINs and support for the underlying legislation. Thank you, Mr. Chair, and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8599.987,
+   "end": 8600.888,
+   "text": "The gentleman yields back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 8600.928,
+   "end": 8605.092,
+   "text": "Now recognize... Nope."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8605.272,
+   "end": 8618.524,
+   "text": "The gentlelady says that she's happy with the bill as is and ready to rock and roll. Anybody else wish to be heard on the measure? All right. If no further discussion, the vote occurs on the amendment. All those in favor shall signify by saying aye."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 8619.104,
+   "end": 8619.284,
+   "text": "Aye."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8619.685,
+   "end": 8634.681,
+   "text": "All those opposed, no. Nay. The ayes have it. Amendment nature substitute is adopted. We now go to the underlying or to the measure as a whole. The question now occurs on forwarding HR 1703 as amended to the full committee. All those in favor say aye."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 8635.502,
+   "end": 8635.602,
+   "text": "Aye."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8635.902,
+   "end": 8654.95,
+   "text": "Those opposed, no. The ayes have it and the bills agreed to and forwarded to the full committee. And one last thing before we all leave. Without objection, staff is authorized to make technical and conforming changes to the legislation approved by the committee today. Any objection? Seeing none, so ordered. Without objection, subcommittee is adjourned."
+  }
+ ]
+}

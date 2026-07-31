@@ -1,0 +1,939 @@
+{
+ "key": "house_judiciary_20260722",
+ "title": "Judiciary, 2026-07-22, Delaney Hall ICE detention",
+ "chamber": "house",
+ "committee": "judiciary",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 11,
+ "n_turns": 97,
+ "n_speakers": 9,
+ "unknown_word_share": 0.003,
+ "roster": {
+  "people": [
+   {
+    "name": "Jeff Van Drew",
+    "label": "REP. VAN DREW",
+    "role": "chair",
+    "title": "Subcommittee Chairman",
+    "affiliation": "New Jersey",
+    "evidence": "Chairman Van Drew, Ranking Member Crockett, and members of the subcommittee, thank you for this opportunity to appear in front of you today."
+   },
+   {
+    "name": "Jasmine Crockett",
+    "label": "REP. CROCKETT",
+    "role": "ranking_member",
+    "title": "Subcommittee Ranking Member",
+    "affiliation": "Texas",
+    "evidence": "now I want to recognize my friend, the ranking member, Ms. Crockett, for an opening statement."
+   },
+   {
+    "name": "Jim Jordan",
+    "label": "REP. JORDAN",
+    "role": "member",
+    "title": "Chairman, House Judiciary Committee",
+    "affiliation": "Ohio",
+    "evidence": "I will ask the chairman of the full committee from the gentleman from Ohio ... Committee Chair Jordan, Ranking Member Raskin"
+   },
+   {
+    "name": "Jamie Raskin",
+    "label": "REP. RASKIN",
+    "role": "ranking_member",
+    "title": "Ranking Member, House Judiciary Committee",
+    "affiliation": "Maryland",
+    "evidence": "Chairman Van Drew, Ranking Member Crockett, Committee Chair Jordan, Ranking Member Raskin, members of the subcommittee"
+   },
+   {
+    "name": "Hank Johnson",
+    "label": "REP. JOHNSON",
+    "role": "member",
+    "title": "",
+    "affiliation": "Georgia",
+    "evidence": "Mr. Johnson, the gentleman from Georgia. ... But Hank, you should probably do all that for me"
+   },
+   {
+    "name": "Scott Mikowski",
+    "label": "MR. MIKOWSKI",
+    "role": "witness",
+    "title": "Retired Deputy Director, ICE New York City",
+    "affiliation": "formerly INS/ICE",
+    "evidence": "Mr. Scott Mikowski. Mr. Mikowski is a retired law enforcement officer who served more than 24 years with what was then called the Immigration and Naturalization Service"
+   },
+   {
+    "name": "Art Del Cueto",
+    "label": "MR. DEL CUETO",
+    "role": "witness",
+    "title": "Border Security Advisor",
+    "affiliation": "Federation for American Immigration Reform",
+    "evidence": "My name is Art Del Cueto. I spent my career on the front lines of immigration enforcement"
+   },
+   {
+    "name": "Andrew R. Arthur",
+    "label": "MR. ARTHUR",
+    "role": "witness",
+    "title": "Resident Fellow in Law and Policy",
+    "affiliation": "Center for Immigration Studies",
+    "evidence": "Mr. Andrew R. Arthur. Mr. Arthur is a resident fellow in law and policy at the Center for Immigration Studies."
+   },
+   {
+    "name": "Amol Sinha",
+    "label": "MR. SINHA",
+    "role": "witness",
+    "title": "Executive Director",
+    "affiliation": "ACLU of New Jersey",
+    "evidence": "My name is Amolsin. I lead the ACLU of New Jersey."
+   }
+  ],
+  "presiding": "REP. VAN DREW",
+  "notes": "Reps. LaMonica McIver (NJ-10) and Rob Menendez (NJ-8) were recognized as present in the audience but did not speak, so they are not listed. Diarization split two witnesses across clusters (Del Cueto: SPEAKER_04/05; Arthur: SPEAKER_10/09). Witness surname 'Mikowski' appears variously as Murkowski/McCaskill/Mikalski in the transcript; the chair's introduction supports 'Mikowski'."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. VAN DREW",
+    "confidence": "high",
+    "evidence": "Gavels in ('The subcommittee will come to order without objection'), recognizes himself for an opening statement, yields five minutes to himself, references New Jersey state troopers and his own visit to Delaney Hall \u2014 the presiding chair."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. CROCKETT",
+    "confidence": "high",
+    "evidence": "Second speaker, opens with 'Thank you so much, Mr. Chairman' and delivers the minority opening statement criticizing 'all the white men of the House Judiciary Committee'; questions the ACLU witness about the McIver amicus brief \u2014 the ranking member."
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. JORDAN",
+    "confidence": "high",
+    "evidence": "Member-style five-minute block on sanctuary jurisdictions and detainer notices, 'I've said this in many hearings, I'll continue to say it'; the chair afterward says 'the chairman of the full committee makes a good point.'"
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "REP. RASKIN",
+    "confidence": "high",
+    "evidence": "Recognizes Reps. McIver and Menendez in the audience, cites 8 CFR 287.8 and the January 6 pardons, addresses witnesses by name ('Mr. Del Corte') \u2014 the full-committee ranking member."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "MR. MIKOWSKI",
+    "confidence": "high",
+    "evidence": "Opening testimony: '24 years ... Immigration and Customs Enforcement Legacy Immigration Naturalization Service. I retired as a deputy director in New York City in 2018.'"
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "MR. DEL CUETO",
+    "confidence": "high",
+    "evidence": "Single long turn: 'My name is Art Del Cueto. I spent my career on the front lines of immigration enforcement and also served as a corrections officer in the state of Arizona.'"
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "MR. ARTHUR",
+    "confidence": "high",
+    "evidence": "Opening statement notes he has never been to Delaney Hall, served 'six as a staffer for this committee' and as an immigration judge \u2014 matches the CIS resident fellow's profile; Rep. Johnson later mocks 'a dissertation ... from Mr. Arthur.'"
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "MR. SINHA",
+    "confidence": "high",
+    "evidence": "'My name is Amolsin. I lead the ACLU of New Jersey'; discusses the ACLU amicus brief for Rep. McIver and deaths in ICE custody, and is addressed as 'Mr. Sinha.'"
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "MR. DEL CUETO",
+    "confidence": "medium",
+    "evidence": "Short witness answers about having visited 'various different immigration facilities' and background investigations \u2014 responses to Jordan's and Raskin's direct questions to 'Mr. Del Cueto,' whose only other cluster (SPEAKER_04) is his opening statement alone."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. JOHNSON",
+    "confidence": "high",
+    "evidence": "Five-minute member block questioning Mr. Sinha and Mr. Arthur, 'Just three guys with no personal knowledge. With that, I yield back' \u2014 the Georgia member recognized after the ranking members."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Single 20-second witness answer to Jordan's sanctuary-policy question ('when I started in immigration in the mid-90s'); fits either Mikowski (legacy INS, started ~1994) or Arthur (former INS attorney), so not attributable with confidence."
+   }
+  ],
+  "notes": "SPEAKER_04 and SPEAKER_05 are both Art Del Cueto \u2014 SPEAKER_04 is his uninterrupted opening statement and SPEAKER_05 his many short Q&A responses. SPEAKER_09 is a one-turn witness fragment, most likely a split from Mikowski (SPEAKER_02) or Arthur (SPEAKER_10), but the excerpt does not distinguish them. SPEAKER_01 (Johnson) contains a brief bleed of the chair's transitional words ('Thank you, Mr. Johnson') and some witness answers quoted back within his turn."
+ },
+ "turns": [
+  {
+   "speaker": "REP. VAN DREW",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 971.896,
+   "end": 993.94,
+   "text": "The subcommittee will come to order without objection. The chair is authorized to declare a recess at any time. Welcome everyone today. Welcome to our hearing on Delaney Hall. We are now going to pledge allegiance to the flag and we will continue to stand for a moment of silence for our fallen service members. Please rise."
+  },
+  {
+   "speaker": "REP. CROCKETT",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 1005.994,
+   "end": 1008.08,
+   "text": "indivisible with liberty and justice."
+  },
+  {
+   "speaker": "REP. VAN DREW",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1031.362,
+   "end": 1596.735,
+   "text": "Now I recognize myself for an opening statement. I want to thank all the witnesses for being here. It's always a labor of love and I know it takes time to get here, time to be here, time to get back, so we do appreciate all of you. We're here today because of a narrative that has been told over and over and over again for weeks. The narrative is that Delaney Hall, and by extension all of these detention centers, are places of cruelty. It's just not true. that the people working there are starving, the detainees are hurting, they are being denied medical care, and they're being abused. I want to be very direct about this story. It's false. It's not true. It's not accurate. And the people telling it know it's false. They have seen the same things that I have seen. I can tell you because I've seen them with my own eyes. I walked the facility. I met with the staff, not just the routine zipping out. We were there a long time. And what I saw goes against all the narratives that you hear and that the Democrats have tried to say about this facility. Detainees there are served three meals a day and are evaluated by certified dieticians. I'm just going to go through the list. They have access to medical, dental, and mental health care. And if it's something more they can deal with, they have cooperative agreements with local hospitals. They get 24-hour emergency care whenever and wherever it's needed. And, you know, I'm a dentist, so I got a chance to talk to the dentist. I'm sorry, the physician, the dentist I did not get a chance to speak with. Just as an aside, you know, there's this sense that, oh, they're not getting good medical care. He went into, and he can't show me private files, obviously, that's, you know, classified information between a physician and his patient. but told me about the people who had diabetes and never knew it, told me about individuals who had never been to a doctor before in their life and finally receiving medical care, people with high blood pressure, people with a variety of issues and illnesses that were receiving medications and prescriptions for them for the first time ever in their life. The Department of Homeland Security has said plainly that ICE holds these facilities to higher standards than on most American prisons, and that's what I saw. And I have to tell you, again, in my former life as a state senator, I was chairman of the Prison Gang Task Force, went into every facility in the state of New Jersey. Every one of them. The good, the bad, and the ugly. And let me tell you, they wish that those facilities look like this facility does, because this facility was for an ICER. I originally went hoping it was as good as that, at least. It is far better. When members of this very body toured the facility, one of our Democratic colleagues, she doesn't want to say it now, but when they were in there, looked and said, In her words, it's a quote, gee, things aren't bad. That's all I'll say. State health inspectors went into the kitchen and found the sanitation and physical condition satisfactory, free of any sign of vermin. This is the state of New Jersey state health inspectors. Very blue state, very democratic state, sent their health inspectors in from the governor's office, and they said everything was good. That's not what they had to say about New Jersey prisons, by the way. Despite all of it, weeks of false claims being made by Democrats have drawn crowds to Delaney Hall. Crowds have thrown projectiles. They had set fires. They blocked law enforcement vehicles. They blocked an ambulance. Officers have been assaulted. More than 80 people had to be arrested. This is what false narratives produce, not only here, but in general. Chaos outside. Danger for men and women who are really doing their job. They're simply doing what has been asked of them. And they are local folks from the city of Newark. It endangers the workers of the facility, most of whom, as I said, are Newark residents. So when the mayor of Newark and the governor of New Jersey pulls away the police, where it sparks anger among protesters, they endanger their own citizens. Again, where there is cooperation in many ways, Among county, state, local, and federal officials, we have very few problems anywhere in the country. It's where that cooperation doesn't exist that we have problems. ICE is not supposed to be doing crowd control. They should have help. They could have help. It's wrong that they don't get the help that they need. Democrats, on the other hand, continue to choose the side of illegal immigrants over the American people. Only a few weeks ago, they convened a field hearing to give voice to illegal criminal immigrants in detention at Newark. And I would ask them, when's the last time they convened a hearing for all of the American families across this great country who were victims? The mothers, the fathers, the children who lost a loved one to a crime committed by somebody who was in this country illegally. When was the last time Democrats offered those families a hearing room? The people detained at Delaney Hall are not all random innocents. And you know, let me say this. I mean, for those of us that have sat here through hearings and you've seen children that will never be okay, and you've seen parents and families that will never be okay because their child was beaten, was raped, was murdered, there are no words for that. We just gotta make sure it doesn't happen and it's wrong. We knowingly and purposely, not we, But others let these individuals into our country, and they shouldn't have. And they should be detained. And by the way, if it's so bad at the Laney Hall, just so you know everybody, everybody has the option to self-deport. They will be helped if they want to self-deport. They want to leave. It's not good. They don't like the food. They don't like the housing. They don't like the recreation. I didn't even go into, by the way, the soccer fields. I didn't go into the gym that is better than, and I try to hit the gym every day, and I've been in a few nice gyms for many, many years, and this was up to any of them, any of them anywhere that I've seen. So why the false narratives? Why would anybody do this? I know it's false. I've seen it with my own eyes. The people who are saying the false narratives know the truth, but they keep pushing the big lie. And all it does is create chaos. It fuels hostility towards law enforcement officers. It creates crime. It creates problem. It separates the country. It divides the nation. None of it is good. It should stop. We just want to keep our communities safe. We don't want more kids to die. We don't want more brothers, sisters, mothers, fathers, grandmothers, families to be heard. And by the way, there's the hunger strike. Oh, the food's so bad, they're making us eat maggots. Look at the food. They've got halal for those that are Islamic food. They've got kosher food. They've got, if you have different diseases or illnesses or health issues, they've got restricted diets. Anybody in a restricted diet, low-salt diet, et cetera, can get what they need there. But there is the hunger strike. We're not eating. We're on a hunger strike. We're going to sacrifice. We're not going to eat. What did we find out? I don't know if you all know. No, they were eating. They were given money by outside forces. They were going to the commissary, and they were getting their potato chips and Twinkies and, you know, you name whatever else, and maybe it's New Jersey, so they were getting some good New Jersey pizza. I don't know, but they were getting plenty of food. And in fact, during that time of the supposed hunger strikes, the population went down 13% in Delaney Hall But the food intake at the commissary tripled, tripled. They were eating good and they were eating a lot. So nobody's a victim here. Nobody's a sacrificing, self-sacrificial person. I don't know if they were eating healthy food. They would have been better off eating the food they were supposed to because it was pretty damn healthy. It was a balanced diet. By the way, everybody who's got a registered dietitian telling them what they should eat every day, raise your hand. They do. They do. Just so you know. I want to thank the witnesses for being here. I want to yield back. And now I want to recognize my friend, the ranking member, Ms. Crockett, for an opening statement."
+  },
+  {
+   "speaker": "REP. CROCKETT",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 1598.477,
+   "end": 2006.622,
+   "text": "Thank you so much, Mr. Chairman. And thank you so much to the witnesses that are here, as well as other colleagues that are sitting in the audience. We're back again for another edition of the Republican Party's Great Replacement Theory Therapy session. where all the white men of the House Judiciary Committee lecture Americans on the importance of mass deportations so that they preserve their so-called American values, like shooting and killing American citizens who are peacefully protesting, or stuffing hundreds of thousands of people into cages without proper nutrition or medical care. But nevertheless, in the time since our last hearing on this topic, more than 40 people have died while in ICE custody. of which 30 percent have died at a facility run by GEO Group, who happens to be the same private detention contractor that operates Delaney Hall. At multiple GEO facilities, individuals report dangerously substandard conditions. including mold, various outbreaks, including chickenpox, and insufficient food and water. Facilities operated by GEO have failed to comply with ICE's own national detention standards. In fact, on numerous occasions, the government found that GEO-run facilities had, quote, incompetent leadership, and that, quote, problematic medical care was occurring as a result, unquote. GEO has also been admonished by the courts, yet the chairman has not called anyone from the company to testify before this subcommittee, which is not surprising because they're pouring millions of dollars into Republican campaigns across the country. Let us play a game of follow the money, shall we? GEO Group has donated more than $1 million to Donald Trump's Super PAC, nearly $1 million to Speaker Mike Johnson's Super PAC, hundreds of thousands to John Thune's Super PAC. So they spend millions to get Republicans elected around the country, and in return, they get federal contracts to operate detention facilities. Republicans in Congress ignore the fact that people are dying in their facilities because of inhumane conditions and potentially criminal negligence. Also, since our last hearing on this topic, ICE agents have killed seven people, including the brutal murders of multiple American citizens. This is all occurring while DHS routinely violates federal law. In 2024, Congress passed a law that allows members of Congress to visit detention facilities without providing any prior notice. DHS has repeatedly violated this law. They have stopped members of Congress from entering detention facilities to conduct oversight visits. GEO Group and DHS have not only blocked members of Congress from entering their buildings, they have also blocked the state of New Jersey and the city of Newark from conducting their own oversight. The governor has called for the facility to be closed The city of Newark has sued GEO. The New Jersey Attorney General successfully sued GEO so that health inspectors must be allowed into the facility. So a record number of people are dying in ICE's custody, mainly at facilities operated by GEO. And ICE is shooting and killing a record amount of people. Yet again, the chairman has failed to call any government official to testify before this subcommittee. no one from ICE, no one from CBP, no one from the DOJ, and no one from the White House. So Democratic members of Congress, like Congresswoman LaMonica McIver, have been conducting oversight themselves. In May of 2025, Rick McIver was participating in a lawful congressional oversight visit at Delaney Hall with the mayor of Newark and other members of Congress. During the visit, Deputy Attorney General Todd Blanche, who wants to become the AG, ordered the violent arrest of Newark Mayor Roz Baraka. According to body cam footage worn by the violent federal officers, they arrested the mayor, quote, per the Deputy Attorney General of the United States. The federal agents also said that they would arrest anyone who would, quote, get in their way. The federal agents then violently assaulted the mayor, Rep. McIver, Rep. Bonnie Watson Coleman, and Rep. Menendez. Todd Blanch is now prosecuting Rep. McIver instead of DHS and GEO officials who continue to break the law while a record amount of people are dying in their facilities or being shot and killed by DHS agents on the streets in America. This is one of the many reasons why Todd Blanch should never become the Attorney General of the United States. Last week, during his Senate confirmation hearing, the acting attorney general said aloud what everyone here already knows, that he serves as the president's attorney and not on behalf of the American people. Blanche blocked investigations into the murders of Rene Goode and Alex Preti. He gave Trump and his sons a super pardon that gives them lifelong protection from any investigation, audit, lawsuit, or prosecution by any federal agency for any violation of federal law. He created the $2 billion fund to pay January 6th insurrectionists for attacking the Capitol. He's protecting the pedophiles and sex traffickers in the Epstein files. He's threatening reporters with prosecution. He's lied numerous times to federal judges and refused to abide by federal court orders. And just like the Republicans on this committee, he's part of the DHS cover-up that's using American taxpayer dollars to brutalize tens of thousands of people, even killing them. And when I say people, I'm talking about citizens and otherwise. If the Republicans really wanted to know what was happening at Delaney Hall or any other detention facility, they would push for unannounced congressional and independent oversight. Since the Republicans claim to be Christian, they should open their Bibles and read Ephesians 5, verse 11, that states, quote, have no fellowship with the unfruitful works of darkness, but rather reprove them. I yield back."
+  },
+  {
+   "speaker": "REP. VAN DREW",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2009.36,
+   "end": 2020.863,
+   "text": "Thank the ranking member. It was a combination of a speech and a little sermon at the end. Great. With that, I will ask the chairman of the full committee from the gentleman from Ohio."
+  },
+  {
+   "speaker": "REP. JORDAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 2020.883,
+   "end": 2194.407,
+   "text": "Thank you, Mr. Chairman. Thanks for this hearing. I want to thank our witnesses for being here. The chairman's been there. The chairman talked about the false narrative. He's been there and seen it for himself. But the reason the Democrats don't want to talk about anything other than this, some of the things brought up by the ranking members in her opening statement, is because they wanna take the message away from what they've done. And I've said this in many hearings, I'll continue to say it. Step one, let in 10 million illegal migrants in the Biden administration, have no border. Step two, create sanctuary jurisdictions, which makes it difficult to remove those illegal migrants when they commit another crime. And then step three, don't pay the guys, don't fund the guys who do the removing. They shut down the government twice, two longest shutdowns in history, because they didn't want to pay ICE agents, didn't want to pay federal law enforcement to do their job. Eighteen cities, eleven states, three counties, and the District of Columbia are sanctuary jurisdictions. That represents almost a third of the country, where the politicians tell local law enforcement, don't work with federal law enforcement when it comes to enforcing federal law. That is just dumb. I will continue to say that is stupid. Not letting law enforcement work together to protect communities and we have had witness after witness. One of the most powerful ones I've ever seen was Jessica Gorman two weeks ago who came and talked about what happened to her daughter in Chicago, student at Loyola University, out for a walk and gets attacked and killed by an illegal migrant who committed another crime and was out on bail in that sanctuary jurisdiction. So they wanna talk about anything else except what's going on. And oh, by the way, these prosecutors like Mr. Krasner, Mr. Descano, Alvin Bragg, all these prosecutors who, not just those three steps, let in 10 million, create sanctuary jurisdictions, don't fund the guys who do the removing. The fourth step is we're gonna treat illegal migrants who commit a crime, we're gonna treat them better than American citizens who commit the same crime. Because they all have policies that say we will take into account the immigration status, deportation status of the migrant who committed a crime. When we determine what kind of charges we're gonna bring and what kind of plea agreement we're gonna have. That is ridiculous as well. That is stupid as well. And frankly, I think unconstitutional. So that's why we have these hearings to highlight and underscore how ridiculous it is and now what represents almost a third of the country in these sanctuary jurisdictions. We have passed legislation on this committee, I hope. I hope sometime soon the bill passes the House moves to the Senate and actually becomes law because a third of the country would be much better off if we got rid of this concept. And with that, again, I thank the chairman for his work, for going there, and for this hearing, and we yield back."
+  },
+  {
+   "speaker": "REP. VAN DREW",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2195.007,
+   "end": 2198.09,
+   "text": "I thank the chairman and I recognize the ranking member."
+  },
+  {
+   "speaker": "REP. RASKIN",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2199.94,
+   "end": 2886.564,
+   "text": "Thank you very much, Mr. Chairman. I want to start by recognizing two of our colleagues in the audience, Representative LaMonica MacGyver, who represents New Jersey 10, and Representative Rob Menendez, New Jersey 8, who are with us today. We're talking about exactly what the majority wants us to talk about because they control the agenda. They've called this hearing and we've been responding to them. The ambiguous title of today's hearing, False Narratives Surrounding Conditions at the Delaney Hall ICE Detention Center, naturally invites the question of whether the majority is seeking to debunk false narratives or entrench false narratives. One clue is that the title does not refer to facts at all. Another is that the majority has neither organized a committee visit to Delaney Hall, which we easily could have done, nor even undertaken the basic step of inviting an actual administration witness from ICE or the Department of Homeland Security to be with us here today to answer questions from members of Congress. much like an intensive fact-based investigation to me, ICE and Homeland Security have been concocting false narratives to mask the inhumane conditions at Delaney Hall and other ICE detention facilities since Stephen Miller and Donald Trump launched their 2,000 arrests a day quota onslaught against American communities and immigrants. An entire ecosystem of lies and corruption now governs at ICE and DHS, where hundreds of millions of taxpayer dollars were spent by Kristi Noem on lavish private jets complete with bedrooms and wet bars and narcissistic public relations campaigns where no-bid government contracts are passed out to MAGA donors like Mar-a-Lago party gift bags and where obscene corruption is stacked on top of obscene cruelty. DHS officials routinely lie to federal judges about institutional conditions and practices. They and their lawyers have been caught over 800 times brazenly defying court orders and lying to federal judges and magistrates. They are routinely excoriated in court for their lawlessness and their betrayal of the legal profession, but with no apparent effect on their behavior. American citizens like The people in this room have been held illegally for weeks by ICE. American citizens have been beaten, bloodied, and killed simply for exercising their First Amendment and their Second Amendment rights in a way disfavored by the masked paramilitary forces of ICE. The good chairman says, hey, if you don't like the wonderful accommodations that Delaney Hall offered by the Department of Homeland Security, you can just self-deport whenever you want. Actually, it's not true. Check out a federal district court decision handed down yesterday, Mr. Chairman, on July 21st in the United States District Court of the District of New Jersey. Marlon Andres Torres-Gomez versus Luis Soto, warden Delaney Hall. Well, this is a case where a detainee of the Deluxe Accommodations got in agreement to get out on May 12th while he was in custody. An immigration judge ordered that his self-deportation be allowed. And then it was set for June the 10th. And guess what? He had a plane ticket, he had an agreement with ICE, he had an agreement with Delaney Hall, and then they blocked him from leaving the country at the airport. Brought him back and said he was now in the custody of ICE all over again. Now this district court opinion strikes that down and says it's an absolute violation of habeas corpus in the agreement that ICE made. So even if you assume that Delaney Hall has the kind of accommodations that Ghislaine Maxwell has, down at the prison camp she was switched to by Todd Blanche when he liked what she had to say about Donald Trump's involvement with Epstein files and then suddenly she got the deluxe Trump hotel treatment including use of a therapy puppy, room service in her cell and so on. Even if you assume that's going on with everybody at Delaney Hall, you can't get out at least Maybe they'll change their tune now with this court decision, but we've heard about other cases like this. And, you know, one of the officers suggested to me the reason why there are really bad conditions in some of these facilities is because Stephen Miller and Donald Trump want people to leave. They don't want them to have their day before an administrative judge and they want to make it as miserable as possible for people so they self deport. And so I'd leave it to the judgment of members of the committee whether that's the way that America should be treating people in this situation. Nonetheless, Delaney Hall is a detention facility owned and operated by GEO Group, a private for-profit prison contractor that is a billion dollar government contract to operate this facility for people being held on civil immigration charges. Roughly 90% of the 891 people detained at Delaney Hall in April had no criminal record by DHS's own accounting. 90% had no criminal record. Of the 1 in 10 detainees who did have a criminal record, the most common offenses were traffic violations. In May of this year, 300 detainees launched a hunger and labor strike. They described being treated like animals. They and their lawyers reported meals of rotten meat, expired meals, meals with worms in them. Senator Andy Kim, our former House colleague, who conducted unannounced oversight visits of the facility, reported seeing milk so spoiled it had curdled completely. Detainees say the water is foul-tasting and undrinkable, people were forced to sleep on floors due to overcrowding, and as billions of dollars of taxpayer money are pocketed by corporations in lavish inside contracts, detainees experience poor ventilation, extreme cold in winter, scalding showers, physical abuse by guards, and a shortage of basic necessities. The medical conditions of detainees are alarming. Rita Lynn Harris, a detainee with glaucoma, anemia, high blood pressure, and circulation problems was denied her medications because facility officials called her care cosmetic. Senator Kim met with a pregnant detainee who was not receiving appropriate OBGYN care. Another woman received no medical attention after she'd had a miscarriage. Delaney Hall is not an isolated case. Across the country, the bureaucratic indifference of ICE and extravagant profiteering of its corporate partners create ghastly conditions in many cases. And in New Mexico, center, a detainee experiencing unbearable dental pain that had been left untreated for months despite repeated requests to see a dentist, Mr. Chairman, pulled out his own tooth. In Texas, the converging indifference of Kristi Noem and the sadistic incompetence of RFK Jr. produced an epidemic outbreak of measles at Camp East Montana, ICE's largest detention center in the state, which then contributed to the measles pandemic already raging in Texas. According to the Associated Press, detainees report that even the most basic care is denied there. A gauze bandage to protect an open foot wound, prenatal care for a high-risk pregnancy, a pillow to ease the pain of sleeping with advanced stomach cancer, sanitary pads for postpartum bleeding. All of these are complaints that have been filed with the facility. Since the administration took office, More than 50 people have died in ICE custody. More have died in custody in 2025 than in any year in the last two decades. The rate of death in ICE custody is spiking because the conditions are simply worse than they've ever been before. ICE and DHS traffic in lawless violence, propaganda, and disinformation to mask all the corruption and cruelty which are the daily bread of the system. In Minneapolis, ICE and Border Patrol agents shot dead Rene Good and Alex Preti in broad daylight at point blank range and then defamed both of these innocent Americans, one a mother of three, another a VA nurse, by labeling them domestic terrorists. The new regime at DHS under Secretary Mullen Well, the jury is still out, but we haven't seen much change yet. Just weeks ago in Texas, an ICE officer killed Lorenzo Salgado Araujo, a construction worker who had lived and worked in America without any incident. No criminal convictions or charges for 35 years. Federal law enforcement tried to justify the killing by saying officers found suspicious substances in his car. The suspicious substance turned out to be salt. In Maine, just a week later, an ICE officer with a history of psychological issues and domestic violence, he threw his 13-year-old daughter through a glass table, fatally shot 26-year-old Johan Sebastian Guerrero, the father of a three-year-old girl whom he treated like a princess, according to mother. At what point do we say enough is enough? The government isn't targeting the worst of the worst. It's behaving like the worst of the worst. DHS agents are arresting kindergarteners, daycare teachers, and parents dropping off children at school. Roving gangs of officials are abducting children from their beds in the middle of the night or using them as bait in order to catch and arrest their frantic parents. DHS is rounding up workers with lawful status, working at small businesses as roofers, plumbers, landscapers, farmhands, and nurses. They're arresting refugees who went through stringent vetting to come here and targeting immigrants who are following the law by showing up at their court hearings and ICE check-ins. At what point will we finally say, enough to this. This is not America. My friends, I'm happy to hear about what's happening in Delaney Hall. I should think we should do investigations about all of the detention centers across the country where people are complaining. But this is a nation that's built on immigration, except for the descendants of people who were brought here, kidnapped, abducted, and turned into slaves. And except for the Native Americans, all of us descendants of immigrants and the vast majority of people being held in these facilities are not criminals of any variety and we should get back to the rule of law in America and remember the Statue of Liberty and remember what Tom Paine said when he got here in 1774 he said if this nation lives up to its values and ideals it will become an asylum to humanity not an insane asylum but a place of refuge for people seeking freedom and from religious and intellectual and political repression from all over the world. Let's get back to the America that still lives in our hearts. I yield back to you, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. VAN DREW",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2888.344,
+   "end": 3034.28,
+   "text": "I respect the ranking member, and I mean it, I do. I don't have the opportunity to respond to all that right now because of the rules. But I want to say I thoroughly and robustly disagree with you. And I think there's a lot to go through there, but I just do not believe that that is accurate from what I have seen with my own eyes. And I'll still put that out there. So anybody who wants to get a certified lie detector, you put me on it, put those folks that said they saw all this on it, and we'll see what happens. With that, Without objection, all their opening statements will be included in the record. We will now introduce today's witnesses. Mr. Andrew R. Arthur. Mr. Arthur is a resident fellow in law and policy at the Center for Immigration Studies. He previously served as a staffer to this Committee, the Oversight Committee, and as an immigration judge with the Department of Justice. Mr. Art DeQuato is a border security advisor at the Federation for American Immigration Reform. He previously served for more than two decades as a border patrol agent. Always good to hear from people on the ground who really have seen and heard it. Mr. Scott Mikowski. Mr. Mikowski is a retired law enforcement officer who served more than 24 years with what was then called the Immigration and Naturalization Service and U.S. Immigration and Customs Enforcement. When he retired, Mr. Murkowski was serving as the deputy director of ICE in New York City. And Mr., I want to try to say it right, Amal Cena? Good. Mr. Cena is the executive director of the ACLU New Jersey. He previously worked at the Innocence Project and with the New York Civil Liberties Union. We will begin by swearing you all in. Please rise. Raise your right hand. Do you swear or affirm under penalty of perjury that the testimony you are about to give is true and correct to the best of your knowledge, information, and beliefs, so help you God. Thank you. Let the record reflect that the witnesses have answered in the affirmative. Thank you and please be seated. Please know that your written testimony will be entered into the record in its entirety. Accordingly, we ask you summarize your testimony in five minutes. Mr. Murkowski, you may begin."
+  },
+  {
+   "speaker": "MR. MIKOWSKI",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3037.928,
+   "end": 3375.275,
+   "text": "Chairman Van Drew, Ranking Member Crockett, and members of the subcommittee, thank you for this opportunity to appear in front of you today. For more than 24 years, I served in the federal government with Immigration and Customs Enforcement Legacy Immigration Naturalization Service. I retired as a deputy director in New York City in 2018. I ran detention centers during that time in ICE. I personally managed hunger strikes in custody and medical emergencies. and I also oversaw correctional facility inspections. I spent more than three decades in the U.S. Army, including a noncommissioned officer in charge of a theater and internment facility in Camp Cropper, Baghdad. I ran a detention facility in a war zone. So when I tell you how a place like Delaney Hall actually works, I'm not theorizing. I'm describing what I did for a living the views that I offer on my own, and they are not of ICE. Let me start with what the critics that have been driving this hearing will not say out loud. Detention standards are not aspirational. Delaney Hall runs under enforceable national detention standards that are inspected, audited by multiple entities, and written down. When a detainee declares a hunger strike, there is nothing left for the officer's discretion. It triggers a written protocol. Medical referrals, daily monitoring, weigh-ins, a paper trail at every step. The facts are all available to you. They're written down. Congress can conduct oversight to reveal the real truth. Instead of manufacturing hoaxes for partisan gain, the record will not support the allegations that brought us here today. And I'll start with the hunger strike. DHS reported that commissary sales at Delaney Hall nearly tripled while it was supposedly underway, from $11,500 the week before May 26 to more than $30,000 the week before January 1. People who are starving themselves in protest do not triple commissary spending. It is not a hunger strike when the detainee refuses meals at chow time, only stuff his face with hot Cheetos and Twinkies in his dormitory at night. Taking overcrowding, when social unrest started outside the Laney Hall, the claims of overcrowding fed that false narrative and contributed to the anger. The Laney Hall's built for a thousand beds. The population on that day was 766 on May 25th. When these claims first serviced, it fell to 521 detainees by June 15th. That's barely half full. Take the food. New Jersey state health inspection June 8th found the kitchen sanitary, satisfactory, no evidence of rodents or vermin. The menu accommodates religious diets. The border czar showed up unannounced and ate the same meal served to detainees every day and stated it was fine. Let's take the history of Delaney Hall. This building operated as an ICE detention site from 2011 to 2017. New Jersey's leaders said nothing. The standards haven't changed. The building hasn't changed. What changed is who sits in the White House. The double standard runs deeper. Last year, 33 people died in ICE facilities nationwide. In New Jersey's own prisons, an average of 48 die every single year, from 2018 to 2024, yet no one marched outside any one of those state prisons. And this is never about conditions at Delaney Hall. And it's not about the money because New Jersey has never minded the state collected, taken our money. The state has collected more than $4 million fiscally in 2024 to hold criminal aliens in its own Department of Corrections and roughly $5.8 million in state criminal aliens assistance programs. Delaney Hall also supports 300 union jobs. which brings an estimated $50 million in the local economy activity. And the owners of the facility pay property taxes to the city of Newark, and they're steep. The state cashes every single check, then it drives to the gate for the cameras. And what gets sold to the public as a peaceful protest is really nothing else. It's a coordinated activity meant to obstruct federal law enforcement and to cease operations. Newark has told its own police not to respond to calls of Delaney Hall. The Americans working inside that facility are taxpayers. They live and work in Newark and Essex County and are being denied police protection for doing a lawful job. The men and women at Delaney Hall enforced the laws that this Congress wrote under the standards stricter than any American jail that hold American citizens. They deserve better and to be used as props. So let's do facts. This is a tell on how the critics operate. Senator Booker announced his visit on social media. Senator Kim came for a meeting. Congressman Rob Benendez and Congressman Watson Coleman turned the anniversary of their own visit into a bill signing and roll out video in front of Delaney Hall. Congressman McIver is currently under federal indictment on three counts. including two felonies for allegedly assaulted and impeded federal law enforcement officers."
+  },
+  {
+   "speaker": "REP. VAN DREW",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3375.776,
+   "end": 3380.119,
+   "text": "I'm so sorry, but your time has expired. If you can just wrap it up in a sense or two."
+  },
+  {
+   "speaker": "MR. MIKOWSKI",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3380.379,
+   "end": 3392.867,
+   "text": "Yep. Well, I want to take the moment and stop this and say, when you want a moment, you bring a podium and a camera. Let's stop with the theatrics. And I look forward to your questions."
+  },
+  {
+   "speaker": "REP. VAN DREW",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3393.707,
+   "end": 3399.191,
+   "text": "Thank you for your service, Mr. Murkowski, Mr. Del Cueto, you may begin."
+  },
+  {
+   "speaker": "MR. DEL CUETO",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3403.758,
+   "end": 3679.943,
+   "text": "Chairman Van Drew, Ranking Member Crockett, and members of the subcommittee, thank you for the opportunity to testify today. It is a privilege to be here. My name is Art Del Cueto. I spent my career on the front lines of immigration enforcement and also served as a corrections officer in the state of Arizona. I now am a border security advisor for the Federation for American Immigration Reform, and I'm here today because what is happening at the Laney Hall is part of something much larger and far more sinister than any facility in Newark. For four years, the Biden administration operated a deliberate anti-border policy enabling millions of illegal aliens to enter our country. Between fiscal year 2021 and 2024, CBP encountered more than 170,000 illegal aliens with criminal warrants or convictions at our borders. On top of that, nearly 2,000 suspected terrorists and over 1.7 million special interest aliens from countries posing potential national risks were encountered. Illegal aliens who should have been detained in facilities like Delaney Hall and removed were instead released into the American communities. The consequences were devastating and could have been avoided. Sheridan Gorman, Jocelyn Nangaray, and Lake and Riley, among others, were killed by illegal aliens that should have been in detention facilities instead of roaming the streets. And while violent crime is the most visible consequence of illegal immigration, it is far from the only one. Illegal immigrants impose considerable costs on every American taxpayer, every American renter, and every American worker competing for employment in the sectors most affected by illegal alien labor. Not to mention the enormous strain on our public benefits. The Trump administration is now working to reverse that damage by strengthening and expanding detention capacity. And these efforts are working, which is exactly why these anti-border radicals are increasingly desperate. The allegations against Delaney Hall simply do not hold up to the facts. During the period when a hunger strike was claimed to be going on, commissary sales at that facility surged 161 percent. White House borders are Tom Homan visited and announced and ate the same food as detainees and reported they were ordering from the commissary in their cells. The facts are that ICE provides three dietitian approved meals a day on site, medical care, and access to family and counseling. And it's not only activists spreading these lies, it's elected officials and members of Congress. In May 2025, New York Mayor Ras Baraka was arrested after attempting to force his way into Delaney Hall facility. Congresswoman LaMonica McKeever was also charged following the incident. Many more have repeated their calls to abolish ICE. New Jersey Governor Mike Sherrill was forced to acknowledge that the extreme elements in these protests and that many of the so-called protesters were not even from New Jersey. In response to her call for demonstrators to bring the temperature down, the Democratic Socialists of America New Jersey chapter and the Climate Revolution Action Network of New Jersey responded by declaring, we're going to turn up the noise. The goal of these movements are clear. DSA supports abolishing ICE and the end of all immigration detention. New York City mayor supports abolishing ICE. Sitting members of Congress also agree. Make no mistake, the radical anti-border crowd is increasingly setting the agenda. These are not reasonable critiques or policy alternatives. They are blatant attacks on the US sovereignty and immigration enforcement itself. This type of rhetoric from our elected officials not only raises the temperature, it emboldens protesters into confrontations and incites more violence. Continuing to liken ICE officers to Nazis will continue to lead to the radical taking matters into their own hands. Since the beginning of President Trump's second term, DHS has documented 1,300% increase in assaults on ICE agents, 3,200% increase in vehicular attacks, and 8,000% increase in death threats. Why are these radical activists and politicians targeting Delaney Hall and other detention facilities? It's simple. Detention works. More illegal aliens are opting for voluntary departure and border crossings have dropped dramatically since President Trump took over office. Without detention, the message to every would-be border crosser is that there are no consequences. The smear campaign against Delaney Hall is part of a broader assault on immigration enforcement and on the men and women in uniform, like those who I proudly served with in the United States Border Patrol. They are tasked with carrying out the job that Congress gave them through their immigration laws. I encourage Congress to stand with the men and women of ICE and the men and women of Border Patrol and support them in doing their jobs, not incite more violence. Thank you again for this opportunity. I look forward to your questions."
+  },
+  {
+   "speaker": "REP. VAN DREW",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3680.963,
+   "end": 3685.925,
+   "text": "Thank you for your service, and we will now move to Mr. Arthur."
+  },
+  {
+   "speaker": "MR. ARTHUR",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3688.926,
+   "end": 3994.421,
+   "text": "Chairman Van Drew, Ranking Member Crockett, Ranking Member Raskin, Mr. Johnson, thank you for inviting me here today. First, a confession. I've never been to Delaney Hall, and I've never toured the facility to assess any of the allegations that have been made about it. That said, for more than eight years, including six as a staffer for this committee, I exercised oversight jurisdiction over ICE detention facilities and visited many. In addition, I served for an additional eight years as an immigration judge at the York County Prison in Pennsylvania, which contracted with ICE for detention space. I walked the facility, I ate in the dining hall, and I worked out in the weight room. Consequently, I am intimately familiar with how ICE detains aliens and the national detention standards under which it operates. As the Third Circuit described it last year, the elephant in the room today is the fact that state and local officials in New Jersey oppose immigration detention in the Garden State. First, the legislature enacted AB 5207 to prohibit entities there from contracting with ICE to run detention facilities. The Third Circuit subsequently concluded that this law, as applied to ICE's Elizabeth detention facility, was an improper attempt to, quote, dictate the manner in which the federal immigration function is carried out, close quote, and a violation of the doctrine of intergovernmental immunity. Such efforts have continued, however, and shortly after GEO announced it would be opening Delaney Hall for ICE detention, the mayor vowed to padlock, quote, unquote, The facility and then the city sued GEO, complaining Delaney Hall didn't receive proper permits and local officials had been denied access. GEO was requested the case be dismissed because Zeitz wasn't added as a party, but in any event, it appears city inspectors have subsequently been allowed access. Nonetheless, in June, the state sued GEO, contending health inspectors had been denied, quote, full access, close quote, to Delaney Hall when they arrived in response to conditions there. In response, DOJ complained about the politicization of the issue while also contending ICE has, quote, authorized access to the facility for a reasonable and appropriate inspection pursuant to the state's written request, close quote. Both cases are ongoing, but key constitutional federal doctrines, as I laid out in my written testimony, will govern the court's resolution of each. Most notable is what I talked about before, intergovernmental immunity, a principle under which state attempts to regulate the federal government directly or state actions that discriminate against the US government or those with whom it deals are invalid. While those doctrines may invalidate state action, they cannot and should not restrict federal oversight, including and especially congressional oversight. Such oversight, as I explained at the outset, was my stock in trade for more than eight years. but both my bosses and I were, some of whom are surrounding us today, were always conscious of performing it in such a way so as not to impede the very functions that we were investigating. That was particularly true when it came to immigration detention. The security of facilities and the safety of the officers and detainees therein was always paramount, and I was always willing to comply with reasonable restrictions imposed on me when touring the facilities and I continue to believe, with due respect, that is the appropriate policy. Skepticism, of course, is the best policy when conducting oversight, and there's always a danger that what Congress is being told isn't the full truth. There are, however, numerous safeguards built into the system to ensure that problems aren't hidden and the legislative branch is not deceived. By my camp, five congressional committees oversee ICE detention. to say nothing of the DHS Inspector General, other internal watchdogs, Office of Professional Responsibility, et cetera. The Government Accountability Office, the media, and internal whistleblowers. Moreover, ICE's detention standards are contractual and as enforceable as any contract, and the agency expects performance. I understand that many oppose immigration detention, But I'll also note that the first law passed this Congress was the Lake and Riley Act, which mandated detention and empowered the states to sue to ensure it occurs. You can understand why ICE officers in New Jersey and elsewhere feel like they're getting whipsawed by this body. Finally, even if local politicians successfully forced ICE detention out of New Jersey, that doesn't mean aliens would be released. Instead, they'd be sent far away from their families and their lawyers, and that would not make their cases or their plights any easier. Again, I thank you for your time, and I look forward to your questions, and I yield back."
+  },
+  {
+   "speaker": "MR. SINHA",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4000.455,
+   "end": 4301.595,
+   "text": "Chairman Van Drew, Ranking Member Crockett, Committee Chair Jordan, Ranking Member Raskin, members of the subcommittee, thank you for the opportunity to speak today. My name is Amolsin. I lead the ACLU of New Jersey. For over 105 years, the ACLU has fought against abuses of power and for the civil rights and liberties of all Americans under both Democratic and Republican administrations alike. We've represented individuals and institutions across the ideological spectrum, recently including a supporter of President Trump's in New Jersey, the NRA, Black Lives Matter leaders, students, veterans, and many more, all with one common goal, to uphold the promises of the Constitution. I'm here today to share what people in New Jersey and across the country are facing at the hands of an agency that has acted with no accountability for far too long. In just the past two weeks, two fathers were shot dead by ICE agents. Lorenzo Salgado Araujo was gunned down in the streets of Houston. Johann Sebastian Duran Guerrero was killed outside his family's apartment in Maine, his three-year-old daughter nearby still in her bluey pajamas. These killings happened in broad daylight in front of witnesses with cell phone cameras rolling. And this is what happens when the whole country is watching. What confidence can we possibly have behind the locked doors of a facility like Delaney Hall? I want to address the premise of this hearing directly. Its title suggests that reports of maltreatment at Delaney Hall are a false narrative. That claim does not survive contact with the record. The people detained at Delaney Hall have told us in their own words, and I quote, they tell us we have no rights here. I met with an individual recently detained there. When he arrived, the food smelled so rancid, he didn't eat for three days. When he finally ate to avoid starving, he was in severe pain. He asked a guard for a doctor. The guard said that he only spoke English and couldn't help. It took seven more days for a doctor to finally see him, and by the time he was released, The pain was so severe that he ended up in the hospital for a week requiring surgery for a serious GI condition that he developed while in detention. I wish I could tell you that his case was unusual, but I could sit here and tell you about the man denied his wheelchair for 40 days, the 18-year-old denied the ability to finish high school on time, the husband who lost so much weight that even lying down became physically painful. This is the pattern. The lack of access to medical care, the coercion to sign purportedly voluntary departure agreements, the unsanitary conditions in inedible food, the broken air conditioning in 100-degree temperatures. Every person I've spoken with, every letter that has come out of that facility, tells some version of a similar account. When these individuals saw no other option, hundreds of them engaged in the hunger and labor strike for weeks to call attention to the injustices. And I think we can all agree on a simple truth. no one should have to starve themselves for the government to recognize their humanity. In turn, ICE responded with pepper spray, solitary confinement, and punitive transfers. People are dying at these facilities at an alarming rate. More than 50 people have died in ICE custody under this administration, the deadliest period on record. John Wilson Brutus died in ICE custody after one day of being detained at Delaney Hall. ICE is sending a chilling message to every family in New Jersey and across the country. Being an immigrant and exercising your solidarity with immigrants is unsafe. The Trump administration has told us repeatedly that ICE is going after the worst criminal offenders and claims that who's detained in facilities like Delaney Hall are exactly those folks. In fact, this administration's own data undercuts that false narrative. Over 70% of the people held at Delaney Hall have no criminal history whatsoever. Nearly 90% have no criminal conviction. 84% don't have a final order of removal. We're spending billions of taxpayer dollars detaining people who pose no threat to the public, while GEO Group pockets over $60 million a year from Delaney Hall alone. Delaney Hall is not an outlier. This year alone, there have been at least six other hunger strikes in ICE facilities nationwide. When you pour billions of dollars into a detention infrastructure that's already riddled with abuse, with no oversight, it comes at a human cost. People who participated in the hunger strike at Delaney Hall put their bodies on the line. We must act now. If this subcommittee is truly concerned about the narrative around Delaney Hall, there's a simple fix. and the cover-up by ICE and the GEO Group. If you want the truth about what's happening at Delaney Hall and every facility like it, open it up to independent, unannounced, uncensored oversight. Allow the press in. Allow members of Congress in. Allow advocacy organizations in for full access. Pass the Dignity for Detained Immigrants Act and conduct oversight as members of Congress are empowered to do. Thank you, and I look forward to your questions."
+  },
+  {
+   "speaker": "REP. VAN DREW",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4302.788,
+   "end": 4499.38,
+   "text": "Thank you for your testimony. I will yield five minutes to myself. It's come to my attention, you know, Martin Soto. Some of you should know that name. He's the gentleman who led the hunger strike. Some folks were making him out to be a hero, the self-sacrificial man who loved America so much and these poor immigrants and so forth. So we have just gotten some information about him and everybody can check this out. It's all accurate. You know, he was Peruvian nationally but supposedly picked up while purchasing some diapers. according to his wife. Well, here's the real deal. The documents that was obtained by the committee on February 2nd, Soto was incarcerated at Hudson County Correctional Center in Kearney, New Jersey, which is just outside Newark, New Jersey. Soto was arrested by Kearney Police the previous day on February 1st, 2026, for a charge of domestic violence. He committed assault, purposely causing bodily injury, specifically by using his hands open and closed to strike his wife in the face, causing scratches and cuts to her face and neck. He also placed a hand over her mouth so she couldn't scream while she was being beaten. He ain't my hero. It's not what I call a hero. It's the guy who led the hunger strike. And that's the point I want to make, man. I just think that some folks, my friends to the left, physically and actually, I guess philosophically here, I think they're on the wrong side of this. I really do. I mean, there are good people and people that aren't so good. I'm getting real basic here. Bad people need to be incarcerated. We need to keep good families and good people safe. The chairman just, you know, listed a whole number of people. We can go through. I don't want to bore you of all the families. People just like you. Men and women and children. that have been hurt, lives lost. It's horrible. Why is it always that the other side is on their side? I don't get it. Sincerely, I do not get it. I don't understand it. But for one, I'm not going to tolerate it because it's wrong. So I want to just, you know, segue a little bit into something else, but it's all related because we all hear all this anti, you know, law enforcement, no more ICE, no more law enforcement. There are some of those now on the other side of the aisle. I'm not saying these folks here, but there are people that want to abolish ICE completely, want to abolish law enforcement, abolish prisons, abolish corrections. To you all, and I'm going to ask the three of you, and if you want to answer, you can too. It's going to be very quick answers because I'm used up a lot of time already. The July 20th attack outside 26th Federal Plaza. Does that reflect an increasing threat to federal immigration facilities and the personnel who work there, who I feel sorry for? In other words, these folks are at risk. They're just doing their job. They're the good guys. They're being responsible, trying to do their job, and they're at risk of violent attack, in my opinion. Mr. Murkowski, in a few words."
+  },
+  {
+   "speaker": "MR. MIKOWSKI",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4501.336,
+   "end": 4512.268,
+   "text": "Thank you, Chairman. Yes, 100 percent. Everybody knows that 26 federal plaza houses ICE and other federal agencies and just an example of what we dealt with every day in New York City."
+  },
+  {
+   "speaker": "REP. VAN DREW",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4512.668,
+   "end": 4546.884,
+   "text": "And we've got people in leadership that fire these people up that go over there and cause all this havoc and hurt other people. in law enforcement. I mean, it's hard to be at any level of law enforcement these days. It's even hard for the- I spoke to some of the state troopers, and they can't say anything on the record, in New Jersey, they were doing a great job. And because the left didn't want them there anymore, they were doing a great job, and everybody was working together, ICE was safe, they were safe, the people inside were safe, they were pulled away. Because they didn't want that. One in chaos. Mr. Del Cueto."
+  },
+  {
+   "speaker": "MR. DEL CUETO",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4547.796,
+   "end": 4554.459,
+   "text": "Yes, sir, absolutely. That and other attacks that have also happened at ICE facilities in the last several months are a direct result of that."
+  },
+  {
+   "speaker": "REP. VAN DREW",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4556.16,
+   "end": 4561.742,
+   "text": "The words we use, the inflammatory rhetoric, God help us. Mr. Arthur, quickly."
+  },
+  {
+   "speaker": "MR. ARTHUR",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 4562.723,
+   "end": 4591.54,
+   "text": "Thank you, Mr. Chairman. Yeah, you know, I will refer back to the 100-year sentence that was handed out for the mastermind of the attack at the Alvarado detention facility in Alvarado, Texas. You know, these are serious crimes. They're a danger. When I served, I was threatened. I could talk about it in a more private setting if you'd like. But yeah, it's a real problem. It's always been a real problem. And it's getting worse and worse."
+  },
+  {
+   "speaker": "REP. VAN DREW",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4592.12,
+   "end": 4594.201,
+   "text": "Mr. Sinha, quickly, just to show I'm fair."
+  },
+  {
+   "speaker": "MR. SINHA",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4595.301,
+   "end": 4604.27,
+   "text": "Chairman, whenever somebody conducts a violent act, they were held accountable by the criminal legal system. I don't think it has to do with the words being used."
+  },
+  {
+   "speaker": "REP. VAN DREW",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4604.93,
+   "end": 4641.517,
+   "text": "Forgive me, but I don't believe that. I believe politics enters into it. I don't think they're always held liable. It depends where the process takes place. And in some of these blue cities and blue localities, they're not held responsible. And they're made out to be heroes. Violence against law enforcement has become popular. And it's wrong. And I'm tired of it. I think most Americans are, too. And I'm over my time. With that, I will \u2014 Ranking Member, remind me \u2014 yes, Mr. Johnson. Mr. Johnson, the gentleman from Georgia."
+  },
+  {
+   "speaker": "REP. JOHNSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4641.677,
+   "end": 4832.363,
+   "text": "Thank you, Mr. Chairman. I think Americans are getting tired of seeing each other shot down in the streets by rogue renegade, reckless ICE agents. And this hearing is entitled, False Narratives Surrounding Conditions at the Delaney Hall ICE Detention Center. That was the topic of the discussion today. What we got from Mr. Arthur is a dissertation on the restrictions on state regulation of federal functions. I'm going to read your paper tonight as I put myself to sleep. Thank you, Mr. Johnson. And then not a single witness in here has testified that it's false that what's happening at Delaney Hall are overcrowded cells crammed with inmates. Not a single Republican witness refuted that. Not a single Republican witness commented about the denial of access to toilets and clean drinking water at Delaney Hall. Nobody talked about food being adulterated and unedible at Delaney Hall. Not a single Republican MAGA witness testified about the denial of medical care to detainees. And so the only person who testified about that was Mr. Sinha. And he told us of the horrors of what's going on inside Delaney Hall. And I suspect that the chairman, when he took his visit, he announced ahead of time that he was going. And so what did they do? They rolled out the red carpet for him and showed him exactly what they wanted him to see, and then probably fed him a steak dinner afterwards with a glass of champagne and a cigar. And so today he is here to tell you about what's going on at Delaney Hall, but I would I would exclaim to you that perhaps you should call my colleague LaMonica McIver, who is sitting here with us today about six or seven months pregnant. She and her husband expecting their second child, having to go through the trauma of a persecution by the Trump Justice Department, Todd Blanch's Justice Department. But she's here. She's been on unannounced visits, and she could tell you exactly what's happening at Delaney Hall. She could back up what Mr. Sinha has said. But let me ask you, Mr. Murchowski, you've never worked for a for-profit corporation that runs for-profit detention facilities, have you?"
+  },
+  {
+   "speaker": "MR. MIKOWSKI",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4834.252,
+   "end": 4835.512,
+   "text": "Congressman, thanks for the question."
+  },
+  {
+   "speaker": "REP. JOHNSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4835.552,
+   "end": 4841.695,
+   "text": "Have you, yes or no? No. And when's the last time you visited Delaney Hall?"
+  },
+  {
+   "speaker": "MR. MIKOWSKI",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4843.155,
+   "end": 4846.196,
+   "text": "When Delaney, before I retired, sir, before it closed in 2017."
+  },
+  {
+   "speaker": "REP. JOHNSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4846.236,
+   "end": 4858.12,
+   "text": "Yeah, that's been what? I don't know if you heard me. Almost 10 years ago. What about you, Mr. Del Sueto? When's the last time you visited Delaney Hall?"
+  },
+  {
+   "speaker": "MR. DEL CUETO",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4858.48,
+   "end": 4859.32,
+   "text": "Del Cueto, sir."
+  },
+  {
+   "speaker": "REP. JOHNSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4859.701,
+   "end": 4860.961,
+   "text": "Del Cueto, I'm sorry."
+  },
+  {
+   "speaker": "MR. DEL CUETO",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4861.141,
+   "end": 4862.482,
+   "text": "I have not visited Delaney Hall."
+  },
+  {
+   "speaker": "REP. JOHNSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4862.562,
+   "end": 4863.642,
+   "text": "Never in your life?"
+  },
+  {
+   "speaker": "MR. DEL CUETO",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4864.259,
+   "end": 4869.063,
+   "text": "No, sir, but I have been at various different immigration facilities that have detained people."
+  },
+  {
+   "speaker": "REP. JOHNSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4869.083,
+   "end": 4895.753,
+   "text": "You have no personal knowledge upon which to reasonably conclude that the reports about cruel and inhumane and unusual or not unusual at Trump ICE facilities, you have no personal knowledge upon which you can reasonably conclude that what Mr. Sinha has reported about the conditions at Delaney Hall are true or false. Isn't that correct?"
+  },
+  {
+   "speaker": "MR. DEL CUETO",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4895.933,
+   "end": 4899.777,
+   "text": "My personal knowledge would be from seeing other immigration detention facilities throughout my career."
+  },
+  {
+   "speaker": "REP. JOHNSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4900.018,
+   "end": 4902.821,
+   "text": "You've never been to Delaney Hall, though."
+  },
+  {
+   "speaker": "MR. DEL CUETO",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4903.102,
+   "end": 4906.385,
+   "text": "I haven't, but I've been to numerous other immigration detention facilities."
+  },
+  {
+   "speaker": "REP. JOHNSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4906.405,
+   "end": 4911.389,
+   "text": "What you saw at your detention facilities, were those public or private, by the way?"
+  },
+  {
+   "speaker": "MR. DEL CUETO",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4911.569,
+   "end": 4912.069,
+   "text": "They were both."
+  },
+  {
+   "speaker": "REP. JOHNSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4912.089,
+   "end": 4913.631,
+   "text": "You've always worked for public."
+  },
+  {
+   "speaker": "MR. DEL CUETO",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4913.971,
+   "end": 4917.274,
+   "text": "No sir, they were both private and public as well as state-run facilities."
+  },
+  {
+   "speaker": "REP. JOHNSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4917.474,
+   "end": 4948.044,
+   "text": "But you don't know what's going on at Delaney Hall. Let me ask Mr. Sinha. Mr. Sinha, can you tell us more about the 50 people who have died in ICE custody since Trump returned to office? And can you opine on the fact that 2026 is already the deadliest year in immigration detention since the Department of Homeland Security was founded? Thank you for the question, Congressman."
+  },
+  {
+   "speaker": "REP. VAN DREW",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4949.124,
+   "end": 4952.685,
+   "text": "I'll let you answer that question and then the gentleman's time is expired."
+  },
+  {
+   "speaker": "MR. SINHA",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4952.925,
+   "end": 4984.685,
+   "text": "Thank you, Mr. Chair. The number of deaths is disproportionate to even the increase of detention in this country. The number of people detained across the country has increased by 77%, and also the deaths in custody have increased by 300%. So we're talking about a radical increase in the number of people that are killed or dying while detained in immigration detention."
+  },
+  {
+   "speaker": "REP. JOHNSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4987.372,
+   "end": 5009.273,
+   "text": "That's right. It's a shame that we are allowing that. Now, GEO Group could have been here themselves, but they were not called. And nor were ICE or Customs and Border Patrol, Customs and Border Patrol. Nobody called. Just three guys with no personal knowledge. With that, I yield back."
+  },
+  {
+   "speaker": "REP. VAN DREW",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5009.975,
+   "end": 5026.203,
+   "text": "I thank the gentleman. I definitely did not get a red carpet, a cigar, champagne, or a steak dinner. But Hank, you should probably do all that for me with all the aggravation you give me on this committee. At that, I ask the gentleman, the chairman from the great state of Ohio."
+  },
+  {
+   "speaker": "REP. JORDAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5026.584,
+   "end": 5033.027,
+   "text": "Mr. Murkowski, is it easier to pick up a criminal on the street or at the detention center?"
+  },
+  {
+   "speaker": "MR. MIKOWSKI",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5035.345,
+   "end": 5040.849,
+   "text": "Congressman, thank you for the question. It's always safer facility to facility."
+  },
+  {
+   "speaker": "REP. JORDAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5041.09,
+   "end": 5061.886,
+   "text": "Yeah, but that's what sanctuary jurisdiction is all about. You got a detainer notice. Federal government, federal law enforcement knows that the migrant in the detention center, the local detention center entered the country illegally, but has been alleged to commit some other crime, but there's a detainer notice. Hold that guy, let us come get him there instead of out on the street, right?"
+  },
+  {
+   "speaker": "MR. MIKOWSKI",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5063.077,
+   "end": 5063.857,
+   "text": "Yes, Congressman."
+  },
+  {
+   "speaker": "REP. JORDAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5063.877,
+   "end": 5074.88,
+   "text": "Yeah. And I mean, in just simple terms, I used the term earlier, but I don't know what anyone better. This is like really just, do you think it's a dumb policy sanctuary jurisdiction? You think it's just a dumb policy that these local jurisdictions have?"
+  },
+  {
+   "speaker": "MR. MIKOWSKI",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5076.46,
+   "end": 5077.381,
+   "text": "I think it's absurd."
+  },
+  {
+   "speaker": "REP. JORDAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5078.221,
+   "end": 5078.881,
+   "text": "Mr. Del Cueto?"
+  },
+  {
+   "speaker": "MR. DEL CUETO",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 5080.722,
+   "end": 5084.062,
+   "text": "I believe it creates a magnet for criminal behavior in our country."
+  },
+  {
+   "speaker": "REP. JORDAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5084.202,
+   "end": 5086.203,
+   "text": "Yeah. Mr. Arthur, what do you think? Think it's a bad idea?"
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_09",
+   "confidence": "low",
+   "start": 5086.601,
+   "end": 5102.333,
+   "text": "It's a horrible idea. And when I started in immigration in the mid-90s, there were maybe a handful of sanctuary jurisdictions, but every cop wanted, every police department wanted to hand criminals over to the INS to get them off of the streets."
+  },
+  {
+   "speaker": "REP. JORDAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5102.413,
+   "end": 5111.56,
+   "text": "Do sanctuary jurisdictions create tension between federal, state, and local law enforcement? Without a doubt. Yeah. Mr. Del Cueto?"
+  },
+  {
+   "speaker": "MR. MIKOWSKI",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5112.501,
+   "end": 5113.242,
+   "text": "Absolutely it does."
+  },
+  {
+   "speaker": "REP. JORDAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5113.747,
+   "end": 5114.307,
+   "text": "Mr. Murkowski?"
+  },
+  {
+   "speaker": "MR. MIKOWSKI",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5114.967,
+   "end": 5117.848,
+   "text": "Absolutely. Just look at New Jersey is a great example."
+  },
+  {
+   "speaker": "REP. JORDAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5117.868,
+   "end": 5139.193,
+   "text": "Yeah. And and that doesn't help. All of this doesn't help. And I think some of you are talking about the safety concerns for law enforcement, for the public and frankly, for the migrant. Right. Jeopardize the safety of everyone when you have these policies in place. You agree with that?"
+  },
+  {
+   "speaker": "MR. MIKOWSKI",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5142.851,
+   "end": 5143.511,
+   "text": "Yes, Congressman."
+  },
+  {
+   "speaker": "REP. JORDAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5143.651,
+   "end": 5266.233,
+   "text": "And yet we have, again, we did the research almost a third of the country, 31 and a half percent of the country, because you've got 18 big blue cities, 11 big blue states, you have this thing. And we've actually seen it play out. Denver, Colorado, illegal migrant who had committed another crime in the detention center. The notice gets sent to the detention center. Will you hold this migrant until we get there? They stamp on the form, no, we're going to release him to the streets, release him to the streets. An ICE agent was hurt while apprehending this individual on the street. Again, just ridiculous, didn't need to happen. So again, we're gonna keep talking about this. Oh, and the real concern too is that the ICE agent was hurt there, but the situations where it could have been prevented, the person is released to the streets and then they go harm, in some cases, kill American citizens. And frankly, if that happens over in Fairfax County, Mr. Descana will take into account the person's immigration status, it's right in his policy when deciding what to charge that individual with. Just adding insult to injury, adding dumbness on top of dumbness. I mean, it's just like, that is crazy. So this is something that just has to change in the country. We talk about having safer streets and everything else for the public. This is just, it's just so, so wrong. And I think it's all part of the left's plan. Let in 10 million, as I said earlier, create sanctuary jurisdictions, Don't fund people like Mr. Mikowski, ICE agents who go out there and enforce the law and then have prosecutors who do their ridiculous charging and plea bargain decisions and create this unsafe environment. That is what the left wants today and that's what they're carrying out. And again, it makes absolutely no sense. I want to thank the chairman for his good work on overseeing this and calling attention to what's going on at Delaney Center where the left has said all these terrible things are happening but he's visited there and just hasn't seen it. And I'll yield the last minute back to the chairman of the subcommittee for any questions or comments he has."
+  },
+  {
+   "speaker": "REP. VAN DREW",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5267.659,
+   "end": 5429.775,
+   "text": "I want to thank you, and I think the chairman of the full committee makes a good point, and really to focus in plain English what people, so they understand it. Because we have sanctuary cities, states, jurisdictions, we let people out onto the streets, some of whom are violent, dangerous felons, get out. We don't cooperate with ICE. Therefore, ICE finds itself in the middle of dangerous situations where the illegal can get hurt, they can get hurt, or just people that are involved can get hurt. That's where the real fault is. If we did everything the right way, which you all are willing to do, we wouldn't have the issue. And quite frankly, that's why so many of the problems are in blue jurisdictions. we should have never let these people out. And I also would say Delaney Hall are not just a bunch of nice people. There may be some in there who aren't felons, but there are absolutely felons, drug dealers, rapists, violent people that are held there. We don't want them outside. And also, by the way, speaking about the conditions there, the Inspector General in New Jersey inspected the facilities, the state facilities in New Jersey, far worse. They have to stand while they eat. Crowded conditions, temperatures that go into the 90s. But nobody says anything about them because it's a blue jurisdiction. It just isn't fair. And what's good for one should be good for the other. With that, I have a few UCs that I want to put in for the record from some local media. Delaney Hall menu options, Delaney Hall's menus options better than many Jersey school lunch choices. Fajitas, stir fry, barbecue chicken, see the food options provided to Delaney Hall. That was nj.com. This is the New York Post. Inspectors finally got into the kitchen at ICE's Delaney Hall. Here's what they found and in detail is the good conditions there. It's also NewJersey.com. The final test borders are Tom Holman ate the same meal as the detainees ate and he did just fine. Delaney Hall's snack purchases cast doubt. on what was supposed to be a real hunger strike in reports. And that was also, I believe, I'm trying to see what that was, Fox News, Fox News, thank you. Okay, with that being said, I think we are next. I'm gonna recognize the ranking member of the full committee."
+  },
+  {
+   "speaker": "REP. RASKIN",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5430.095,
+   "end": 5435.557,
+   "text": "Thank you kindly, Mr. Chairman. I think you just went over two minutes and 25 seconds, so I'd appreciate a similar courtesy for myself."
+  },
+  {
+   "speaker": "REP. VAN DREW",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5435.877,
+   "end": 5437.137,
+   "text": "That means he's gonna talk a lot."
+  },
+  {
+   "speaker": "REP. RASKIN",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5438.792,
+   "end": 5465.612,
+   "text": "You've translated properly. Look, there's some things that we can all agree on here. We should take violent attacks on the police extremely seriously and reject it in every circumstance. Mr. McCaskill, you've spoken passionately against violent assault on the police. Do you think it's a good idea to pardon felons convicted of violently assaulting police officers without looking at their individual criminal record or the threat that they may still pose to society?"
+  },
+  {
+   "speaker": "MR. MIKOWSKI",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5468.803,
+   "end": 5471.084,
+   "text": "I'm sorry, Congressman, can you just repeat the question?"
+  },
+  {
+   "speaker": "REP. RASKIN",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5471.104,
+   "end": 5491.832,
+   "text": "Do you think it's a good idea to pardon convicted felons who were convicted of violently assaulting police officers without consulting either their prior criminal history or the chances that they will reoffend? Sir, that's up to the courts. Do you have no position on that? How about you, Mr. Del Corte? Do you think that's a good idea?"
+  },
+  {
+   "speaker": "MR. DEL CUETO",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 5492.273,
+   "end": 5495.874,
+   "text": "That would be up to the courts, sir, and it would be possibly a case-by-case basis."
+  },
+  {
+   "speaker": "REP. RASKIN",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5496.274,
+   "end": 5497.935,
+   "text": "Okay, Mr. Arthur, what do you think about that?"
+  },
+  {
+   "speaker": "MR. ARTHUR",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5499.575,
+   "end": 5510.918,
+   "text": "Because it's a pardon, it's not actually up to the courts, it would be up to the executive in the state. Normally, I would argue against that, but I also think I know where your question's going, so yes, I would oppose."
+  },
+  {
+   "speaker": "REP. RASKIN",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5510.958,
+   "end": 5523.582,
+   "text": "All right, Mr. Sinan, what do you think about pardoning violent offenders who attack the police, brutalizing them in many cases, without consulting their prior criminal history or the chances that they'll reoffend?"
+  },
+  {
+   "speaker": "MR. SINHA",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 5524.173,
+   "end": 5540.377,
+   "text": "I think there has to be a thorough review of the facts of a certain person's... Individualized review or just in general? Individualized review. You know, I agree with clemency as a tool and the executives should use clemency frequently, but there has to be a review."
+  },
+  {
+   "speaker": "REP. RASKIN",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5540.912,
+   "end": 5684.533,
+   "text": "The chairman said, violence against law enforcement is wrong, I'm sick of it, and we can't tolerate it. And I agree with that, but President Trump pardoned more than 1,500 people, hundreds of whom had violently assaulted our police officers, brutalizing them, injuring them, giving them traumatic brain injuries, concussions, heart attacks, strokes, without looking at a single one's individualized records, just pardoning them, all of them, en masse. And guess what? 97 of them have already gone on to reoffend today. They've been convicted of so far child sexual assault, home invasion, production of child pornography, conspiracy to murder an FBI agent, kidnapping, reckless homicide, domestic violence by strangulation, stalking, drug trafficking, burglary, and a lot more. You don't have time to get into all of them. One guy Andrew Paul Johnson, this guy was still in prison. Trump pardoned him, gave him clemency. He got out of prison and a few weeks later went and sexually assaulted a 12-year-old boy and a 12-year-old girl and then tried to stop them from reporting him by saying he would give them some of the money that he gets from Donald Trump because he's a J-6-er and they're all going to get millions of dollars. So just to give you a sense of what's going on out there. So for those people who are categorically denouncing violence against the police, I'd like you guys to take that to heart and talk to some of the Capitol officers who are protecting us here today. You'll see them on your way out. Well, look. Lorenzo Salgado Araujo was a 52-year-old construction worker and immigrant who lived in Houston for 35 years. He had no criminal record, no charges, no arrests. On July 7th, he left home to pick up his brother and two co-workers to go work at a construction site of an American business. ICE agents in two unmarked cars looking for someone else saw him and, without turning on any lights or without any indication of who they were, began chasing his van. So they surrounded his vehicle and attempted to force him off the road. Moments later, an ICE agent who was not wearing a body camera fired through Mr. Salgado's passenger side window, killing the father of three. Mr. Salgado had no record. He was not subject to a detention order. He was trying to go to work. Now, Mr. Mikalski, you worked for ICE. You trained officers. Is it ever acceptable for ICE agents to pursue a vehicle in an unmarked car without using their lights or sirens. Do you know the rules on that?"
+  },
+  {
+   "speaker": "MR. MIKOWSKI",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5686.374,
+   "end": 5695.117,
+   "text": "Sir, so since I retired, policies may have changed, but I don't believe the policy pursuits were allowed."
+  },
+  {
+   "speaker": "REP. RASKIN",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5695.597,
+   "end": 5788.637,
+   "text": "Yeah, it's in the ICE field manual. I've got the regulation right here, 8 CFR 287.8, saying that a designated pursuit vehicle is defined only as a vehicle equipped with emergency lights and sirens, placed in or on the vehicle that emit audible and visual signals. They didn't have that. And now this father of three is dead. Six days later, Johann Sebastian Duran Guerrero, a 26-year-old father, left his home, crossed the country in Biddeford, Maine, to go to work to support his young family. He didn't get far. ICE agents driving an unmarked SUV rammed his vehicle, surrounded his car with guns drawn, and shot him in the head in front of his three-year-old daughter. And again, they weren't looking for him. They were going to look for somebody else, but they saw him and then chased him down and shot him in front of his daughter. She watched as ICE agents handcuffed her father's lifeless body to the steering wheel. The agent who killed him wasn't wearing a body camera. What's more, he had a history of serious domestic violence, and he'd been diagnosed with bipolar disorder. He once threw boiling water in the face of his ex-wife. first wife while she was holding their child. His wife testified that he was a danger to the society, and yet he was armed and deputized by ICE to go out and terrify people. Mr. Del Cueto, you served as a Border Patrol agent for 20 years. Should DHS be doing a background check screen for a history of domestic violence and psychiatric illness?"
+  },
+  {
+   "speaker": "MR. DEL CUETO",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 5788.983,
+   "end": 5794.187,
+   "text": "They do thorough background investigations if something doesn't get reported, however."
+  },
+  {
+   "speaker": "REP. RASKIN",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5795.608,
+   "end": 5832.224,
+   "text": "My question is, should they do one? They do one already. No, they did not do one in this case. It did not happen. So, that did not happen, but it should happen, but it is typical now of ISIS hiring practices. Bring everybody in, just like Donald Trump's part is. We don't care really what your background is. clothe you with the power of the federal government, turning our society upside down, turning Americans against each other, and having our officers shoot our people, like Alex Preti and Rene Goode, dead at point-blank range in the streets of America. That's what this has led to. I yield back to you, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. VAN DREW",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5833.745,
+   "end": 5838.667,
+   "text": "Thank the gentleman, and I recognize the ranking member of the subcommittee."
+  },
+  {
+   "speaker": "REP. CROCKETT",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 5839.054,
+   "end": 5994.664,
+   "text": "Thank you so much, Mr. Chairman. I just want to clarify one thing because there is this perception that is consistently put out there that if you are a Democrat, you are anti-law enforcement, that you are against the police. We are not anti-law enforcement. In fact, this weekend I will be speaking at a national convention for law enforcement. So let me be clear about something. The most pro-law enforcement thing that you could ever do is making sure that the bad apples are absolutely treated as that because bad officers make good officers look terrible. And that is why real law enforcement has no problems when Democrats decide that they actually want to crack down and recognize that even law enforcement officers can commit crimes, because the last time I checked, I don't understand who should be allowed to gun somebody down in the middle of the street. It's not armed, and seemingly just has a little bit of melanin, and when it comes to Alex Preti and Renee Good, that wasn't even the reasons. It was the fact that they had the audacity to stand for people that had melanin. So, excuse me, but we are not anti-law enforcement. Let's put that on the record. Secondly, I want to deal with something that the ranking member opened up with earlier when he talked about Ghislaine Maxwell. The reality is that Ghislaine Maxwell was convicted by a jury of her peers and sentenced to 20 years in a federal prison. Yet somehow Ghislaine Maxwell has more privileges than people who aren't accused of going out and sexually assaulting children. This is why we have a problem because it seems like our colleagues on the other side of the aisle continue to want to protect pedophiles while at the same time going after people, most of them, who have come to this country seeking a better life, seeking the America that we sell to the rest of the world, which is the land of opportunity and the land of the free. That is what we have sold the world on, yet seemingly that's not what's happening when they arrive, when they say that in their country there is something that is causing them to need to seek asylum from the harms that are taking place in their countries. Now let me get to my official remarks before we have to go vote. It seems like those Super PAC bands are making these Republicans dance. Isn't it interesting that thousands of white people storming the U.S. Capitol and beating police officers made it home safely? But brown people posing no threat to ICE agents are suddenly killed in cold blood. The government pardoned those January 6 rioters, yet the same government is now calling the non-white people, most of whom have no criminal record, quote, terrorists and criminals. Mr. Sinha, why do you think this is?"
+  },
+  {
+   "speaker": "MR. SINHA",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 5996.782,
+   "end": 5998.953,
+   "text": "Thank you for the question, Ranking Member Crockett."
+  },
+  {
+   "speaker": "REP. CROCKETT",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 5998.993,
+   "end": 6001.385,
+   "text": "And I know you could talk forever, but just give me a little something."
+  },
+  {
+   "speaker": "MR. SINHA",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6002.217,
+   "end": 6029.608,
+   "text": "Look, I think every legal system, the criminal legal system, the immigration system is rife with racial injustice. We are seeing it play out in the streets every single day. People of color are being targeted unfairly and unjustly, while those who are white and those who have money are being let off the hook repeatedly. That's been the story of America, that's been the story throughout our nation's history, and it's a story that continues today."
+  },
+  {
+   "speaker": "REP. CROCKETT",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 6029.929,
+   "end": 6042.167,
+   "text": "Thank you so much. To the best of your knowledge, did any of the protesters at Delaney Hall brutally beat police officers with steel pipes? No. What about spraying police officers with bear spray?"
+  },
+  {
+   "speaker": "MR. SINHA",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6042.507,
+   "end": 6042.647,
+   "text": "No."
+  },
+  {
+   "speaker": "REP. CROCKETT",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 6043.587,
+   "end": 6047.169,
+   "text": "What about tasing officers in the neck or stomping their heads?"
+  },
+  {
+   "speaker": "MR. SINHA",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6047.469,
+   "end": 6047.589,
+   "text": "No."
+  },
+  {
+   "speaker": "REP. CROCKETT",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 6048.743,
+   "end": 6062.993,
+   "text": "Who would you rather live next to, one of the thousands of immigrants without criminal records but are being targeted by ICE or someone like David Daniel, a Trump supporter who was pardoned but was found to be in possession of child pornography and charged with sexual exploitation of a minor?"
+  },
+  {
+   "speaker": "MR. SINHA",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6063.813,
+   "end": 6066.295,
+   "text": "I would rather live next to one of the thousand immigrants."
+  },
+  {
+   "speaker": "REP. CROCKETT",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 6067.092,
+   "end": 6085.498,
+   "text": "Now, this Justice Department has taken the unprecedented step by criminally charging Congresswoman McIver. Why do you think the Republicans in Congress are louder about nonviolent immigrants without criminal records, but silent about the executive branch prosecuting a member of the legislative branch for conducting legitimate legislative business?"
+  },
+  {
+   "speaker": "MR. SINHA",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6085.978,
+   "end": 6112.99,
+   "text": "Thank you for bringing up the case against Ms. McIver. Look, every single member of Congress should be outraged by what's happening to her, regardless of party, because they are going after Congresswoman for doing her job. And that's why we at the ACLU had filed an amicus brief in support of her and calling for the charges to be dropped. They are going after a sitting Congresswoman for doing her job and nothing else. And we're going to continue fighting for her."
+  },
+  {
+   "speaker": "REP. CROCKETT",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 6113.31,
+   "end": 6217.009,
+   "text": "Thank you. My next question was about your amicus brief, but I'll move on now because you already brought it up. We've already established in this hearing, not just in this hearing, But honestly, the American people are not crazy. The American people are outraged. They're trying to pretend as if people are just going to Delaney Hall and it's simply because Delaney Hall is just, I don't know, the victim in this particular set of circumstances. But no one today, as we've gone through this hearing, has decided to say the name of Jean Brutus. A 41-year-old asylum seeker from Haiti, and for those that don't know the history of what was going on in Haiti, but there was a brutal overtaking of the government in Haiti. They actually had gang members that actually went in and brutally murdered their leader. There's a safety issue that is taking place in Haiti. So here it was, he was an asylum seeker. December 12, 2025, he ended up dying in Delaney Hall. He had only been in Delaney Hall for one day. So while some may want to pretend as if there's nothing to see, In fact, we should have had a hearing that would have allowed us to get to the bottom of and potentially seek justice and make sure that other people don't die in our custody in an unwarranted and unlawful way. That is what I want to do, Mr. Chairman, and I hope that we can move forward with making sure that anyone who is taken into our immigration system, that they are taken in and they are given their day in court and they get due process, but their constitutional rights are not violated. Thank you, and I'll yield."
+  },
+  {
+   "speaker": "REP. VAN DREW",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6217.833,
+   "end": 6242.028,
+   "text": "Thank the ranking member, and that concludes today's hearing. We thank our witnesses for appearing before the subcommittee today, and I mean that. It's a lot of work to sit here, hear us all talk. Thank you. Appreciate you. Without objection, all members, we'll have five legislative days to submit additional written questions for the witnesses or additional materials for the record. And without objection, this hearing is adjourned."
+  }
+ ]
+}

@@ -1,0 +1,1435 @@
+{
+ "key": "house_ec_health_20260625_365fab",
+ "title": "Health Subcommittee Markup of 15 Bills Addressing Illicit Drugs and Health Care Price Transparency",
+ "chamber": "house",
+ "committee": "energycommerce/health",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 19,
+ "n_turns": 144,
+ "n_speakers": 18,
+ "unknown_word_share": 0.001,
+ "roster": {
+  "people": [
+   {
+    "name": "Morgan Griffith",
+    "label": "CHAIRMAN GRIFFITH",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Health",
+    "affiliation": "R-VA",
+    "evidence": "The bill is important to my district because, according to the National Cattlemen's Association, Virginia's 9th District is the largest cattle producing congressional district east of the Mississippi."
+   },
+   {
+    "name": "Diana DeGette",
+    "label": "REP. DEGETTE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Health",
+    "affiliation": "D-CO",
+    "evidence": "I now recognize Ranking Member DeGette for her five minutes for an opening statement. Ms. DeGette."
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "CHAIRMAN GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "R-KY",
+    "evidence": "now recognize the gentleman from Kentucky, the chairman of the full committee ... I want to thank Chairman Guthrie, obviously, who worked together on this a long time."
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "D-NJ",
+    "evidence": "I now recognize the ranking member of the full committee, Mr. Pallone of New Jersey, for his opening statement."
+   },
+   {
+    "name": "Diana Harshbarger",
+    "label": "REP. HARSHBARGER",
+    "role": "member",
+    "title": "Vice Chair, Subcommittee on Health",
+    "affiliation": "R-TN",
+    "evidence": "Recognize the gentlelady, the vice chair of the subcommittee, Ms. Harshbarger from Tennessee."
+   },
+   {
+    "name": "Kim Schrier",
+    "label": "REP. SCHRIER",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "D-WA",
+    "evidence": "Recognize the gentlelady from Washington, Dr. Shrier."
+   },
+   {
+    "name": "Gus Bilirakis",
+    "label": "REP. BILIRAKIS",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "R-FL",
+    "evidence": "Recognize the gentleman from Florida, Mr. Bill Arrakis."
+   },
+   {
+    "name": "Raul Ruiz",
+    "label": "REP. RUIZ",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "D-CA",
+    "evidence": "Recognize the gentleman from California. ... As an emergency medicine physician, I have cared for many patients overdosing on opioids. ... That is why I introduced the HERO Act."
+   },
+   {
+    "name": "John James",
+    "label": "REP. JAMES",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "R-MI",
+    "evidence": "Recognize the gentleman from Michigan, Mr. James."
+   },
+   {
+    "name": "Greg Landsman",
+    "label": "REP. LANDSMAN",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "D-OH",
+    "evidence": "Amendment to H.R. 9393 offered by Mr. Landsman of Ohio."
+   },
+   {
+    "name": "Buddy Carter",
+    "label": "REP. B. CARTER",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "R-GA",
+    "evidence": "Amendment to H.R. 9393 offered by Mr. Carter of Georgia."
+   },
+   {
+    "name": "Nanette Barragan",
+    "label": "REP. BARRAGAN",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "D-CA",
+    "evidence": "the gentlelady from California is recognized for her five minutes. Ms. Barragan."
+   },
+   {
+    "name": "Mariannette Miller-Meeks",
+    "label": "REP. MILLER-MEEKS",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "R-IA",
+    "evidence": "I now recognize the gentlelady from Iowa, Ms. Miller-Meeks, to explain the bill."
+   },
+   {
+    "name": "John Joyce",
+    "label": "REP. JOYCE",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "R-PA",
+    "evidence": "Gentlemen from Pennsylvania, Dr. Joyce is recognized to speak to the bill."
+   },
+   {
+    "name": "Lizzie Fletcher",
+    "label": "REP. FLETCHER",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "D-TX",
+    "evidence": "Now I recognize the gentlelady of Texas, Ms. Fletcher, for her five minutes to discuss the bill."
+   },
+   {
+    "name": "Troy Carter",
+    "label": "REP. T. CARTER",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "D-LA",
+    "evidence": "Mr. Carter of Louisiana is recognized for his five minutes to discuss the bill."
+   },
+   {
+    "name": "Alexandria Ocasio-Cortez",
+    "label": "REP. OCASIO-CORTEZ",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "D-NY",
+    "evidence": "I will now recognize the gentlelady from New York, Ms. Ocasio-Cortez, to explain her bill."
+   },
+   {
+    "name": "Committee Clerk",
+    "label": "CLERK",
+    "role": "staff",
+    "title": "Clerk",
+    "affiliation": "House Energy and Commerce Committee",
+    "evidence": "H.R. 1266, a bill to prohibit certain uses of xylazine and for other purposes."
+   }
+  ],
+  "presiding": "CHAIRMAN GRIFFITH",
+  "notes": "The presiding chair is never named aloud; identification rests on his statement that he represents Virginia's 9th District and co-led the HALT Fentanyl Act with Mr. Latta, which points to Morgan Griffith. The California member who sponsored the HERO Act (H.R. 7994) is likewise never named in the transcript; he is identified only as 'the gentleman from California' and an emergency medicine physician who introduced the HERO Act, consistent with Raul Ruiz. Representatives Schakowsky, Lee of Nevada, McClellan, Pfluger, Goldman, DelBene, and Kelly are mentioned but do not speak."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "UNASSIGNED",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Only filler sounds ('Yeah', 'Aye') and room noise before/during the gavel; no identifying content."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "CHAIRMAN GRIFFITH",
+    "confidence": "high",
+    "evidence": "Presiding chair: 'Subcommittee will come to order', 'without objection, the first reading of the bill is dispensed with', recognizes himself, references the xylazine/cattle veterinary exemption of his district's interest."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. DEGETTE",
+    "confidence": "high",
+    "evidence": "Subcommittee ranking-member-style opening on all 15 bills; 'when I was the chair of the Oversight and Investigations Subcommittee and you, Mr. Chairman, were ranking member'; thanks 'my friend, Mr. Joyce' for the Medicare Advantage encounter data bill (H.R. 9392), which Joyce later says he partnered with Ranking Member DeGette on."
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "CHAIRMAN GUTHRIE",
+    "confidence": "high",
+    "evidence": "Opens 'I recognize Mr. Guthrie... the first permanent committee'; introduces H.R. 9393 Lower Cost More Transparency Act 'with my good friend, ranking member Pallone', and speaks about managing full committee markup and legislative days as full committee chairman."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "Full committee ranking member framing ('today the Subcommittee will mark up 15 bills'), and one turn opens with the chair's recognition bleeding in: 'Mr. Polone for his five minutes'; co-lead of the Lower Cost More Transparency Act."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "CLERK",
+    "confidence": "high",
+    "evidence": "Reads bill titles and amendment designations: 'H.R. 1266, a bill to prohibit certain uses of xylazine', 'Amendment to H.R. 9393 offered by Mr. Carter of Georgia.'"
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "REP. SCHRIER",
+    "confidence": "high",
+    "evidence": "'As a doctor... this drug is devastating communities... that includes my home state of Washington'; matches roster's Dr. Schrier of Washington."
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "REP. BILIRAKIS",
+    "confidence": "medium",
+    "evidence": "Single turn as a co-lead of H.R. 1266 Combating Illicit Xylazine Act listing Panetta, Pfluger, Pappas, Fitzgerald, Ross as co-leads; not a physician ('like the good doctor over here'). Bilirakis is the only remaining Florida Republican on the roster and a known co-lead of that bill."
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. RUIZ",
+    "confidence": "high",
+    "evidence": "Explains H.R. 7994, the HERO Act, which the roster attributes to Rep. Ruiz ('That is why I introduced the HERO Act')."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. HARSHBARGER",
+    "confidence": "high",
+    "evidence": "'As a pharmacist for almost 40 years in East Tennessee' introducing H.R. 9389 nutrition education bill; matches vice chair Harshbarger of Tennessee."
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. JAMES",
+    "confidence": "medium",
+    "evidence": "Passionate single block urging the package go further with an already bipartisan/bicameral bill the ranking member co-sponsored last Congress; Chairman Guthrie shortly afterward references 'Mr. James, obviously very passionate about' this issue, and the timing precedes Landsman's and Carter's amendments Guthrie also names."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. LANDSMAN",
+    "confidence": "medium",
+    "evidence": "Speaks in favor of hospital price transparency and offers an amendment at the desk ('Clerk will report'); the clerk reads 'Amendment to H.R. 9393 offered by Mr. Landsman of Ohio' in this stretch, and Guthrie references 'Mr. Landsman's amendment'. Includes a stray 'Any further discussion?' likely bleed from the chair."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. B. CARTER",
+    "confidence": "high",
+    "evidence": "Offers the vision-benefits (Doc Access Act) amendment with Rep. Yvette Clarke and then withdraws it \u2014 matches the clerk's reading of 'Amendment to H.R. 9393 offered by Mr. Carter of Georgia... improving coverage under Vision plans.'"
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "REP. BARRAGAN",
+    "confidence": "low",
+    "evidence": "'I don't have an amendment, but I want to speak on the underlying bill' \u2014 a Democratic member's five-minute block on price transparency and medical debt; Barragan is the remaining roster member who fits this shape, but nothing in the excerpts names her."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. MILLER-MEEKS",
+    "confidence": "high",
+    "evidence": "Turn begins with recognition bleed 'Recognize the gentlelady of Iowa, Dr. Miller Meeks'; speaker describes practicing 'as an ophthalmologist in a small town in rural Iowa' and moves to strike the last word on her bill H.R. 9390."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "REP. JOYCE",
+    "confidence": "high",
+    "evidence": "Speaks in support of H.R. 9392 Medicare Advantage Cost Transparency Act and thanks 'Ranking Member DeGette for partnering on this important bipartisan piece of legislation' \u2014 DeGette identified Mr. Joyce as her partner on that bill."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. FLETCHER",
+    "confidence": "high",
+    "evidence": "'I am not a physician, I represent a whole lot of them who work at the Texas Medical Center and throughout my district' \u2014 Houston/Texas member Fletcher."
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "REP. T. CARTER",
+    "confidence": "high",
+    "evidence": "'Louisiana State has one of the highest percentages of MA enrollees in the country, many of whom live in my district' after moving to strike the last word \u2014 Mr. Carter of Louisiana."
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. OCASIO-CORTEZ",
+    "confidence": "medium",
+    "evidence": "Sponsor explaining the Transparency in Medicare Advantage Steering Act and calling for 'wholesale reform' of Medicare Advantage; the roster notes the gentlelady from New York, Ms. Ocasio-Cortez, was recognized to explain her bill late in the markup."
+   }
+  ],
+  "notes": "SPEAKER_01 and SPEAKER_02 each begin a turn with the chair's recognition/procedural language bleeding in (Griffith), but the dominant speakers are Miller-Meeks and Landsman respectively. No two clusters appear to be the same person. The UNASSIGNED cluster is pre-gavel noise plus a voice vote 'Aye' and cannot be attributed."
+ },
+ "turns": [
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 1388.033,
+   "end": 1607.533,
+   "text": "you you . Yeah. Yeah. Yeah. Yeah. you Yeah."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1650.549,
+   "end": 1941.005,
+   "text": "Subcommittee will come to order. The chairman recognizes himself for an opening statement. Today's markup will further our efforts to lower health care costs for all Americans and safeguard our communities. It builds off our most recent hearing that examined several policy proposals to increase price transparency across the health sector and builds on President Trump's initiatives to bring more transparency to our health system. The markup also builds on the work this subcommittee did in passing the Halt Fentanyl Act led by myself and Mr. Latta and the Support Act for Patients and Communities Reauthorization Act led by Chairman Guthrie, both of which President Trump signed into law last year. Healthcare costs remain one of the most important challenges facing American patients, families, and employers. Today's health system can be complex and difficult to navigate, leaving many Americans without clear information about the cost or quality of care they receive. Patients are often asked to make important decisions without clear information about what the costs are that they might face, whether a provider is in network, out of network, or what alternative treatment options might be available. Even those who carefully plan medical expenses can be surprised by bills that arrive weeks or months after receiving care. The current lack of transparency leaves patients in the dark and limits their ability to make informed care decisions. At a time when consolidation among insurers and providers continues to reduce competition, and drive up prices. Transparency serves as a potential solution to empower consumer choice, improve health care outcomes, and ultimately lower costs. That is why we need to continue to move these critical bills across the finish line. Understand, we know there is more work that needs to be done to refine to refine many of these bills between the subcommittee action today and the full committee markup. But this is something that has been important to both sides of the aisle, and I look forward to continuing our work. One of the bills under consideration is the Lower Cost, More Transparency Act, which is a continuation of our transparency work from last Congress. The bill codifies many of the regulations implemented by the Trump administration and aims to bolster transparency and compliance. It does so by requiring hospitals and providers to publicly post prices for their services, and it standardizes information for these charges and services provided by these entities. Some of the other transparency bills in front of us today will bring more accountability and visibility into commercial and Medicare Advantage insurance plans. Several relate to prior authorization so individuals can see the percentage of health claims approved or denied in a plan year. Another bill aims to bring transparency and into premium dollars, which can help consumers better understand how plans are using their premium dollars. The medical loss ratio, or MLR, was created under the so-called Affordable Care Act, and it is the percentage of premium dollars spent by an insurance company on medical care outside of administrative costs or profits. As we heard in our Health Care Affordability Series hearings, there is a gaining of this accountability measure. Incorporating increased transparency into plans and premiums helps provide clarity as to where premium dollars are being spent by insurance companies and how much of it is actually going toward beneficiary care. Additionally, there are several bills under consideration that continue our efforts into the illicit drug space. One of the bills is the Combating Illicit Xylazine Act, which would classify xylazine as a Schedule III under Controlled Substances Act. while also protecting its legitimate use in large animal veterinary medicine. The bill is important to my district because, according to the National Cattlemen's Association, Virginia's 9th District is the largest cattle producing congressional district east of the Mississippi. And my district is physically home to two veterinary schools. Another important bill before us is Tyler's Law, which requires the Department of Health and Human Services, or HHS, to study and issue guidance on whether hospitals should implement fentanyl testing in routine emergency department drug screens. Lastly, we will consider a couple of bills involving community health centers, one of which is led by Vice Chairwoman Harshberger. That bill would allow for some community health center funding to be used for nutrition education and chronic disease prevention initiatives. I look forward to continuing our work on these policies and advancing them to the full committee. I now recognize Ranking Member DeGette for her five minutes for an opening statement. Ms. DeGette."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 1941.205,
+   "end": 2138.615,
+   "text": "Thank you so much, Mr. Chairman. The legislation that we're marking up today has a wide range and frankly is a long time coming, so I thank you. The bills include critical policies to bring transparency to our health care system, improve care at community health centers, and enhance the public health response to the ongoing opioid epidemic. This includes the lower cost, more transparency act, which we've been working to improve and which will help begin to untangle the thicket of health care pricing. It also includes legislation to make fentanyl test strips and opioid reversal medications more available, interventions that are proven to save lives. We're marking up my bill, the Medicare Advantage Cost Transparency Act, which will require Medicare Advantage plans to report just how much they pay for your care and how much you pay for it, helping policymakers get a handle on just what people are getting from their MA plans. And I'm pleased that this has bipartisan support. Unfortunately, though, we're also marking up a policy to criminalize a class of drugs, tossing out the possibility that they could have a medical use and guaranteeing prison time for people caught possessing it. Furthermore, removing ahead with these bills kind of haphazardly seems like technical feedback from agencies and CBO scores are an afterthought and we're rushing ahead, though I'm not aware of any deadline for these bills. Two of these bills will result in Americans being put in prison should they become law. And so I don't think we should rush it, and I don't think it's a good way to legislate. Once the Democrats have the gavel to this committee again, I guarantee we're not going to legislate in just a haphazard way. There's also a glaring omission in this markup. Despite consensus from our witness panel, on the importance of transparency and ownership of hospitals and physician practices and, frankly, a growing awareness on the part of the entire health care community that we need more transparency. We're not marking up the bill that Representatives Schakowsky and Bill Arrakis introduced last Congress to provide exactly that. I know that private equity firms, which buy up some hospitals and physician practices, don't want consumers to know that their doctor's business or hospital is actually private equity owned. So what are they afraid of? And why is that opposition stymieing our committee's work to shine light in the American health care system? I say enough. We need to move this critical transparency legislation forward so that policymakers can get a handle on the impact of private equity in hospitals. and healthcare, and so the consumers can understand who owns the place where they get care. And I'm gonna offer an amendment later to force the issue, but I would think we would be able to do this on a bipartisan basis. I'm glad we're moving some of these policies forward. Enshrining transparency requirements into law has been a long time in coming. So let's approach these issues fearlessly and deliberately, and let's get this done. I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2141.032,
+   "end": 2146.635,
+   "text": "the full committee and it is the first in the importance of committees."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2146.655,
+   "end": 2240.78,
+   "text": "It is first committee. I recognize Mr. Guthrie. Thank you, Mr. Chairman. Thank you for your recognition of the first permanent committee in the most historic. So I want to thank you so much for to take a moment to recognize the great work that we as a committee have done not only to mitigate the threat of illicit drug flooding into the United States, but also support our fellow Americans who are battling substance use disorder While I'm proud that both the Halt-Vento Act and the Support Act were signed into law last year, there's always much more that can be done, and we remain committed to a healthier and safer America. In this market, we'll consider a bill that will reduce the threat of xylazine and nidazine. The bills before us today will help get threatening substances off our streets, as well as make our communities healthier and safer. Today, we're considering several bills focused on enhancing transparency in healthcare. This includes legislation to build upon the Trump administration historic price transparency regulations, and take action on the President's great health care plan. These bills will help provide the tools that consumers and employers need to make health care more affordable and increase competition across the market and build on the committee's many years of bipartisan work to improve transparency in health care. Our markup today will reinforce the committee's leadership on the issues as we continue working on these policies with colleagues across the aisle. and other House committees in the Senate to advance price transparency law into law. I want to thank my colleagues for being here, and I consider the legislation before us, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2240.8,
+   "end": 2248.807,
+   "text": "The gentleman yields back. I now recognize the ranking member of the full committee, Mr. Pallone of New Jersey, for his opening statement."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2251.546,
+   "end": 2478.445,
+   "text": "Mr. Chairman, today the Subcommittee will mark up 15 bills, and some of these bills make transparency reforms that I will support, as I am always willing to work on policies that advance the ball forward for consumers and patients, regardless of how small or incremental. However, I want to make clear to my Republican colleagues that these bills are not adequate to address the issue of health care affordability. The truth is Republicans have created a health care affordability crisis with their Big Ugly Bill that cut health care by a trillion dollars, the largest health care cut in American history, and by refusing to extend the ACA Enhanced Premium Tax Credit. Across the country, Americans are seeing their health care costs double or even triple in one year. Hospitals are closing service lines and facilities due to the Big Ugly Bill's hospital cuts. While we are going to need to address this crisis, I am pleased we are considering the Lower Costs, More Transparency Act today. This bill represents the work this Committee has undertaken for several Congresses and that I led in the previous Congress with former Chair Rogers. This legislation will empower consumers and employers with data on the prices hospitals charge and the rates insurers pay so that they can compare prices and save money on healthcare services. I am also pleased we are considering several bills that will improve transparency of the Medicare Advantage program. These bills bring much-needed transparency to the MA program by requiring insurance companies to report data on supplemental benefits, spending on medical services, and broker compensation. They also improve transparency of prior authorization. However, I am disappointed that this markup does not include a provider ownership transparency bill. This bill would require transparency around ownership of hospitals and physician practices, including for entities owned by private equity and venture capital firms. Without transparent ownership data, healthcare consolidation will continue unchecked, driving up costs for consumers and reducing access to care. And I believe we can't achieve any true transparency in healthcare without ownership transparency. I'm also pleased with considering H.R. 8201, the Expanding Community Access to Health Services Act, which would require community health centers to offer behavioral health and substance use disorder services and provide funding for centers that don't already offer those services. And finally, H.R. 7970, raises serious concerns. As with similar bills, this Committee has considered in the past to mandate class-wide scheduling of a class of substances. These bills would have Congress directly put substances into the schedule by statute, bypassing the eight-factor scientific and medical review that the Controlled Substances Act normally requires before a substance is scheduled. Congress created this process for a reason. It draws on FDA and DEA expertise, includes a public comment period, and produces a reviewable record. These safeguards are designed to ensure that decisions with major consequences for medical research, patient access, and criminal liability rest on scientific evidence. So I would urge the Committee to withhold further action on this bill and simply direct DEI, DOJ, and HHS to do their jobs and engage in a science-based process to determine appropriate scheduling of these substances. But before I conclude, I just want to point out that a number of the bills being considered still have not received technical assistance from the agencies with expertise on these issues. We received technical assistance from some of the other bills only a couple of days ago, so we also need more time to consider feedback from stakeholders on many of these bills, so I hope we can spend more time after this markup working on these bills before rushing to a full committee markup on policies that, in my opinion, need more work. But with that, I yield back the balance of my time. Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2478.785,
+   "end": 2507.441,
+   "text": "I thank the gentleman for yielding back, and I would agree with him that these bills need some more refinement before we go to full committee, and so we're going to continue to work on a number of issues. And with that, I now call\u2014oh, wait a minute. About to skip everybody else's right to do an opening statement. I remind members that pursuant to committee rules, all members opening statements will be made a part of the record. Are there further opening statements? Seeing none, I call up H.R. 1266 and ask the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2508.482,
+   "end": 2513.165,
+   "text": "H.R. 1266, a bill to prohibit certain uses of xylazine and for other purposes."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2513.566,
+   "end": 2567.639,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point so ordered. and I would now like to recognize myself to speak on HR 1266 combating illicit xylazine act. I would like to offer my strong support for the act, which places xylazine into schedule three of the controlled substance act while ensuring there's exemption for appropriate use within the veterinary and ranching industry. Xylazine is a veterinary drug used to sedate large animals. It apparently does not have a legitimate use in humans. I have some discussion about that. Yet bad actors are using xylazine by mixing it with fentanyl to make it far deadlier. It is critical that we pass a common sense bill that takes large strides to protect the American public while ensuring veterinary access to the drug. And I urge my colleagues to support the bill and now recognize the gentlelady from Colorado who has an amendment at the desk."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 2568.119,
+   "end": 2569.82,
+   "text": "To get underline 039."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2573.967,
+   "end": 2609.654,
+   "text": "Amendment to H.R. 1266, offered by Ms. DeGette of Colorado. Page 2, strike lines 13 through 19 and insert the following. Section 3, adding xylazine to Schedule 5. Schedule 5 of Section 202C of the Controlled Substances Act 21, USC 812 is amended. one by striking any compound mixture or preparation and inserting a any compound mixture or preparation and two by adding any objection to reading to waiving the reading of the amendment seeing none the amendment is before us i recognize the gentlelady from colorado miss to get"
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 2610.07,
+   "end": 2697.892,
+   "text": "Thank you, Mr. Chairman. Mr. Chairman, I'm concerned that this bill circumvents the DEA process for scheduling and that would arbitrarily schedule xylazine and schedule 3 with no scientific justification. Possession of a schedule 3 drug carries penalties up to ten years for a first offense. Criminalization does not meaningfully deter drug use and it's not the answer to our nation's substance abuse crisis. Congress should either insist that DEA and HHS produce an eight-factor scientific analysis on xylosine to inform a scheduling decision, going about it the right way, or to place xylosine in Schedule V, making it in a controlled substance but possession of which is a misdemeanor offense, not a felony. Mr. Chairman, as you said, xylosing is often used with fentanyl, and so clearly that's going to be a felony sentence. But for xylosing in and of itself, we need to have that analysis, which is always used if we're going to make something as scheduled through controlled substance. I'm told that the Biden administration did produce an analysis, but it's never been released, even though the ranking member, Pallone, requested such an analysis in a September 4, 2024 letter. And I'd ask unanimous consent to put that in the record."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2698.272,
+   "end": 2700.253,
+   "text": "Without objection?"
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 2700.834,
+   "end": 2773.377,
+   "text": "Advocates tell me that the analysis recommended placing xylosine in Schedule 5, but we're still waiting to see that. And so what my amendment would do is it would place xylosine in Schedule 5 rather than Schedule 3, maintaining DEA's ability to track and prosecute misuse of xylosine while also protecting biomedical research substance abuse treatment efforts. I suspect that it will also save federal money that would otherwise be wasted over criminalizing xylosine, but we wouldn't know because we haven't yet seen a CBO score for this bill. But in my experience, both when I was practicing law and also on this committee, if you over schedule a offense, it's just going to cost a lot more and it's going to put a lot more people in prison. And so I just would hope to work with you, Mr. Chairman, to get to a solution where we get the real expert analysis we need to make such a weighty decision that could have impact on people's lives to look and see if we can get the eight-factor analysis. And I would hope you could work with me on this, Mr. Chairman."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2774.317,
+   "end": 2789.532,
+   "text": "I'm more than happy to work with you and try to follow the science and figure out what's right. I agree. I am glad that we agree that it needs to be scheduled and that we need to put it at some level, but we'll see where we go when we get the analysis and look at all the science and data. Great."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 2789.592,
+   "end": 2794.457,
+   "text": "Thank you so much. In that case, I will withdraw the amendment based on your assurance you'll work with me."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2794.669,
+   "end": 2808.636,
+   "text": "The gentlelady has agreed to withdraw her amendment. Any further amendments to H.R. 1266? Any further discussion on 1266? Recognize the gentlelady from Washington, Dr. Shrier."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 2810.377,
+   "end": 2927.506,
+   "text": "Thank you, Mr. Chairman. I'm glad that our subcommittee is considering the Combating Illicit Silencing Act. As a doctor, look at the worsening synthetic drug crisis through a medical lens and what we're seeing with the rise of xylazine or tranq is incredibly alarming. This drug is devastating communities across the nation and that includes my home state of Washington. For decades, xylazine has had a safe and legitimate use in veterinary medicine to sedate large animals. But recently, illicit drug traffickers have been using it as a cheap cutting agent for fentanyl. And because xylazine is a sedative and not an opiate, Standard overdose reversal agents like Narcan don't work against it. So this makes an already deadly fentanyl crisis even potentially more lethal and difficult to respond to and treat, which makes it a challenge for first responders. It also causes horrible skin lesions and has other impacts. My district covers everything from suburban neighborhoods to agricultural communities. I know firsthand that farmers, ranchers, and veterinarians really rely on xylosine to safely handle injured or dangerous livestock. And so you have this dilemma where on one hand, non-physicians have a legitimate veterinary use for this, while on the other hand, bad actors are using xylosine as a cutting agent for fentanyl and endangering people's lives. Because of this, the drug can't really be effectively scheduled through DEA, and that means that we as a body have to act on this in order to regulate xylazine. I'm proud to sponsor this legislation, which includes xylazine as a schedule three drug and allows it to still be administered for safe veterinary purposes. And I would encourage my colleagues to vote yes, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2928.609,
+   "end": 2934.051,
+   "text": "General Lee yields back. Anyone else? Any further discussion? Recognize the gentleman from Florida, Mr. Bill Arrakis."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 2934.271,
+   "end": 3072.066,
+   "text": "Thank you. Thank you, Mr. Chairman. I appreciate it. I support, of course, H.R. 1266, the Combating Illicit Xylosing Act legislation. I'm proud to co-lead alongside my colleagues, Representative Panetta, Pfluger, Papper, Fitzgerald, Pappas, Fitzgerald, and Ross. But either there were either co-sponsors as well, like the good doctor over here. Communities across our country continue to grapple with the devastating consequences of the illicit drug epidemic. As law enforcement and public health officials work to combat fentanyl and other dangerous substances, traffickers continue to adapt by introducing new and increasingly deadly additives, additives in this case, into illicit drug supply. One of those substances is xylazine, a veterinary sedative that was never intended for human use. Drug traffickers have increasingly used xylazine as a low-cost cutting agent in fentanyl and other illicit drugs, creating mixtures that are more dangerous, more difficult to treat, and increasingly present in communities throughout the country, unfortunately. Our laws must keep pace with these emerging threats, and that's what we're doing today. The Combating Elicit-Xylazine Act would classify xylazine as a Schedule III controlled substance, provide law enforcement with additional tools, to track and combat its diversion into the illicit market and require further reporting and analysis regarding its prevalence and misuse. At the same time, this legislation protects the legitimate use of xylazine by veterinarians. We work with them, and farmers as well, ranchers, and others who rely on this medication to treat large animals. As drug traffickers continue to adapt and evolve, unfortunately, Congress must ensure that our laws and enforcement tools remain effective. So with that, Mr. Chairman, I urge my colleagues to support this particular piece of legislation, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3072.086,
+   "end": 3101.645,
+   "text": "The gentleman yields back. Any further discussion on the bill? Seeing none, the question now occurs on forwarding H.R. 1266 to the full committee. All those in favor say aye. Opposed, no. The ayes have it. The bill is agreed to and forwarded to the full committee. Now call up H.R. 2004 and ask the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 3103.402,
+   "end": 3117.065,
+   "text": "H.R. 2004, a bill to direct the Secretary of Health and Human Services to issue guidance on whether hospital emergency departments should implement fentanyl testing as a routine procedure for patients experiencing an overdose and for other purposes."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3118.346,
+   "end": 3188.971,
+   "text": "The gentleman without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. Seeing no objection, so ordered. I would like to offer my strong support for H.R. 2004 Tyler's Law. This legislation directs HHS to conduct a study on the utilization costs and potential benefits of fentanyl testing in hospital emergency departments. So often the bills that we have before us are because we've run across something in the real life world, and this is one of those bills. Tyler's name is, Tyler's Law is named after Tyler Shamash. who suffered from a fatal fentanyl poisoning after doctors failed to test for fentanyl when he was admitted to the hospital emergency room. This bill would help prevent this tragedy from occurring in the future by helping ensure providers are able to apply the best practices when treating cases of potential drug overdose. I strongly urge my colleagues to support the bill and I yield back. Does anyone else seek to be recognized to speak to the bill? I see none. Recognize the gentlelady from Colorado, ranking member of the sub, Ms. DeGette."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 3189.071,
+   "end": 3251.816,
+   "text": "Thank you, Mr. Chairman. Fentanyl and its ultra potent analogs surpass prescription opioids as the leading cause of overdose deaths a year ago, or a decade ago, but our overdose prevention strategies just aren't keeping up. Recent years have seen great progress in point of care testing technology, meaning that we have long overdue life-saving tools to treat fentanyl overdose. tools that could have saved the life of 19-year-old Tyler Shamish, who died of an overdose despite going to the hospital because neither Tyler nor his clinicians knew he had taken fentanyl. Despite diagnostic advancements and the rising prevalence of illicit fentanyl, only a handful of states require emergency departments to test as part of their toxicology screenings. This bill would give us more information about the feasibility regarding fentanyl testing in emergency departments nationwide and direct HHS to issue guidance accordingly. And so we all on this side urge support of this. We support it strongly and we yield back. I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3252.656,
+   "end": 3274.998,
+   "text": "Any further discussion on the bill? Seeing none, question now occurs on forwarding HR 2004 to the full committee. All those in favor say aye. Aye. Those opposed, no. The ayes have it and the bill is agreed to and forwarded to the full committee. Now call up H.R. 7970. Will the clerk call up H.R. 7970?"
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 3276.219,
+   "end": 3288.626,
+   "text": "H.R. 7970. To amend the Controlled Substances Act to permanently schedule two benzyl benzimididyl opioids as schedule one controlled substances and for other purposes."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3289.127,
+   "end": 3382.529,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. Seeing no objection, that is so ordered. I'm gonna offer strong support for this bill as well and urge all of my colleagues to join me in the support of the policy. This is the STOP NITIZENES Act. This legislation enacts class-wide scheduling for NITIZEN under Schedule I. This is a synthetic opioid that is similar to, but can exceed, the potency of fentanyl. They are not approved for any medical use in the U.S. and are likely to be abused in the same manner as other Schedule I opioids. Though many nitrogen have been placed under schedule one of the Controlled Substances Act and three have been placed under control internationally, a class-wide scheduling is imperative to stem the flow of this dangerous substance. Chemical suppliers primarily located in China have been skirting the law by introducing new nitrogen or analogs when one becomes more difficult to produce due to regulations or scheduling. This legislation is a critical step to tightening the controls we have on the class and working towards a safer America. You all remember this is what they do is they change the formula just a little bit. We saw this with the analogs to Fentanyl and that way they can get around the law and it makes it a whole lot easier for them or to either skirt the law and get away with it or to just bring it into the United States or elsewhere. So I strongly urge my colleagues to support this bill and I yield back and now recognize the gentleman from New Jersey"
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3383.217,
+   "end": 3614.521,
+   "text": "Mr. Polone for his five minutes. Thank you and I speak in opposition to the bill. Mr. Chairman, let me start where I think every member of this subcommittee already agrees that nidazine, or nidoxines I should say, are dangerous. They're potent and Americans using it illicitly are suffering and dying. And what I'm concerned about is how this bill approaches the problem. What the agency should be doing is engaging in the approach Congress laid out in the Controlled Substances Act, which requires scientific and regulatory entities to collaborate on a science-based approach to drug scheduling. But instead, H.R. 7970 would permanently place an entire chemical class, those that exist today and those not yet invented, into Schedule I, and it would do so immediately. And I have three problems with this approach. First of all, This is structure-based scheduling, not science-based scheduling. For more than 50 years, the CSA has asked a basic question before a drug enters Schedule I, and that is, does it actually have a high potential for abuse and no accepted medical use? And that answer has rested on an eight-factor scientific and medical evaluation led by HHS and the FDA. But HR 7970 sets that evaluation aside for an entire class. Public health experts have warned for years that this rests on an unproven assumption that structurally similar molecules behave similarly, but they do not always. Scheduling by structure alone risks sweeping in a potential anecdote alongside the poison. Secondly, this bill has no off-ramp, and Schedule 1 is where research is stopped. Once the substance is scheduled, there is no built-in mechanism to remove it if research later shows it's harmless or even useful. And Schedule 1 is precisely the category that makes that research hardest to perform. The Government Accountability Office, reviewing the fentanyl class-wide order, documented that scientists face real obstacles studying Schedule I drugs, including long delays in obtaining approval. This warning is particularly significant for nidoxines because CDC has found that naloxone can reverse a nidazine overdose, but often only after repeated doses. Designing better reversal protocols means studying these compounds, and that work would make this, I mean, it's harder to do with this spill, not easier. And third, this approach is not new. The DEA already has the authority to schedule nitazine compounds and has been doing so on a temporary basis since 2020. So each time we scheduled one compound, the illicit market answered with another more potent one. Nitazines themselves are partly a product of that dynamic and the next move in a game of chemical whack-a-mole A broad, nonpartisan coalition has told Congress this repeatedly. The Leadership Conference on Civil and Human Rights and its 240-member organizations, the Drug Policy Alliance, the Vera Institute of Justice, the Sentencing Project, AIDS United, and law enforcement voices like the Law Enforcement Action Partnership. and their message is consistent. Permanent, class-wide scheduling repeats the failures of the drug war while diverting resources from what drove overdose deaths down last year, naloxone, fentanyl, test strips, and medications for opioid use disorder. Just to be clear, schedule what the science directs us to schedule. Build in a research pathway and an off-ramp for substances later shown to be harmless, and pair any enforcement with the health investments championed by this Committee. If we're serious about stopping nitazines, let's give scientists the tool to understand them and not just give prosecutors the tools to charge them. So I urge my colleagues to oppose this bill as written, and I reserve the balance of my time, Mr. Chairman."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3617.743,
+   "end": 3654.083,
+   "text": "The gentleman yields back. Any further discussion on the bill? Okay. Seeing no further discussion on the bill, the bill comes up for a vote. All those in favor say aye. Aye. Opposed, no. The ayes have it. And the bill is forwarded to the full committee for consideration. All right, now I call up H.R. 1561 and ask the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 3655.516,
+   "end": 3667.344,
+   "text": "H.R. 1561, a bill to require with respect to fentanyl and xylazine test strips to authorize the use of grant funds for such test strips and for other purposes."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3667.364,
+   "end": 3691.052,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. Seeing no objection, so ordered. Does anyone seek to be recognized on the bill? All right, nobody gave me a script on this one. General lady from Colorado."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 3691.672,
+   "end": 3741.12,
+   "text": "Drug dealers often mix drugs with fentanyl to increase potency at low cost, which increases the likelihood of a fatal interaction. That's why testing unregulated drugs for fentanyl is a critical part of preventing overdoses. These tests are inexpensive, easy to use, and they give results within five minutes. Results can be the difference between life and death because many people who tragically overdose on fentanyl were not aware that they were taking fentanyl. It's critical that we train our public health professionals on the front lines to carry and facilitate access to this life-saving tool. The Alert Act expands an existing SAMHSA program to just do that. provide fentanyl test strips training and resources to our nation's first responders, helping them save lives. I urge everybody to support this bill and yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3741.14,
+   "end": 3767.989,
+   "text": "The gentlelady yields back. Anyone else wishing to speak to the bill? Seeing none, the question now occurs on forwarding HR 1561 to the full committee. All those in favor say aye. Aye. All those opposed, no. The ayes have it and the bill is agreed to and forwarded to the full committee. Now call up H.R. 7904 and ask the clerk to report. 7994."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 3768.029,
+   "end": 3787.1,
+   "text": "Sorry handwriting was read wrong. H.R. 7994 a bill to establish a grant program to provide schools with opioid overdose reversal drugs to direct schools receiving federal funds to report to certain federal information systems any distribution of an opioid overdose reversal drug and for other purposes."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3787.476,
+   "end": 3810.428,
+   "text": "Without objection, the first reading the bill is dispensed with and the bill will be open for amendment at any point. Seeing no objection, so ordered. Does anyone seek to be recognized on the bill? Recognize the gentleman from California."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3811.688,
+   "end": 3932.45,
+   "text": "Yes, sir. Mr. Chairman and Diana, thank you so much. H.R. 7994, the Helping Educators Respond to Overdoses Act is practical legislation that will save kids' lives. The HERO Act establishes a grant program for schools to purchase opioid overdose reversal drugs, making these life-saving medications accessible in schools in case, God forbid, a student needs them. It also establishes grants to provide critical training for staff and implement educational resources for students and communities to help combat the opioid epidemic. According to UCLA Health, an average of 22 adolescents ages 14 to 18 died every week in the US in 2022 from drug overdoses. The equivalent of, in some areas, a full high school classroom each week, bringing the death rate to 5.2 per 100,000. This is a public health crisis. We need to take action. As an emergency medicine physician, I have cared for many patients overdosing on opioids. I've also had comfort family members of patients who unfortunately were not able to receive life-saving Narcan in time. Every story that ends in an overdose is tragic, but it cuts that much deeper when it could have been prevented had life-saving Narcan been available. We need to take action now to mitigate overdoses through training, education, and awareness. And we need to ensure widespread access to opioid overdose reversal medications like Nalaxone or Narcan. These medications exist, but they only work if they are accessible. That is why I introduced the HERO Act. I would like to thank the Chairman for including this important bill for consideration today, and I urge my colleagues to support and move this bill in a bipartisan manner. We've got to tackle the opioid crisis head-on. Our kids' lives depend on it. I thank you and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3933.19,
+   "end": 3961.074,
+   "text": "The gentleman yields back. Does anyone else wish to speak on H.R. 7994? Seeing none, the question now occurs on forwarding H.R. 7994 to the full committee. All those in favor say aye. Those opposed, no. The ayes have it. The bill is agreed to and forwarded to the full committee. Now we will call up H.R. 9389 and ask the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 3961.455,
+   "end": 3974.665,
+   "text": "H.R. 9389, a bill to amend the Public Health Service Act to authorize funding for nutrition education and chronic disease prevention at federally qualified health centers and for other purposes. Be it enacted by the House and the"
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3976.105,
+   "end": 3990.99,
+   "text": "Whoops, without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. Seeing no objection so ordered, does anyone seek to be recognized on the bill? Recognize the gentlelady, the vice chair of the subcommittee, Ms. Harshbarger from Tennessee."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3991.68,
+   "end": 4149.712,
+   "text": "Thank you, Mr. Chairman. I'm proud to speak in support of my legislation, H.R. 9389, the Nutrition Education and Chronic Disease Prevention and Community Health Centers Act. As a pharmacist for almost 40 years in East Tennessee, I saw firsthand the devastating toll that chronic diseases like diabetes, heart disease, obesity, and hypertension takes on patients. families and communities, and too often I was filling prescriptions for conditions that might have been prevented or at least better managed if patients had received the right education and support earlier. That's especially true in rural America. Many of the communities I represent face significant health care access challenges, and patients may have to travel long distances to see a specialist, and in many areas, a community health center is the most accessible source of primary care. These centers are often the front door to our healthcare system for working families, rural residents, and underserved populations. Community health centers already provide high-quality, cost-effective care to millions of Americans, but they cannot solve our chronic disease crisis without the tools and resources to address one of the root causes, which is poor nutrition. My legislation helps bridge this gap. This legislation would support evidence-based nutrition counseling within community health centers. It would strengthen provider training in nutrition science, encourage team-based care models that include registered dietitians and community health workers, and prioritize centers serving communities with high rates of food insecurity and diet-related disease. This legislation also builds upon the trusted infrastructure that community health centers already have established in communities across the country. Rather than creating a new federal program, it strengthens the existing providers that patients already know and trust. This effort aligns with the growing bipartisan recognition that we cannot simply spend more treating chronic disease after it occurs. We must do a better job preventing it in the first place. So every dollar invested in prevention has the potential to save far more unavoidable hospitalizations, emergency room visits, and long-term healthcare costs. And more importantly, it can help Americans live healthier, longer, and more productive lives. I've always believed that the best prescription is the one you never have to write or fill. This bill helps empower those community healthcare centers to deliver that kind of preventive care and moves toward a health care system that focuses not only on treating illness, but on preventing it, and I appreciate the committee's consideration of this legislation, and I urge my colleagues to support its adoption, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4149.732,
+   "end": 4154.114,
+   "text": "The gentlelady yields back. Anyone else wish to discuss? Ms. DeGette of Colorado."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4154.747,
+   "end": 4242.804,
+   "text": "Thank you, Mr. Chairman. As we established in our public health hearing earlier this year, nutrition is truly a part of overall health. Nutrition education seamlessly integrates into primary care, in particular complementing routine evaluation and management of chronic conditions. This education could not be more important than for the disproportionately food insecure population that community health centers serve. These patients don't always live near a grocery store. They may have limited access to affordable fresh foods, and many rely on food banks to feed themselves and their families. We heard in April from our community health witness, Dr. Ulmer, about health centers' innovative approaches to connecting patients with healthy food, including food insecurity screenings, medically tailored meals, and on-site food pantry visits. And I've got to say, in Denver, Colorado, my congressional district, we have a number of community health centers, and we have some very innovative food banks in those centers. There is a drawback of this bill, though, in that it expects more from health centers while failing to provide additional resources and these health centers are spread awfully thin. I'm going to support this bill but I know that my colleagues will want to work with me to make sure that we properly resource those health centers to be able to provide the health care and the nutrition and with that I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4243.825,
+   "end": 4264.568,
+   "text": "Generally yields back. Any further discussion? Anyone on this side? Anybody over here? Seeing no further discussion on the bill, the question now occurs on forwarding H.R.9389 to the full committee. All those in favor say aye. Aye. Those opposed, no. The ayes have it and the bill is agreed to and forwarded to the full committee. Now I ask the clerk to call up H.201."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 4267.592,
+   "end": 4279.396,
+   "text": "HR 8201 a bill to amend the public health service act to require community health centers to provide behavioral and mental mental health and substance use disorder services and for other purposes."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4280.016,
+   "end": 4293.08,
+   "text": "Without objection the first reading the bill is dispensed with and the bill will be open for amendment at any point seeing no objections so ordered. Is there anyone who wishes to speak to the bill? Recognize the gentlelady from coloradamans to get."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4293.287,
+   "end": 4382.571,
+   "text": "Thank you very much, Mr. Chairman. I really want to commend our colleague Representative Lee from Nevada for bringing this bill up, and I want to thank you for putting it on the agenda today. Low-income adults and people covered by Medicaid are more likely to have behavioral health conditions and more likely to get their health care at community health centers than are high-income adults or those with private insurance. To address this immense need, community health centers have become leaders in integrating behavioral, mental health, and substance use disorder services into primary care. They provide school-based therapy to students, offer addiction recovery services, including medication-assisted treatment, and coordinate care for individuals who need intense case management. Health centers are increasingly spending more time on these services, but they don't have the resources necessary to meet growing demands. A recent HRSA estimate found that 7.7 million health center patients still need mental health services and 5.2 million still need substance abuse disorder treatment. And as I mentioned earlier, I see this right in my urban congressional district of Denver, Colorado, where the community health centers are struggling to provide all these services. By authorizing additional funding, this bill will help close that gap and allow health centers to build capacity for comprehensive primary care for all. I urge support and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4382.591,
+   "end": 4413.284,
+   "text": "The gentlelady yields back. Any further discussion? Seeing no further discussion. We're moving through like a steam train. All right, we'll keep rolling. The question now occurs on forwarding H.R. 8201 to the full committee. All those in favor say aye. Those opposed, no. The ayes have it and the bill is agreed to and forwarded to the full committee. I would now ask the clerk to call up H.R. 9393."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 4418.134,
+   "end": 4422.528,
+   "text": "HR 9393, a bill to promote price transparency in the healthcare sector."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4423.765,
+   "end": 4439.569,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. Seeing no objection, so ordered and now recognize the gentleman from Kentucky, the chairman of the full committee for his five minutes on this, is that right?"
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4439.929,
+   "end": 4440.929,
+   "text": "We'll speak on the bill."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4441.25,
+   "end": 4443.19,
+   "text": "Speaking on the bill. Thank you. The gentleman has the floor."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4444.03,
+   "end": 4518.354,
+   "text": "Thank you, Mr. Chairman. The committee is considered H.R. 9393, the Lower Cosmore Transparency Act of 2026, I'm proud to introduce this legislation with my good friend, ranking member, Palone from New Jersey. The lower cost, more transparency act builds on years of bipartisan work in this committee and across Congress to codify and build on the Trump administration's historic price transparency regulations. The legislation requires hospitals and health insurers and other sites of care to be transparent. with the cost they charge the American people with the ultimate goal of equipping consumers and employers with the information they need to lower their healthcare costs. For years, the Energy and Commerce Committee has led the charge on efforts to bring greater transparency to healthcare. While these efforts did not get over the final finish line last Congress, this subcommittee markup is an important next step in our process to advance these policies. We know there is more work to do. But it is critical that we keep moving forward and make sure that we get something done on this common-sense issue. I look forward to working with my Ranking Member Pallone, as all of my colleagues on this subcommittee and committee, as we move to get across the aisle and into the Senate and get this legislation to the President's desk for its signature. I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4518.374,
+   "end": 4524.557,
+   "text": "The gentleman who yields back now recognizes the Ranking Member of the full committee, Mr. Pallone of New Jersey, for his five minutes."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4525.153,
+   "end": 4668.697,
+   "text": "Thank you, Mr. Chairman. I am speaking in support of the bill. The lower-cost, more transparency act brings much-needed transparency to our nation's health system and represents the work that this Committee has undertaken for several Congresses. American families are currently facing a health care affordability crisis. Almost 50 percent of Americans report difficulty affording health care. More than 40% of adults say they have either delayed or foregone medical care because of high costs. Prices for healthcare services also vary widely, and too often patients are forced to wait until after they receive care and have the medical bill to fully understand how much they owe. I think it is unacceptable that some consumers still cannot obtain price information in advance from their provider. What's more, the information can be misleading or inaccurate, making it difficult for consumers to compare prices across healthcare providers before receiving care. The lack of transparency into healthcare prices makes it difficult for consumers to make informed decisions, and it also makes it challenging for employers to negotiate more competitive prices. The Lower Cost, More Transparency Act codifies the existing requirements for both hospitals and insurers to make public price information and strengthens the existing regulatory requirements. The bill improves the accessibility and usability of the price information by requiring hospitals and insurers to display the information in a standardized format. The legislation also strengthens agency enforcement and increases the penalty for hospitals found to be non-compliant. And lastly, the bill requires labs, ambulatory surgical centers and imaging centers to display their cash prices. So Americans deserve greater transparency in the prices they pay for health care. The bill will empower consumers and employers with data on the prices hospitals charge and the rates insurers pay so they can compare prices and save money. I want to say that I hope that we can continue to strengthen this bill and incorporate stakeholders' feedback, as I do believe that we have not had adequate time between our legislative hearing and now to do so. So I urge my colleagues to join me in supporting H.R. 9393 to bring much-needed transparency to our health system. And I want to thank Chairman Guthrie, obviously, who worked together on this a long time. Thank you."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4671.881,
+   "end": 4678.703,
+   "text": "Thank you. The gentleman yields back. Any further discussion? Recognize the gentleman from Michigan, Mr. James."
+  },
+  {
+   "speaker": "REP. JAMES",
+   "cluster": "SPEAKER_14",
+   "confidence": "medium",
+   "start": 4679.143,
+   "end": 4863.002,
+   "text": "Thank you. First of all, let me start off by saying I'm going to support this transparency package. There's a lot of good stuff in it, but it doesn't go far enough. The ranking member just said he looks forward to strengthening it. Well, I have a great idea. Why don't we go with something we already have? Why don't we go with something that's already bipartisan, already bicameral, and something the ranking member himself put his name to last Congress? Why don't we go with that? Why don't we go with something that not a single person has stood up against on its merits? Why don't we go with the patients that have price tags? It is simple. It requires hospitals to clearly label their prices and make them easy to understand, easy to find, and it's gonna allow patients to save money by comparing prices and choosing the lowest cost options like we do in every other industry across the country for every place and every corner. We're not doing it here, no. Know why? because some people don't want to give other people the win in an election year. That's utter bull crap. And if you think I'm full of it, then prove me wrong. Vote for my amendment when I put it up next week. Patients deserve price tags, not games, not lip service. If you truly intend to give patients what they deserve, American citizens what they've earned, then put your money where your mouth is, Republicans and Democrats. And so I know the excuses. We didn't have enough time to see what was in the bill. We didn't have enough time to review it, okay. I'm putting everybody on notice right now, both sides, next week. This is gonna be an amendment to this process. And if you're concerned with whose name's on the bill, great. The reason I'm putting on our amendment is to take my name off of it. I am not important. The American people are important. And so if there's any issue with my name being on this bill, then disregard it. I'll take it off. I'll put the ranking member's name on it. I'll put the chairman's name on it. This is something the chairman supports, something the ranking member helped write. Two members of the subcommittee co-sponsored, has bipartisan, bicameral support. This is the type of thing the American people demand and expect. But we are failing in that duty because we're playing games. I'm sick of it. Hospitals want to keep the pricing nebulous so that you can't compare prices. And we are playing along with them in our failure to look past our partisan differences and execute for the American people. My bill, the Patients Deserve Price Tax Bill, is stronger than the current bill that's currently under consideration. You can compare it on its merits. And so now you can get the bill, read it. You have my personal cell phone number, the members on this committee. If you don't have time to read it, have your staff reach out to me. I will set up a Zoom and I will read it to them. It's not that long. I'm putting everybody on this committee on notice. This amendment will come up again. Thank you for listening. I'm taking your excuses away. Republicans and Democrats. This is serious. It's for our country. Stop the lip service. With that, I yield. The gentleman yields back."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "medium",
+   "start": 4863.583,
+   "end": 4864.604,
+   "text": "Any further discussion?"
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4864.624,
+   "end": 4868.968,
+   "text": "The gentleman from Ohio, Mr. Landsman, is recognized."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "medium",
+   "start": 4869.008,
+   "end": 4876.455,
+   "text": "Thank you, Mr. Chair. I have an amendment at the desk. Amendment at the desk. Clerk will report. Ninety-nine. Zero ninety-nine."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 4877.773,
+   "end": 4895.025,
+   "text": "Amendment to H.R. 9393 offered by Mr. Landsman of Ohio. Page 3, line 23, insert from a senior official after attestation. Page 24, line 13, insert from a senior official after attestation."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4899.548,
+   "end": 4903.691,
+   "text": "The amendment has been heard. The gentleman from Ohio is recognized to explain his amendment."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "medium",
+   "start": 4904.629,
+   "end": 5082.479,
+   "text": "Thank you, Mr. Chair. This bill is a good bill in terms of us taking some steps to create further price transparency at our hospitals. People, when they go to the hospital, the last thing they need to worry about is not knowing how much each of the things that they're going to be charged for cost. And there have been some attempts to to do this in the past where we've said, look, we wanna know what the prices are. You gotta display, make sure that the folks that come to your hospital know how much everything costs. And what has happened is, in many instances, the data's provided, but in a way that nobody really understands, you can't really use. And so it's not like when you go to the hospital, somebody hands you all of the information in the most usable digestible, understandable way possible. In fact, it's the opposite. Oftentimes, hospitals will comply with these laws by just providing an Excel spreadsheet. It's super complicated. It doesn't really help us get to what we're trying to achieve here, which is making sure that people know exactly how much everything is that they're being charged, everything. And so, especially on the front end, before decisions are made. So the amendment says, look, let's go ahead and pass this bill, but tack on to the bill language that says somebody has to be accountable for ensuring that the data is transparent, that it's accurate, and that we understand it. Somebody has to be accountable, somebody at the hospital, whether that's the CEO, CFO, or somebody at the senior level that's making these decisions, they have to be held accountable. That will make it more likely that what gets provided to folks that go to the hospital is real information, information that will help them determine whether or not they need that procedure or whether or not they can afford what's being offered. So that's the amendment and I appreciate the chair and the ranking member, everyone's willingness to continue to work on this. This is hopefully going to come out of the Senate too and we'll have multiple opportunities to improve this. This is one of the changes that I think we should make. to ensure that whatever gets passed here gets implemented in a way where people have a clear understanding as to what is being, what they're going to get charged for and that there's total price transparency and that it's understandable. So I hope to continue to work with my colleagues on this issue and while we don't have support for the amendment at the moment, I intend to work with the committee to get to the point where it is included in whatever gets passed the House and the Senate. So with that, I withdraw my amendment. Thank you, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5085.28,
+   "end": 5100.525,
+   "text": "The gentleman yields back, and if I heard correctly, you withdrew the amendment, and I appreciate it, and we'll go from there. Now recognize, anybody on this end? I gotta look down here first. Mr. Carter, from Georgia."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5101.145,
+   "end": 5103.106,
+   "text": "Mr. Chairman, I have an amendment at the desk."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5104.094,
+   "end": 5107.235,
+   "text": "The gentleman has an amendment at the desk. Clerk will report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5109.135,
+   "end": 5149.61,
+   "text": "Amendment to H.R. 9393 offered by Mr. Carter of Georgia. At the end of the bill, add the following. Section 7, improving health care coverage under Vision's plans. A, in general, Title 27 of the Public Health Service Act is amended by inserting after Section 2719A the following new section. Section 2719B, improving coverage under Vision plans. A, in general, with respect to a group health plan or individual or health group insurance coverage that provides benefits for items and services relating to vision care, the following shall apply. One, duration of limited scope vision plans in the case of a doctor of optometry."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5149.83,
+   "end": 5159.499,
+   "text": "There will be a waiver of the reading of the amendment without objection. So ordered. The gentleman from Georgia is recognized to explain his amendment."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5159.937,
+   "end": 5407.764,
+   "text": "Thank you, Mr. Chairman. Mr. Chairman, I'm proud to offer this amendment alongside Representative Yvette Clark of New York. The amendment features two key pieces of our legislation, the Doc Access Act, that are broadly supported on a bipartisan basis aimed to boost transparency in the vision benefits market and help lower costs for eye and vision care consumers. Right now, the vision benefits market is largely dominated by two vertically integrated vision benefit managers that provide vision insurance coverage to nearly 200 million Americans. These two VBMs, and notice I said V as in vision and not P as in pharmacy, although it is eerie that these are so similar. These two VPNs are not only the overwhelming provider of vision benefits in America, but they also manufacture and sell nearly all eyeglass frames and lens on the market, nearly all of it made in China. They also own thousands of retail optical locations around the country. They own nearly all optical laboratories that produce finished prescription eyewear and they are aggressively acquiring independent eye care practices nationwide at an astonishing rate. These two dominant VBMs have successively consolidated the coverage market, and now they have their sights set on dominating every other aspect of vision care in America. Did y'all catch that sights set on? Just want to make sure. Okay. They use this market dominance to keep prices high, to limit consumer choices, to dictate care, and to force doctors and patients to buy the products they made, and use the services they own and operate. Our amendment aims to confront these abuses and it's time for this committee to act. This amendment is focused on shining the light and preventing VPNs from using their market power to steer patients toward affiliated providers and products. Right now these VPNs force patients to use optical laboratories that are owned or under the direct control of their VPN. This amendment would prevent VPMs from mandating use of one of their subsidiary businesses, their optical lab. Patients would still have the choice to use the VPM lab if that is what they wanted, but our amendment would also give them the freedom to choose another lab that worked best for them based on cost, quality, and convenience. Without this fix, patients will continue to face higher costs, inferior products and production, and unnecessarily long wait times for a finished pair of prescription eyeglasses. While we've been working on this issue for years, states like Georgia, New York, Kentucky, New Jersey, Illinois, Louisiana, Colorado, Texas, and dozens of others are passing tough new laws to address a wide range of VPM abuses. Congress has a responsibility to act as well, particularly because millions of Americans receive vision coverage through federally regulated plans that fall outside the reach of many state protections. Just a few weeks ago, the Government Accountability Office released a report requested by Chairman Guthrie that highlighted the extraordinary concentration that exists in the Vision Benefits Marketplace and the challenges it poses for consumers, independent providers, and all of our communities. Consumer advocates and patient organizations are demanding reform. Groups such as Patients Rising and National Consumers League have called for greater scrutiny of VPNs and stronger protection for patients, including those found in our amendment. Their message is clear. Patients and consumers deserve transparency, competition, choice, and greater affordability. We cannot continue to ignore one of the most concentrated and least transparent segments of the healthcare system. By pulling back the curtain on costly controlling and care limiting VPN practices, we can help millions of Americans access more affordable vision care, preserve independent providers, and ensure that patients, not corporate middlemen, remain at the center of important healthcare decisions. Thank you, Mr. Chairman. I look forward to continuing to work with you and my colleagues on both sides of the aisle to advance meaningful VPM reforms. Would the gentleman yield? Yes, I yield to the gentleman."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5407.824,
+   "end": 5468.835,
+   "text": "I just want to say to what? Your discussion, which that was my GIA request and report and agree with the policy issues we have to address with your bill. with Mr. Landsman's amendment as well, and with Mr. James, obviously very passionate about, as we all are. And as we do the subcommittee process, the subcommittee markup, full committee markup, as you know, we're running out of legislative days, so we began this bill with the area which we all agree upon, which passed this committee, passed the House, and was taken out in the Senate on the lower cost, more transparency. So the opportunities to improve this bill, that's what the process is, is from now until we get to the full committee markup and then beyond as we move forward. So thanks for everybody offering really good ideas. Thanks for drawing your amendments and we can get to work between now and next, if it's next week or when we have our full markup, we'll be ready to hopefully incorporate as much of this where it fits and what we can into this bill. So thanks everybody for their work. Good. I yield back to my friend from Georgia."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5470.602,
+   "end": 5473.128,
+   "text": "The gentleman yields back. Any further discussion on the amendment?"
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5474.751,
+   "end": 5480.725,
+   "text": "Mr. Chairman, I'm going to pull the amendment."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5481.807,
+   "end": 5493.835,
+   "text": "The gentleman has been recognized and wishes to withdraw his amendment. Without objection, so ordered. Any further amendments? Recognize the gentlelady from Colorado."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 5494.095,
+   "end": 5501.019,
+   "text": "Thank you, Mr. Chairman. I have an amendment at the desk to get underlying 040, underlying XML."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5501.099,
+   "end": 5514.389,
+   "text": "The clerk will report it. Amendment to H.R. 9393, offered by Ms. DeGette of Colorado. Add at the end of section 2 the following new subsection. C, mandatory reporting with respect... Wave the reading, without objection, wave the reading of the"
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5515.491,
+   "end": 5520.596,
+   "text": "amendment and recognize Ms. DeGette for her five minutes to explain her amendment."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 5520.636,
+   "end": 5661.836,
+   "text": "Thank you so much, Mr. Chairman. It's incredible to me that of all the bills from our transparency hearing to leave out of this markup, we are not including the ownership transparency legislation that's been championed by our colleagues Ms. Schakowsky and Mr. Bilirakis, a bipartisan co-sponsorship. All four of our witnesses at the hearing agreed on the importance of this policy. The witness from the conservative American Enterprise Institute said the persistent challenge of ensuring competitive health care markets, quote, has become more challenging due to recent evolutions in ownership structures and the nature of consolidation. Amid the rise of private equity purchasers and both vertical and horizontal consolidation across health care sectors, business structures are becoming more opaque, convoluted, and tough to capture through existing reporting mechanisms. Addressing this lack of transparency is the absolute bare minimum Congress can do to begin tackling the problem of consolidation. So that's why I'm offering an amendment to add ownership transparency to this bill. What the amendment does is simply require reporting of certain health care entities' organizational structures, which I expect will help us understand how different ownership structures underpin consolidation and drive costs in the system. This amendment will set the table for better understanding just who owns hospitals and practices in our communities and just how different ownership arrangements affect cost and patient care. My amendment is substantially identical with just some technical changes to the bill that Ms. Schakowsky and Mr. Bilirakis introduced last Congress. 12 of the Republicans and 10 of the Democrats on this subcommittee co-sponsored legislation last Congress, the Patient Act that controlled this policy. And I think this is what Chairman Guthrie was just talking about, is some of these things that need to be included in the bill as we move along. And so I would just ask you, Mr. Chairman, again, will you work with us to address any objections and to work on the drafting so that we can include this policy in our bill as it comes forward in the full committee."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5662.877,
+   "end": 5688.617,
+   "text": "And I appreciate the gentlelady's question and understand the intent of her amendment and the concept. This markup is an important next step in our committee's legislative process to advance these policies. We know there's more work to get some of these policies into a bipartisan place, and we look forward to continuing to work with you ahead of the full committee markup. It is critical that we keep moving forward and make sure we get something done on this common sense issue."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 5688.777,
+   "end": 5692.238,
+   "text": "Thank you, Mr. Chair. Based on those assurances, I will withdraw the amendment."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5692.678,
+   "end": 5698.081,
+   "text": "General Lady withdraws her amendment. Any further amendments before the subcommittee?"
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_12",
+   "confidence": "low",
+   "start": 5698.901,
+   "end": 5701.262,
+   "text": "I don't have an amendment, but I want to speak on the underlying bill."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5701.805,
+   "end": 5707.447,
+   "text": "Speaking on the underlying bill, the gentlelady from California is recognized for her five minutes. Ms. Barragan."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_12",
+   "confidence": "low",
+   "start": 5707.467,
+   "end": 5922.093,
+   "text": "Thank you, Mr. Chairman. I think it's important that we work toward as much transparency as we can get. We hear Americans tell us over and over again that the cost of health care is too high and it's only getting more out of control. And when they go to the hospital, they often don't know how much a visit or a procedure will cost beforehand. And then they're left with high out-of-pocket costs and even serious medical debt. Healthcare is one of the only markets in this country where consumers don't know the price of a service until they receive a bill after the service was provided. This just happened to me. I was sent to GW and showed up. I was actually told if I paid in advance, I would get a discount, and I was given an amount. So I paid that amount. Well, guess what? I went home and I got a bill. I still got a bill, and I'm not the only one. Lauren in Colorado, she was t-boned by another driver on her way to work, so she needed ankle surgery and an overnight stay. She was billed $64,000 by the hospital, and the bill did not clearly explain what services were charged and what was covered by her insurance. In the end, the hospital admitted they had prematurely and mistakenly sent Lauren a bill before working out the balance with her insurer. After appealing the denied claims in months of back and forth with both her insurer and the hospital, Lauren only owed a $250 copay. These are the types of problems Americans face all the time because our healthcare system is too confusing and consolidated, and not everyone has the time or the knowledge to understand complicated bills and appeal claim denials. Increasing transparency is an important step to help us, whether that be consumers, employers, or lawmakers. see what is going on behind the scenes, and make decisions based on the full picture. We should require health providers to provide patients a complete explanation of how much their healthcare costs, including how much the insurer covers and how much the patient is responsible for, in a way that's clear and a way that's understandable. Healthcare providers should be required to provide detailed, itemized bills to patients before they seek payment and try to collect debt. and providers should be required to publicly post their prices in dollars and cents so that patients aren't blindsided and have more meaningful choice. We need more information on who owns what in the healthcare system so we can figure out if health insurance plans or healthcare providers are trying to hide certain business practices to maximize their own profits. So as we move this bill to full committee, I'm glad to hear that more work needs to be done. I urge my colleagues to build on this bill and to make it stronger. We can do that with stronger transparency and accountability so we can get more meaningful information for our constituents. I asked the committee to add requirements for itemized bills from providers, that they add codifying explanation of benefits that include codes so people know what procedure they had, as well as accountability requirements for middlemen in the healthcare system. I know there's work being done on the Senate side on a bipartisan basis that has some good language. So I don't want to get partisan, but at the end of the day, this is about consumers. This is about making sure there is strong transparency. Patients and employers deserve clear, accessible information so that they have the power to explore their options and make informed decisions and save money. And with that, I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5923.394,
+   "end": 5951.638,
+   "text": "General Lee yields back. Anyone else wishing to discuss the underlying bill or to make an amendment? Seeing none, the question now occurs on forwarding H.R. 9393 to the full committee. All those in favor say aye. Opposed no. The ayes have it. The bill is agreed to and forwarded to the full committee. Now call would ask the clerk to call up H.R. 9397 and ask the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5953.66,
+   "end": 5971.645,
+   "text": "H.R. 9397, a bill to amend Title 27 of the Public Health Service Act and Title 18 of the Social Security Act to ensure health insurer accountability through publishing of overhead costs and claim payments and to direct the Secretary of Health and Human Services to issue guidance on the provision of certain insurance information."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5972.145,
+   "end": 5987.942,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. Seeing no objections, so ordered. Anyone wish to speak on the bill? Recognize the gentlelady from Tennessee, the Vice Chair of the Subcommittee, Ms. Harshbarger, for her five minutes."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5988.243,
+   "end": 6080.419,
+   "text": "Thank you, Mr. Chairman. Speaking on transparency, I'd like to offer my support for H.R. 9397, the Premium Transparency Act, and the legislation is introduced by Congressman Pfluger from Texas. The Premium Transparency Act will enhance transparency and cost by requiring insurance companies to publicly post the percentage of insurance premiums that go toward health care overhead and profit. And providing this information to consumers will hold insurers accountable for how patients' premium dollars are spent. This will provide another tool for consumers to use as they shop for plans, whether for seniors considering Medicare Advantage plans or in the commercial market. The bill also requires the Secretary of Health and Human Services to issue guidance to MA plans and commercial health plans on providing information on certain benefits and coverage under the plan in a standardized, plain English format. Because the most concerning thing for people, and they would come to me all the time, you have to triage this because they don't understand all the complicated insurers speak when they're trying to decide what plan to purchase. And this will help ensure consumers understand the insurance that they may be enrolling in and can make the most informed, cost-effective decisions for themselves and their families. I urge my colleagues to support this legislation advancing from the subcommittee today and look forward to continuing to work on this legislation ahead of the full committee markup. And with that, I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6080.519,
+   "end": 6086.122,
+   "text": "The gentlelady yields back. Anyone else wishing to discuss the bill recognize the gentlelady from Colorado, Ms. DeGette, for her five minutes."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6087.12,
+   "end": 6123.517,
+   "text": "This bill requires commercial insurers to disclose how much they spend on patient care versus overhead and profit. Good news! We already passed this when the Democrats passed medical loss ratio standards in the ACA. That's right, this bill's disclosure requirements are already the law of the land. So I'm so glad to see my Republican colleagues are finally coming around to some of these provisions in the ACA and I'm happy to support this bill even though it seems duplicative and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6124.338,
+   "end": 6172.622,
+   "text": "Janet yields back. Anyone else wishing to speak to the bill? I'll recognize myself for five minutes and I would just say to my A friend and colleague from Colorado, the intent was great. Unfortunately, some of the companies might be gaming the system by purchasing suppliers of healthcare, even though they're an insurance company, and then perhaps paying their own suppliers of certain healthcare more than they pay other suppliers of healthcare. And so this is a small step, but hopefully at some point, we can get it so that everybody can see where all the money's going so we can make sure it does go. The intent was absolutely right in the original ACA, so I grant you on that one. I give you that point, but I think we have to keep working on it."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6172.662,
+   "end": 6175.463,
+   "text": "Like I say, welcome to the party, Mr. Chairman."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6176.223,
+   "end": 6202.207,
+   "text": "Thank you, madam. And I now yield back, and is there anyone else who wishes to get into the fun and discuss the underlying bill? Seeing none, The question now occurs on forwarding H.R. 9397 to the full committee. All those in favor say aye. Opposed, no. The ayes have it. The bill is agreed to and forwarded to the full committee. We will now call up H.R. 9396 and ask the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 6203.275,
+   "end": 6217.326,
+   "text": "H.R. 9396, a bill to amend Title 27 of the Public Health Service Act, the Employee Retirement Income Security Act of 1974, and the Internal Revenue Code of 1986 to require the displaying of claim denial rates."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6218.527,
+   "end": 6343.126,
+   "text": "And without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. Seeing no objection, so ordered. I would like to recognize myself and I would like to offer my support for H.R. 9396, the Prior Authorization Accountability Act, This legislation was introduced by Congressman Goldman from Texas. The Prior Authorization Accountability Act will require commercial health plans to be transparent with consumers about the prior authorization practices they employ in their plan. The bill would require plans to post information about which items and services are subject to prior authorization, as well as information about the percentage of requests that were approved or denied during a plan year. This information will be posted publicly so consumers know what prior authorization will look like in the plan they may enroll in. We've heard frustrations with prior authorization practices throughout our affordability hearing series, and this bill will help give consumers the tools they need to navigate the healthcare market when they're shopping for plans. Now, that's the script. It sounds really good, but I want to explain it in more common language, if I might. What this means is when you go to renew your insurance next year or your plan, you can see if your plan is doing a whole lot of pre-authorizations and denying a large number. And with that information, you can see if Plan A is denying 60% of the pre-authorizations and Plan B is only denying 10%, you might want to get Plan B. You might want to spend a dollar or two extra. It might be a little bit cheaper, but you're more likely to get better health care. So this is just to help the consumers figure it out. It's not that complicated of a bill, but it's a good bill, and I urge my colleagues to support this legislation. advancing from the subcommittee today and look forward to continuing to work on this legislation ahead of the full committee markup. With that, I yield back and recognize the gentlelady of Colorado, Ms. DeGette, the ranking member of this subcommittee for her five minutes on the issue."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6343.146,
+   "end": 6424.418,
+   "text": "Thank you, Mr. Chairman. You're exactly right. Insurers use prior authorization to reduce their likelihood of paying for unnecessary medical expenses but on the along the way what they do is they delay or even deny patients essential care and they bury providers under the burdensome administrative back and forth. All of us have calls every week in our congressional offices from our constituents who are are in limbo while they need essential health care services from the prior authorization and it's shameful. To address this issue Policymakers, researchers, and patients alike need to have a clear view of the problem. This bill requires insurers to display certain prior authorization information, including the rate of denials. The rate of those denials successfully appealed, and the average amount of time required per prior authorization determination. They say sunlight's the best disinfectant, so public disclosure of this information may force bad actors to stop some of the most abusive prior authorization practices. It's a small step, as you said, but it's an important step, and it's legislation that individuals can use to actually make more informed choices. I urge everybody to support this bill, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6425.345,
+   "end": 6426.506,
+   "text": "Genly yields back now."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6426.566,
+   "end": 6507.954,
+   "text": "Recognize the gentlelady of Iowa, Dr. Miller Meeks, for her... Even bother to look at prior authorization, the number of times it's utilized, and the number of denial claims. So I'm going to give you a real-world example of that. As an ophthalmologist in a small town in rural Iowa, I had a 13-year-old boy referred to me from a rock that hit him in his eye coming from a lawnmower. He was driven into the clinic by his parents. He had an open globe, meaning a corneal laceration, which needed to get repaired. And we then spent the next several hours trying to get prior authorization from his insurance company in order to repair his open globe. The child may easily have lost his eye and lost his vision. Now, if that's important to you as a parent, if that's important to you as a patient, then you want to know if your insurance company is systematically using prior authorization to delay care or to deny care. And if they're using denial of claims to deny care, if you're wondering why you haven't gotten your bill from your doctor's office, often it's because it's gone to the insurance company, they've denied the claim, then your provider has to go through this arduous process of trying to prove that the claim was valid before it's finally paid off, and you finally get a bill for your minimal copay. I urge all of my colleagues to support this bill. Let's get it across the finish line. I could not agree with the chair or ranking member to get more. Sunshine is the best medicine. Thank you, I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6508.594,
+   "end": 6535.032,
+   "text": "Jen Lee yields back. Anyone else wish to be recognized to discuss the bill? Seeing none, the question now occurs on forwarding HR 9396 to the full committee. All those in favor say aye. Those opposed, no. The ayes have it. And the bill is forwarded to the full committee. Now call up H.R. 9390 and ask the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 6535.372,
+   "end": 6548.319,
+   "text": "H.R. 9390 to amend Title 27 of the Public Health Service Act to require certain facilities to post prices on the walls, be it enacted by the Senate and House of Representatives of the United States of America and Congress assembled."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6548.688,
+   "end": 6560.523,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. Seeing no objection, so ordered and I now recognize the gentlelady from Iowa, Ms. Miller-Meeks, to explain the bill."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6561.633,
+   "end": 6693.406,
+   "text": "Thank you very much, Mr. Chair. I move to strike the last word on my bill, H.R. 9390, the Prices on the Wall Act of 2026. As a physician, I've spent my career helping patients navigate a health care system that is too often confusing, frustrating, and far too expensive. One of the biggest challenges patients face is not knowing what something will cost until weeks or even months after receiving care. Imagine walking into a grocery store, a hardwood store, or a restaurant and finding that none of the prices are listed. You would never know what you were expected to pay until after you left, yet that's exactly how the healthcare system often works. That's why I'm proud to introduce the Prices on the Wall Act of 2026. My legislation takes a simple, common sense step towards greater transparency. Beginning in 2028, hospitals, ambulatory surgery centers, laboratories, and imaging providers would be required to post the prices of commonly shoppable healthcare services in visible locations where patients can easily see them before receiving care. The bill requires facilities to display their discounted cash prices or, when those are unavailable, often readily understandable price information, directly on their walls for patients to review. For years, policymakers on both sides of the aisle have supported efforts to increase healthcare transparency. My bill builds on those efforts by making price information more visible and accessible to the people who need it most. Healthcare consumers deserve the same transparency that exists in virtually every other sector of our economy. Price transparency empowers patients. It encourages competition. It rewards providers who deliver the highest quality care at the most affordable cost. and it helps families make informed decisions about where they seek care. This is not about increasing bureaucracy. It is about providing patients with clear information. It is about respecting consumers and bringing greater accountability to our health care system. Americans work hard for every dollar they earn, and they deserve to know what price they are paying before they receive a service. Transparency is not a partisan issue, it is a patient issue, and I have put that into effect in my practice, so it is doable. I urge my colleagues to support the Prices on the Wall Act, and I yield back. Thank you, Mr. Chair."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6694.397,
+   "end": 6702.861,
+   "text": "The gentlelady yields back. Anyone else wishing to discuss the bill? I recognize the gentleman from New Jersey, Mr. Pallone, ranking member of the full committee, for five minutes."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6703.101,
+   "end": 6802.673,
+   "text": "Thank you, Mr. Chairman. I'm opposed to the bill, and while I support efforts to bring transparency to our nation's health system, this bill does not strengthen transparency or address the health care affordability crisis created by President Trump and congressional Republicans, in my opinion. On the contrary, I'm concerned that the bill will cause more confusion for consumers and deter them from seeking care. And don't get me wrong, the intent of this bill is a good one to bring more transparency, but I am concerned that this is just going to create more confusion because the prices that will be posted on the wall are not actually the prices that most patients would actually pay for those services. The bill says that all hospitals, ambulatory surgical centers, labs, and imaging centers have to post cash prices for healthcare services that can be scheduled in advance. And this includes hundreds and possibly thousands of procedure codes that providers would be required to post on the wall, right? Now, hospitals are already required to publish their price information online, including for shoppable services. But requiring hospitals to post cash prices on their walls for various procedure codes would likely only confuse patients and deter insured individuals from seeking care. So patients who need care will also have to determine which procedure and billing codes that are ancillary will be furnished as part of the service. So I just think that the bill creates sort of a false sense of transparency that will make it even more difficult for consumers who are already struggling to navigate and understand the cost of a healthcare procedure. I don't see how it helps, but I know you're well-intentioned, but I would urge a no vote on the bill."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6806.234,
+   "end": 6838.345,
+   "text": "And the gentleman yields back. Further discussion on the bill? Seeing none, the question now occurs on forwarding H.R. 9390 to the full committee. All those in favor say aye. All those opposed, no. The ayes have it. And the bill is agreed to and forwarded to the full committee. Now call up H.R. 3514. and ask the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 6838.365,
+   "end": 6848.656,
+   "text": "H.R. 3514 to amend Title 18 of the Social Security Act to establish requirements with respect to the use of prior authorization under Medicare Advantage plans."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6849.537,
+   "end": 6867.2,
+   "text": "Without objection, the first reading the bill is dispensed with and the bill be open for amendment at any point. Seeing no objection, so ordered. Does anyone seek to be recognized on the bill? Gentlemen from Pennsylvania, Dr. Joyce is recognized to speak to the bill."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6867.64,
+   "end": 6958.083,
+   "text": "Thank you, Mr. Chairman. I wish to add my own support to H.R. 3514, the Improving Seniors' Timely Access to Care Act, and urge the swift passage of this crucial bipartisan legislation by our committee. I would also like to directly thank you and Chairman Guthrie, Ranking Members Pallone and DeGrete, for bringing this bill to us today. This bill represents truly a bipartisan product that is currently supported by over 290 House co-sponsors and has the endorsement of hundreds of patient, physician, and health plan advocacy organizations. The Seniors Act will make critical improvements to the prior authorization process in the Medicare Advantage program. Reducing administrative barriers will ultimately deliver faster and more complete care to patients. Specifically, this bill requires MA plans to adopt standardized electronic prior authorization systems to expedite the processing of requests. This will improve transparency around the utilization of prior auth in MA. It clarifies HHS authority to set timeliness for determination. And finally, mandates long overdue oversight into the prior authorization process. This represents a consensus common sense fix to one of the glaring issues facing providers and patients today. I urge all of my colleagues to support this legislation and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6958.457,
+   "end": 6964.921,
+   "text": "Chairman yields back and now recognize the gentlelady from Washington, Dr. Schreyer, for five minutes to discuss the bill."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 6966.822,
+   "end": 7093.328,
+   "text": "Thank you, Mr. Chairman. I am so happy that this committee is moving the long overdue bipartisan legislation, the Improving Seniors' Timely Access to Care Act. This is a big deal. I hear from my constituents all the time. that the health insurance that they have is not holding up its end of the bargain. Insurance companies are delaying or denying care due to really abusive requirements for prior authorizations where there should not be that requirement. By the way, I hear the same frustration from doctors and from hospitals. They're forced to hire more staff just to process prior authorization requests than nurses. And the most egregious offender in all of this is Medicare Advantage, which is a type of Medicare plan that contracts with private insurance companies to deliver care. And more than half of seniors are enrolled in Medicare Advantage plans because they're often more affordable and they seem great. until patient gets sick and can't get the treatment that their doctor recommends because of abuse of a prior authorization requirement. In 2024, traditional Medicare beneficiaries saw around 625,000 prior authorization requests. Now, here's a contrast. In that same year, Medicare Advantage beneficiaries saw over 50 million prior authorization requests. And I want you to keep in mind that enrollment in these programs is about 50-50, so this is really disproportionate. This bill is an important step toward doing the right thing for seniors by requiring Medicare Advantage plans to adopt an electronic prior authorization system, and to improve transparency around Medicare Advantage prior authorization use and potential abuse. I urge my colleagues to vote for this bill and once we pass it into law, I look forward to working with the committee to pass even more prior authorization reforms that put the doctor and the patient and not the insurance company back in charge of clinical decision-making. Thank you. I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7094.169,
+   "end": 7103.343,
+   "text": "The gentlelady yields back. Anyone else wish to discuss the measure? Recognize the gentlelady from Iowa, Dr. Miller-Meeks for her five minutes to discuss the bill."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 7103.403,
+   "end": 7281.141,
+   "text": "Thank you, Mr. Chair. I move to strike the last word. I rise in support of H.R. 3514, the Improving Seniors' Timely Access to Care Act of 2025. As a proud original cosponsor of this bipartisan legislation and as a physician I've seen firsthand the frustration patients experience when administrative delays stand between them and the care they need. While prior authorization can be an important tool to ensure appropriate care and managed cost, the current process is too often outdated, burdensome, and unnecessarily time-consuming for both patients and especially providers. This bill takes a common sense approach to modernizing prior authorization within seniors' health insurance advantage plans. It streamlines the process through electronic prior authorization, improves transparency, establishes clear timelines for decisions, and increases accountability so patients and providers have greater certainty when seeking medically necessary care. Let me give you an example of medically necessary care. I saw a patient with very, symptoms that were very subtle, no signs, and I suspected that the patient had a base of the brain, brain tumor. A CT scan will not diagnose a base of the brain-bearing tumor because the bone gets in the way. Through prior authorization, multiple hours by my staff, multiple hours on the phone by myself, they would not approve an MRI, which was what we requested. They finally approved months later a CT scan, then it's scheduled and it takes a couple of weeks, then you get the results, and guess what? The CT scan didn't show anything. So the next test you have to order is now an MRI. We finally got the authorization from the MRI. We finally got the MRI. And guess what the MRI showed? Lo and behold, even though the patient had no signs and very few symptoms, the MRI showed a base of the brain tumor. Now, six months of delay for this patient could have been life threatening. This is an important issue that should have, as Dr. Schreier and Dr. Joyce said, already been addressed. So for seniors, this means fewer delays and faster access to treatment and sometimes life-saving treatment. For physicians and other providers, this means less time spent on paperwork and more time spent on actually caring for patients, which is what we prefer to do. And for rural providers, including many in my district in Iowa, it means reducing administrative burdens that can be especially challenging for smaller practices. with limited staff and resources. Importantly, this bill does not eliminate prior authorization. Rather, it improves the process so it works more effectively for patients. for providers and health plans alike. This legislation has earned broad bipartisan support because it addresses a problem everyone recognizes while preserving the benefits of appropriate utilization management. I thank the Chairman, Ranking Member, and my colleagues for their work on this legislation, and I urge support for improving seniors' timely access to care. I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7281.441,
+   "end": 7285.964,
+   "text": "The gentlelady yields back. Now I recognize the gentlelady of Texas, Ms. Fletcher, for her five minutes to discuss the bill."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7286.271,
+   "end": 7418.936,
+   "text": "Thank you so much, Mr. Chairman. And I just want to join with my colleagues on both sides of the aisle who are speaking up in support of this bill. I will keep it brief, but I appreciate all the physicians who have weighed in. And while I am not a physician, I represent a whole lot of them who work at the Texas Medical Center and throughout my district. One of the things I've heard about from them as well as from their patients is the problem with prior authorizations. They just tell me consistently that it slows down access to appropriate care, forcing the physicians, their staff, the patients, everybody is on the phone calling insurance companies, trying to get approval for the care that their physicians think that they need. It's totally wasted time. worse health outcomes. And one of the things that I'm also hearing it's really contributing to is the high rate of burnout. We're trying to get more people access to more care, and you're wasting doctor's time, patient's time, staff time, and you're seeing physicians retiring earlier. We're already talking in this committee about a workforce shortage. We need to do things that make it easier for them to practice and easier for their patients to get the care that they need. And certainly as Dr. Schreyer mentioned, it is really clear that prior authorization needs to be reformed generally. And I hope that in addition to this, we will be taking on more prior authorization legislation, but it is particularly acute in Medicare Advantage plans. And so many seniors are relying on Medicare Advantage for healthcare. And I think we've all seen the challenges that they face in just trying to get the care they need. So that's why I'm really glad that the committee is considering this bill today. This is why I, of course, am a co-sponsor of the bill. It really is a critical step in reforming the current prior authorization requirements in Medicare Advantage and ensuring that seniors have access to quality health care. So I hope this alleviates some of those burdens. And I, again, like Dr. Schreyer, I hope this is the first of many things we can do to help address this problem. And with that, I thank you, and you'll"
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7419.941,
+   "end": 7428.728,
+   "text": "The gentlelady yields back. Anyone else wishing to discuss the bill? Mr. Carter of Louisiana is recognized for his five minutes to discuss the bill."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 7428.928,
+   "end": 7430.089,
+   "text": "Move to strike the last word."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7432.911,
+   "end": 7433.932,
+   "text": "The gentleman is recognized."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 7435.153,
+   "end": 7547.65,
+   "text": "As a proud sponsor of H.R. 3514, the Improving Seniors' Timely Access to Care Act of 2025, I am pleased to speak in support of this bipartisan legislation led by Representative DelBene and Kelly Louisiana State has one of the highest percentages of MA enrollees in the country, many of whom live in my district. That is why ensuring seniors can access high quality care without unnecessary delays in prior authorizations from me and my constituents is essential. The Improving Seniors Timely Access to Care Act of 2025 would take steps to strengthen the Medicare Advantage program, and improve the experience of seniors who rely on it in states like mine. More specifically, the bill would increase transparency, streamline the prior authorization process, and expand protection for enrollees. These reforms would also help to reduce administrative burden on physicians and allow for more time to be spent with patients. I support my colleagues bipartisan effort to improve the Medicare Advantage program seniors and encourage my colleagues to join me in voting for this bill that will end the frustration for individuals who wait for their medication to be filled, only to be told by their pharmacy that they're waiting for another prior authorization. While people oftentimes go without their medicines, for days, weeks, waiting for prior authorization. At what point do we get our arms around this? And I'm hopeful that this will be the step that we so desperately need to get relief to the patients and caregivers who deserve it. With that, I yield."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7549.011,
+   "end": 7576.64,
+   "text": "Chairman yields back. Anyone else wishing to discuss the Bill H.R. 3514? Seeing none, the question now occurs on forwarding H.R. 3514 to the full committee. All those in favor say aye. Aye. Those opposed, no. The ayes have it. The bill is agreed to and forwarded to the full committee. Clerk will now call up H.R. 9392."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7576.7,
+   "end": 7585.302,
+   "text": "H.R. 9392 to amend Title 18 of the Social Security Act to require the inclusion of certain information in Medicare Advantage encounter data."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7586.763,
+   "end": 7599.151,
+   "text": "And without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. Seeing no objection, so ordered. And recognize Dr. Joyce speaking to the bill."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7600.332,
+   "end": 7708.522,
+   "text": "Thank you, Mr. Chairman. I indeed wish to speak in support of HR 9392, the Medicare Advantage Cost Transparency Act, and thank Ranking Member DeGette for partnering on this important bipartisan piece of legislation. This bill represents an important step in the right direction in improving encounter data submissions made by Medicare Advantage plans to ensure that they account for the total allowable cost for items and services and include the amount of cost sharing imposed on the beneficiary for such services. This higher level of transparency will help inform both the patient and the policymakers as we further evaluate the MA program with more objective data. This legislation will also provide for us important insight into the at-home health risk assessment services And actually, who's furnishing those? While this bill represents a critical step towards greater transparency in the MA program, there's still work that needs to be done to ensure that this legislation accounts fully for the innovative plan designs that include value-based contracting in the allowed amounts to ensure that we are truly capturing the entire picture. I am also committed to ensuring that this legislation is building in a clear, uniform standard so that the data is genuinely comparable across plan types and we don't distort the very transparency that we are working to create. I look forward to working with Ranking Member DeGette, urge that this subcommittee advance this bill today and continue working this bill in a bipartisan manner between now and the full committee. I yield back. Jim Munoz back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7708.582,
+   "end": 7716.515,
+   "text": "I now recognize the ranking member of the subcommittee, the gentlelady from Colorado, Ms. DeGette, to discuss her very good bipartisan bill."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 7716.918,
+   "end": 7812.521,
+   "text": "Thank you. Thank you, Mr. Chairman, and thank you to my friend, Mr. Joyce, for working on this bill with me. Back when I was the chair of the Oversight and Investigations Subcommittee, and you, Mr. Chairman, were the ranking member of that committee, we held a hearing on Medicare Advantage with the GAO, OIG, and MedPAC. And the message from the watchdog agencies was loud and clear. We need a complete, accurate, valid encounter data if we want Medicare Advantage to succeed. This bill seeks to take another step in doing that, giving policymakers, the federal government, and researchers the cost information we need to have while we find out what Medicare Advantage plans are paying for care and what patients themselves are paying out of pocket. The program is an important option for our seniors, but all of us are deeply concerned by evidence that patients are not getting the care they need and that these private insurance companies are gaming this system to profit from taxpayer dollars. That's why the bill also requires a particular look at the practice of home health risk assessments, which insurers use to code patients as sick receive greater compensation from the government and not actually connect seniors to care. The information will help us protect our seniors enrolled in Medicare Advantage, which is $35 million and growing, and the long-term viability of the Medicare program. I hope that our colleagues will all join Dr. Joyce and me on this effort and vote in favor of the bill, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7813.362,
+   "end": 7840.596,
+   "text": "The gentlelady yields back. Does anyone else wish to discuss the bill? Seeing none, the question now occurs on forwarding H.R. 9392 to the full committee. All those in favor say aye. Those opposed, no. The aye has it and the bill is agreed to and forwarded to the full committee. Now call up HR 5243 and ask the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7840.616,
+   "end": 7848.403,
+   "text": "HR 5243 a bill to amend Title 18 of the Social Security Act to increase data transparency for supplemental benefits under Medicare Advantage."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7849.47,
+   "end": 7866.756,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. Seeing no objection, so ordered. Does anyone seek to be recognized on the bill? I recognize the gentlelady from Colorado, Ms. DeGette, to speak to HR 5243."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 7871.259,
+   "end": 7936.165,
+   "text": "Mr. Chairman, Medicare Advantage plans often woo seniors with enticing supplemental benefits that traditional Medicare just doesn't offer. But beneficiaries often find when they're enrolled, these supplemental benefits are behind barriers to redeeming them, or seniors simply don't utilize the full range of supplemental benefits available to them. In addition to underutilization concerns, supplemental benefits have been added to the Medicare program without a real policy debate about how they're financed and whether they're thought meaningfully improving seniors' health. This bill would require Medicare Advantage plans to disclose exactly which supplemental benefits they offer. how seniors are utilizing them, and how much they cost. That way, policymakers have a clear view of supplemental benefits to ensure both success of Medicare Advantage and long-term viability of the larger Medicare program. I would like to commend our colleague from the full committee, Representative McClellan, for her great work in developing this bill, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7936.721,
+   "end": 7945.725,
+   "text": "The gentlelady yields back. Any further discussion? I recognize the gentlelady from Washington, Dr. Schrier. The gentlelady is recognized for five minutes."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 7947.426,
+   "end": 8035.262,
+   "text": "Thank you, Mr. Chairman. We've all seen the marketing for Medicare Advantage plans, free gym memberships, and free golf clubs, and zero premiums. It is quite the sales pitch. And as I've mentioned before, these plans sound great until you actually have a health challenge and then you face a mountain of prior authorization requirements to get the care you need. But supplemental benefits are one of the big driving factors behind increasing enrollment in Medicare Advantage plans. These benefits range greatly, but can include everything from vision, hearing, and dental, to gym memberships, and more. And these are really nice benefits and it makes sense that seniors factor them into their enrollment decisions. But it's really hard to measure the value of these benefits when we don't have reliable data on how much seniors are actually using them and what they cost. As policymakers, we need this data so we can improve Medicare Advantage plans and ensure that they're actually delivering the benefits and care that seniors deserve. It's also a great way for us to consider whether other things would be better more effective supplemental benefits like medically tailored meals. I want to express support for this important bill that will finally give Congress more insight into the utilization of supplemental benefits provided by Medicare Advantage plans. It's a thoughtful and important step toward reform and I encourage my colleagues to vote yes. Yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8035.693,
+   "end": 8049.691,
+   "text": "January yields back. Anyone else wishing to discuss H.R. 5243? There's an amendment. Representative Pallone of New Jersey."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 8050.8,
+   "end": 8060.929,
+   "text": "Mr. Chairman, I have an amendment at the desk labeled amendment in the nature of a substitute to amend Title 18 of the Social Security Act. Will clerk call it up please?"
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 8062.25,
+   "end": 8065.433,
+   "text": "Amendment in the nature of a substitute to HR 5243."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8065.733,
+   "end": 8073.72,
+   "text": "Wave the reading without objection. Wave the reading of the amendment. Recognize the gentleman from New Jersey for five minutes to discuss or explain his amendment."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 8074.367,
+   "end": 8231.765,
+   "text": "Thank you, Mr. Chairman. My amendment makes technical and conforming changes based on technical assistance to H.R. 5243. The bill, led by Representative McClellan, would require Medicare Advantage insurance companies to report data on supplemental benefits. Medicare provides health coverage for over 64 million beneficiaries and is the single largest pair of health coverage in the U.S., and more than half of all Medicare beneficiaries are now enrolled in an M.A. plan. Medicare spending is expected to double over the next 10 years, with payments to M.A. insurance companies totaling over $9 trillion. While the M.A. program offers seniors flexibility in the way they receive their medical care, it is important that we ensure Medicare remains financially viable and that seniors are receiving the high-quality care they deserve. The Medicare Payment Advisory Commission has consistently found that providing care under the M.A. program has cost more than under traditional Medicare. In 2026, payments to MA plans were expected to be 14% more per beneficiary, totaling $76 billion in overpayments to insurance companies. If this trend continues, it will translate to $1.2 trillion in overpayments to MA insurance companies over the next 10 years. Despite the large costs associated with the MA program, there is limited data to conduct oversight and ensure that the program is providing good value for our federal dollars. The federal government is expected to spend over $1 trillion over the next decade on MA supplemental benefits alone, yet there is limited data about the scope of supplemental benefits offered. In particular, there has been no meaningful accounting about whether or not seniors are actually using supplemental benefits and if their usage correlates to the additional money insurance companies are being paid. There is also very limited data about how MA Plan cost-sharing reductions affect enrollees. So, due to the incomplete and limited data, it is challenging to determine the value of supplemental benefits to seniors and to taxpayers. As Medicare payments for supplemental benefits continue to increase, we must better understand if they are helping seniors and whether they are being delivered at a reasonable cost. I am also concerned that all Medicare beneficiaries are having to pay higher premiums to pay for these supplemental benefits, though not all have access to these services. This bill, H.R. 5243, would require plans to report on enrollee-level data on supplemental benefits and will provide important data to regulators and policymakers to To help us conduct oversight and assess the program performance, I would urge members to support the AINs and as well as the underlying bill. And with that, Mr. Chairman, I yield back. The gentleman yields back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8231.785,
+   "end": 8262.546,
+   "text": "Any further discussion of the amendment of the nature of substitute? Seeing none, the vote occurs on the amendment. All those in favor of the amendment of the nature of substitute offered by the gentleman from New Jersey shall signify by saying aye. Aye. All those opposed, nay. The ayes have it. The amendment the nature of substitute is agreed to. Any further discussion on the underlying bill? Question now occurs on forwarding HR 5243 as amended to the full committee. All those in favor say aye."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 8263.387,
+   "end": 8263.507,
+   "text": "Aye."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8263.927,
+   "end": 8277.175,
+   "text": "Those opposed no. The ayes have it. The bill is agreed to and forwarded to the full committee and now we bring up 9395 final bill of the day. Mr. Clerk."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 8279.785,
+   "end": 8288.494,
+   "text": "H.R. 9395 to amend Title 18 of the Social Security Act to require certain reporting with respect to agents and brokers of Medicare Advantage organizations."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8289.735,
+   "end": 8304.729,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. Any objections? Seeing none, so ordered. And I will now recognize the gentlelady from New York, Ms. Ocasio-Cortez, to explain her bill."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_13",
+   "confidence": "medium",
+   "start": 8305.335,
+   "end": 8457.029,
+   "text": "Thank you, Mr. Chairman, and I'd like to thank the Chairman and Ranking Member for including my bill, the Transparency in Medicare Advantage Steering Act, in today's markup. I've spoken about Medicare Advantage many times in this committee, and I believe we need wholesale reform of the program. But my bill before the committee today addresses one aspect of Medicare Advantage that needs reform, and that's with our agent and broker system. As many know, Medicare Advantage is not traditional Medicare. It is private health insurance run by for-profit health insurance companies. And those health insurers make more money if they have more people enrolled in their particular MA plan. And that's where agents and brokers come in. Health insurers pay agents and brokers to steer people towards their MA plans. And in other words, these brokers are financially incentivized to enroll individuals in specific plans. Even though Medicare Advantage is private for-profit insurance, it is funded by public dollars. And that means this is all done with taxpayer dollars. And we're talking about billions. According to a study conducted by Brown University, agents and brokers reportedly received $10 billion from Medicare Advantage insurers for enrolling people into specific programs in 2022. And many researchers who conducted this study believe that this $10 billion figure is likely an underestimation. My bill would address this lack of transparency. It would require for-profit health insurers with Medicare Advantage plans to report on whether their members used an agent or broker to enroll in one of their plans, the amount of compensation health insurers provided to those brokers, and the type of compensation they provided, so we know if agents and brokers are receiving a free vacation or a bonus for enrolling someone in one plan over another. My legislation would make all of this information publicly available. While there were other portions of the bill that were not included in the markup, they were discussed at the legislative hearing two weeks ago. And the full bill includes a provision to limit the compensation provided to agents and brokers and redefine what is even considered compensation. Nevertheless, I look forward to moving this critical transparency piece forward so we can collect the information we need to enact greater reform to the Medicare Advantage program. I urge my colleagues to support this legislation and I yield back. Thank you."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8457.669,
+   "end": 8468.88,
+   "text": "The gentlelady yields back. Any further discussion on the underlying bill H.R. 9395? I recognize the gentlelady from Washington, Dr. Schreyer for her five minutes to discuss the bill."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 8471.682,
+   "end": 8588.418,
+   "text": "Thank you, Mr. Chairman. I'm really glad this committee's moving important legislation to provide much needed transparency when it comes to the broker and agent system that is influential in steering seniors towards certain Medicare plans. I just want to start by saying Medicare is really hard to navigate and choosing any insurance is challenging. So seniors absolutely need assistance and guidance when finding the right plan for them. But that assistance should be independent and unbiased and guided by what helps the seniors most. The current system, though, prioritizes sales volume over beneficiaries, and we know insurance companies are steering seniors into their own Medicare Advantage plans rather than helping patients find the best plan for their own help needs. Brokers and agents receive higher commissions when they enroll seniors in Medicare Advantage plans compared to traditional Medicare. However, when studies have asked those same brokers and agents what plans they would personally choose, many of them say they favor traditional Medicare plans with a Medigap supplemental policy over Medicare Advantage. That really says everything you need to know. We need to align financial incentives with what's in the beneficiary's best interest. Financial advisors have a fiduciary responsibility, and those that guide seniors in choosing a Medicare plan should have that same responsibility. And we have a proven model that works. The federally funded ACA Navigator Program that helps beneficiaries enroll in ACA health plans, the one that works for them, and there are no kickbacks. I am proud to support this legislation, which would require insurance companies to provide transparency around broker compensation, and I encourage my colleagues to vote yes. Yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GRIFFITH",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8590.119,
+   "end": 8620.406,
+   "text": "Gentlelady yields back. Any further discussion on H.R. 9395? Seeing none, the question now occurs on forwarding H.R. 9395 to the full committee. All those in favor say aye. Aye. Opposed, no. The ayes have it. The bill is agreed to and forwarded to the full committee. Without objection staff is authorized to make technical and conforming changes to the legislation approved by the committee today. Seeing no objection so ordered the committee stands adjourned."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 8660.315,
+   "end": 8660.495,
+   "text": "Yeah."
+  }
+ ]
+}

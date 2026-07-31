@@ -1,0 +1,2129 @@
+{
+ "key": "house_ec_health_20260326_b80fbe",
+ "title": "Health Subcommittee: Policies to Protect Our Communities from Illicit Drug Threats",
+ "chamber": "house",
+ "committee": "energycommerce/health",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 24,
+ "n_turns": 222,
+ "n_speakers": 23,
+ "unknown_word_share": 0.0,
+ "roster": {
+  "people": [
+   {
+    "name": "Morgan Griffith",
+    "label": "REP. GRIFFITH",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Health",
+    "affiliation": "Virginia (R)",
+    "evidence": "\"Thank you, Chairman Griffith. Thank you for having us here today.\" / \"The subcommittee will come to order, and the chair recognizes himself for five minutes\""
+   },
+   {
+    "name": "Diana DeGette",
+    "label": "REP. DEGETTE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Health",
+    "affiliation": "Colorado (D)",
+    "evidence": "\"I now recognize the ranking member of the subcommittee, Ms. DeGette, for her five-minute opening statement.\""
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "CHAIRMAN GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Energy and Commerce Committee",
+    "affiliation": "Kentucky (R)",
+    "evidence": "\"now recognizes the chairman of the full committee, Mr. Guthrie from Kentucky, for his five-minute opening statement\""
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Energy and Commerce Committee",
+    "affiliation": "New Jersey (D)",
+    "evidence": "\"I recognize the ranking member of the full committee, Mr. Pauline of New Jersey, for his five-minute opening statement.\""
+   },
+   {
+    "name": "Scott Oulton",
+    "label": "MR. OLTEN",
+    "role": "witness",
+    "title": "President, Intrepid Solutions LLC; former DEA Chief of Forensics",
+    "affiliation": "Intrepid Solutions LLC",
+    "evidence": "\"My name is Scott Olten. I am recently retired as DEA's Chief of Forensics.\""
+   },
+   {
+    "name": "Fred Gingrich",
+    "label": "DR. GINGRICH",
+    "role": "witness",
+    "title": "Executive Director, American Association of Bovine Practitioners",
+    "affiliation": "AABP / AVMA",
+    "evidence": "\"I'm Dr. Fred Gingrich, Executive Director of the American Association of Bovine Practitioners\""
+   },
+   {
+    "name": "Dennis Lemma",
+    "label": "SHERIFF LEMMA",
+    "role": "witness",
+    "title": "Sheriff, Seminole County, Florida; former President, Major County Sheriffs of America",
+    "affiliation": "Major County Sheriffs of America",
+    "evidence": "\"I am Dennis Lima, the sheriff of Seminole County, Florida, the current president of the Florida Sheriff's Association\""
+   },
+   {
+    "name": "Nabarun Dasgupta",
+    "label": "DR. DASGUPTA",
+    "role": "witness",
+    "title": "Senior Scientist and Gillings Innovation Fellow",
+    "affiliation": "University of North Carolina at Chapel Hill",
+    "evidence": "\"Nabarun Dasgupta, PhD, MPH, Senior Scientist and Gillings Innovation Fellow, University of North Carolina Chapel Hill\""
+   },
+   {
+    "name": "Ingvild Olsen",
+    "label": "DR. OLSON",
+    "role": "witness",
+    "title": "Former Director, Center for Substance Abuse Treatment, SAMHSA; National Advisor, Manet Health",
+    "affiliation": "Manet Health",
+    "evidence": "\"My name is Dr. Ingvild Olson, and I trained as an internist and I work as a board-certified addiction medicine physician.\""
+   },
+   {
+    "name": "Diana Harshbarger",
+    "label": "REP. HARSHBARGER",
+    "role": "member",
+    "title": "Vice Chair, Subcommittee on Health",
+    "affiliation": "Tennessee (R)",
+    "evidence": "\"Now recognize the gentlelady from Tennessee, the vice chairman of the subcommittee, Ms. Harshbarger.\""
+   },
+   {
+    "name": "Raul Ruiz",
+    "label": "REP. RUIZ",
+    "role": "member",
+    "title": "",
+    "affiliation": "California (D)",
+    "evidence": "\"Dr. Ruiz of California for his five minutes of questioning.\""
+   },
+   {
+    "name": "John Joyce",
+    "label": "REP. JOYCE",
+    "role": "member",
+    "title": "",
+    "affiliation": "Pennsylvania (R)",
+    "evidence": "\"Dr. Joyce of Pennsylvania for his five minutes of questioning.\""
+   },
+   {
+    "name": "Robin Kelly",
+    "label": "REP. KELLY",
+    "role": "member",
+    "title": "",
+    "affiliation": "Illinois (D)",
+    "evidence": "\"now recognizes the gentlelady of Illinois, Ms. Kelly, for five minutes of questioning\""
+   },
+   {
+    "name": "Troy Balderson",
+    "label": "REP. BALDERSON",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio (R)",
+    "evidence": "\"Now I recognize the gentleman of Ohio, Mr. Balderson, for his five minutes of questioning.\""
+   },
+   {
+    "name": "Kim Schrier",
+    "label": "REP. SCHRIER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Washington (D)",
+    "evidence": "\"now recognizes Dr. Schreier of Washington for her five minutes of questioning\""
+   },
+   {
+    "name": "Buddy Carter",
+    "label": "REP. CARTER (GA)",
+    "role": "member",
+    "title": "",
+    "affiliation": "Georgia (R)",
+    "evidence": "\"now recognizes the gentleman from Georgia, Mr. Carter, for his five minutes of questioning\" / \"as a pharmacist by profession\""
+   },
+   {
+    "name": "Jake Auchincloss",
+    "label": "REP. AUCHINCLOSS",
+    "role": "member",
+    "title": "",
+    "affiliation": "Massachusetts (D)",
+    "evidence": "\"Now I recognize the gentleman from Massachusetts, Mr. Alconclause, for his five minutes of questioning.\""
+   },
+   {
+    "name": "Mariannette Miller-Meeks",
+    "label": "REP. MILLER-MEEKS",
+    "role": "member",
+    "title": "",
+    "affiliation": "Iowa (R)",
+    "evidence": "\"My bill, the Alternatives to Pain Act\" and \"Just in my home state of Iowa\"; chair earlier: \"the PAIN Act, led by Representative Miller-Meeks from Iowa\""
+   },
+   {
+    "name": "Troy Carter",
+    "label": "REP. CARTER (LA)",
+    "role": "member",
+    "title": "",
+    "affiliation": "Louisiana (D)",
+    "evidence": "\"Recognize the gentleman from Louisiana, Mr. Carter, for his five minutes questioning.\""
+   },
+   {
+    "name": "Neal Dunn",
+    "label": "REP. DUNN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Florida (R)",
+    "evidence": "\"Now I recognize the gentleman from Florida, Dr. Dunn, for his five minutes of questioning.\""
+   },
+   {
+    "name": "Alexandria Ocasio-Cortez",
+    "label": "REP. OCASIO-CORTEZ",
+    "role": "member",
+    "title": "",
+    "affiliation": "New York (D)",
+    "evidence": "\"I now recognize the gentlelady from New York, Ms. Ocasio-Cortez, for her five minutes of questioning.\""
+   },
+   {
+    "name": "Erin Houchin",
+    "label": "REP. HOUCHIN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Indiana (R)",
+    "evidence": "\"recognize the General Lady from Indiana, Ms. Houshin, for her five minutes of questioning\""
+   },
+   {
+    "name": "Michael Rulli",
+    "label": "REP. RULLI",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio (R)",
+    "evidence": "\"Now recognize the gentleman from Ohio, Mr. Ruley, for his five minutes of questioning.\""
+   }
+  ],
+  "presiding": "REP. GRIFFITH",
+  "notes": "Witness name spellings follow the transcript's phonetic renderings (Olten/Oulton, Lima/Lemma, Olson/Olsen). The final adjournment line was captured as a separate diarization cluster but is almost certainly Chairman Griffith. Julie Shamash (Tyler's mother) is mentioned as present in the audience but does not speak."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. GRIFFITH",
+    "confidence": "high",
+    "evidence": "Gavels in: 'The subcommittee will come to order, and the chair recognizes himself for five minutes'; manages votes recess, unanimous consent, 10-business-day reminder; largest share of speech in many short turns."
+   },
+   {
+    "cluster": "SPEAKER_22",
+    "speaker": "REP. DEGETTE",
+    "confidence": "high",
+    "evidence": "Second opening statement ('Thank you so much, Mr. Chairman... 14 bills'), 'I've been in Congress now 15 terms', questions Dr. Olson about her time at SAMHSA; ranking member shape (opening plus question block before recess)."
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "CHAIRMAN GUTHRIE",
+    "confidence": "high",
+    "evidence": "Third opening statement, 'Thank you, Chairman Griffith. Thank you for having us here today' \u2014 the quote the roster attributes to the full committee chairman's opening; chair said questioning would resume with Chairman Guthrie after votes, and this cluster then questions Sheriff Lima referencing 'as I said in my opening statement.'"
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "Fourth opening statement praising Biden administration measures, then '$1 trillion in health care cuts Republicans have enacted in their big ugly bill' \u2014 full committee ranking member framing."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "MR. OLTEN",
+    "confidence": "high",
+    "evidence": "'My name is Scott Olten. I am recently retired as DEA's Chief of Forensics'; long answers on scheduling, wastewater, NIFLIS, GUARDS method."
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "DR. GINGRICH",
+    "confidence": "high",
+    "evidence": "'I'm Dr. Fred Gingrich, Executive Director of the American Association of Bovine Practitioners'; answers on xylazine and cattle veterinary practice."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "SHERIFF LEMMA",
+    "confidence": "high",
+    "evidence": "'I am Dennis Lima, the sheriff of Seminole County, Florida'; law-enforcement answers on pill presses, cartels, DEA."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "DR. DASGUPTA",
+    "confidence": "high",
+    "evidence": "'At UNC, we operate a mail-in street drug checking service'; WHO scheduling committee service; ibogaine and analgesic prescribing research answers; repeatedly addressed as Dr. Dasgupta."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "DR. OLSON",
+    "confidence": "high",
+    "evidence": "'My name is Dr. Ingvild Olson... board-certified addiction medicine physician'; answers on Medicaid redeterminations and SAMHSA staffing."
+   },
+   {
+    "cluster": "SPEAKER_21",
+    "speaker": "REP. HARSHBARGER",
+    "confidence": "high",
+    "evidence": "First member questioner after the chair/ranking sequence; 'decades on the front lines as a pharmacist', vet compounding anecdote about a suppository for an elephant \u2014 Tennessee pharmacist vice chair."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. RUIZ",
+    "confidence": "high",
+    "evidence": "'As an emergency physician, I've cared for many patients overdosing on opioids'; asks about Narcan in schools."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "REP. JOYCE",
+    "confidence": "medium",
+    "evidence": "Republican member speaking in the recognition slot right after Ruiz; praises HALT Fentanyl Act and President Trump, discusses Tyler's Law, Alternatives to Pain Act and illicit pill presses; one concentrated five-minute block."
+   },
+   {
+    "cluster": "SPEAKER_19",
+    "speaker": "REP. KELLY",
+    "confidence": "high",
+    "evidence": "'In my district... Institutions such as Haymarket Center' (Chicago); Democratic member questioning SAMHSA funding halt and H.R. 5630."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. BALDERSON",
+    "confidence": "high",
+    "evidence": "'I represent Ohio's 12th congressional district... Perry County ranks second statewide'; references Ohio governor's recent ban."
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "REP. SCHRIER",
+    "confidence": "high",
+    "evidence": "'In my state of Washington'; 'as a pediatrician'; references Seattle Children's and Tyler Shamash's mother."
+   },
+   {
+    "cluster": "SPEAKER_23",
+    "speaker": "REP. CARTER (GA)",
+    "confidence": "high",
+    "evidence": "'as a pharmacist by profession' \u2014 matches roster evidence; credits securing the border, supports Alternatives to Pain Act, addresses 'Mr. Lima'."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. AUCHINCLOSS",
+    "confidence": "high",
+    "evidence": "'not a lot of cows in Newton, Massachusetts'; 'co-chair of the working group on fentanyl... CCP Fentanyl Sanction Act'."
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "REP. MILLER-MEEKS",
+    "confidence": "high",
+    "evidence": "'As a physician' discussing JCAHO pain mandates; extended questioning on Medicare Part D and whether the Alternatives to Pain Act addresses access \u2014 her bill."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. CARTER (LA)",
+    "confidence": "high",
+    "evidence": "'my bipartisan bill with my Louisiana colleague, Representative Clay Higgins, H.R. 2715'."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. DUNN",
+    "confidence": "medium",
+    "evidence": "Republican member in the post-Carter(LA) recognition slot; addresses 'Mr. Alton' and 'Sheriff' on CCP scheduling concessions and cartel convergence; single five-minute block ending 'my time has expired. I yield back.'"
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "REP. OCASIO-CORTEZ",
+    "confidence": "medium",
+    "evidence": "Democratic member giving a structural critique of the 1970 scheduling system, war on drugs, Schedule I versus Schedule V and criminal penalties failing to reduce overdose \u2014 matches her recognition slot late in the hearing."
+   },
+   {
+    "cluster": "SPEAKER_20",
+    "speaker": "REP. HOUCHIN",
+    "confidence": "medium",
+    "evidence": "Thanks the chair 'for your assistance with the letter to the GAO on diversion' and presses Dr. Olson with yes/no questions on methadone diversion studies; is told 'The gentleman's time is up' by the chair and submits questions for the record; occupies the Republican slot after Ocasio-Cortez."
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "REP. RULLI",
+    "confidence": "high",
+    "evidence": "'The opioid epidemic has devastated the state of Ohio... I lost a cousin to opioid addiction'; ibogaine advocacy; final questioner before adjournment."
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "REP. GRIFFITH",
+    "confidence": "medium",
+    "evidence": "Single closing line 'And without objection, subcommittee is adjourned' \u2014 presiding chair language; almost certainly a split fragment of the chair's audio."
+   }
+  ],
+  "notes": "SPEAKER_06 is a one-line fragment of the presiding chair and is mapped to REP. GRIFFITH along with SPEAKER_13. SPEAKER_07's excerpt contains one stray phrase ('The gentleman yields back') that belongs to the chair, likely brief overlap. Member assignments for SPEAKER_11, SPEAKER_02, SPEAKER_17 and SPEAKER_20 rest on the recognition order implied by the roster plus content cues rather than explicit self-identification."
+ },
+ "turns": [
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 849.153,
+   "end": 1172.742,
+   "text": "We are just gonna get through some openings, so the fact that all the witnesses aren't seated is fine at this moment. The subcommittee will come to order, and the chair recognizes himself for five minutes for an opening statement. In today's hearing, we will discuss 14 bills aimed at protecting Americans from illicit drug threats. Illicit drugs continue to pose a serious and evolving challenge to American safety and national security. fueling overdose deaths, increasing crime, and putting immense pressure on law enforcement and public health systems. So far this Congress, we have gotten strong policies across the finish line to crack down on the illicit drug crisis that we see across the country. However, there is still more to be done to protect our communities from these lethal substances. This is an issue that affects particularly Virginia and Appalachia, where we have unfortunately been impacted the opioid epidemic. I hear countless stories across my district of individuals taking illicit drugs and mixing them with drugs we will be discussing today like xylazine and fentanyl. Many of these illicit drugs are coming from illegal pill presses often with ingredients coming from China. Our local law enforcement have been on the front lines battling this crisis and this hearing will give us the opportunity to build on the work this subcommittee did in passing the whole fentanyl act led by myself and Mr. Latta, and support for Patients and Communities Reauthorization Act, led by Chairman Guthrie. The President signed both of these pieces of legislation last year. We will examine H.R. 1266, Combating Illicit Xylazine Act, led by Representative Fluger from Texas. This bill would classify xylazine as a Schedule III substance under the Controlled Substances Act. while also protecting its legitimate use in large animal veterinary medicine. This is extremely important for my district because, according to the National Cattlemen's Association, Virginia's 9th District is the largest cattle producing congressional district east of the Mississippi. H.R. 5630, an important data collection issue that is championed by Representative Houchman from Indiana, require enhanced data collection and reporting for opioid use disorder diversion data as part of the state's plan for their substance use prevention treatment and recovery services block grants. H.R. 2004, Tyler's law is led by Representative Latta from Ohio. The bill would require the Department of Health and Human Services to complete a study on how frequently hospitals test for fentanyl and patients experiencing an overdose and then use its results to issue guidance on implementing fentanyl testing in emergency rooms. Also introduced by Representative Latta is H.R. 7970, the Strengthening Tools to Outlaw Poisonous Stop, Nidezines Act, which would permanently schedule nidezines as a schedule one controlled substance. H.R. 8000, the end needless distribution of 7-OH Act, led by Representative Bilirakis from Florida, would regulate synthetic versions of 7-OH as a Schedule 1 controlled substance. The Preventing Rogue and Equipment for Synthetic Substances Press Act, H.R. 7184, introduced by Representative McDowell from North Carolina, would criminalize the intentional importation of unlisted precursor chemicals and related equipment used to manufacture controlled substances. H.R. 8005, the Stop Pills That Kill Act introduced by Representative Evans from Colorado would implement new penalties and close a sentencing loophole for counterfeit pill production. Representative Hageman from Wyoming champions H.R. 5880, I'll start over, H.R. 5880, the Fight Illicit Pill Presses Act, which would add a serialization requirement for pill presses and punches. H.R. 1227, the Alternatives to Prevent Addiction in the Nation, or PAIN Act, led by Representative Miller-Meeks from Iowa and Representative Barragan from California, which I am also a co-sponsor of, would expand access for seniors to non-opioid pain management options in Medicare Part D. H.R. 2715, the Destruction of Hazardous Import Act, introduced by Representatives Higgins and Carter from Louisiana, would grant the FDA authority to destroy any FDA regulated products that pose a significant risk to U.S. public health found at our ports. We would also be discussing other bills that deal with addressing this illicit drug issue, and while some of these bills may need further work, it is critical that we continue to look for ways to restrict access to lethal and dangerous substances in order to protect American lives, strengthen public safety, and prevent further harm to families and communities nationwide. I look forward to hearing from our witnesses and to the discussion. I now recognize the ranking member of the subcommittee, Ms. DeGette, for her five-minute opening statement."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 1173.012,
+   "end": 1465.909,
+   "text": "Thank you so much, Mr. Chairman. Today, we're considering 14 bills related to illicit drugs and the crisis in substance use disorder in our country. Thanks to investments made by Congress and the Biden administration, drug overdose are amazingly going down. In 2023, after climbing since the beginning of the COVID pandemic, overdose deaths started falling nationwide. But of course, any death is too many deaths. The reason though that they're falling is a strategy that puts public health first. Meet people where they are, provide support, get them to beat addiction. We can't forget the context in which all of this is hearing. A year of chaos at the public health agencies, during which billions of dollars of grants to fight substance use disorder have been slashed. hundreds of dedicated public servants have been fired, and a community of advocates whose only goal is recovery faces existential questions about the support of their government. I hear about this from people in Denver all the time. Earlier this year, President Trump issued an executive order on addiction. It says, quote, The framework for addiction treatment should parallel that of other chronic diseases, utilizing evidence-based care, scientific advancement, continuous support, and community connection. I agree with that. I don't think anybody would disagree with that. But actions speak louder than words. And the actions we see from the administration and from the majority on this committee show they are just determined to go in the opposite direction, opposite of even what President Trump said will work. In a press release following the executive order, it bashed Biden administration policies like getting support out to people struggling with addiction and reducing harm, which are the very policies that helped to reduce overdose deaths. Last year, driven by the disastrous Doge, this administration cut $1.7 billion in block grants administered by SAMHSA that supported exactly the tools described in the administration's plan. Blue states, including my state of Colorado, sued and they got their funding reinstated. But red states, which as the chairman said, have a huge opioid crisis, did not sue and they still don't have the funding, leaving their, ironically really, leaving their citizens worse off and with fewer resources to address addiction. And today, many of the bills we're considering simply focus on criminalizing substances, not helping the people affected by the synthetic opioid scourge. We simply can't schedule, prosecute, and punish our way out of this. We've seen this over the years. We know time and time again we learn and researchers confirm that just upping a mandatory minimum fails at its stated goal of deterrence and certainly doesn't help anyone, especially when you're talking about addiction. We need to make sure that communities across the United States have the tools they need to educate, prevent, and treat. Addiction is a disease. We don't send people to jail for getting diabetes or cancer. We help them. We provide them with what they need to live a healthy life. For addiction, that might look like medication-assisted treatment, therapy, housing and social supports, and other supports to get life back on track. One bill we're considering today, H.R. 5629, goes the opposite direction. It rolls back groundbreaking policies to make medication-assisted treatment more available and help people build and live stable lives while getting treatment. One of our witnesses today, Dr. Olson, was instrumental in developing these important policies, and I expect that today's hearing will reveal just how counterproductive this bill really is. Now I'm glad that at least some of the bills we're considering today are positive. Tyler's law will give hospitals guidance on testing for fentanyl poisoning, making sure that clinicians have the information they need to effectively treat overdoses. Tyler's mom Julie is here today, and I want to thank Julie for her tireless work to get this policy where it is. To build on this and to have a more productive hearing, we would consider legislation to reverse the chaotic cuts to government agencies whose job it is to tackle the overdose crisis and to empower communities to take care of the people who need it the most. I look forward to this discussion. I look forward to moving forward, and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 1467.43,
+   "end": 1473.674,
+   "text": "General Lee yields back and now recognizes the chairman of the full committee, Mr. Guthrie from Kentucky, for his five-minute opening statement."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 1473.809,
+   "end": 1667.997,
+   "text": "Thank you, Chairman Griffith. Thank you for having us here today. And thank you for bringing all of our witnesses before us today. We appreciate that. And we're going to hear from a diverse panel about existing and emerging threats and discuss policies designed to help keep our communities safe. And it is not just the one with substance use disorder that we focused on in this committee that said that they do need assistance, not just in the penal system or the judicial system. And I want to point out that the president actually signed into law the support act. a issue focused on that. But the people that are purveying these need to be held accountable. And so we are focused on scheduling, so the people that are selling these to the people and moving these to the people that are suffering from substance use disorder, we're able to address them. These threats continue to evolve from opioids like oxycodone to heroin to lysopentanil. And now we have prevalence of xylazine, nidazine, as well as synthetic 7-OH. known as gas station heroin. Bad actors are using illicit pill presses and fentanyl to make pills, including punches and dyes, and printing logos on those pills, making them look like legitimate prescription medicine. Doing that, somebody thinks they're actually taking a legitimate prescription medicine, and they could be laced with one of these other drugs. That's why a lot of people are having the deaths from people who are thinking they're taking something that's legitimate, and it's not. And just last week, D.A. announced a significant seizure in my home in the Commonwealth of Kentucky from this past January. The D.A. sees approximately 17 kilograms of fentanyl, two industrial-grade pill presses, and two killer brick presses. According to the D.A., this seizure prevented almost 9 million potentially lethal doses of fentanyl from reaching our communities. I'm proud of the work we've done in this committee to crack down on the influx of illicit drugs and to uplift individuals and families struggling with substance use disorder. As I said, the president signed in the Halt Fentanyl Act, which did look at it from the judicial side in scheduling, but also the Support Act, as I said, to make sure that people have the support they need. And so I'm thankful for my colleagues who have worked on these bills. We have the bills like, before it's combating illicit, Xylazine Act, to permanently place xylazine into Schedule III of the Controlled Substances Act, while ensuring veterinarians and farmers and ranchers can continue to administer the sedative to animals. and stop the Nidezines Act to permanently place the drug class of Nidezines into a Schedule I of Controlled Substances Act. And further, the N70H Act, and place Synthetic 70 into Schedule I of the Controlled Substances Act, and we'll consider a range of bills aimed at cracking down on the illicit distribution of pill presses. My understanding also is that some of the Narcan and the countermeasures that work for fentanyl do not work for these. And so we've seen an uptick in deaths after we've had a decrease in deaths. So I think we all need to work on these together. I think they all work together. We must work to advance policy to ensure those who make import and distribute these poison in our communities are brought to justice on behalf of families who have experienced such pain already. So we can work together. I thank the witnesses for their participation and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 1668.017,
+   "end": 1674.098,
+   "text": "The gentleman yields back. Now I recognize the ranking member of the full committee, Mr. Pauline of New Jersey, for his five-minute opening statement."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1674.78,
+   "end": 1912.712,
+   "text": "Thank you, Chairman. After more than two decades of an overdose crisis that has devastated families and communities throughout the nation, we have finally seen signs of progress over the last several years. Overdose deaths declined by nearly 28 percent from 2023 to 2024. This was driven in large part by public health measures from the Biden Administration, like expanding access to naloxone and medications for addiction treatment like methadone and Bute. The Biden Administration also increased availability of fentanyl test strips, which can detect the presence of fentanyl in drugs. And this progress is now in jeopardy as federal funding for addiction treatment and overdose prevention is gutted. While focusing on illicit drugs in our communities, we can't ignore the chaos The Trump Administration has brought to the Substance Abuse and Mental Health Services Administration, or SAMHSA, the agency responsible for addressing the opioid crisis. The Trump Administration proposed eliminating the agency altogether, but in the meantime it has slashed substance use and recovery funding and reduced staff at the agency by more than half. Just this January, the agency abruptly canceled over $2 billion in grant funding for mental health and substance use treatment, saying that the programs don't align with the Trump Administration's priorities. The decision was reversed less than 24 hours later, but no explanation was given as to why they were canceled in the first place. Congressional Republicans have done no oversight of the dismantling of SAMHSA and are putting forward two bills that would make it even harder for people struggling with opioid use disorder to access treatment. We need a robust SAMHSA, stable funding, and an Administration that prioritizes substance use prevention, treatment, and recovery instead of undermining the progress we have made. We also cannot ignore the devastating impact the Republicans' big ugly bill is going to have on people who desperately need substance use disorder treatment. The Republicans' bill cuts health care by a trillion dollars over the next 10 years, the largest health care cut in our nation's history. Thanks to the Affordable Care Act's Medicaid expansion, millions more people have access to substance use disorder treatment. This expansion has saved lives. In fact, Medicaid is the largest source of health insurance coverage for substance use disorder treatment services, and Medicaid expansion is the way most people with substance use disorder are able to get this critical coverage. Yet, Republicans' big ugly bill directly attacks them, vilifying people who are eligible for Medicaid thanks to the ACA and Medicaid expansion as people who are not deserving and subjecting them to barrier after barrier just to get and keep their health care. And if that's not devastating enough, in recent months the Trump Administration and Committee Republicans have been on a state-by-state crusade to scrutinize and cut Medicaid funding for life-saving substance use disorder treatment services. Among the services being cut are peer recovery services, which evidence shows increases treatment engagement, reduces hospitalization, and improves recovery outcomes. When the Centers for Medicare and Medicaid Services acted to withhold about 20 percent of all of Minnesota's federal Medicaid funding in January, a truly unthinkable and reckless action in my opinion, on its hit list was peer recovery services. Hiding behind stories of bad actors, the Trump Administration did not act to recover funding for legitimate, investigated instances of fraud. No, it acted to withhold all of the federal Medicaid funding the state receives for peer recovery, and 13 other services that help people live healthy and productive lives in their communities. These Republican actions have real-life consequences. Without continued sustained support for people with substance use disorders, the result is devastating but not complicated. People can't get the care they need, and in the worst cases, they will die because of it. These are the problems that I think we We have to be mindful of here when we have this hearing. So with that, Mr. Chairman, I yield back the balance of my time."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 1916.134,
+   "end": 2034.109,
+   "text": "All right, the chairman yields back. We now conclude with member opening statements. The chair would like to remind members that pursuant to committee rules, all members opening statements will be made a part of the record. Now, just so everybody knows where we're going, it appears that the debate is continuing and they have not yet called votes. We had anticipated that votes would have been called. By now, we will start I'll start going through the process and we will get as far as we can before votes are called and probably a little bit further, but we'll do the best we can. So bear with us. We want to thank our witnesses for taking their time to testify before the subcommittee. Although it is not the practice of this subcommittee to swear in witnesses, I would remind our witnesses that knowingly and willfully making material false statements to the legislative branches against the law under Title 18, Section 1001 of the United States Code, you will have an opportunity to give an opening statement followed by questions from members. Our witnesses today are Scott Olton, President Intrepid, okay, Solutions LLC. Kay Fred Gingrich II, V.M., Executive Director, American Association of Bovine Practitioners. That'd be cows for all y'all back home. Dennis Lima, Sheriff, Seminole County, Florida, and former President of the Major County Sheriffs of America. Nabarun Dasgupta, PhD, MPH, Senior Scientist and Gillings Innovation Fellow, University of North Carolina Chapel Hill, and Ingvold Olson, MD, MPH, Former Director of the Center for Substance Abuse Treatment, Substance Abuse and Mental Health Services Administration, and National Advisor, Manette Health. Per committee custom, each witness will have the opportunity for a five-minute opening statement followed by a round of questions from members. The light on the timer in front of you will turn from green to yellow when you have one minute left. I now recognize Mr. Olten for his five-minute opening statement."
+  },
+  {
+   "speaker": "MR. OLTEN",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2035.13,
+   "end": 2367.759,
+   "text": "Thank you. Chairman and ranking members and distinguished members of the committee, Thank you for the opportunity to testify on the critical and rapidly evolving threat posed by emerging drugs in the United States. My name is Scott Olten. I am recently retired as DEA's Chief of Forensics. For nearly 36 years, I've worked with DEA in various positions and oversaw DEA's forensics program and personally witnessed the most dangerous drug threats this country has ever faced. I am here today because I have seen firsthand what happens when we do not invest in the tools, technology, and the coordination necessary to confront modern synthetic drug trafficking. Today's drug landscape has fundamentally changed. We are no longer dealing with static drug markets. Instead, we are confronting a dynamic, adaptive, and increasingly synthetic threat environment that is outpacing traditional detection and response systems. The most urgent threat today is counterfeit prescription pills, especially the fake Oxy, Adderall, and Xanax. These pills are illegal, unregulated products. They're mass produced by transnational criminal organizations, often in pill presses capable of producing tens of thousands of pills per hour. The danger is simple but brutal. There is no quality control or consistency. Two pills that look identical Same color, same stamp, same size, can contain wildly different amounts of deadly drugs such as fentanyl, nidazine, xylazine, et cetera. Oftentimes the suppliers themselves do not know what are contained within these deadly pills. The cartels continue to adapt by exploring and introducing other synthetic opioids, including highly potent nitosines and orphans, which can be even stronger than fentanyl and pose serious new risks. Cartels continue to innovate in response to enforcement, regulation, and demand. We will continue to see an opioid crisis in the U.S., and I fully expect that the cartels will continue exploring new dangerous drugs that will continue to threaten the lives of American citizens. One of the core challenges we face is that our current laboratory reporting systems do not always capture the full picture. Many state and local laboratories are appropriately focused on identifying the controlled substances. However, this often means that non-controlled yet highly dangerous compounds such as xylazine are not consistently identified or reported. First, we have to collect the dots in order to connect the dots. This is where the importance of DEA's GARD method becomes clear. DEA's GARD method provides identification and reporting of additional substances present in a sample, not just the primary control drug. When incentivized and implemented broadly, GARD significantly improves the depth and quality of data submitted to the National Forensic Laboratory Information System. By expanding what laboratories report, GARD allows NIFLIS to evolve into a more actionable data platform. Speed matters. With this kind of insight is critical for both law enforcement and public health officials who must make real-time decisions to protect communities. However, even with improved laboratory reporting, we must acknowledge a fundamental limitation. Drug data is inherently reactive. It tells us what has already been seized, not necessarily what has been being consumed at scale. This is why wastewater testing is becoming an indispensable tool in this fight. Wastewater testing provides near real-time drug monitoring and can identify spikes in fentanyl analogs and the emergence of new synthetic compounds or shifts in stimulant use patterns. More importantly, it provides actionable early warning, allowing public health officials, law enforcement, and community leaders to respond proactively rather than reactive. We save lives moving upstream of the crisis. The drug threat we face today does not fit neatly into one domain. It requires a coordinated, data-driven response that leverages all available tools and expertise. Working together with the shared purpose of saving lives is bipartisan, and I think it's something we can all agree on. We need to support the forensic, coroner, toxicology, and public health workforce identifying novel substances requires advanced instrumentation, specialized training, and a sustained investment. We must remain agile, not only by working together, but also legislatively to be able to move at the same pace and speed as these cartels. We need to move at speed that saves lives, not the speed of bureaucracy. The cartels producing these substances are constantly adapting, changing chemical structures, exploiting legal gaps, and leveraging global supply chains. Our response must be equally adaptive, grounded in science, and supported by timely, high-quality data. In closing, emerging drug threats are not just a law enforcement issue or a public health issue. They are a national security issue that is affecting all American lives. But with regard to the right tools, the right data, and the right partnerships, we can get ahead of this crisis. you for your time and your commitment to addressing this critical issue. I look forward to your questions."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 2368.599,
+   "end": 2372.481,
+   "text": "Thank you very much and now recognize Dr. Gingrich for his five-minute opening statement."
+  },
+  {
+   "speaker": "DR. GINGRICH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 2374.422,
+   "end": 2645.015,
+   "text": "Thank you and good afternoon Chairman Griffith, Ranking Member DeGette and members of the subcommittee. I'm Dr. Fred Gingrich, Executive Director of the American Association of Bovine Practitioners and I appreciate the opportunity to provide testimony on behalf of the American Veterinary Medical Association's more than 111,000 veterinarian members across the United States. I've been in clinical veterinary practice for more than 30 years, focusing on cattle health, welfare, and productivity in both California and Ohio. In 2017, I also became the executive director of AABP, the largest cattle veterinary association the United States representing over 4,000 members. The AVMA strongly supports the swift passage of the bipartisan bicameral combating illicit xylazine act. We believe this legislation represents a thoughtful balanced and urgently needed solution that both addresses the serious human health threat posed by illicit xylazine and and preserves access to this essential drug for legitimate veterinary use as a controlled substance. The veterinary community is deeply concerned about the public health crisis caused by the rapid proliferation of illicit xylazine being found in combination with illicit fentanyl and other opioids. At the same time, it is critical to recognize that xylazine is an indispensable tool in veterinary medicine. As a non-narcotic, FDA-approved veterinary sedative, xylazine has been used for over 50 years to facilitate the safe handling, restraint, and treatment of a broad range of animal species. It is particularly important for use in livestock, zoo, and wildlife species, as well as in research settings. In cattle, there is no safe, practical alternative for sedation. Without xylazine, veterinarians and producers face significantly increased risks of injury, and animals may be subjected to unnecessary stress or harm during medical procedures. The Combating Elicit-Xylazine Act is a balanced legislative solution. This bill is the result of over three years of productive conversations between congressional offices and committees, stakeholder groups, and federal agencies. The consensus language schedules xylazine under the Controlled Substances Act and contain several statutory changes designed to preserve the critical, legitimate veterinary uses of the drug and keep it viable as a drug in the U.S. market. Absent congressional action, our understanding is that the DEA will administratively schedule xylazine. Administrative scheduling would unintentionally restrict how veterinarians use the drug and create burdensome regulatory barriers and jeopardize the continuing availability of the drug in the legitimate marketplace. A disruption in the availability of xylazine would have profound consequences. Veterinarians could lose access to this critical medication with no viable substitute, increasing risk to practitioners, animal handlers, and the public. Animal welfare would be compromised and the ability to provide timely and humane care would be diminished. Additionally, In the absence of a federal framework, states have begun to adopt their own restrictions on xylosine, resulting in a patchwork of inconsistent policies across the country. This fragmented approach creates confusion, complicates compliance, and further threatens the stability of the veterinary supply chain. In summary, legislative action on xylosine is not only preferable, but it is essential. The previous administration and the current administration support this policy approach, and the legislation has been endorsed by all 50 state veterinary medical associations and numerous national stakeholder groups. The AVMA commends the subcommittee for its attention to this critical issue. We also appreciate the committee's prior work advancing xylazine-related legislation with strong bipartisan support. We respectfully urge Congress to act swiftly to pass the Combining Elicit-Xylazine Act and look forward to continuing to work with you. I am happy to answer any questions. Thank you."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 2645.996,
+   "end": 2649.838,
+   "text": "Thank you and now recognize Mr. Lima for his five-minute opening statement."
+  },
+  {
+   "speaker": "SHERIFF LEMMA",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2652.79,
+   "end": 2956.131,
+   "text": "Chairman Griffith, Frankenmember DeGette, and members of the subcommittee, thank you so much for the opportunity to be here with you today. I am Dennis Lima, the sheriff of Seminole County, Florida, the current president of the Florida Sheriff's Association, and a former president of the Major County Sheriff's of America, the organization that I represent here this afternoon. Our members serve more than one third of the United States population, and I can tell you without reservation that the drug landscape we are seeing today is more dangerous, complex, and lethal than anything that we've ever faced before. Today's drugs are more potent, unpredictable, and deceptive. People, many of them young people, believe that they are taking a legitimate prescription pill when, in all reality, they are ingesting something made in a clandestine lab laced with fentanyl or other synthetic substances. Oftentimes, a single dose is fatal. We're also seeing increasing occurrences of substances like xylazine in our drug supply. There is a whole host of concerns about the human use of xylosine, but among them, since it's not an opioid, naloxone does not reverse its effects. That complicates overdose response and increases the likelihood of death. We're also seeing substances like 7-hydroxy metragynine, commonly referred to as 7-OH, gaining popularity in the illicit drug market. It is a highly potent compound that acts on opioid receptors and carries a significant risk of addiction, withdrawal, and even overdose. It is often marketed as a natural product which creates a dangerous perception of safety. And at the same time, individuals we are countering are not just dealing with one issue. We consistently see the intersection of substance use, mental health challenges, and a lack of stable support systems. That combination creates vulnerability, and today's drug dealers exploit it. This is why our response must be balanced and urgent, an approach that we know absolutely works. Florida's opioid overdose crisis forced us to act across systems, bringing together law enforcement, health care, treatment providers, and policymakers to identify what works and then replicate it. We expanded treatment, including medicines for opioid use disorder, increased access to naloxone, strengthened prescription monitoring, and perhaps most significantly, we held traffickers accountable. When we address both supply and demand simultaneously, we save lives. But the threat continues to evolve. In 2025 alone, the DEA sieved enough fentanyl to potentially kill hundreds of millions of Americans. We are seeing more combinations of substances and far greater variance in potency. We are now encountering drugs like Nitezines. These synthetic opioids can rival or exceed the potency of fentanyl and are often engineered to evade detection and our current drug laws. Simply stated, the market is evolving faster than policy, and we must take appropriate steps to curve these emerging drugs. That includes congressional support. First, we must close scheduling gaps. Legislation like the Combating the Illicit Zylazine Act and the Nitazine Controls Act would give law enforcement the tools we need to keep pace with the emerging substances while preserving legitimate uses. Second, we must address illicit pill production. The Fight Illicit Pills Act would help us track and regulate the equipment used to manufacture counterfeit pills that are nearly indistinguishable from legitimate medication. Third, we must strengthen coordination. Continued funding and support for HIDTA is essential. They bring together federal, state, and local partners to share intelligence and disrupt trafficking networks. Fourth, we must invest in treatment and reentry. Local correctional facilities have become default providers for care for many individuals in crisis. Legislation like the Due Process Continuity of Care Act, the Reentry Act, RSAT reauthorization, and the Second Chance Act will help ensure individuals leave custody with a real path forward and not a revolving door. Finally, we must ensure policing professionals have access to modern investigative tools and retain critical resources, such as asset forfeiture, that allow us to disrupt criminal networks. This is a complex crisis, which will ultimately require us to adapt quicker than this threat is evolving. We must hold and remain focused on saving lives while holding accountable those who exploit this crisis. Sheriff's deputies and officers across this country stand ready to work with Congress to strengthen this response and deliver real results for our communities. Thank you for your leadership and I welcome questions."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 2957.712,
+   "end": 2963.455,
+   "text": "Thank you very much. Now I recognize Dr. Dasgupta for his five-minute opening statement."
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 2964.448,
+   "end": 3265.827,
+   "text": "Honorable members of the Health Subcommittee, thank you for the opportunity to speak. I had the honor of serving the WHO Committee that decides international drug scheduling, so I know what it feels like to decide which schedule to put things in. What I learned was that the wrong schedule can make a bad situation worse. We balance medical use with drug problems, but we spent most effort avoiding predictable, unintended consequences. At UNC, we operate a mail-in street drug checking service. We received samples from public health programs, health departments, hospitals, and paramedics in 40 states. Out of 20,000 samples, we've analyzed over 3,000 with xylazine. Nationwide, xylazine peaked in late 2024 and declined steeply all through 2025. Zylazine is rapidly being replaced with its fraternal twin, metatomidine. Just a few atoms different. Last month was the first we saw more metatomidine than zylazine in lab. So we can't talk about zylazine without talking about metatomidine. Good news, metatomidine doesn't cause horrific skin wounds. Bad news. Quitting cold turkey can give you a heart attack and land you in intensive care. In Pittsburgh, hospitals are filling up, not with overdose, but with people who tried to stop using what they thought was fentanyl, but had metatomidine. This unintended consequence can be traced directly back to the moment when Pennsylvania permanently put xylosine in Schedule 3. Within two weeks, metatomidine started displacing xylosine in Pittsburgh. It's a complicated dance of 14 medications to treat these drug-induced heart attacks. Methadone is often the first step in the hospital and the last step with take-home doses. The natural thought might be to schedule both xylazine and metatomidine, but neither of these medicines really belongs in Schedule III scientifically. Here's the second unintended consequence. Metatomidine is a really important medication in hospitals to sedate babies on respirators. And when kids get agitated from being hooked up to all those machines and tubes after surgery, it provides instant relief. Instead of immediately helping these very sick kids, schedule three would mean having to fetch it from locked cabinets, accounting for every drop, filing police reports, and having witnesses watch you dispose of leftovers. Hospital metatomidine isn't what's in the street supply, but that's where scheduling would be a disaster for medicine. If you schedule xylosine and metatomidine, there will be predictable consequences. Research is quicker with unscheduled drugs. Our partner lab at UNC has definitively proven that naloxone does act on xylosine directly and on xylosine combos. It takes a couple of hours for the sedation to wear off, but they are breathing. Xylosine also has positive unintended consequences. Hospital data show overdoses with fentanyl and xylosine together are less severe than fentanyl alone. Many medical examiners refuse to list xylazene as primary cause on a death certificate because a scientific causal link isn't proven. In our FDA-funded field study, we found that xylazene reduced fentanyl use, both how much and how often, initiating periods of abstinence and treatment, and away from injection. The first takeaway, then, is that scheduling requires nuance with unintended but predictable consequences. The other takeaway is that each wave of new drugs destabilizes health systems. Again, we have to pivot, and each pivot costs lives. Age can guide the next steps. 70% of overdose deaths are among millennials and Gen X. Make it easy to get effective treatment. Between taking care of kids and parents and careers, being knocked out all day is not what they got into fentanyl for. There is huge dissatisfaction with the synthetic soup that is the American drug supply. In this dissatisfaction, we have a once in four generation opportunity. This here now is not business as usual. Nationally, there have been 28 consecutive months of overdose decline. In the state of Maine, it has been 11 months since anyone under age 25 died of an unintentional overdose. Zero. This is real, tangible change. Gen Z is doing better than their parents and their grandparents. They don't initiate opioid use the same, they face less stigma, they get effective treatment. Across America, I see neighbors motivated by faith to render care, people meeting a moral obligation to prevent overdose. These vital programs blend opioid settlement with federal dollars, adapting science-based solutions to local circumstance. Their strength is their persistence. This is America at its best, and what we're doing is working. We're down 40% from peak fentanyl overdose in the United States, but we need to make sure nobody gets left behind because we are still losing too many people we love. Unintended consequences aren't unintended if they are predictable and you do it anyways. I exhort you to see with fresh eyes. Don't lose momentum. After 40 years, this is the break we've been waiting for. Respectfully submitted."
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3272.352,
+   "end": 3570.93,
+   "text": "Good afternoon, Chairman Guthrie and Griffith, Ranking Members Pallone and DeGette, and members of the Energy and Commerce Subcommittee on Health. My name is Dr. Ingvild Olson, and I trained as an internist and I work as a board-certified addiction medicine physician. I have treated patients with substance use disorder for 25 years, have served on the board of the American Society of Addiction Medicine, and worked at the local, state, and federal levels under both Democratic and Republican administrations. From September 2021 to July 2025, I served as the director for the Center for Substance Abuse Treatment at SAMHSA, and I now work as a national advisor for MANET. Thank you for the opportunity to testify in my personal capacity today. Our nation has lost over a million people to overdose in the last two decades. Our families and communities have experienced wave after wave of devastation from prescription opioids to heroin to fentanyl and other substances. Finally, finally, overdoses are falling. Overdose mortality has declined nationally by 25% per year in the last two years, and in some communities it's closer to 40%. We are making progress. My primary message today is this. Congress must work to sustain this momentum and not move backwards. I have three specific points today. First, sustaining momentum means helping more people with addiction access effective treatment. Recently, a patient of mine celebrated two years of sustained recovery. I first met him when he was homeless and unemployed and at extremely high risk for overdose. It has taken time, but he has transformed with promotion at work and looking forward to a future with his wife and children, all while taking methadone. In my line of work, stories like this are not rare. Studies show that treating opiate use disorder with methadone or buprenorphine reduces the risk of fatal overdose by over 50%. It reduces crime and increases employment. Expanding access to these medications has long been a bipartisan priority. Unfortunately, only about one in four people who can benefit from treatment with medications are able to access it. And that's why Congress, by a large bipartisan majority, removed the need for a special DEA registration to prescribe buprenorphine. That's also why, in 2024, SAMHSA updated regulations to improve access to care in opioid treatment programs. And that brings me to my second point. Sustaining momentum means keeping these much-needed, modernized regulations in place. Before I left SAMHSA, I traveled across the country listening as people told me what this meant to them. One young man said that the new policies allowed him to keep his job and be treated for his opiate use disorder. Just imagine having to choose between life-saving treatment and your source of income. But that's how it was for decades for far too many people. We don't have to guess whether the new regulations will work. Evidence accumulated during the pandemic supports both the safety and effectiveness of the changes we made. That's why they have the support of state officials from across the country, hundreds of treatment providers, and the addiction medicine community. My third and final point is this. The major cuts coming to Medicaid are on a collision course with the goal of addressing addiction and overdose deaths. Medicaid plays an essential role in helping people with substance use disorders access needed care and treatment. In fact, it is a cornerstone of the prevention, treatment, and recovery system in the U.S. And I am deeply concerned that the new law will lead to loss of coverage, which research indicates is associated with a greater risk of overdose. My written testimony includes details about the reasons for my concern. Suffice it to say now that many of my patients will not be able to stay enrolled when faced with having to prove they should be exempt from work requirements and renew their coverage twice a year. Many lack a consistent mailing address, phone, or access to a computer. Adults with substance use disorders not yet in the Medicaid system but who have finally made the decision to access treatment may not be able to do so for lack of coverage. They instead might have to wait weeks for a grant slot, as used to happen when the SAMHSA block grant was the primary source of treatment. In my experience, we lost a lot of people that way. In addition, as most Medicaid programs nationally lose billions of dollars in funding, states may well be forced to save money by cutting services for people with substance use disorders. In Medicaid, many such services are treated as optional, which means that when states are facing fiscal pressure, it is one of the first places that they may look for cuts. These include residential treatment. peer support, case management, services that help my patients get and stay well. I urge Congress to work with states to prevent these problems before they happen. It means closing gaps in HR 1 and ensuring that CMS implements the bill thoughtfully. Please, I implore you, do not take the nation's recent success against overdose for granted. Please do not move backwards on policy. Passing legislation to help more people with addiction receive effective treatment will accelerate our momentum and save many lives. Thank you again for the opportunity to testify and I'm looking forward to your questions."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3572.07,
+   "end": 3671.658,
+   "text": "Thank you very much. As you can hear, the bells are ringing, votes are going to be called. What we've agreed to do is that I will ask my questions and then rank the member to get. We'll ask her questions, then we will break and come back as soon as we can after votes and start with Chairman Guthrie at that point. All right, that said, I'm going to submit written questions later to fill this out, but I'm very big on Dr. Dasgupta. I am very big on research. Also, if there is a valid medical reason, I want to see if that happens. So I'm gonna ask you some written questions later because I got other things I want to get to about do we need a new schedule level that creates some kind of a hybrid and any language that you might recommend to make the bills that you're concerned about allow us to use the relative medicines or drugs when we have a child that's had a lot of surgery and needs it. So I'll come back to that later. We won't get into that today. I'm now going to switch to Dr. Gingrich. Dr. Gingrich, many people may not know this, I'm sure you do, but my district is the only congressional district in the United States with two veterinary schools, one located at Virginia Tech, it's the Virginia Tech Maryland School in Blacksburg, School of Veterinary Medicine in Blacksburg, Virginia, and the other one, while licensed in Tennessee to the Lincoln Memorial University, is actually located in Lee County, just over the line, in the 9th Congressional District. What would happen in the veterinary schools if the DEA administratively scheduled xylazine?"
+  },
+  {
+   "speaker": "DR. GINGRICH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3674.107,
+   "end": 3710.587,
+   "text": "Thank you for that question. It's probably not surprising that in veterinary schools, few of those students, less than 10% nationally, are from rural communities, probably never having touched a cow before in their life. And so certainly, if xylazine is scheduled without the statutory changes to the Controlled Substances Act that is in the Combating Illicit Xylazine Act, we run the very real risk of no longer having access to that medication. which would increase the risk to those students in veterinary schools being around cows that are nervous or scared, especially if they're not used to working with them."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3710.928,
+   "end": 3717.713,
+   "text": "And we have a shortage of large animal vets in the country anyway and that would increase the shortage probably as well of large animal vets?"
+  },
+  {
+   "speaker": "DR. GINGRICH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3718.253,
+   "end": 3725.479,
+   "text": "Well, certainly. If you're injured by a cow as a student, it probably does not make you want to go into cattle practice, yes."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3726.059,
+   "end": 3743.252,
+   "text": "Yeah. As I said, my district is also the largest cattle producing congressional district east of the Mississippi. In your testimony, you mentioned that there is no safe or practical alternative to xylazine for sedation in cattle. Can you elaborate on how restricted access could impact cattle farmers?"
+  },
+  {
+   "speaker": "DR. GINGRICH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3744.509,
+   "end": 3771.971,
+   "text": "Yeah, thank you. So certainly anything that impacts cattle veterinarians will definitely impact cattle farmers too. Many may not have adequate facilities. We especially see that on smaller operations, such as is in the eastern part of the United States, such as your district. And certainly having a sedative available to appropriately restrain those animals when they need it examined or a medical or surgical procedure is very important."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3772.451,
+   "end": 3802.892,
+   "text": "I appreciate that. Mr. Olten. I know, I'm a little odd. I've toured landfills and sewage treatment plants and have been interested in how we can use that kind of infrastructure to better detect viruses, phages, and community diseases. This committee worked to get additional language in the Support Act that was signed into law to allow for more wastewater surveillance, and CDC is also looking into it. Can you talk more about why wastewater is so beneficial when it comes to detecting community drug use and what we can do with that data?"
+  },
+  {
+   "speaker": "MR. OLTEN",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3803.572,
+   "end": 3881.118,
+   "text": "Thank you for your question. I'd start by saying that it provides a powerful early warning system. Just recently in the news, you see that Missouri had been working with various high schools that were voluntary testing. And what they had found, about a month and a half ago, a tremendous amount of nitosines were being found in the wastewater stream. So when we met with the leaders of the community and the folks that were involved in that, one of the first questions, one of the first points they made is, we're not seeing a problem here. We don't see nidoxines. This really highlights some of the issues. Medical examiners, toxicology, laboratories do not necessarily test for it. They do targeted testing. So if they don't test for it, they're not going to see it. So that's a good example of how it provides like a very quick within hours to days response. Also communicable diseases, it's one sample that they need to test and they can do a full gamut of tests on that. I do think primarily we need sustained federal investment in this type of technology. It provides not only the near early warning, but it also provides a critical tool towards public health. Look what happened during the pandemic. that they were much further ahead than the hospitals were seeing."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3881.158,
+   "end": 3918.565,
+   "text": "My time is almost, I will say that I've been advocating that we get all of our groups collecting wastewater in particular to maybe get extra samples because if the CDC is collecting it for one thing, if we're looking at it from a disease standpoint, if we're looking at it from a drug standpoint, if we're looking for treatments with phages, we've got different people collecting water and it's coming, can't get to all the all those groups can't get to all the wastewater treatments so what we're trying to do is get them all to work together and get extra samples so everybody can share. That's being said I yield now I yield back and I now yield to Ms. DeGette her five minutes for her questioning."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 3918.693,
+   "end": 3938.845,
+   "text": "Thank you so much, Mr. Chairman. As I said in my opening statement, we've really made remarkable progress in addressing the opioid crisis and bringing down overdose death rates, but the job isn't nearly done. Dr. Olson, could you briefly describe for us what drove the rise in overdose deaths in the late 2010s and early 2020s?"
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3939.505,
+   "end": 3950.03,
+   "text": "Certainly. during that time period that you're speaking about, that was really the rise of fentanyl, kind of after prescription opioids, heroin, and then fentanyl as that third wave."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 3950.91,
+   "end": 3973.66,
+   "text": "And then after that, overdose deaths have been decreasing, thank heavens. So I want to ask you, Dr. Olson, when you were at SAMHSA, you required states to submit plans to get overdose reversal drugs as many places as possible. as a condition on state opioid response or SOAR grants, is that right? That's correct. What's the result of those initiatives, Ben?"
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3973.981,
+   "end": 3994.61,
+   "text": "Yeah, so a couple of things. First, we were able to really quadruple the amount of naloxone through those plans and by working with states. So we had several policy academies where we brought about 26 states of the District of Columbia and Puerto Rico together to really focus in and target particularly high-risk populations and high-risk areas."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 3995.35,
+   "end": 4000.331,
+   "text": "And did those initiatives contribute, do you think, to the decline in overdose deaths?"
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4001.792,
+   "end": 4016.575,
+   "text": "The decline, in my view, absolutely. That was something that really was a big contributor. I know my colleague, Dr. Dasgupta, actually has been looking at this. I'm about to ask him, so good entry."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 4017.035,
+   "end": 4040.766,
+   "text": "Now, in January, SAMHSA, under this administration, canceled $2 billion in grants. The grants then were just reinstated the day after they were canceled following public outcry. And so Dr. Dasgupta, I want to ask you, has this instability at SAMHSA impacted the people on the ground who are doing critical substance use disorder prevention and treatment?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4041.482,
+   "end": 4054.248,
+   "text": "Yes, frontline providers do the patient work of caregiving that we in suits and heels and lab coats can't do. And they're effective because they're consistent. Funding that blinks in and out destroys their consistency and makes them less effective."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 4054.268,
+   "end": 4058.83,
+   "text": "Do you have any specific examples of people being laid off as a result of the instability?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4059.325,
+   "end": 4093.901,
+   "text": "I have hours of examples, but Lubbock and Amarillo, Texas, organizations that were distributing phenyloxone closed down. South Carolina Alcohol and Drug Abuse Council cut outpatient services for treatment and inpatient detox in an area with little alternatives. New York City medical staff who take care of patients with opioid use disorder were fired and had to walk out of the building with no continuity of care. for folks on the cusp of recovery. Many FQHCs have stopped syringe service programs, and locally here, syringe residue testing for emerging drug threats just got axed."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 4094.115,
+   "end": 4103.404,
+   "text": "And so, as you alluded to with New York, when people get laid off, that means people don't have the outreach or care that they need. Is that correct?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4103.464,
+   "end": 4104.645,
+   "text": "Sadly, yes."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 4104.825,
+   "end": 4124.802,
+   "text": "Now, the administration also fired about half of SAMHSA's staff in its reductions in force, and one particularly impacted program was the National Survey on Drug Use and Health, or NSDUH. So I wanna ask you, why does NSDUH data, has it been so historically trusted and valuable?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4125.362,
+   "end": 4134.007,
+   "text": "It is the only nationally representative data source on addiction in the country. And it's been around so long, we can see generational trends that no other data source has."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 4135.308,
+   "end": 4139.171,
+   "text": "And so have staff cuts at SAMHSA had an impact on NSDUH?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4139.931,
+   "end": 4151.292,
+   "text": "NSDUH is kind of like the space program. It's not just the mission, but all the scientific advances that come from the methods research. I can't get anyone on the phone anymore, and the data have disappeared or have been delayed."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 4151.873,
+   "end": 4160.524,
+   "text": "Now, are you and your colleagues still relying on this data, or are you looking other places because of a lack of reliance?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4160.544,
+   "end": 4164.97,
+   "text": "Yeah, we can't rely on it anymore to be there, so we look at state dashboards, but it's just piecemeal."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 4165.435,
+   "end": 4206.535,
+   "text": "It's not a consistent federal look, is that right? That's right. Yeah. Well, so I've got to say, I feel like I've been in Congress now 15 terms, and I feel like I've been saying this the whole time, is criminalization isn't going to solve the problem. You have to give people the care they need and get them to transition. And as we saw by the decrease by the decrease in deaths and and other other metrics, the Biden administration's investments actually worked because they were treating addiction as a public health issue. And so I hope we can get back to that because we really can't throw progress away. With that, I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 4207.576,
+   "end": 6433.108,
+   "text": "Gentlelady yields back. The committee will now stand in recess until Ms. DeGette and I return and a couple others, but we'll try to get started as quickly as we can after votes. All right, the committee will come back to order. I now recognize the chairman of the full committee, the gentleman from Kentucky, Mr. Guthrie, for his five minutes of questioning."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6433.288,
+   "end": 6510.015,
+   "text": "Thank you. Thank you, Mr. Chairman. And when we just talked just a minute ago with Dr. DeScuba, I will look at the research you said I was I was and I do hear from people on the street, people who are performing these kind of things that naloxone hasn't had the effect but I heard your testimony and we'll talk and we'll certainly do our research. The other one is on the Medicaid portion that we do exempt people that are in recovery and treatment. And I do understand they have to show their recovery and treatment. Also they have to recertify, but we saw fraud and abuse even before what we've seen in Minneapolis and other other areas, quite honestly, we're going to exempt them. So we want people to have their coverage. We also want hardworking taxpayer dollars to go to the people that need it the most. And so, and not to the, to the fraud. we are going to continue to focus on that. So, Mr. Olten, in your written testimony, you mentioned how non-controlled yet highly dangerous compounds like xylazine and nidazines are not consistently identified and reported. We know that permanently scheduling substances with potential for abuse gives law enforcement the necessary tools to crack down on drug traffickers and removes the incentive for transnational criminal organizations to make these substances. Can you discuss how scheduling is critical not only for law enforcement, or for patients in the community as well?"
+  },
+  {
+   "speaker": "MR. OLTEN",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 6510.735,
+   "end": 6587.632,
+   "text": "Yes, thank you for your question. I believe absolutely scheduling is necessary because if we don't schedule, we don't know what the problem is. Many state and local laboratories do not test for non-controlled substances or even new synthetic substances because they don't need to have the ability, the reference materials, the technology, the methodology. I think it's incredibly important that we schedule to get these things off the street. You've heard the term whack-a-mole. This is going to be a continued whack-a-mole problem, but the only way to stay ahead of it is to learn from what we see. We don't know what we see unless we're testing for it. I think several things that are important are detection and reporting is probably the number one gap that we face. The doctors don't know what they're dealing with. A lot of times the laboratories, illicit drug laboratories, are far behind. They have big backlogs, so they haven't even tested it for six to nine months later. Wastewater testing is incredibly helpful because it can tell you what they're ingesting quickly within hours and days. I think accountability and deterrence, it's incredibly important to do that. If we don't schedule these substances, they will continue to to use them and exploit the different various laws and regulations, taking a flooring, taking it from here to there. It's just an incredible whack-a-mole game. Okay, thank you."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6587.652,
+   "end": 6631.187,
+   "text": "So, Sheriff Lima, the Halt-Vento Act and the Support Act, as I said in my opening statement, we understand there's a adjusted criminal justice element to this and the people who are poisoning our children and adults. And then there's also support the effort to, to deal with people that have substance use disorder. And we understand it's a, well, it's not one way it's two way in multiple way actually, but they were sounded a lot by president Trump and each take a significant step towards reducing the toll of illicit fentanyl and fennel related substances in our communities. There's more work to be done. So sheriff Lima, you have been in law enforcement over 30 years. Can you speak to how the drug threat landscape has evolved throughout your years of service and what threats you believe we need to prepare for next?"
+  },
+  {
+   "speaker": "SHERIFF LEMMA",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6632.067,
+   "end": 6714.508,
+   "text": "Thank you for the question. I think the American population has always struggled with some dependency and addiction in the early 70s, mid-70s. We talked about marijuana and LSD and other hallucinogenic drugs. You know, we saw it evolve into base cocaine, where crack cocaine was a major problem. We saw cocaine cowboys, and I think one of the greatest crises brewed under our nose as we were watching the more traditional lines of drugs and illicit drugs that are out on the street. When we saw designer drugs in the influx of raves, this was, you know, flu notrazoprene, Rohypnol, and all of these Rufis and MDMA, methadoxymethamphetamine. When the FDA approved OxyContin and legally prescribed it, it created unprecedented addiction. And I think that many of us believed across this country, especially people in addiction and criminal justice space, what Nancy Reagan told us, just say no. And just say no works incredibly well if you've never started, but if you've started, it takes a little bit more than just saying no. So we saw people turning to street-level heroin, and then we saw the cartel shifting to fentanyl. Wonderful medicine and a horrible drug. 100 times more potent than morphine, 50 times more potent than heroin, and a microgram, in many cases, was a lethal dose. And we saw this pushed and pill-pressed and clandestine"
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6714.83,
+   "end": 6722.234,
+   "text": "Let me just, I got about 30 seconds left. So people are saying that it's useless to really schedule these drugs so they just survive and change. Do you think that they need to be scheduled?"
+  },
+  {
+   "speaker": "SHERIFF LEMMA",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6722.314,
+   "end": 6733.881,
+   "text": "I think they absolutely need to be because I think that they absolutely need to be scheduled and regulated. And I think that if we don't do that, drug dealers will be incentivized to move in that direction and harm American people."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6733.901,
+   "end": 6738.023,
+   "text": "Let's see Dr. Oden shaking your head. All right, my time is expired and I will yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6738.826,
+   "end": 6745.372,
+   "text": "The gentleman yields back. Now I recognize the ranking member of the full committee. The gentleman from New Jersey, Mr. Palung."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6745.752,
+   "end": 6811.517,
+   "text": "Thank you, Chairman. I'm very concerned with the $1 trillion in health care cuts Republicans have enacted in their big ugly bill. the impact those cuts will have on our continued efforts to address the opioid crisis. These cuts could be devastating for people with substance use disorder. The bill included two provisions that specifically attacked the 20 million Americans who rely on Medicaid expansion, the coverage pathway that the majority of people with substance use disorder rely on to access Medicaid. But because of the Republicans' big ugly bill, they're going to have a jump I mean, people are going to have to jump through all kinds of hoops to get this coverage, like eligibility checks, red tape requirements, demonstrating that they're eligible for an exemption because of their substance use disorder. So let me start with Dr. Olson. As someone who treats patients battling addiction and has spent your career trying to improve access to care, can you walk us through an example of what keeping Medicaid coverage might look like for a person with substance use disorder, even with the so-called exemptions in what I call the Republicans' big ugly bill, if you will."
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6813.266,
+   "end": 6901.904,
+   "text": "Thank you for that question. And this is really not theoretical for my patients. One of the pieces that they're going to have to go through, as you mentioned, is this process of really confirming and redetermining their eligibility every six months. Now, I have a lot of patients who, they move. They either move recovery houses, they're homeless and moving shelters, or just moving their own homes. So they really don't have a stable place where they can receive the notices that their redetermination is actually coming up. So they may then miss the deadline, because there's a deadline in a short window, they may miss that deadline in order to be able to actually respond in a way even if they meet that exemption category. The other piece is that, you know, in order to kind of meet that exemption category, we have to kind of cross our fingers that there are claims or signs in the system that they have a substance use disorder and could be exempt, because otherwise they're going to be subject to a work requirement. Now, I have a lot of patients who work, but they work odd jobs, very part-time jobs, and so they may not have the necessary paperwork or be in the system that states are gonna use to then match with their Medicaid rolls to really be able to identify that the person is exempt or is meeting the work requirement."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6902.641,
+   "end": 6918.133,
+   "text": "Now you were talking, I believe, about people that are already on Medicaid, but what about, tell me if I'm wrong, but what about people that become eligible for the first time, but you know, they have to enroll, who are substance abuse?"
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6918.573,
+   "end": 6919.234,
+   "text": "What happens to them?"
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6919.274,
+   "end": 6919.914,
+   "text": "Is that different?"
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6920.275,
+   "end": 7045.63,
+   "text": "Yeah, so I was, so I, you're correct, I was speaking about somebody who was already enrolled in Medicaid and had to then redetermine it every six months. even that exemption piece, because it's not clear. We are still awaiting CMS guidance to even understand how long that exemption might exist for, and so it might be every six months, it might be a year, we're not sure, and states are really having to try and figure out and build their systems based on kind of lack of guidance. You know, to speak to what you were saying about somebody who's not yet in Medicaid, so we really want to get people into treatment as quickly as possible because that motivation that they might have to get treatment is very fleeting and it can just disappear. So in my clinic, when we have patients come in, we start them on treatment as quickly as possible, even if they don't have Medicaid, because we have some grant slots. But I'll tell you a story of one patient that I actually saw last week. He had moved from Virginia. He lost his ID. He lost his birth certificate in that move. He's homeless. He now had to go, and so he has no Medicaid in Maryland. He had to go figure out how to get his birth certificate, get his ID, multiple different places. And once he did that, then he went to the Medicaid eligibility office. He then had to go to a different social service office to then also start to apply for disability, which is what he wanted to do. Because of the short timeframes and each of these offices are different, he missed the deadline, and so he now has to start all over again. That is how it works now. And he doesn't have Medicaid. So if he comes now to us and is trying to get insurance and Medicaid, there is no way that he's going to be able to meet that six-month redetermination requirement or the work requirement and prove that he is exempt."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 7046.671,
+   "end": 7050.975,
+   "text": "All right. Thank you. Thank you, Mr. Chairman. The gentleman yields back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7051.293,
+   "end": 7059.244,
+   "text": "Now recognize the gentlelady from Tennessee, the vice chairman of the subcommittee, Ms. Harshbarger."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 7059.725,
+   "end": 7114.788,
+   "text": "Thank you, Mr. Chairman. Appreciate that introduction. Thank you to the witnesses for being here today. You know, I've spent decades on the front lines as a pharmacist helping patients safely use medications, but what we're seeing today are not legitimate medicines. These ingredients are unpredictable. They're often deadly substances sold as legitimate prescriptions. And I'll start with you, Mr. Olten. You've testified that when two pills look alike, they're identical and they can have completely different potentially lethal potencies. And you know, when we had FDA approved drugs on the market, and even if they even sounded similar, somebody would have to change the name of the drug. That's just the way it was. And if they look similar, they'd have to change the notation on the tablet. So from my perspective, that completely breaks the concept of dose safety. So how widespread is that risk today?"
+  },
+  {
+   "speaker": "MR. OLTEN",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 7115.89,
+   "end": 7138.31,
+   "text": "We're seeing a tremendous widespread difference. While I was still at DEA, we were testing individual pills that were in a batch. And we'd find that one would have four milligrams of fentanyl, clearly probably a daily dose. Another one might have a half a milligram. So you really don't know what you're getting. There's not a quality control process that exists like pharmaceutical companies have. Of course not, they're illicit. I'm sorry?"
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 7138.55,
+   "end": 7172.531,
+   "text": "I say of course not, they're illicit. And you know, It's just, it's unbelievable what they can do. If they really wanted to differentiate those drugs, it'd be a different color, or they'd have a tablet dye that you could imprint some type of note, you know, identification on, but they don't want you to trace that to them, I'm sure. So, given that reality, do tools look like real-time data sharing and expanded forensic reporting, like your guards' method, need to be paired with policies like the finalistic drug presses act to really stop it at its source?"
+  },
+  {
+   "speaker": "MR. OLTEN",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 7173.212,
+   "end": 7188.698,
+   "text": "I do believe that'll help because we're, like I said earlier, we're not connecting the dots. Laboratories are not unilaterally identifying all the substances that are present. Xylazine is a good example. A lot of laboratories don't identify. So we don't truly know how much is being seized in the illicit drug market."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 7188.922,
+   "end": 7219.322,
+   "text": "Well, true. Dr. Gingrich, I appreciate your testimony. I've done a lot of vet compounding in my life, but I appreciate it because I understand the importance of balancing access with safety, and on xylosine, we're considering the combating illicit xylosine act, does this bill appropriately target illicit use while preserving legitimate veterinarian access? Because we do not want to prohibit you from accessing that drug for large animals."
+  },
+  {
+   "speaker": "DR. GINGRICH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7220.042,
+   "end": 7237.255,
+   "text": "Yeah, so I would say that according to AVMA, there is not significant diversion from the veterinary approved product. It's critical to us. It's the only sedative we have in cattle. So I think that this statutory change achieves that balance."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 7237.835,
+   "end": 7245.078,
+   "text": "What are the real-world consequences, for example, for both animal welfare and human safety if we don't get that balance right?"
+  },
+  {
+   "speaker": "DR. GINGRICH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7245.559,
+   "end": 7265.54,
+   "text": "Well, we use it in multiple species, but For cattle, it's the only tranquilizer we have. And so, for those of you that have never done a C-section on a cow in a barn, that's trying to hurt you, giving them a small dose of xylazine, plants her feet on the ground, it makes it safe for us to do those procedures."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 7265.56,
+   "end": 7268.66,
+   "text": "Seeing that many times. Well, dehorning or even in goats, I guess?"
+  },
+  {
+   "speaker": "DR. GINGRICH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7268.841,
+   "end": 7281.644,
+   "text": "Yes, ruminants, so cattle, goats, they're very sensitive to the product. For an adult cow, we would give her maybe 0.1 to 0.2 cc's. That's four drops would sedate a 1,500-pound cow."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 7281.984,
+   "end": 7306.469,
+   "text": "Not very much, is it? Well, I've got a minute and 15 seconds left. Sheriff, you mentioned people often don't know what they're taking, especially with counterfeit pills laced with Fentanyl, Netazine, or Zylazine, and what you're seeing on the ground, how often is that? How often does that lead to fatal overdoses from just a single exposure because we've had friends who lost their sons or daughters to that because of one pill."
+  },
+  {
+   "speaker": "SHERIFF LEMMA",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7307.169,
+   "end": 7311.291,
+   "text": "I think the greatest campaign the DEA had is one pill can kill and that's what we're seeing."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 7311.311,
+   "end": 7338.512,
+   "text": "That's it, that's it. And people didn't know, I remember back in the 80s, they did not know how OxyContin, how lethal that was and how addictive it was and they've told us at these international conferences, go ahead, come out of the closet, prescribe that. because it'll take care of your patients. They should have used it with a notation for hospice patients or chronically ill patients, but that's not what happened, is it? Thank you, sir, and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7339.493,
+   "end": 7347.782,
+   "text": "Generally, it yields back, but I'm gonna take a point of personal privilege and ask her to briefly explain the time that she created or her pharmacy created a treatment for an elephant."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 7349.215,
+   "end": 7352.316,
+   "text": "Did the chairman ask you for me to say that? I have."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7352.336,
+   "end": 7353.456,
+   "text": "No, I can't open that one on my own."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 7354.296,
+   "end": 7364.278,
+   "text": "Well, I will tell you this. Honestly, my icebreaker in Congress is, have you ever made a suppository for an elephant? And yes, we have. So there you go, sir."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7364.598,
+   "end": 7367.059,
+   "text": "Her claim, one of her many claims to fame."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 7367.079,
+   "end": 7368.439,
+   "text": "Oh, I've got many more stories."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7369.139,
+   "end": 7372.74,
+   "text": "Dr. Ruiz of California for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7372.76,
+   "end": 7586.429,
+   "text": "Thank you, Mr. Chairman. As an emergency physician, I've cared for many patients overdosing on opioids. Yeah, and it's not a laughing matter. I have also comforted family members of patients who were not able to receive life-saving Narcan in time. It's one of the most difficult things to do, especially when they're young. I remember patients sometimes being dropped off, literally dropped from the side of a van from other friends or people that they were with are too afraid to be associated with it. That may have benefited from an intervention at that time, but I think that this country focuses much more on the criminal justice aspect of this public health disease than the actual capture and treat method of this disease. Teenagers come in, blue, we call them code blues. Usually if they come in the field, the paramedics give us report that they've used one or two of Narcan, minimal response or some response, they're starting to wake up and so we kind of get a sense of where they're at. When I was training, we were concerned if you give Narcan too fast, they'll start vomiting and can lead to pneumonitis, respiratory problems. But now we're concerned because they're pumping Narcan in the field for a lot of them it's unresponsive or they get responsive and then later on they just, so you have to admit them and keep them a little longer to observe them so that we can make sure that they're getting enough. Every story that ends in an overdose is tragic, but it cuts that much deeper when it could have been prevented had life-saving Narcan been available and used quickly and rapidly. According to UCLA Health in 2022, 22 adolescents ages 14, 18 died every week in the U.S. from drug overdose. Depending on which community you're in, that could be the size of a whole classroom. So this is a public health crisis and we need to take action. We need to take action now to prevent overdoses through training, education, awareness, and we need to ensure widespread access to overdose reversal opioid overdose reversal medications like Nalaxone or Narcan. These medications exist, but they only work if they are available. That is why I introduced the H.R. 7994, the Helping Educators Respond to Overdoses Act, or the HERO Act, a bill that will save kids' lives. The HERO Act will establish a grant program for schools to purchase opioid overdose reversal drugs Making these life-saving medications accessible in schools in the case, God forbid a student needs them. It also establishes grants to provide critical training for staff and implement educational resources for students and communities to help combat the opioid epidemic. Prevention. Help us prevent them from getting segmental axon is an intervention during a crisis. We need to end the crisis by preventing them. Dr. Olson, during your tenure as substance abuse and mental health services, what trends did you see regarding overdoses in youth?"
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 7588.143,
+   "end": 7610.154,
+   "text": "Yeah, so I completely agree with you that this has been a public health crisis. And in fact, in kind of the youth adolescent space, we saw overdoses and overdose death double between 2019 and 2020. It has come down a little bit since then, given all the other reductions, but it still is much higher than it was pre-pandemic."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7610.774,
+   "end": 7621.833,
+   "text": "Dr. Dasgupta, what do you think about empowering schools to have more Narcan or opioid reversal drugs more readily available for students?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7623.214,
+   "end": 7634.605,
+   "text": "We do it in Wake County where I live in Raleigh. All the schools already have it. I think it destigmatizes it and more people know it, know where to get it. I think having..."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7634.806,
+   "end": 7646.636,
+   "text": "So do you think educating the grant programs to educate the teachers and the students and possibly even their parents, that would make an additional impact in your schools?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7646.956,
+   "end": 7671.813,
+   "text": "It would. I think if you look at the utilization data, so Naloxone only works if it's in someone's body when they're overdosing. It's more likely to be used if it's delivered to within networks of people who use drugs. So I'm an advocate for having it in schools. but it's about seven times more likely to be used within networks of people who use drugs. So that gives you an idea of the balance between school-based distribution and community-based distribution."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7671.913,
+   "end": 7681.697,
+   "text": "Absolutely. I think if they're readily available at the school, teachers and students can take them, then they take them into those networks. You got it. Thank you very much."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7684.098,
+   "end": 7696.89,
+   "text": "Thank you, Dr. Ruiz. The gentleman yields back, now recognized. Dr. Joyce of Pennsylvania for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 7696.91,
+   "end": 7844.046,
+   "text": "Thank you, Mr. Chairman. Thank you, Chairman Griffith and Ranking Member DeGette for holding this important hearing. Illicit narcotics remain a scourge on our communities and an ever-evolving threat to public health and safety of our loved ones. This Committee took an historic step to combating these threats last year with the passage of the HALT Fentanyl Act to permanently schedule deadly fentanyl analogs. Under the leadership of President Trump, we have finally closed our southern border and made all Americans safer by that action. However, we all recognize there is more work to be done, and I am pleased to see many pieces of legislation that are being considered today that will do exactly that. First, Zalazine, referred to as Tranq, is now reported to be the most commonly mixed alternate drug being stored and transferred and mixed and sold with heroin, with fentanyl, with cocaine. When I talk to the coroners at home and I ask them which drug is most commonly being used in South Central Pennsylvania, they say, I'll tell you what it's being mixed with. It's being mixed with Tranq. And then it's a polymorphous mixture of drugs that come in with it. I'd like to really publicly express my strong support for H.R. 1266, the Combating Illicit Zalazine Act, led by Representatives Panetta and Pfluger, which would permanently schedule this substance while providing the necessary safe harbor for its continued legitimate veterinary use. Second, we are taking action on the N70H Act from Representative Bill Arrakis to schedule Synthetic 70H, sometimes referred to as you've all said, gas station heroin, which is being maliciously marketed towards children and in some cases allowing unintentional overdoses, health emergencies, and even reported cases of death. Mr. Olten, some say that class-wide bands are too broad as potentially thousands of compounds are defined by their chemical structures without regard for the pharmacologic activity. It's my understanding that the DEA intends to look at more than structural similarities when arriving at certain class-wide scheduling definitions. Can you explain why this distinction is so important?"
+  },
+  {
+   "speaker": "MR. OLTEN",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 7845.421,
+   "end": 7895.812,
+   "text": "TEA uses the SAR structure, activity, and relationships. So they need to make sure that the structure is similar to another controlled substance. They need to make sure that it has an activity on the body, it does affect one of the receptors, and its relationships. So they do a tremendous amount of scientific evaluation to be able to look at what are the trends? Are they seeing in toxicology reports? Are they seeing in illicit drugs? Is it causing poisonings or overdoses? before they make any particular decision going forward as far as class. But for me personally, class action is the only way to address these things because they can take a fluorine molecule and add it to a different part of the compound and turn it into a completely different drug. So the only way to combat it, to get ahead of it, is to absolutely support class-wide scheduling."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 7896.213,
+   "end": 7966.975,
+   "text": "Thank you. We're also taking important steps under legislation like Tyler's Law to ensure fentanyl is being tested for routinely in emergency rooms during suspected overdoses and the Alternative to Pain Act to ensure non-opioid pain management drugs are available to our nation's seniors at the lowest possible cost. As we continue to see drug traffickers adapt to stepped-up enforcement efforts, the threat of illicit pill presses requires action. The various actors are utilizing these devices to lace deadly substances into counterfeit medications that unfortunately often lead to overdose and many times death. There are few bills related to cracking down on illicit pill press distribution that are under consideration today. Under U.S. law, the DEA must be notified on the import of any pill press that comes through foreign agents, and foreign pill press vendors often mislabel the equipment or send it disassembled to avoid law enforcement. Sheriff Leamy, can you elaborate on the threat that illicit pill press has posed to communities?"
+  },
+  {
+   "speaker": "SHERIFF LEMMA",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7967.963,
+   "end": 8003.256,
+   "text": "I think it's incredibly important to regulate and minimize the effects of illicit pill presses. This is how the drug cartels and local people across the country are making incandescent labs, processing this, and in many cases they don't know what they're doing. This is why we see deadly doses. This is why we can see a group of pills, maybe five or ten pills that are maybe shared at a social event illegally, where one person can take a pill and absolutely die immediately and stop breathing and another person can have no effect. Putting a stop at the source is going to be incredibly important in protecting and preserving human life."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 8003.477,
+   "end": 8011.062,
+   "text": "I think that's a great message, putting a stop at the source. Mr. Chairman, my time has expired, but with those words, I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 8011.082,
+   "end": 8016.527,
+   "text": "The gentleman who yields back now recognizes the gentlelady of Illinois, Ms. Kelly, for five minutes of questioning."
+  },
+  {
+   "speaker": "REP. KELLY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 8018.548,
+   "end": 8101.98,
+   "text": "Thank you, Chair Griffith and Ranking Member DeGette, for convening this hearing. It is striking a year later we are revisiting this urgent issue while the Trump administration has worsened conditions. I was deeply troubled when in February 2025, the administration halted over $15 billion in federal funding to address the opioid crisis, affecting programs with SAMHSA and NIH's drug abuse and addiction research. SAMHSA, as you know, oversees essential services including the 988 Suicide, and crisis lifeline state opioid response grants and nationwide addiction treatment, housing support, and peer recovery programs. Yet these efforts have been undermined by widespread staffing cuts across mental health services, disease response, and disaster preparedness. Alarmingly, the SAMHSA website now lists no leadership for substance abuse treatment or prevention, no directors or division heads, This absence of guidance and investment comes at a time when strong federal leadership is more critical than ever to combat the ongoing opioid crisis. Dr. Olson, you are the former director of the Center for Substance Abuse Treatment at SAMHSA. I want to thank you for your service, first of all. SAMHSA has lost significant expertise due to staffing and funding cuts. What impact did these have on SAMHSA's programs and access to care?"
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8102.417,
+   "end": 8152.295,
+   "text": "Great, well, thank you. First, I wanted to say also that the people who are there still, the career public servants, are unbelievably dedicated to the work that they're doing. So I just wanted to say that. And I think it's been tough. Dr. Dasgupta mentioned that people have been having a hard time getting through, getting their questions answered, getting some technical assistance around their grants. And secondly, there have been professional associations that have actually noticed the glaring gap in guidance, in advisories, in other educational materials that we, even before going to SAMHSA, we relied on in the field to really be able to understand what was best practices, learning from some of the expertise that SAMHSA really has had."
+  },
+  {
+   "speaker": "REP. KELLY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 8153.195,
+   "end": 8178.492,
+   "text": "Thank you. And let me go a little further on the staffing piece. H.R. 5630 would create more red tape by requiring states to provide additional state-level diversion data in order to receive grant funding under the Substance Use Prevention Treatment and Recovery Services Block Grants. How might this bill affect grant awardees, and will the effects be exacerbated by the firings and staff shortages at SAMHSA?"
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8179.3,
+   "end": 8273.151,
+   "text": "Thank you for that question. Data is always important to have. I think one of the first steps, though, in understanding what data to collect is to understand and have a clear purpose of what that data is being collected for and how it's going to be used and have the staff, particularly at SAMHSA, to be able to then interpret and analyze and put that information back into some of the grant programs and other areas of work. I think one of the things that I am concerned about with that bill is that there is a piece of that that actually would require states to measure diversion of medications, misuse of medications. That really has not been part of SAMHSA's wheelhouse in terms of the data that they collect to monitor their programs, as well as to understand what's happening on the ground in terms of treatment and treatment outcomes, recovery, and prevention. That usually is collected by law enforcement, and so it would require a significant amount of investment at the state level as well as at SAMHSA to really understand and be able to gather that information, and then it would be unclear what SAMHSA would do with that information. and, again, not having necessarily the bandwidth to really analyze and interpret it. And I think, again, going back to asking that question of what is the purpose, what are we trying to solve for, is an incredibly important first step in that process of data collection."
+  },
+  {
+   "speaker": "REP. KELLY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 8273.752,
+   "end": 8339.892,
+   "text": "Thank you so much. I would be remiss not to express my concerns about Medicaid cuts following H.R. 1. and the risk they pose to programs like the Maternal Opioid Misuse Model, which addresses fragmented care for pregnant and postpartum Medicaid beneficiaries with opioid use disorder. In my district, I have seen the transformative impact of treating pregnant women and new mothers with dignity and compassion as they navigate substance use recovery. Institutions such as Haymarket Center and Federally Qualified Health Center lookalikes are leading this progress. Support for treatment and recovery is critical, especially for new mothers. Substance use disorder affects all populations, rural communities, women, communities of color, and those facing economic hardship. Mental health and substance use disorders are leading causes of maternal morbidity and mortality, yet they often go undiagnosed and untreated. This is a public health crisis and a matter of social justice. So I urge my colleagues to reconsider severe cuts, and protect funding for essential recovery programs. I know I'm over. Thank you, and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 8340.945,
+   "end": 8345.409,
+   "text": "The gentlelady yields back. Now I recognize the gentleman of Ohio, Mr. Balderson, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8345.809,
+   "end": 8379.935,
+   "text": "Thank you, Mr. Chairman, and thank you all for being here today. My first question is for the sheriff. Sheriff, thank you for your service. I represent Ohio's 12th congressional district. It has some of the highest rates of prescription opioids dispensed per capita in the state. For example, Perry County ranks second statewide at over 50 prescription opioid doses per capita. If Congress implemented policies to help ensure that patients in high prescribing areas have routine access to evidence-based, non-opioid pain treatments, how would that impact the community from your perspective?"
+  },
+  {
+   "speaker": "SHERIFF LEMMA",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8380.615,
+   "end": 8407.454,
+   "text": "Thanks so much for the question. And there in Ohio, you're ground zero for the over-prescribing and a lot of the problems that we faced across the country. I do think it's incredibly important for people to have access to the gold standard of treatment, which is medical-based treatment therapy combined with cognitive behavioral therapy. as well as opioid antagonists when appropriate. So having access to those resources are indeed incredibly important, not only for the life-saving effort, but for the criminal justice component as well."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8408.114,
+   "end": 8450.466,
+   "text": "Thank you. I'll follow up with you, Sheriff. As recently as 2021, 32 percent of the mental health and 43 percent of substance use treatment facilities still do not offer telehealth services. A 2024 study found that telehealth has declined and become more limited for mental health care services since the end of COVID-19 public health emergency. Given these trends and considering that rural communities may face barriers such as transportation challenges, influx work hours, and limited paid time off, how would federal actions to remove obstacles to telehealth for substance use disorders treatment impact individuals suffering from addiction?"
+  },
+  {
+   "speaker": "SHERIFF LEMMA",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8451.955,
+   "end": 8475.446,
+   "text": "I do think access to any type of health is incredibly important, including telehealth. Ideally, I think that having the ability to see patients in a clinical environment is most desirable, but if that is not an option in areas where travel and other resources are limited, Having access to telehealth is at least a start, and I think that's something that should be accessible in areas across the country."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8475.746,
+   "end": 8500.98,
+   "text": "I agree, thank you. My next question's for Mr. Olson. Thank you, sir, for being here. Based on your experience leading DEA's forensic laboratory system, what gaps exist in our ability to detect new synthetic opioids early, and what steps should Congress take to strengthen real-time data sharing between federal, state, and local partners so communities can respond faster."
+  },
+  {
+   "speaker": "MR. OLTEN",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 8501.791,
+   "end": 8554.534,
+   "text": "Thank you for your question. I'd start by saying what I indicated earlier is that laboratories do not routinely and consistently identify substances and fully characterize them. There's a data lag between the time that it's identified and the time that it gets through. There's a lack of standardized methodology and testing and reference materials. The laboratories need funding to be able to build these things. Use of the guards method that I described earlier, getting information, into NIFLIS would be adding the dots so we can collect the dots, and then wastewater testing. So the three gaps I would isolate would be the speed at which information gets into this data system, the consistency in which it is added, and then the integration so we get everybody talking using all the tools in the toolbox to move forward so we can be predictive. and ahead of the problem."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8554.574,
+   "end": 8602.615,
+   "text": "Okay, thank you very much. My next question is for Dr. I'm going to stick with Dr. I'm not going to try it. It might be not a good situation. Crayton has been widely across rural Ohio despite the fact It has not undergone FDA approval, clinical trials, and lacks a robust evidence base for safety or effectiveness. Our governor, in fact, has just banned that within the recent month here. In communities like Ohio's 12th District, Vicaratum is easier to access than evidence-based treatments for opioid use disorder. What gaps in regulatory, in federal regulatory authority have allowed this?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 8603.59,
+   "end": 8632.704,
+   "text": "So I think, so kratom has been a useful off-ramp for a lot of patients who got cut off of their opioid pain medications. And so it's unfortunate that it's an unregulated product. Any unregulated drug is not gonna be safe at some level. So the lack of oversight of it by FDA I think is a serious problem. And when we test kratom samples in our lab, we find other things that are not kratom in there sometimes too."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8633.352,
+   "end": 8638.495,
+   "text": "Okay, I'm short on time, so I will not have a follow-up, so thank you all for being here. Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 8640.177,
+   "end": 8646.561,
+   "text": "The gentleman yields back and now recognizes Dr. Schreier of Washington for her five minutes of questioning."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 8651.044,
+   "end": 8797.964,
+   "text": "Thank you, Mr. Chairman, and thank you, Ranking Member DeGette, and thank you to the witnesses for your attention to this important issue and for being here today. In my state of Washington, like every other state that we've heard today, fentanyl and other illicit drugs have had profound and devastating impacts. Before I even start, I wanna thank Tyler Shamash's mom, Julie, for being here today. Tyler passed away because routine hospital toxicology tests failed to detect fentanyl in his system, and I am a co-sponsor of Tyler's Law, which would ensure that hospitals screen for fentanyl in routine toxicology tests. This is a serious issue and I wanna work with my colleagues to make sure that no parent ever has to lose their child or anybody else to illicit substances just because they failed to test for them. So Julie, our condolences and thank you for being here today to advocate. I also wanna point out, because it's a bit of an elephant in the room, just the devastating impacts that Republican legislation will have on overdose deaths in this country. Republican Medicaid cuts will lead to millions of Americans and already have losing their insurance and insurance covers substance use disorder treatment. This Republican administration is also determined to dismantle SAMHSA, the federal agency responsible for substance abuse prevention and treatment. And we can and should both stem the illegal flow of illicit substances into this country and also ensure that Americans have access to the treatment and help that they need. And we've heard a lot today about medically assisted treatment. I'd like to turn my attention to xylosine. I'm encouraged that we're talking about this important issue of stopping the illicit use of xylazine, which has just been horrible. It's an important prescription sedative, though, in the veterinary world and is used in cattle and horses, and there really is no other substitute. Dr. Gingrich, how do veterinarians use xylazine and what exemptions or exceptions should be put in place should Congress or the DEA move to schedule the drug as a controlled substance?"
+  },
+  {
+   "speaker": "DR. GINGRICH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 8798.136,
+   "end": 8835.982,
+   "text": "Thank you. So, my patients are probably a little bit different than yours. They try to harm me sometimes. Mine too. And they also don't talk. It's the only sedative that we have available for cattle. It's safe, it's effective, and it's been used for 50 years. What those car belts would do will ease regulatory burdens on manufacturers. We only have two that are making the drug. It's low market, so any financial burden on them, we could lose access. And then it also will allow us to prescribe and dispense it under certain circumstances in our normal courts of practice with oversight."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 8836.979,
+   "end": 8865.777,
+   "text": "Can you talk just for a moment, because it's a little bit of a foreign concept for a pediatrician. In the veterinary world, especially in rural America, in many ways, the rancher is sort of like an in-between veterinarian. They keep medicines on hand. That includes antibiotics. And my understanding is that sometimes that includes xylosine as well, and that is a very important tool to have if an animal is in distress. Would there be that carve out as well?"
+  },
+  {
+   "speaker": "DR. GINGRICH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 8866.685,
+   "end": 8887.931,
+   "text": "Yes, the Controlled Substances Act is currently written with human prescribing in mind where the prescription will go to an owner or family member of the household. In cattle practice, we may be working with a large farm operation and the employees where it's not the owner that we're working with. So that carve-out is in the Combating Illicit Xylazine Act."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 8888.491,
+   "end": 8947.952,
+   "text": "That makes sense because you're sort of the parent or they are sort of the parent. Okay. I'd like to now pivot to kids as a pediatrician and community resources. I'm really concerned about the increase in fentanyl poisoning of kids and teens. So much of it is accidental. Seattle Children's, really across the water from my district, has seen a dramatic increase of youth who have overdosed and need inpatient care. Sometimes this is accidental, sometimes it is, an addiction that builds and the crisis is straining emergency rooms and there aren't enough resources out there for the pediatric population. Can you, can you, Dr. Olson, tell us if there's any innovative models of care that we can use when it comes to pediatric addiction treatment and how can we meet kids and their families where they are at?"
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8949.146,
+   "end": 8970.598,
+   "text": "And to thank you for that, and I know we're short of time, but just a note to say that medications for opiate use disorder, particularly buprenorphine, has really been underutilized in youth and adolescents who have an opiate use disorder. So I would definitely point to that, and that the American Academy of Pediatrics actually has a position statement on that as well. Thank you, and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 8972.739,
+   "end": 8977.902,
+   "text": "The gentlelady who yields back now recognizes the gentleman from Georgia, Mr. Carter, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. CARTER (GA)",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 8978.229,
+   "end": 9111.966,
+   "text": "Well thank all of you for being here today. Ladies and gentlemen as a pharmacist by profession I've seen firsthand how dangerous substances can be whether they're legal or illegal and I've experienced both of those and the impact that they can have on patients and families in our community and it's encouraging to see that the overdose deaths are trending downward. I would submit to you there's a number of reasons for that, not the least of which is that we've secured our border and we don't have as many dangerous drugs coming across and that's certainly important. But you know, Mr. Alton, you mentioned something a minute ago that brought back memory to me when I served 10 years in the Georgia State Legislature and on our Dangerous Drugs Act. We were always identifying the drugs that we wanted to add to that, but they were from the previous year. And every time we'd identify them, it was like a cat chasing his tail. They just changed one molecule or something, and all of a sudden it was, we were behind. It's like the flu vaccine. You're always basing it on the year before, and you know, you're just taking kind of a shot in the dark. So it's a good point, and I appreciate you making that. One of the, obviously what we've been talking about is the xylosine and the veterinary tranquilizer and I want to tell you that We all recognize that xylazine is not an opioid, but Dr. Gingrich, as you know, animal agriculture plays a vital role in the state of Georgia, and let me assure you that the Georgia Veterinary Association has done their job, they've been to my office, they have educated me and my staff about how important this is, that we keep this available, and we understand that, and we certainly wanna make sure that they have access to this necessary medication for legitimate veterinary use. And I understand how critical it is to have the right pharmaceuticals. We used to call it the seven rights of drug administration, the right drug at the right time, by the right route, to the right patient, blah, blah, blah. And that it is important. But I also, this bill that seems to strike a balance, and I hope it does, by amending the definition of ultimate user in the Controlled Substance Act to better reflect veterinary use of this drug. Let me ask you this. Why is this change important? Why is it important that we define ultimate user?"
+  },
+  {
+   "speaker": "DR. GINGRICH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 9113.086,
+   "end": 9152.053,
+   "text": "Thank you. Well, if the DEA administratively schedules xylazine without congressional action that would statutorily change the Controlled Substances Act, we would be forced to follow what it currently says, which would not allow us to prescribe or dispense it under certain situations to individual farms. I think it's important to recognize we have nine and a half million dairy cows in this country, 110 million beef cows. And I mentioned in my comments, there's 4,000 veterinarians in our membership. And so allowing and utilizing farm staff owners and caregivers on farm for handling injured animals or sedating animals when needed is very important."
+  },
+  {
+   "speaker": "REP. CARTER (GA)",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 9152.517,
+   "end": 9213.747,
+   "text": "It is very important. It's a very dangerous drug though because it's not an opioid. I keep naloxone in my backpack. I have it everywhere I go in case I need it, but it wouldn't help me in this situation and that's very difficult. Anyway, I want to make sure that we keep this set and focus on prevention, particularly by reducing our reliance on opioids in the first place. And Mr. Lima, I want to ask you, I've got another bill that I'm supporting, the Alternatives to Pain Act, which promotes access to non-opioid pain management options in Medicare. And I've seen the impact that opioids, I've practiced for 40 years, I started when I was 10, but anyway, I practiced for 40 years and I saw the impact that opioids could have. And they're great drugs when used properly. but they can be abused and they're just so dangerous, but from your perspective on the front lines, how important is it to expand access to effective non-opioid pain management options?"
+  },
+  {
+   "speaker": "SHERIFF LEMMA",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 9214.528,
+   "end": 9228.543,
+   "text": "Yeah, I would categorize this under the educational component of this, and I think it is incredibly important. I know that many hospital groups and the Department of Veterans Affairs have already started doing that. many major companies and corporations have done that. Thank you for mentioning that."
+  },
+  {
+   "speaker": "REP. CARTER (GA)",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 9228.563,
+   "end": 9254.88,
+   "text": "The VA is horrible about this. They used to send out tons of opioids, so thank you for mentioning that. And it's so vitally important. I wish we had more options available for non-opioid pain management, but you know, it's just one of those things. More broadly, Mr. Lima, based on what you've seen, would improving access to safer non-opioid alternatives help reduce substance misuse and strengthen public safety in your community?"
+  },
+  {
+   "speaker": "SHERIFF LEMMA",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 9255.14,
+   "end": 9259.103,
+   "text": "I think it would be incredibly important. Good. The best thing they can do is never start."
+  },
+  {
+   "speaker": "REP. CARTER (GA)",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 9259.703,
+   "end": 9291.74,
+   "text": "Absolutely. Couldn't agree with you more. And if we had more alternatives, and I'm always trying to encourage the pharmaceutical manufacturers, you know, I know it's difficult because opioids work. They do what they're supposed to do, and when used properly, they're a great drug. But the misuse of them and prescription misuse and abuse is what causes so much of a problem. I want each of you to know how much we appreciate what you're doing. This is extremely important from, as a professional pharmacist, I appreciate your work. So thank you, Mr. Chairman, and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 9291.76,
+   "end": 9297.123,
+   "text": "The gentleman yields back. Now I recognize the gentleman from Massachusetts, Mr. Alconclause, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 9299.725,
+   "end": 9419.744,
+   "text": "I appreciate it. I learned a lot during this hearing. a lot of cows in Newton, Massachusetts, so I'm taking notes here. I wanna talk about both the supply and demand side of this fight that we're in and that I think all of you have noted, we are making progress on it. It's important to underscore that, that there has been notable progress even since I took office five years ago in this fight against opioid use and fentanyl, but we have to reinforce it and it's not exogenous or magic, right? It takes public health work and public policy First, on the demand side, I know this has been raised already, but the Alternative to Pain Act, I'm also a sponsor of this bill that would, I think, meaningfully help deter and deflect not medically necessary prescriptions for opioids for acute pain. Dr. Dasgupta Your research shows that population level opioid harm is closely linked to the volume and potency of opioid exposure. The 2025 American Medical Association report on substance use and treatment found that while opioid prescriptions have decreased by 52% since 2012, many patients still face barriers to non-opioid pain treatments with insurance coverage often cited as the primary obstacle. In the report's recommendations, the AMA urges health insurers to increase access to non-opioid pain treatment options, and it endorsed efforts to ensure that individuals managing pain can receive comprehensive, multidisciplinary, multimodal, evidence-based treatment. And so the Alternative to Pain Act will, I think, meet the AMA's recommendation, and I would, by providing Medicare Part D beneficiaries access to non-opioid pain alternatives. and ensuring coverage of these novel therapies that is not less restrictive than the covered policies for opioids. Dr. Dasgupta, do you want to comment at all on whether and how you think this bill might drive people towards these non-opioid-based pain medications?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 9420.104,
+   "end": 9464.565,
+   "text": "Yes, so we've published three studies on newly launched analgesics and what happens in actual practice. So there's a clear pattern. Early on, prescribing is super concentrated and a handful of zip codes. And then when we ask doctors why they're not prescribing new or hard to abuse analgesics, 69% say they prefer generics and older medicine. and 64% cited insurance costs. The other barrier is from pharmacists that stocking new products is a financially risky endeavor because they don't get dispensed before they expire. So I think there is the legislative change, but the practice in changing physician behavior doesn't come automatically. Appreciate that."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 9465.186,
+   "end": 9468.126,
+   "text": "And Mr. Chairman, could I enter into the record the AMA report?"
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 9473.24,
+   "end": 9476.942,
+   "text": "If we can take a quick look at it, I'm sure it'll be fine, but we'd like to review it."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 9478.203,
+   "end": 9495.313,
+   "text": "I wanna talk on that now on the supply side. Actually, Dr. Deskoop, I do wanna give you a chance. You had mentioned something earlier that I hadn't heard before about the efficacy of naloxone to treat xylazone, a lot of words here, xylazone-induced overdoses. I just wanna give you another maybe 15 seconds to just restate that."
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 9495.753,
+   "end": 9519.244,
+   "text": "Yes, so xylazine does act directly on Naloxone does act directly on xylazine. It doesn't wake people up and animate people. So what we say is carry naloxone, administer it, but count breaths. And you'll see that the breathing comes back, but they may not get up and moving for a couple of hours. You want to stay with them so that they don't get raped or have their stuff stolen."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 9520.284,
+   "end": 9586.108,
+   "text": "OK. That's news. That's, I think, an important public health announcement that we need to continue to disseminate, that it works. On the supply side, I'll be brief here. Last Congress, I was the co-chair of the working group on fentanyl, and we had a bipartisan bill, the CCP Fentanyl Sanction Act, that targets what the Select Committee's bipartisan fentanyl report described as the Achilles heel of fentanyl and related synthetic narcotic producers, which is their exposure to the US banking system courtesy of their licit activity, which is to say basically there's only about a couple dozen Chinese chemical manufacturers that are responsible for about 98% of exports of fentanyl APIs to the United States. And because they have so much licit activity, they're quite exposed to the U.S. banking system, and we recommended codifying and building upon Executive Order 14059, which would basically sanction these chemical manufacturers in China. Sheriff, I know you haven't seen that bill, and so I don't expect an authoritative answer here. But is sanctioning Chinese chemical manufacturers who are exporting fentanyl to the United States something that you would imagine your association would support in theory?"
+  },
+  {
+   "speaker": "SHERIFF LEMMA",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 9587.809,
+   "end": 9603.592,
+   "text": "Again, I haven't seen the bill, but it seems like it aligns directly with what our priorities are and some of the talking points about China's influence in the precursor chemicals and other connections that may be associated with it. So I see something that would probably align with what our interests are."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 9603.873,
+   "end": 9611.266,
+   "text": "I appreciate that. I think there's a public health, public safety alignment. This is a bipartisan bill. We had momentum last Congress, and I'd like to see us get it across the finish line. I yield back."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 9617.952,
+   "end": 9753.655,
+   "text": "Thank you, Mr. Chairman, and thank you to our witnesses for testifying before the subcommittee today. As a physician, I know all too well how an entire generation of health care providers were pushed into prescribing opioids as patient surveys and physician performance were determined by the level of pain and pain management, even including being pushed by JCAH. We also know that a heavy reliance on opioids can lead not only to addiction, but it also increases the healthcare cost, and it may also have an adverse fallout by lack of access to opioids for those who need them or that's the only or best option. Just in my home state of Iowa, the total estimated societal cost of opioid use disorder was $23.5 billion in 2024 alone. Increasing access to opioid alternatives not only can reduce the cost of medical care, but can also improve patient outcomes. One of my constituents from Iowa City, John Greenwood Story, exemplifies this strategy. John is the Chief Strategy Officer of Goldfinch Health, an organization that launched the Billion Pill Pledge to help reduce the number of opioids left over after surgery by one billion. John trains healthcare professionals professionals about optimal pain management, but this work is also personal to him because his son was born with a missing bone in his skull and has required 13 operations in five years. By utilizing only non-opioid therapeutics, his son was able to get through a seven-hour skull operation and recover with zero complaints about the pain while being treated at the University of Iowa Children's Hospital. Because of his son's recovery, which was smooth and comfortable, he was able to be discharged from the hospital four days early. This also saved the healthcare system and the family thousands of dollars in NICU costs alone. My bill, the Alternatives to Pain Act, is written to ensure more patients get this approach and reduce the risk of addiction from prescription opioids. Dr. Olson, in that context, do you believe policy like Alternatives to Pain Act that make it easier for seniors to access non-opioid alternatives could represent a next logical step in exposure prevention by addressing the financial and utilization barriers that make opioids the default in pain management, particularly for Medicare beneficiaries?"
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9754.3,
+   "end": 9768.929,
+   "text": "Yes, no, I think the access to comprehensive pain management is absolutely critical. It was something that we did many, many, many years ago, and then it kind of went away, got replaced by opioids, and really the hope is that now that's gonna be back."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 9769.61,
+   "end": 9789.866,
+   "text": "And you've cautioned against blunt prescribing limits that undermine clinical judgment, arguing instead for system reforms that support safer decision-making. Does the Alternatives to Pain Act address this concern by ensuring that non-opioid pain treatments are not just clinically recommended, but meaningfully accessible to seniors at the point of care?"
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9789.886,
+   "end": 9811.65,
+   "text": "You know, seniors really have seen some of the highest overdose rates in the last several years, and so really being able to have access to comprehensive pain management specialists, interventions, et cetera, is really an important piece of the puzzle of really helping them deal not only with the pain, but also reduce the risk of addiction."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 9811.918,
+   "end": 9836.526,
+   "text": "Thank you. Dr. Dasgupta, your research shows that population level opioid harm closely tracks the volume and potency of opioid exposure, but you've also cautioned against simplistic cut prescribing approaches that can create new risk. From a Medicare policy perspective, how should Congress think about reducing unnecessary opioid exposure in a way that avoids rigid mandates and preserves appropriate pain care for seniors?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 9837.315,
+   "end": 9849.037,
+   "text": "I think there's a lot of physician autonomy that needs to come into play. How you codify that into law is not my expertise, but I think that's really the core of it, returning the sanctity of the patient-prescriber relationship."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 9850.083,
+   "end": 9874.588,
+   "text": "I couldn't agree more. You've also written that opioid exposure is often shaped by a health system design rather than individual patient behavior. In Medicare Part D today, low-cost generic opioids are often easier to access than FDA-approved non-opioid pain treatments. How do cost-sharing and utilization management policies influence exposure risk among seniors, especially opioid-naive patients?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 9875.18,
+   "end": 9915.037,
+   "text": "So we did a study that was sponsored by FDA to look at this question of what makes people prescribe certain types of opioids, or analgesics in general. And it's a really complex decision-making process where there will be some early prescribers who will always try new medications. then you'll get kind of a slower adoption and then some folks who are like only generic old stuff right and so I don't know how to fix that with with Medicare Part D alone but if you get more opioid alternatives out there then there will be this networking effect of people saying like okay I can well thank you very much and before I yield back I just have to say go Hawks and mr. chairman I yell back"
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 9923.864,
+   "end": 9929.827,
+   "text": "The gentlelady yields back now. Recognize the gentleman from Louisiana, Mr. Carter, for his five minutes questioning."
+  },
+  {
+   "speaker": "REP. CARTER (LA)",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 9930.107,
+   "end": 10080.974,
+   "text": "Thank you, Mr. Chairman, and I thank this committee for reviewing my bipartisan bill with my Louisiana colleague, Representative Clay Higgins, H.R. 2715, the Destruction of Hazardous Imports Act. This bill gives FDA the authority to require an importer to destroy an FDA regulated product that was refused entry into the U.S. because it presents a significant public health concern. Additionally, this bill prohibits the unauthorized movement of an article designed, designated for destruction by FDA. Under the current law, foreign exporters can ship contaminated or counterfeit products to the U.S., knowing they can withdraw the shipment if flagged by FDA and simply sell it somewhere else, often undercutting or providing Items that are contaminated, especially imported foods, seafood, have been contaminated with carcinogenic drugs, pesticides, and pathogens like salmonella or listeria. This loophole puts American consumers at risk. It undermines our food safety system. This is a real threat. Exporters, especially Chinese exporters, have been caught resubmitting rejected shipments into different ports. The problem extends beyond food. There has been a rise in dangerous vape devices, e-liquids containing banned substances, excessive nicotine, or harmful chemicals, products that are currently the law does not allow the FDA to seize and destroy, leaving the critical gap between the consumer's protection. This bill will close that loophole, creating a real determinant for exporters who currently face little consequences they will have the opportunity to have these items destroyed and never put back into the marketplace. Providing this authority has been a bipartisan priority for the Biden and Trump administrations. Last year, the Trump administration's FDA included this authority into its legislative priorities report. Mr. Chairman, I ask unanimous consent to enter the fiscal year 25 FDA legislative priorities report into the record, along with letters, from a broad group of industry organizations in support of this proposal, including the Southern Shrimp Alliance, Partnership for Safe Medicines, National Association of Controlled Substance Authorities, National Consumer League, among many others."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 10082.635,
+   "end": 10087.419,
+   "text": "And we will take a quick look at that and then add it, we'll let you know if we don't add it to the list."
+  },
+  {
+   "speaker": "REP. CARTER (LA)",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 10087.619,
+   "end": 10105.319,
+   "text": "Very well, thank you, sir. Dr. Dasgupta, in your experience working with the FDA, What are some examples you've seen where dangerous or impure products were imported, even if they didn't pass the FDA's review at its initial port of entry?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 10105.83,
+   "end": 10137.309,
+   "text": "So port shopping, like you mentioned, is a really common thing. So an example is we saw muffins that were sold at a major coffee chain in the United States that had plastic in it. And those shipments were rejected and then showed up elsewhere. And I saw those on the shelves at the store. Honey is another one. Like, buy only local American honey, because it's always just a lot of times when it's imported, it's just Just sugar water. I've just got to admit, a lot. It's a real issue."
+  },
+  {
+   "speaker": "REP. CARTER (LA)",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 10137.529,
+   "end": 10189.004,
+   "text": "It's a real issue across the board, not just with foods, but also with vapes and other harmful items that find them way, sometimes into shelves with kids and purchase them. Further, in the last minute that I have, I want to come back to you, Dasgupta, to ask about the negative impacts of criminalizing 7-OH through bills like H.R. 8000. The N708 Act, O.H. Act, could have on medical research and why scheduling the substance could cause more harm than help. Instead of letting fear drive our policy making decisions, we need to take a step back and adopt policy health approaches by allowing the science and the facts. Can you share why preserving an option for medical research on this substance could be more important and how scheduling it could impede the actual work?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 10189.868,
+   "end": 10221.079,
+   "text": "I'll start by saying one of my close friends has lost a son to 7OH overdose. And what I've learned from that and with my regulatory experience is that there are regulatory fixes that we can do now. So most of the 7-OH stats are from the sublingual and dissolvable strips. Those need to probably go. But things like single unit packaging, blister packaging, clearer labeling, testing, there's a lot more that can be done on the regulatory side to get rid of some of the harms from some of the"
+  },
+  {
+   "speaker": "REP. CARTER (LA)",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 10222.099,
+   "end": 10241.591,
+   "text": "And we're not, to be clear, we're saying it's bad. There's just a better approach to deal with it. How could scheduling this substance endanger the lives of people who use 7-OH to manage their pain or currently trying to transition off altogether or may use it in ways to reduce the dependence on a more dangerous substance?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 10241.771,
+   "end": 10247.535,
+   "text": "We don't want them to turn to street fentanyl. We don't want them to turn to the fake pills. They're more dangerous."
+  },
+  {
+   "speaker": "REP. CARTER (LA)",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 10249.356,
+   "end": 10254.541,
+   "text": "Real quickly, I don't have a second. Anybody else have a quick opine on that?"
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 10254.801,
+   "end": 10265.65,
+   "text": "There will be lots of questions after the hearing that can be put into writing and we'll ask you to answer those. Now I recognize the gentleman from Florida, Dr. Dunn, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_02",
+   "confidence": "medium",
+   "start": 10266.07,
+   "end": 10440.811,
+   "text": "Thank you very much, Mr. Chairman. I want to start by recognizing how unfortunate that this is such an urgent meeting that we're having. You know, in 2025, CDC reported an estimated 72,000 deaths from overdose. You think about that for a minute, 72,000 people's souls lost. You know, it highlights the brokenness of our system. I think we can fix this. I think the bills before us today represent some real and concrete solutions to address a crisis that has claimed more American lives than any war in modern history. Fentanyl alone accounts for an estimated 45,000 deaths in 2025. And that threat is not static, it's evolving, it's changing as we've discussed today. It's almost faster than our regulatory framework can track, and I'm aware that there's many problems that cause this, but I want to focus on the sort of upstream sources right now. And this is not just a domestic public health problem, this is a national security issue, and it has a return address. The Chinese Communist Party has subsidized and incentivized the chemical companies in their country to export fentanyl and all these other related precursors to produce synthetic opioids and whatnot that are illicitly sold in the United States. And I don't think this is negligence. This is policy. When China banned fentanyl production in 2019, they pivoted to selling precursor chemicals that are needed to manufacture. And when we schedule those precursors, they shift again. This is an adversarial biotech competition, and we're playing with a losing defense that will remind everybody we're supposed to renew the Pandemic at All Hazards Preparedness Act this year. Obviously, fentanyl is not the whole story. Nidezines and whatnot We've detailed today, xylazine, my gosh, it's almost unthinkable all the new sources of problems. These novel substances are outpacing our scheduling process. And legislation before us today, scheduling emerging substances, restricting pill presses, which I'm very proud to co-sponsor. are closing some of these loopholes. And I believe this is a layered response that this sort of demands. Sheriff Lima, counterfeit pill presses look like legitimate pharmaceuticals. They make counterfeit pills look like legitimate pharmaceuticals. And there are major cause for overdose deaths among young people, especially I'm a co-sponsor of Addison McDowell's Press Act. From your perspective in law enforcement, does this bill close the right gap?"
+  },
+  {
+   "speaker": "SHERIFF LEMMA",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 10442.331,
+   "end": 10465.549,
+   "text": "I think the bill does close the gap. If we look at the over-prescribing of legitimate pills and to be able to buy online and have shipped to you a pill that looks exactly like the pill that was pharmaceutical grade has created deadly consequences for many people across this country. And I think that getting this passed would have a tremendous positive effect on this country."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_02",
+   "confidence": "medium",
+   "start": 10465.83,
+   "end": 10496.956,
+   "text": "Thank you very much for that. Mr. Alton, the Chinese Communist Party has repeatedly made scheduling concessions under diplomatic pressure, scheduling fentanyl in 2019 and Nitezines more recently, but each time the Chinese chemical companies pivot to unscheduled analogs or precursors, is our scheduling-based regulatory model structurally capable of defeating this problem with chemical and pharmaceutical industry capacity or are we playing whack-a-mole?"
+  },
+  {
+   "speaker": "MR. OLTEN",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 10497.958,
+   "end": 10526.618,
+   "text": "Thank you for your question. I would start with an analogy. To me it's like boxing. We're getting punched in the face five times and then we duck. That's what we're dealing with here. So I think speed absolutely matters. We are not legislating fast enough. We cannot keep up with it. So we need to throw every tool in our toolbox at it to be able to deal with this threat. They're an adversary that is incredibly hard to beat because they have the money, the funding, and they move faster than we do."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_02",
+   "confidence": "medium",
+   "start": 10527.121,
+   "end": 10555.267,
+   "text": "So if we do this by class as opposed to by chemical compound, I think we're a lot better off. Sheriff Linden, intelligence suggests that Chinese criminal networks are increasingly coordinating directly with Mexican cartels on precursor supply and finished product distribution. What does that convergence look like from a local law enforcement standpoint? And what federal authorities and resources are urgently needed by"
+  },
+  {
+   "speaker": "SHERIFF LEMMA",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 10556.73,
+   "end": 10588.236,
+   "text": "We have a great relationship with the DEA. Terry Cole has assembled many members of law enforcement and policing at a local level to come together and to collaborate. We know the precursor chemicals came from China, and now Chinese chemists have taught the cartels, especially the two major cartels, the Halisno New Generation and the Sinaloa Cartel, to train from their chemists there. So it's an incredible problem. The DEA and HIDA and other organizations are working with local, state law enforcement to ensure that we can de-conflict and protect American citizens."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_02",
+   "confidence": "medium",
+   "start": 10588.676,
+   "end": 10592.861,
+   "text": "Thank you very much for your work. Mr. Chairman, my time has expired. I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 10593.281,
+   "end": 10599.387,
+   "text": "The gentleman yields back. I now recognize the gentlelady from New York, Ms. Ocasio-Cortez, for her five minutes of questioning."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 10599.657,
+   "end": 10689.011,
+   "text": "Thank you, Mr. Chairman, and thank you to all of our witnesses who are here today. I want to take a step back today. We've been talking a lot about some of the emergent issues around xylazine and potential for regulation and scheduling. And I want to take a step back and have us really explore and examine the scheduling system in the United States as a whole, and really how we think about this, because we're often trying to slot in certain substances into our scheduling and To Dr. Dasgupta's point, we end up playing a lot of whack-a-mole in once you schedule one substance, people then start finding alternatives and before you know it, people are then starting to overdose on entirely new substances that we didn't even know existed a couple of years ago. And so I want to explore the efficacy and how we think about the scheduling system overall. And for people who are at home following along, our general drug scheduling system in the United States works on a sorting scale of one to five lists or schedules. And substances get sorted into a specific schedule based on their potential for medical use, abuse, and addiction. Dr. Dasgupta, as an expert in this field, would you say that's a fair summary of our current scheduling system?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 10689.031,
+   "end": 10689.431,
+   "text": "Spot on."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 10690.352,
+   "end": 10701.965,
+   "text": "And in theory, Schedule 1 drugs are supposed to have no potential for medical use and high risk for abuse and addiction, correct?"
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 10702.632,
+   "end": 10702.852,
+   "text": "Yes."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 10703.113,
+   "end": 10716.89,
+   "text": "So zero medical utility, high potential for addiction. That's what's supposed to get you on Schedule 1. Drugs on Schedule 5, the last in that list, on the other hand, have high potential for medical use and low potential for addiction, correct?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 10717.031,
+   "end": 10717.211,
+   "text": "Yes."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 10718.154,
+   "end": 10728.779,
+   "text": "And there are also specific penalties tied to each schedule. Once a drug gets scheduled, the penalties for possessing that drug can change overnight."
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 10728.819,
+   "end": 10729.219,
+   "text": "That's right."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 10730.18,
+   "end": 10769.409,
+   "text": "And so when we look back at the point of scheduling, in about 1970 or so, Congress created this system to try to deter the use of dangerous drugs by applying criminal penalties to the possession of those drugs. and scheduling was also intended to ensure safety when these drugs are used in clinical or research settings. Now, since this system was established more than 50 years ago, we've seen how it's fallen short. We've endured the war on drugs, and we've also had a lot of limitations in medical research. Dr. Dasgupta, what are some examples of Schedule I drugs?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 10770.27,
+   "end": 10773.05,
+   "text": "Cannabis, LSD, ecstasy."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 10773.49,
+   "end": 10792.574,
+   "text": "Mm-hmm. In your knowledge as an expert in this field, is the claim that there is absolutely zero evidence that cannabis, LSD, MDMA have zero potential medical application?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 10792.975,
+   "end": 10795.897,
+   "text": "I think the medical literature is clear that they do have clinical benefits."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 10796.697,
+   "end": 10806.797,
+   "text": "So right now, our law says that these drugs have zero medical application, but the science says something else, is that correct?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 10806.817,
+   "end": 10807.257,
+   "text": "That's right."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 10807.997,
+   "end": 10827.151,
+   "text": "And not only that, the wealth of medical research shows that these are potential treatments for treatment-resistant PTSD, traumatic brain injuries, but the schedule classification really prevents researchers from continuing to do work on this, correct?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 10827.291,
+   "end": 10827.471,
+   "text": "Yep."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 10828.592,
+   "end": 10831.374,
+   "text": "Can you share some other ways that scheduling is hindering research?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 10834.192,
+   "end": 10858.487,
+   "text": "There's, so like test strips, for example. So we've talked about nidizines, right? And the nidazine ban that China had done in July of last year has shifted the nidazine supply in the United States. The current test strips for nidizines in the US can't even detect the new species of nidazine that's the most common. So to get those kinds of tools out quickly, we need to have things that are not scheduled so the research can move forward for safer tools."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 10858.822,
+   "end": 10873.315,
+   "text": "And so some of the counters to that point would say, well, people are overdosing on some of these substances, so we still need to schedule them. But has adding criminal penalties successfully reduced overdose deaths?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 10873.943,
+   "end": 10887.71,
+   "text": "And I think Florida is an interesting example, right? They put xylosine in schedule one, and their overdose deaths in 2018, I think it was, and their overdose deaths went up from 3,700 a year to 6,400 a year. So it's not a panacea."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 10887.73,
+   "end": 10920.112,
+   "text": "So no. So scheduling it, increasing the scheduling, is becoming medically prohibitive for treatments. But then also adding the criminal penalties has not only not reduced overdose, but in the state of Florida, it's doubled them. But I think we're all still here on the same purpose, right? We want to make sure that we're protecting people and doing what we can. Are there any methods that you've seen that can help us make progress on this?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 10920.132,
+   "end": 10929.796,
+   "text": "I think scheduling does have an important role. I think there just needs to be a lot more flexibility to keep the science in line with the regulatory process. I think that's the bottom line."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 10930.036,
+   "end": 10930.956,
+   "text": "Thank you. Thank you very much."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 10932.064,
+   "end": 10937.505,
+   "text": "General Lady yields back now, recognize the General Lady from Indiana, Ms. Houshin, for her five minutes of questioning."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 10937.965,
+   "end": 11029.735,
+   "text": "Thank you, Mr. Chairman, for the opportunity to examine this important issue. I also want to thank you for your assistance with the letter to the GAO on diversion. Today, millions of Americans are suffering from substance use disorder. While we've seen encouraging progress in reducing overdose deaths, tens of thousands of lives are still lost annually. This reality underscores the responsibility that we have as policymakers to act, but also to ensure that our policies are effective based on patient safety and while minimizing collateral damage. Over the past several years, medication-assisted treatment has become a central component of how we respond to substance use disorder. However, not all treatment approaches are without consequence. The MAT itself carries inherent patient safety concerns, medications like methadone, are effective for some, but are also associated with serious risks, including respiratory depression, cardiac complications, potential for misuse and diversion, and dangerous interactions with other substances, particularly in today's environment where illicit drugs are increasingly potent and unpredictable. Methadone overdose rates have increased sharply following the relaxation of restrictions to access these medications during the COVID-19 pandemic. And so I have a series of questions based on Dr. Olson, your testimony, and I'm going to ask you a lot of questions. If you can just keep your answers to yes or no, that would be appreciated. Is it your position that we need to keep or even expand COVID era policies that loosened restrictions for methadone and buprenorphine?"
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 11030.796,
+   "end": 11036.419,
+   "text": "Yes, yes, I would actually just say that I think the data that you quoted is not accurate."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 11036.819,
+   "end": 11063.642,
+   "text": "I'm going to ask you some yes or no questions. Is it your testimony that increased access to methadone and buprenorphine reduced fatal overdoses by 50%? In these drugs, in your words, you say they reduce crime, increase employment, and increase physical and mental health. That's your testimony. In your written testimony, you cite two studies to support your statements. The La Rochelle study in footnote one, and the Barrio study in footnote two. Is that correct?"
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 11063.802,
+   "end": 11065.582,
+   "text": "There are a number of other studies that I can add."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 11065.622,
+   "end": 11072.168,
+   "text": "And you've read those studies? Isn't it true that both of those studies were performed prior to the relaxed regulations for COVID?"
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 11072.368,
+   "end": 11075.689,
+   "text": "Yes, and there are other studies that also have actually been done since COVID."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 11075.709,
+   "end": 11087.491,
+   "text": "But you cited those in your testimony as backing up your statements. So those studies would have been under the pre-COVID rules, the ones that I'm trying to go back to. Is that correct? The studies that I mentioned, La Rochelle and Barrio."
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 11087.951,
+   "end": 11091.992,
+   "text": "So there are other studies that I also cite in there that are since COVID."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 11092.292,
+   "end": 11108.293,
+   "text": "Okay. So to the extent that those studies that you cited in your own testimony They support, if anything, rolling back the expanded regulations, because they were prior to the relaxed regulations, and you cited them in your study as evidence for it to continue."
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 11108.494,
+   "end": 11112.435,
+   "text": "I think I would actually probably interpret those studies differently than you."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 11113.516,
+   "end": 11118.518,
+   "text": "You say that those studies support the proposition that methadone and buprenorphine reduce crime."
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 11119.085,
+   "end": 11122.806,
+   "text": "Mm-hmm. There are studies in addition to the ones... Those studies, though."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 11122.886,
+   "end": 11125.346,
+   "text": "You say those studies. Those are the ones that you cited in a footnote."
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 11125.386,
+   "end": 11126.947,
+   "text": "Those are examples of studies."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 11127.087,
+   "end": 11132.028,
+   "text": "You cited those in the footnote. I've read those studies and they don't say anything about crime reduction."
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 11132.048,
+   "end": 11135.289,
+   "text": "No, because those are studies. There are other studies that I did not cite."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 11135.549,
+   "end": 11146.691,
+   "text": "Okay, but you cited those in your written testimony. Yes. Those are the ones that you cited. Okay, I'm going to continue. You say those studies support the idea that medications increase, that these medications increase employment."
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 11147.473,
+   "end": 11153.454,
+   "text": "So there are additional studies that the studies that you cited don't say that because there are additional studies that I did not add."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 11154.515,
+   "end": 11183.607,
+   "text": "So they don't speak to crime. They don't speak to unemployment or to employment. But what they do say is that that those studies say that the overdose death slightly decreased for methadone and buprenorphine users under the stricter pre-COVID regulations. Isn't it, I mean, you don't believe this study. I can cite it. Methadone involved overdose deaths in the United States before and during the COVID-19 pandemic by Kleinman and Sanchez from January 2023. Mr. Chairman, I'd like to submit that for the record."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 11184.968,
+   "end": 11187.81,
+   "text": "We'll have to take a look at it, but we'll put it to the list if it works out fine."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 11188.531,
+   "end": 11232.313,
+   "text": "This is newer than the studies, and it does cite that, that you mentioned, and it does cite that methadone increases 48.1% in 2020 compared to 2019. In addition to that, there is a great risk when someone is taking methadone and they take other substances. In fact, it increases the risk of overdose when involving another drug. Those overdoses were attributed 62% involving other drugs and 67% of cases from diverted medication. You mentioned that it would be important, or it wouldn't be important, you wouldn't know about diversion. Wouldn't it be important for treatment purposes to know if people were diverting their methadone?"
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 11232.653,
+   "end": 11236.015,
+   "text": "And we do actually find that out in my practice. I certainly find..."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 11236.075,
+   "end": 11239.417,
+   "text": "But you don't think that SAMHSA should have a responsibility for that?"
+  },
+  {
+   "speaker": "DR. OLSON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 11239.898,
+   "end": 11257.45,
+   "text": "So again, that has not been within SAMHSA's wheelhouse because We are about treatment, and I can't speak for SAMHSA anymore. I am no longer there. And I would also submit that I am happy to share all the other data that actually supports all of what I said in my..."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 11257.61,
+   "end": 11274.141,
+   "text": "I would love to see the studies that do back up your testimony. One thing I'd like to say, Mr. Chairman, I know I'm I'm short on time, but I am concerned about diversion and I'd like to- The gentleman's time is up, but we're happy to let you do questions for the record. I will submit those to the record. Thank you."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 11274.161,
+   "end": 11284.027,
+   "text": "Thank you. Appreciate it. Now recognize the gentleman from Ohio, Mr. Ruley, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 11284.608,
+   "end": 11324.648,
+   "text": "I appreciate that, Chairman. This question goes out to Dr. Das Gupta. The opioid epidemic has devastated the state of Ohio. I believe in the right to research all potential therapies to help combat this. You authored a paper criticizing the FDA for not implementing appropriate post-market controls of psychoactives. You pointed out that certain psychoactives have the potential to treat substance and disorders, but current policy hinders that such research. So doctor, my question is, do you believe Congress should make it easier to study the effects of psychoactors on treating substance abuse?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 11325.208,
+   "end": 11326.169,
+   "text": "Yes, I think it should be."
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 11328.131,
+   "end": 11334.355,
+   "text": "What barriers make it harder to study psychoactors in the United States?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 11334.895,
+   "end": 11357.262,
+   "text": "Having things that are scheduled is very hard to do animal studies for. It's very hard to do patient studies for, so that's one part of it. The time lag between when grants are dispersed and written, like proposal and dispersal, the drug supply might have changed completely. I think that's a major problem in doing research in private industry as well as in academic setting."
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 11358.273,
+   "end": 11395.161,
+   "text": "I appreciate that. Ibogaine therapies have shown to stop opioid withdrawals within 48 hours, as well as reduce long-term opioid cravings. But Ohio and Texas have both appropriated funds to support Ibogaine research. Now me personally, I lost a cousin to opioid addiction, and one of my best friends saved his daughter's life by Ibogaine. So to me, the idea that this civilization isn't using Ibogaine on a daily basis absolutely blows my mind. So my final question to you would be, what do you think of Ibogaine research and its potential benefits for all the different subjects that we were talking about?"
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 11395.613,
+   "end": 11436.173,
+   "text": "I tried to get funding to do Ibogaine research myself. I think it's an incredibly powerful molecule. For clinically, one of the issues is that it causes some people hallucinations that we may not necessarily want to see in a general patient population. So there are small derivatives of the Ibogaine parent molecule, like noribogaine and some of the other ones, that could be better clinical candidates that would get through FDA clearance. So I think a comprehensive Ibogaine research study, clinical trial, that would look at the right metabolites, figure out the right balance would be great. But I think it's a really important critical molecule."
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 11436.68,
+   "end": 11453.677,
+   "text": "Is there a periodical that you would suggest to the general public that may be watching this hearing today to educate them that would be a good place for them to start? Because the idea that these drugs could save our kids from this horrific epidemic is, I think, incredible. And I can't believe that Congress isn't moving quicker on this."
+  },
+  {
+   "speaker": "DR. DASGUPTA",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 11454.618,
+   "end": 11475.422,
+   "text": "The Shaman's Drum is a periodical that I know has covered, done like entire issues on Ibogaine going back to Gabon where it is a sacred ritual, part of coming of age, all the way through to the potential for treating addiction. So I think that's one of the periodicals. There's probably others you have in mind, but I just, I see a lot of stuff."
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 11476.302,
+   "end": 11482.644,
+   "text": "Open invitation to her office anytime you want to visit. I really appreciate your time. Thank you so much. With that, Chair, I yield my time."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 11483.204,
+   "end": 11545.952,
+   "text": "Chairman yields back. I don't see any further witnesses. I ask unanimous consent to insert in the record the documents included on the staff hearing documents list. And did that include the last bunch that we got as well? Did you all have a chance to look at that? We're good? All right. I would like to thank all of our witnesses for being here. Members are going to have additional questions for you, I assure you. I remind members that they have 10 business days to submit questions for the record, and I ask the witnesses to respond to the questions promptly. Members should submit their questions by the close of business on Thursday, April 9th. We've had a lot of discussion here today, and this is why these hearings are great, because there are a lot of bills that People are now talking about, is there a way that we can refine those bills to make them better? And that's what a hearing is all about. I appreciate you all's time."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 11545.972,
+   "end": 11548.897,
+   "text": "And without objection, subcommittee is adjourned."
+  }
+ ]
+}

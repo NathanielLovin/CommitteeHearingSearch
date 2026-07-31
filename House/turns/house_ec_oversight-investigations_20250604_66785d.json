@@ -1,0 +1,1853 @@
+{
+ "key": "house_ec_oversight-investigations_20250604_66785d",
+ "title": "Oversight and Investigations Subcommittee: \"Stopping Illegal Robocalls and Robotexts: Progress, Challenges, and Next Steps\"",
+ "chamber": "house",
+ "committee": "energycommerce/oversight-investigations",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 22,
+ "n_turns": 194,
+ "n_speakers": 18,
+ "unknown_word_share": 0.075,
+ "roster": {
+  "people": [
+   {
+    "name": "Gary Palmer",
+    "label": "REP. PALMER",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Oversight and Investigations",
+    "affiliation": "R-AL",
+    "evidence": "I will begin to recognize myself for five minutes... The chair now recognizes the ranking member of the subcommittee, Ms. Clark' / 'I want to thank Chairman Palmer for convening this hearing"
+   },
+   {
+    "name": "Yvette Clarke",
+    "label": "REP. CLARKE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Oversight and Investigations",
+    "affiliation": "D-NY",
+    "evidence": "The chair now recognizes the ranking member of the subcommittee, Ms. Clark, for five minutes for her question."
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "REP. GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "R-KY",
+    "evidence": "Next is Chairman of the Full Committee, Mr. Guthrie.' / 'if I'm sitting in Bowling Green, Kentucky"
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "D-NJ",
+    "evidence": "So, thank you for the question, Ranking Member Pallone."
+   },
+   {
+    "name": "Diana DeGette",
+    "label": "REP. DEGETTE",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-CO",
+    "evidence": "Next up is the gentlelady from Colorado, Mrs. DeGette."
+   },
+   {
+    "name": "Morgan Griffith",
+    "label": "REP. GRIFFITH",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-VA",
+    "evidence": "Next up is my good friend, Mr. Griffith from Virginia."
+   },
+   {
+    "name": "Lori Trahan",
+    "label": "REP. TRAHAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-MA",
+    "evidence": "Next up is Mrs. Trahan.' / 'Massachusetts residents received over 43 million robo calls"
+   },
+   {
+    "name": "John Joyce",
+    "label": "REP. JOYCE",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-PA",
+    "evidence": "Next up is the gentleman from Pennsylvania, Dr. Joyce."
+   },
+   {
+    "name": "Paul Tonko",
+    "label": "REP. TONKO",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-NY",
+    "evidence": "Next up is Mr. Tomko."
+   },
+   {
+    "name": "Kevin Mullin",
+    "label": "REP. MULLIN",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-CA",
+    "evidence": "Next up is Mr. Mullen for five minutes.' / 'I want to recognize former Congresswoman Anna Eshoo, who represents a district neighboring mine."
+   },
+   {
+    "name": "August Pfluger",
+    "label": "REP. PFLUGER",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-TX",
+    "evidence": "Next up is a gentleman from Texas, Mr. Fluger."
+   },
+   {
+    "name": "Rick Allen",
+    "label": "REP. ALLEN",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-GA",
+    "evidence": "Next up is Mr. Allen for five minutes, please."
+   },
+   {
+    "name": "Michael Rulli",
+    "label": "REP. RULLI",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-OH",
+    "evidence": "Next up, the gentleman from the great state of Ohio, Mr. Ruhle, for five minutes."
+   },
+   {
+    "name": "Randy Weber",
+    "label": "REP. WEBER",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-TX",
+    "evidence": "Next up is the gentleman from Texas for five minutes. Mr. Weber."
+   },
+   {
+    "name": "Josh Bercu",
+    "label": "MR. BERCU",
+    "role": "witness",
+    "title": "Executive Director, Industry Traceback Group",
+    "affiliation": "USTelecom \u2013 The Broadband Association",
+    "evidence": "Mr. Berkew, the Broadband Association's Industry Traceback Group conducted more than 3,600 tracebacks' / 'As Josh said"
+   },
+   {
+    "name": "Sarah Leggin",
+    "label": "MS. LEGGIN",
+    "role": "witness",
+    "title": "Regulatory affairs official",
+    "affiliation": "CTIA",
+    "evidence": "Ms. Ligon, can you tell us how CTIA's Secure Medicine Initiative works to trace back Robotext"
+   },
+   {
+    "name": "Ben Winters",
+    "label": "MR. WINTERS",
+    "role": "witness",
+    "title": "Consumer protection advocate",
+    "affiliation": "Consumer Federation of America",
+    "evidence": "Mr. Winters, how does an unstable and depleted FCC and FTC workforce impact the role both agencies play"
+   },
+   {
+    "name": "Waguespack",
+    "label": "MR. WAGUESPACK",
+    "role": "witness",
+    "title": "Business association representative",
+    "affiliation": "Business/legal reform organization",
+    "evidence": "Mr. Inouye, I hope I get your name right, Wagish back?' \u2013 'Pretty good, yeah.' / 'Mr. Weisbeck, in your testimony, you were talking about how the private right of action has been abused."
+   }
+  ],
+  "presiding": "REP. PALMER",
+  "notes": "The transcript begins mid-hearing (after opening statements). Chairman Palmer presides for the first two rounds of questioning; from roughly minute 11 onward an unidentified member holds the gavel ('Thank you, Mrs. Clark. Next is Chairman of the Full Committee, Mr. Guthrie'), asks questions of Ms. Leggin, recognizes the remaining members, and adjourns \u2014 this presiding member is never named in the audio and is therefore not listed. Two other members who questioned witnesses are also never named: one female member speaking after Dr. Joyce (thanking 'our chairman, Palmer, and ranking member Clark', focused on the DOJ Consumer Protection Branch and CFPB) and one female member speaking after Mr. Tonko (asking about intermediary providers and the robocall mitigation database). Witness surnames are garbled by ASR: 'Berkew/Berku/Burke' = Bercu; 'Ligon/Legan/Leggin' = Leggin; 'Weisbeck/Wagishback/Watkinsbach' is rendered here as Waguespack based on pronunciation, but the spelling is uncertain. Ranking member's name is transcribed 'Clark' but is Rep. Yvette Clarke."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "MR. WINTERS",
+    "confidence": "high",
+    "evidence": "Consumer advocate witness: closes an opening statement ('Thanks again for the opportunity to testify'), discusses FTC/FCC/CFPB resources, robocall mitigation database, Do Not Disturb Act \u2014 matches the questions directed to 'Mr. Winters' about FCC/FTC workforce."
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "REP. PALMER",
+    "confidence": "high",
+    "evidence": "Chair's first-round questioning: 'I thank you all for your testimony... I will begin to recognize myself for five minutes,' then questions to Mr. Bercu, Mr. Waguespack, Ms. Leggin."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "MR. BERCU",
+    "confidence": "high",
+    "evidence": "Speaks for the traceback effort ('what we've seen through our tracebacks'), refers to 'Ms. Legan mentioned earlier' and 'Mr. Winters was talking about', answers the chair's traceback/foreign-origination question."
+   },
+   {
+    "cluster": "SPEAKER_20",
+    "speaker": "MS. LEGGIN",
+    "confidence": "high",
+    "evidence": "Answers about 'CTIA's Secure Messaging Initiative', speaks for 'the wireless industry', references 'Like Josh's members' (Josh Bercu) \u2014 the CTIA witness."
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "MR. WAGUESPACK",
+    "confidence": "high",
+    "evidence": "Witness arguing the TCPA private right of action has spawned a 'cottage industry' of plaintiff firms, cites HIPAA caps \u2014 matches questions to 'Mr. Weisbeck/Wagesbach' about abuse of the private right of action."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. CLARKE",
+    "confidence": "high",
+    "evidence": "Ranking member block: 'Thank you, Mr. Chairman', criticizes firings at FTC/FCC, and asks unanimous consent for Rep. Sorensen's letter 'sent to the chair and myself' \u2014 a ranking member prerogative; speaks right before the chair recognizes Guthrie."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. PALMER",
+    "confidence": "high",
+    "evidence": "Presiding chair duties: 'Thank you, Mrs. Clark. Next is Chairman of the Full Committee, Mr. Guthrie,' and the gavel-out 'Without objection, the subcommittee is adjourned'; also takes a second round ('I'm up next')."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. GUTHRIE",
+    "confidence": "high",
+    "evidence": "Speaks immediately after being recognized as full committee chairman and says 'if I'm sitting in Bowling Green, Kentucky'; notes going between two hearings."
+   },
+   {
+    "cluster": "UNASSIGNED",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Single fragment 'Try that again?' \u2014 likely a mic-check aside; no identifying content."
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "'the TRACED Act, which I authored in 2019' and 'last year, I introduced... the Do Not Disturb Act' \u2014 both Pallone's bills; addresses 'Mr. Chairman' as a senior Democrat."
+   },
+   {
+    "cluster": "SPEAKER_19",
+    "speaker": "REP. DEGETTE",
+    "confidence": "medium",
+    "evidence": "Democratic member speaking in the DeGette slot; discusses the AI conference she attended with colleagues and the 10-year state AI moratorium in reconciliation; later referenced by another member as 'my colleague Representative De[Gette]'."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "REP. GRIFFITH",
+    "confidence": "medium",
+    "evidence": "Republican member in the Griffith slot who calls himself 'a recovering attorney', dislikes the 'strike suit industry', and talks about constituents at street festivals and Medicare scam calls."
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "REP. TRAHAN",
+    "confidence": "high",
+    "evidence": "'Massachusetts residents received over 43 million robo calls in the month of May alone.'"
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. JOYCE",
+    "confidence": "high",
+    "evidence": "'When I return to my district, Pennsylvania's 13th Congressional District' \u2014 Dr. Joyce's district."
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Member statement thanking 'our chairman, Palmer, and ranking member Clark', then yields back after going over time; no district, state, or name cue to match a roster label."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. TONKO",
+    "confidence": "low",
+    "evidence": "Democratic member in the slot the roster places after Joyce and before Mullin; focuses on older Americans, AARP fraud losses, and refers back to 'my colleague Representative De[Gette]' \u2014 inferred from order and topic only."
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Extended Q&A with Mr. Winters about VoIP routing, intermediary providers and the $100 FCC re-listing fee; wants 'folks back home' to understand \u2014 no state, district, or naming cue."
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "REP. MULLIN",
+    "confidence": "high",
+    "evidence": "'I want to recognize former Congresswoman Anna Eshoo, who represents a district neighboring mine.'"
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. PFLUGER",
+    "confidence": "low",
+    "evidence": "Republican member in the Pfluger slot (after Mullin, before Allen/Rulli/Weber) discussing physicians and hospitals in 'my district' receiving ~20 spam calls a day; identification rests on speaking order."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. ALLEN",
+    "confidence": "low",
+    "evidence": "'I want to thank Chairman Palmer for convening this hearing'; Republican member asking about the FCC's two-year non-IP timeline, rural non-IP networks, and branded calling, in the slot between Pfluger and Rulli."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "REP. RULLI",
+    "confidence": "medium",
+    "evidence": "Republican member in the Rulli slot: 'Thank you, Chairman... constituents... over 60... I used to listen to a lot of talk radio in the 80s and the 90s', then yields time back to the chair."
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "REP. WEBER",
+    "confidence": "high",
+    "evidence": "'Thank you, Mr. Chairman. I'm coming to you. I had to be at another hearing... I apologize if this is redundant' \u2014 the cluster also captures the chair's leaked recognition 'Mr. Weber'; Texas member questioning on robotexts and foreign-originated calls."
+   }
+  ],
+  "notes": "SPEAKER_12 and SPEAKER_09 are both Chairman Palmer: SPEAKER_12 is his self-recognized first-round questioning and SPEAKER_09 is his short presiding turns (recognizing members, adjourning) plus a second question round ('I'm up next'); diarization appears to have split him by mic/turn length. Small chair lines leaked into member clusters: SPEAKER_05 contains 'Next up is the gentleman from Texas for five minutes' and SPEAKER_18 contains 'Mr. Weber' \u2014 both are Palmer's recognitions, not those members. Three clusters (SPEAKER_16, SPEAKER_03, SPEAKER_17) fall in the single roster slot between Joyce and Mullin; only one can be Rep. Tonko, so I named the most plausible (SPEAKER_03) with low confidence and left the other two UNKNOWN \u2014 they are likely subcommittee members not included in the roster."
+ },
+ "turns": [
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 0.362,
+   "end": 24.636,
+   "text": "or establish appropriate liability, we should welcome it, embracing the critical roles of states not only to protect consumers, but be the laboratory of democracy. Right now, the FTC, FCC, and CFPB risk being cops off of their beat, and Congress must empower them, resource them, and restore them in order to aggressively protect consumers. The American people deserve nothing less. Thanks again for the opportunity to testify, and I'm happy to answer any questions you might have."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 26.45,
+   "end": 48.598,
+   "text": "I thank you all for your testimony. We will now move on to questioning. I will begin to recognize myself for five minutes. Mr. Berkew, the Broadband Association's Industry Traceback Group conducted more than 3,600 tracebacks of suspected unlawful robocalls in 2024. Generally speaking, what percentage of unlawful robocalls are foreign originated?"
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 51.23,
+   "end": 88.084,
+   "text": "Thank you for the question. So I don't have an exact number on how many came from foreign countries or foreign entities, but we do know that a lot of the fraud does come from abroad. Illegal telemarketing, we see that sometimes originate at home, sometimes abroad, but a lot of the fraud does originate overseas. And one of the things we've been seeing a lot lately is because so much of enforcement and regulation was focused on who brought the illegal call into the country, What we're now seeing is some of the bad actors spinning out U.S.-based LLCs so that we're tracing it to a U.S. entity that probably has no people in the United States at all."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 89.544,
+   "end": 105.45,
+   "text": "Dealing with the foreign actors, though, creates some tremendous challenges because we can't charge them with a crime right now unless they're operating in country. Is there any recourse through civil action? I mean, what recourse do you have to deal with foreign actors? And be as brief as you can."
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 105.81,
+   "end": 126.583,
+   "text": "Yeah, I think we can do criminal action, and I think that needs to be a priority. The same people attacking us here are attacking other countries as well. I think there's a lot of opportunities for collaboration. And just to give you one anecdote, when the FBI did work several years ago with the Central Bureau of Intelligence in India to raid some of the call centers there, we saw IRS robocalls drop 80 percent overnight."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 127.19,
+   "end": 139.75,
+   "text": "Ms. Ligon, can you tell us how CTIA's Secure Medicine Initiative works to trace back Robotext and how effective has this been to stop illegal and unwanted Robotext?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 140.296,
+   "end": 198.415,
+   "text": "Thank you for the question. CTIA's Secure Messaging Initiative was launched to convene the messaging ecosystem and the various players that have a role there in protecting consumers so that we can facilitate information sharing among the industry stakeholders to complement their existing industry tools to better fight the bad actors, and then to share that information with law enforcement partners at the FCC, FTC, DOJ, and the 50-State Attorney General Enforcement Task Force. To date, we've done over 172,000 Robotechs as part of those information packages that we share with law enforcement, and we've done over a dozen of those packages that focus on scams that you all have seen, including government or bank impersonation, package delivery. and AI-enhanced scams as well. We continue to focus on the areas where we're hearing that scams are happening for consumers so that we give that information to law enforcement so they can prioritize their efforts to go after the bad actors and stop the traffic at the source."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 198.715,
+   "end": 213.142,
+   "text": "Mr. Burke, I want to go back to you. How widely has the stir, shake, and call or ID authentication framework been implemented and what percentage of the providers still need to implement the framework?"
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 213.597,
+   "end": 229.567,
+   "text": "So under FCC rules, it's implemented on the IP portions of providers' networks. And we've seen a shift in practice because of it, especially the high-volume illegal telemarkers. One of the things, I think, because of stir-shaking, it moved away from spoofing to actually getting real numbers, which stir-shaking doesn't directly address."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 230.848,
+   "end": 262.385,
+   "text": "OK. Mr. Weisbeck, in your testimony, you were talking about how the private right of action has been abused. And it's harmed by a legal and scam It's been abused instead of protecting people who have been harmed by scam robocalls. It's led to basically a cottage industry that's attacking legitimate companies. Can you talk a little bit about that?"
+  },
+  {
+   "speaker": "MR. WAGUESPACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 263.648,
+   "end": 307.495,
+   "text": "Thank you, Mr. Chairman. Well, in the statements from the opening statements from the panel, then obviously from the witnesses here, there seems to be a unified focus that these bad actors, a lot of times which are very hard to find, which are located overseas, those are the true ones driving a lot of this issue. The private right of action provisions within TCPA are not utilized to go after those bad actors. Instead, a cottage industry is developed to go after simply where there's opportunities to make money. And also the provisions of the PRA within TCPA are extremely broad compared to other federal statutes. There's no caps on recovery as you see in HIPAA, no State Harbor provision you see in COPPA, no cap on attorney fees as you see in other statutes. And so it's created a class action factory."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 307.803,
+   "end": 324.033,
+   "text": "as being exploited by just a handful of farms and a lot of... That's become a predatory use of the private right of action. I saw where one of the judgments was for 260 something million dollars. So how do we respond to that?"
+  },
+  {
+   "speaker": "MR. WAGUESPACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 324.574,
+   "end": 367.089,
+   "text": "I think we borrow from other statutes already in place at the federal level. You look to HIPAA to put a cap on the total recovery. They set that at 25,000. There's no cap here. It's up to $15,000 per occurrence under this statute, which absolutely drives those numbers up. And most of these suits, they're not trying to win in court. They're just trying to drive discovery to make it very expensive and drive settlement. And you're seeing it play out time and time again. In fact, there's one law firm. that has done over 155 cases over a three-year period on this front. They've developed a niche market. There's even one plaintiff who has done almost 125 himself on this issue. So you have a handful of folks exploiting this system. That's not helping the consumers that desperately need some of the help from these scam robocalls."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 368.429,
+   "end": 373.593,
+   "text": "Thank you. The chair now recognizes the ranking member of the subcommittee, Ms. Clark, for five minutes for her question."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 373.853,
+   "end": 404.142,
+   "text": "Thank you, Mr. Chairman. Unwanted calls continue to be the top consumer complaint received. by the FCC, the Federal Communications Commission. In 2024, Americans received over 52 billion robocalls and 49% of those robocalls were scams or from telemarketers. Mr. Berku, how has the robocall and robotech threat landscape changed since the implementation of the TRACED Act and Stir and Shake-In?"
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 404.77,
+   "end": 434.073,
+   "text": "So I think we've made a lot of progress, but as you're recognizing, there's work left to do. We have seen complaints. They're still too high, but they've dropped pretty dramatically from the highs from several years ago. We've seen some of the bad actors, instead of for scam robocalls, there's some day they're about 50% of what they once were for scam robocalls. But we've seen the scammers move from mass robocalls to more targeted, more sophisticated attacks where they know exactly who they're calling. So that's a little bit of how this has changed over time."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 435.504,
+   "end": 516.235,
+   "text": "Thank you, so we still have more to do. With the work left undone in the fight against phone scams, it baffles me that the Trump administration is undermining the government institutions that combat them. In March, President Trump attempted to illegally remove Senate confirmed commissioners from the Federal Trade Commission, an independent agency with the explicit mission to protect the public, from unfair and deceptive business practices like unlawful telemarketing and robocalls. And in April, in accordance with the Trump administration instruction, the Department of Justice announced plans to dissolve its consumer protection branch, which tries cases targeting large-scale scams against seniors, AI, and cyber crimes against consumers, and illegal telemarketing. This just makes no sense. The Consumer Financial Protection Bureau, FCC, FTC, and the Department of Justice have all been hit by early retirements, terminations, and deferred resignations, and they are all agencies that combat the robocall problem we are gathered to discuss today. Mr. Winters, how does an unstable and depleted FCC and FTC workforce impact the role both agencies play in addressing the robocall scams?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 516.777,
+   "end": 545.259,
+   "text": "Thanks for the question. I mean, these under-resourced consumer protection agencies is just a big win for scammers, right? Less cops on the beat mean less consequences, and they can sort of act with impunity. And so what we need to be doing, and I think was reflected in all of our testimony today, is that we need more enforcement, more resources, and more proactive behavior. And everything from firing commissioners to budget cuts goes exactly against that."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 546.038,
+   "end": 592.335,
+   "text": "Thank you. Last week, President Trump released a detailed fiscal year 2026 funding proposal. If enacted, this proposal would make permanent and add to the number of fired federal employees, including 74 at the FCC, 83 at the FTC, and 32 of which are identified as consumer protection roles. The proposal also cuts 42 million from the FTC and more than 18 million of which would go directly toward protecting consumers. Mr. Winters, what would happen to the robocall fighting infrastructure if the federal government pulled back from its role, whether it be from a lack of manpower, funds, or general disinterest in holding scammers accountable?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 593.315,
+   "end": 595.596,
+   "text": "In the interest of time, I'll be simple in that it will get worse."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 596.536,
+   "end": 609.802,
+   "text": "And what do the government actions we have discussed today tell the scammers and fraudsters who conduct robocalls and texts about the priorities of the U.S. government? Do you think actions like these make robocalls more likely to occur in the future?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 610.842,
+   "end": 632.892,
+   "text": "Yeah, I mean, I think it incentivizes bad behavior. It makes people feel like we are absolutely not going to be able to, we're not going to get enforcement action against us. It's going to be hard to track. It's hard to track when you have a full court press against it, and we've seen that for years. But if we're pulling back, then that's even, you know, an unimaginable harm for American consumers."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 633.889,
+   "end": 654.839,
+   "text": "Well, Mr. Chairman, in their written testimony, several of today's witnesses said Congress must increase support for and prioritize enforcement actions if we truly want to stop bad actors. The experts are calling for more funding and enforcement, not less. And I ask my colleagues across the aisle to listen to them. With that, I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 657.6,
+   "end": 661.862,
+   "text": "Thank you, Mrs. Clark. Next is Chairman of the Full Committee, Mr. Guthrie."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 662.317,
+   "end": 698.184,
+   "text": "Thank you. I thank all the witnesses for being here. I appreciate y'all being here this morning. And so, Mr. Berku, in July of 2020, the FCC first selected U.S. Telecom, the Broadband Association's Industry Traceback Group. as the single registered consortium to conduct private-led traceback efforts and has redesigned US Telecom's ITG each year since. So could you kind of explain, I know I'm going between two hearings, so if you're repetitive, it helps me to repeat anyway. So how does traceback work, and how has the US Telecom ITG helped the FCC with its efforts to fight illegal robocalls?"
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 698.744,
+   "end": 740.321,
+   "text": "Yeah, absolutely. So traceback helped solve for one of the problems, which was when a call's spoofed, And we don't know where it's coming from the carrier doesn't know exactly where it came from stir-shaking helps with that But but trace back goes even farther and we go hop by hop in a semi-automated system through a portal and we find out exactly where it's coming from and in fact in our trace backs have identified to over 2,000 providers from 75 different countries So we'll trace it all over the world till we can find out who's making the calls and actually disrupt it there. Our data has been used for virtually every robocall enforcement by the FCC, by the FTC, by the state AGs, so it's been a very successful partnership with the industry and government."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 740.341,
+   "end": 758.951,
+   "text": "Well, shouldn't the technology be in place, let's say, if I'm sitting in Bowling Green, Kentucky, and a phone call's coming from Nigeria that's not data in my cell phone or anything like that, should that I mean, there's technology that can block that from coming. I mean, you have to sign up for it, I gather, but there's technology that keeps that from coming to your phone, doesn't it?"
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 760.255,
+   "end": 783.006,
+   "text": "The challenge is that there's not perfect information at the carrier side about where that call is coming from. Stir-Shaken helps with that. I'm optimistic that a recent rule clarification the FCC did last year that will continue to advance Stir-Shaken and the impact there. But that's the challenge. And so there's definitely tools to achieve that. But the carriers don't have perfect information. I know that call is coming from Nigeria."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 783.026,
+   "end": 800.349,
+   "text": "My understanding is that when a lot of these robocalls happen, they're not Like, I'm calling Neil Dunn in Florida and faking him out or something. I'm like, I'm a criminal in Bowling Green calling Neil Dunn in Florida. It's usually spam is just thousands of calls instantaneously going out. Can carriers not determine that and block those calls?"
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 800.469,
+   "end": 832.849,
+   "text": "So that type, it still happens, but that's at a fraction of what it once was, thanks to enforcement, thanks to the TRACE Act, thanks to stir-shaking. Those types of calls are down, depending on the day you look, about 50%. Where we've seen fraud calls, a lot of the robocalls that people still hate, A lot of those are illegal telemarketing. That's the majority of the robocalls people get where it's telemarketing that no one consented to and they're violating the TCPA. But what we're seeing with the scams are the scams are getting more sophisticated, more targeted where they are targeting individuals."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 833.169,
+   "end": 841.335,
+   "text": "Okay. So, Ms. Legan, could you talk about how the CTIA is trying to fight, help fight these spam calls and robocalls?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 842.316,
+   "end": 847.183,
+   "text": "Sure thing. Thank you for the question. As Josh said, the- I think you probably need your mic."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 847.764,
+   "end": 848.225,
+   "text": "There you go."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 848.826,
+   "end": 849.246,
+   "text": "Try that again?"
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 849.367,
+   "end": 853.933,
+   "text": "Yeah, perfect. It was on?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 854.013,
+   "end": 854.534,
+   "text": "Is it on now?"
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 854.574,
+   "end": 856.297,
+   "text": "Maybe just closer to it. Yeah, closer to it."
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 856.818,
+   "end": 917.126,
+   "text": "Sorry. I can't see if it's on or not. Thank you for the question. Like Josh's members, the wireless industry are dedicated to protecting consumers from illegal and unwanted robocalls. We helped lead the way in developing the stir-shaken framework, and we supported this Committee's efforts through the TRACED Act to promote the deployment of that, and it's now working well as a call authentication tool. to help protect consumers from spoofed calls. It's just one tool in the toolbox, though, so especially over the last few years, we've been developing lots of different call blocking, labeling, filtering tools to complement stir-shake-in as part of a multi-pronged approach to protect consumers from robocalls. At CTIA, we're developing the next generation of call authentication, which is branded calling, or CTIA's BCID, or branded calling ID, which gives consumers even more information about who's calling and why. to help empower consumers about whether to answer the phone again, as well as protecting them by providing consumer resources to educate them about which calls to ignore so that we're kind of coming at it from all fronts."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 917.387,
+   "end": 940.915,
+   "text": "I assume that could be a competitive thing between providers to say, hey, if you use our service, we can help you block your robocalls. I assume that would be. How about increasing fines for legal robocalls? Would such a change affect the legitimate businesses, and how can we improve collection of existing fines or overall? enforcement."
+  },
+  {
+   "speaker": "MR. WAGUESPACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 942.015,
+   "end": 996.568,
+   "text": "You know obviously FCC and FTC I think have done a really great job working with industry partners to develop with new trace back and other initiatives to identify those so we definitely encourage strong enforcement and add that DOJ should also go after these bad actors any way we can. We think going through those channels as compared to unleashing a small niche cadre of plaintiff firms to go after quite frankly credible businesses just because they can't find the bad actors it's been the wrong some minor approach within t c p a so it's that private right of action that truly we think uh... is a disincentive to businesses to reach out to develop those partnerships with the consumers but frankly most their consumers want okay thank you on my time to expire now you're back preciate you'll be here thanks thank you mister chairman uh... next up is the ranking member of the full committee mister point thank you so much and look at i think we all know we have to do more to stop these dangerous and unwanted calls in texas continue to bombard americans"
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 996.995,
+   "end": 1049.715,
+   "text": "I mean, I get so many myself every day, and they're not just harassment. They're causing real harms. The phone scams alone defrauded Americans of $25 billion in 2023. Now, the TRACED Act, which I authored in 2019, required the implementation of the STIR-Shaken Call Authentication Technology to help verify the legitimacy of calls. So I want to ask Mr. Berkew, you run the Industry Traceback Group, which traces calls to their origin as required by the TRACED Act on behalf of the communications industry. In your testimony, you discuss how industry is utilizing this framework to fight the problem of robocalls and to protect consumers from scam artists. What more can industry do to protect consumers from unwanted and dangerous robocalls and robo-techs? I'm going to ask you a question and then Mr. Winters, so a couple of minutes."
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1051.387,
+   "end": 1087.559,
+   "text": "So, thank you for the question, Ranking Member Pallone. I think the industry, we do have blocking and labeling deployed, we do have stir-shaking is deployed, I think there's a lot of work there, but I think what our experience shows is that when we're dealing with, whether it's the illegal telemarkers, whether it's the criminal fraudsters abroad, they don't stop because it gets a little bit harder, this is their business, so they keep trying to find new paths. So, I think what we see, With traceback, we are tracing them back. We've adapted to tracing back the targeted scam calls, working closely with the financial sector, other sectors as well. I think that's more of the work to be done, complemented by very aggressive enforcement against the actual bad actors."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1088.279,
+   "end": 1154.118,
+   "text": "Thank you. So in March, President Trump illegally, in my opinion, fired the two Democratic FTC commissioners, meaning that their crucial voices are missing from any discussion at FTC of how to better protect consumers from robocalls and robo-techs. And they have my full support in their ongoing lawsuit to be rightfully restored at the FTC. And I think that's the very first step that needs to be taken. But just last year, I introduced and I mentioned also the Do Not Disturb Act, a comprehensive piece of legislation that aims to build on the success of the TRACED Act. And it would ensure that scam artists using illegal robocalls or Robitax can't explain, can't exploit new loopholes as new technology makes it even easier for fraudsters to steal from Americans. So Mr. Winters, I have two questions. You've got two minutes. Do you agree there's a need for legislation to provide update to current laws like last year's Do Not Disturb Act? And do the FTC and FCC need more authority from Congress to fight text message scams? Is it just money and enforcement, or do they actually need more authority, if you will?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1154.879,
+   "end": 1241.393,
+   "text": "Thank you. Yeah, so on that first question, I think there's a lot more that Congress can do, and there's more that they need to do. And so whether that is some of the provisions in the Do Not Disturb Act, like codifying the rule about AI disclosures and increasing penalties for AI-generated scam calls, there is a lot more that can be done by Congress, including giving more resources to not just FCC, but to state attorneys general who are leading the forefront of a lot of this work. and increasing collaboration. But do they need more authority, though? They do need more authority. One thing in particular is that they're not able to directly collect fines. They have to refer fine collection to the Department of Justice. And so they have to rely on another overworked agency to collect fines. And we see a lot of times, although there are big headlines and numbers of fines, the FCC might not actually be able to resolve and get a lot of that money back. So that's one thing that needs to be done in terms of authority, and they also need the authority to put more automatic suspension and provisions in the robocall mitigation database so that when there are repeat bad actors, they are automatically taken out. They can't just stay in the robocall mitigation database. There is not enough sort of continued standards and continued enforcement using that."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1242.847,
+   "end": 1281.367,
+   "text": "and mister chairman as you can see i think there's a question more more authority that's needed for the agencies uh... but i'll repeat what i said earlier which is they also need more resources and staff and cutting back on staff and firing you know some of the commissioners is certainly not the way to go if you really want to try to improve the situation with robocalls. And so, you know, I would not only ask that we try to move towards more authority to fight these scams, but also, you know, provide the resources, not cut the resources, not cut the staff. And with that, I'll yield back. Thank you, Mr. Palan."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1284.285,
+   "end": 1303.478,
+   "text": "I'm up next, so welcome, everybody. I'm glad you're able to join us. Ms. Lagan, I will direct my questions to you this morning. According to the FCC, text message scams have increased 500-fold in recent years. How have scams become more sophisticated over the years?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 1304.742,
+   "end": 1361.529,
+   "text": "Thanks for the question. CTIA and our members are dedicated to protecting consumers from scam and spam text messages while also making sure that legitimate ones go through because we know that consumers open and read and trust their text messages as one of the most preferred platforms for communications today. Over the years, we have seen bad actors increasingly target text messaging because they know that consumers open and read those texts. So as bad actors have evolved and enhanced their tactics, we've evolved and enhanced our defenses as well. So over the years, we've enhanced our blocking, filtering tools by enhancing them with machine learning and AI. We've launched the Secure Messaging Initiative, which is our work to partner with law enforcement to give them actionable information about bad actors so that they can go and take traffic off at the source. And those are working to help the FCC, the FTC, DOJ, and the Attorney General Enforcement Task Force in giving them information they can go after bad actors with."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1361.949,
+   "end": 1370.715,
+   "text": "Okay. Thank you very much. You also answered my follow-up. Are mobile carriers and other industry players doing enough to address the growth and scam in illegal robot attacks?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 1371.809,
+   "end": 1403.622,
+   "text": "Our industry is really dedicated to this issue. As just one metric, we've blocked over 55 billion techs last year, while also making sure that the legitimate ones go through and supporting over 2 trillion legitimate techs. So it really is always a balance, but we've dedicated a lot of different resources to enhancing our protections against bad actors. In terms of more things we can do, again, we welcome help from Congress in prioritizing resources towards enforcement. so that the agencies we work with can take on more of those cases, do more investigations, and go after the bad actors to stop that traffic at the source."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1404.083,
+   "end": 1419.478,
+   "text": "All right, thank you. How well are mobile carriers engaging with states and other entities for information sharing and enforcement? For example, with the scam tool text, did mobile carriers pause delivery and contact state toll authorities to verify the legitimacy of the numbers?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 1420.564,
+   "end": 1448.535,
+   "text": "Our members were focused on the toll road scams, as well as the other versions of that, as part of our work to protect consumers from all those types of scams that impersonate legitimate businesses. The wireless carriers, as well as other partners in the messaging ecosystem, including providers of other types of messaging apps that were targeted by that type of scam, including over-the-top, online-based and app-based messaging, all were working together to share information with law enforcement to help them find the bad actors responsible and take them off the field."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1448.874,
+   "end": 1460.938,
+   "text": "Okay, thank you. How can we get mobile carriers to better engage and pull their weight to stop the flood of robotechs at the same level as robocalls? At the same level they did for robocalls, I'm sorry."
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 1462.226,
+   "end": 1502.071,
+   "text": "The wireless industry and messaging ecosystem partners are really focused on this issue. For years we have been seeing bad actors really target the voice network because there were not blocking and other protections in place until the last few years. In text messaging we've actually had the ability to block and to filter and to employ upfront vetting and verification for decades. And so for a long time, the messaging platform was really protected from bad actors. Of course, bad actors are getting more sophisticated and, over the last few years, targeting text messaging more. But this has been an area of focus and a priority for our members for years, and we continue to dedicate significant resources toward protecting consumers while maintaining trust in text messaging."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1502.431,
+   "end": 1509.292,
+   "text": "Okay. Thank you very much. I yield back my remaining time. Next up is the gentlelady from Colorado, Mrs. DeGette."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 1509.587,
+   "end": 1558.277,
+   "text": "Thank you so much. So I just got back along with many of our colleagues on this committee from a conference on artificial intelligence. And so I'd like to talk with you about that today because I think it's really being implemented in a disturbing way. by scammers to find new ways to deal with Americans. A lot of us have been hearing these chilling stories about how somebody gets called by somebody who they think is their child or their parent and asks for money, and the voice sounds eerily like their loved one. So Mr. Winters, I want to ask you, how has AI technology been used to create more sophisticated robocall and robotext scams that target consumers?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1558.93,
+   "end": 1622.479,
+   "text": "Thanks for the question. It's been in a lot of different ways, and so I'll categorize the two different types of AI systems in it. So one in text generation services, like sort of I mentioned in my opening statement, whether it's something like ChatGPT or Clod that you might have played around with, or one of the ones that even has less moderation, you can create a bunch of texts really quickly that have good grammar, and it seems like you don't have the bells going off in your head from them. So you can do that, you can have a list of people's names, target based off their location, other information you have, have it connect to a link of a wallet or a Zelle or something like that. So it's just a sort of scale and accuracy and plausibility thing. The other big category is the impersonation of people, whether that be through voice or video. And that's where you see the really harrowing stories of real-time fraud and deepfake stuff that have not only caused a lot of emotional harm, but have ruined people's lives. Yeah."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 1622.825,
+   "end": 1634.362,
+   "text": "Yeah, so this kind of goes without saying, but because of this degree of sophistication, even when you have an educated consumer, it becomes much more difficult to identify these scams."
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1635.032,
+   "end": 1665.197,
+   "text": "Absolutely. I mean, I think that one thing is it's really difficult and kind of an impossible proposition to have all American people be able to spot when something is AI in the moment and then not respond to the emotional sort of I'm your son and I'm in jail thing, even if you are able to flag that. And then not all AI generated anything will be a scam or a fraud. So it's complicated there because you don't necessarily want to teach that. They'll just get people paranoid. So it's really should be on the companies and on the force-made."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 1665.217,
+   "end": 1678.873,
+   "text": "So if we're not going to rely on the consumers by education, Ms. Leggin, what more can industry do to filter these messages and prevent them from ever getting to the victims?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 1680.213,
+   "end": 1711.103,
+   "text": "So as Mr. Winters said, it's a balanced approach to make sure that we're blocking the messages that we don't want consumers to receive and they don't want to receive, while also making sure that legitimate ones go through. That's right. So with AI enhanced scams, for example, There are aspects of that that we can also detect using AI by analyzing vaster quantities of data, by enhancing our existing tools and algorithms and frameworks, and then by complementing those with large fraud teams to help protect consumers from scams."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 1711.664,
+   "end": 1721.068,
+   "text": "And do you think that the federal agencies have the necessary authorities to fight against these scams, or can companies do it themselves? Do they have the authority to do it?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 1721.872,
+   "end": 1727.035,
+   "text": "We value our partnerships with all the law enforcement entities, including the FCC, FTC... Right."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 1727.075,
+   "end": 1729.136,
+   "text": "Do you think they have enough authority to do it?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 1729.577,
+   "end": 1729.917,
+   "text": "We think..."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 1729.937,
+   "end": 1730.977,
+   "text": "Yes or no, we'll work."
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 1731.658,
+   "end": 1737.701,
+   "text": "We think that the best authority, the best way for them to continue to help us is by prioritizing resources towards enforcement."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 1737.841,
+   "end": 1745.426,
+   "text": "Resources. So that means Congress and the administration have to adequately fund them, right? We continue to work with our partners... No, yes or no, we'll work."
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 1746.947,
+   "end": 1747.127,
+   "text": "Yes."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 1747.467,
+   "end": 1750.549,
+   "text": "Okay. Mr. Winter, do you think they have enough authorities?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1751.605,
+   "end": 1751.746,
+   "text": "No."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 1752.386,
+   "end": 1753.187,
+   "text": "And why is that?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1754.228,
+   "end": 1781.671,
+   "text": "I mean, if they did and they had the resources as well, I think we probably would not be here today. You know, they need an ability to, as I mentioned, follow up on the fines that they levy and actually collect those. They need sort of required transparency and basic moderation challenge obligations for AI companies. There are lots of things that just using something like Unfair Deceptive Practices authority are unequipped."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 1781.711,
+   "end": 1818.223,
+   "text": "Okay, thanks. We look forward to working with you to see what new authorities we want. I just have a little time left, so I want to ask you one more question. In the bill, the great big bill a couple of weeks ago that we're now learning all of the things that were included, one of the things that was included in the reconciliation package was a 10-year moratorium on state and local enforcement of their own AI bills. Does a 10-year moratorium on state AI bills prevent states from using evolving technologies to help fight this program? And do you think that's something Congress should look at, Mr. Winters?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1819.639,
+   "end": 1830.722,
+   "text": "So we vehemently oppose the moratorium provision. I don't think the moratorium as written would stop state agencies from using AI, but it would harm consumers without a doubt. Thank you."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 1830.862,
+   "end": 1831.342,
+   "text": "I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1832.922,
+   "end": 1836.523,
+   "text": "Thank you. Next up is my good friend, Mr. Griffith from Virginia."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 1837.203,
+   "end": 1861.008,
+   "text": "Let me start in a little bit different direction than I planned on going. Ms. Lagan, you were asked about adequate funding a minute ago, and I got the sense that while you were told to give a yes or no answer, you want to see the Federal Trade Commission and others to receive adequate funding, but it seemed to me that you were not trying to get into the debate as to what the definition of adequate funding is. Am I correct that I read your body language correctly that you didn't want to get into that debate, but you do want them to be adequately funded?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 1861.687,
+   "end": 1882.013,
+   "text": "That's right. It's up to each agency to allocate resources to their enforcement teams. But what we've said is, and what we're seeing with our work with our enforcement partners, is that sometimes the consumer fraud protection folks lack the personnel or resources they need to go after cases. So we welcome information collection or just a way to try to allocate the existing resources."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 1882.033,
+   "end": 1888.475,
+   "text": "But it's also true that AI may make this much more efficient. And so we're looking forward to that, too. Is that not correct?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 1888.977,
+   "end": 1890.038,
+   "text": "That's right."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 1890.959,
+   "end": 1958.201,
+   "text": "I got to move on to what I really was going to go after for you, you and Mr. Bear cue. The good news is, is that the the fraud while terrible is on the down, downward slope. And I hear from my constituents all the time about receiving robo calls. And a couple of years ago, it was all about the fraudulent stuff. And and they were they were concerned about that. But I will tell you in the last year, particularly in the last few months, The real concern has become Medicare, and particularly Medicare Advantage solicitors, calling up the folks in my district, and I have an older population, generally speaking, than most districts. And they're just driving them crazy with all these calls. And a 2023 survey estimated that 30% of Medicare Advantage eligible beneficiaries receive seven or more calls a week. I've got to tell you, Mr. Chairman and witnesses, I've had constituents who've told me if they only got seven a day, they'd be thrilled. That would be a down number. So what can we do, because this is a huge issue in my district, what can we do to make that situation better?"
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1959.663,
+   "end": 1969.192,
+   "text": "Yeah, I think that those calls, if they're robo calls, if they're telemarketing calls, if they may be in violation of the TCPA, they may be violation of the telemarketing sales rule."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 1969.212,
+   "end": 1979.062,
+   "text": "So how do we get them to use because I've asked, I've said to folks as I've been talking with them, well, you put yourself on the do not call list, and they say yes, but it doesn't seem to change anything. So how do we make that better?"
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1979.262,
+   "end": 2001.42,
+   "text": "I mean, so one of the things is, and we'd be happy to work with you, we've got to trace back those calls. We have to see who is ignoring the law, get that information, get that to the right enforcement authorities to go after them. And we've seen success with that, like the auto warranty campaign was the same. We worked very closely with the states and the FCC, and that went from the most prolific robocall campaign in America to basically zero right now. So that's the answer there."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 2001.98,
+   "end": 2051.378,
+   "text": "All right. Well, I'll be glad to work with you anyway, because when I start going to events and I started hearing this at A majority of the events I go to, whether it be a street festival or a meeting of folks, that tells me we've got a problem. Ms. Legan, I got the toll texts. Of course, I called my staff assistant and said, how come you haven't kept my account up to date? Not realizing I was on the road, and she said, it's a scam. Don't worry about it. But I've gotten a number of those things since then, and some others, and apparently somebody out there thinks I need a new job. And I click delete, or report as junk and delete. Does that do any good?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 2052.111,
+   "end": 2091.978,
+   "text": "It certainly does. That's one of the key tools that the wireless industry and our partners on the device side have made available for consumers to delete report junk. You can also forward your scam text to 7726, which spells spam. And both of those are key inputs for wireless providers and our messaging partners in making our algorithms and filtering and blocking more sophisticated and responsive to what we're hearing from consumers out there. like you and others in this room that have gotten those types of texts. In addition, we look at those types of scams and we develop evidence on them and refer them to our law enforcement partners for investigation through our secure messaging initiative as well, so that we're working to target the bad actors responsible."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 2093.639,
+   "end": 2098.042,
+   "text": "Alright, I appreciate that. Mr. Inouye, I hope I get your name right, Wagish back?"
+  },
+  {
+   "speaker": "MR. WAGUESPACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 2098.243,
+   "end": 2099.263,
+   "text": "Pretty good, yeah."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 2099.283,
+   "end": 2135.104,
+   "text": "Alright, that's not too bad. I don't know that I really have a question for you, but I'll just make a comment. As a recovering attorney, I hate the whole strike suit industry where they get a niche and they just go after things. I want people to be able to sue and they're legitimately harmed. And I just make the offer that if I can work with you in any way to try to make the law so that it lets the legitimate complaint go forward, but stops the strike suits where they're just trying to make it expensive and get a settlement. You talked about that earlier. Just let me know what I can do to be of assistance. I will try."
+  },
+  {
+   "speaker": "MR. WAGUESPACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 2135.384,
+   "end": 2140.048,
+   "text": "I appreciate that. That's the balance we're looking for. And the balance is found in other federal statutes all across the code."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2140.348,
+   "end": 2145.172,
+   "text": "All right. I appreciate you. You're back. Thank you, Mr. Griffiths. Next up is Mrs. Trahan."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 2146.105,
+   "end": 2204.479,
+   "text": "Thank You mr. Chairman Well, I'm glad to know that the frustration of unwanted robo calls is as universal in Congress as it is with our constituents according to one estimate Massachusetts residents received over 43 million robo calls in the month of May alone each of these unwanted calls waste the precious time of the people we represent and there are real risks that the caller on the other end is is a scammer looking to swindle them out of hundreds or even thousands of dollars. The scourge of robocalls and robotexts must end and yet the Trump administration does seem determined to cut enforcement agencies like the FCC and the FTC who fight for Americans every single day. Mr. Winters, can you just explain in brief the role that the FCC plays in combating robocalls and texts and how how this agency works with private sector partners to do that."
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2205.296,
+   "end": 2268.47,
+   "text": "Sure. Thanks for the question. Uh, the FCC has a lot of responsibility, uh, and a lot of, uh, a big, um, you know, thing to cover. But, um, one of the things they do is maintain and establish the Robocall mitigation database. Uh, they have enforcement and investigation teams for, uh, you know, reading consumer complaints, taking them in, analyzing it and trying to do enforcement when possible. And I think they also work with industry colleagues, who maybe I'll speak more to that, to try to ensure that they're doing as much as they can. But I think that already, and even when there was no cuts to staffing, it's really hard for them to actually make meaningful consequences for the repeat bad actors. Whether it's their inability to get the fines themselves, or just the fact that there is a relatively low standard for the Robocol mitigation database. There are all sorts of reasons why even if fully staffed, they don't quite have the right authorities or the right approach. And so to cut their staffing would make it even harder."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 2269.317,
+   "end": 2304.964,
+   "text": "Thank you. In February, President Trump signed the Executive Order 142-15, incorrectly named, ensuring accountability for all agencies. This EO strips the independence from many of our regulatory agencies, including the FCC. And the FCC is essential in the fight against illegal robocalls, making the actions of the Trump administration all the more concerning. Mr. Winters, again, what effects will there be in the fight against illegal robocalls and texts if the Trump administration undermines the independence of federal agencies like the FCC?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2305.865,
+   "end": 2359.435,
+   "text": "Thanks. Yeah, the independent nature of the FCC and the FTC both is essential for them to be able to focus on consumer protection and not go down political pursuits. I highlighted a little bit in my oral and wrote more about it in my written testimony, but particularly at the FCC, this relationship with the White House has taken priority and makes it so Chairman Carr is most of the time talking about DEI hiring practices at companies and threatening to pull licenses for airing interviews with Democratic candidates, for example, as well as just focusing on providing contracts for people like Elon Musk in getting spectrum lines. All of that focus is not on consumer protection, right? And one of the reasons why is because of that lack of independence where they can't focus on that because they're sort of focusing on the priorities of the president."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 2359.855,
+   "end": 2418.169,
+   "text": "Thank you. The FCC's budget justification lists cracking down on illegal robocalls as a performance indicator for the agency, which is a necessary priority. Unfortunately, the Trump administration has doubled down on its mission to hamstring the federal government's ability to hold robocall scammers accountable by proposing to eliminate 74 positions at the FCC in the fiscal year 2026 budget. The FCC, however, is not alone in fighting robocalls. Industry has in many instances implemented solutions and voluntarily adopted best practices. Yes, they can always do more, but as lawmakers, we should look to build upon their good work while identifying gaps where the federal government can add value. Ms. Legan, can you discuss the importance of public-private partnerships in combating robocalls and robotexts and suggest specific ways in which Congress can accelerate the efforts that industry has already taken?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 2419.285,
+   "end": 2457.068,
+   "text": "Thank you. Public-private partnerships are a key tool in helping us go after bad actors so that we're stopping robocalls and ribotexts at the source. CTIA's members participate in the U.S. telecom industry traceback group to help identify the bad actors behind illegal robocalls. And our members on the wireless side and then also throughout the messaging ecosystem participate in CTIA's Secure Messaging Initiative, which convenes the messaging ecosystem to share information among each other and with our law enforcement partners across the federal agencies and with the State Attorney General Enforcement Task Force so that they can take that information and go after the bad actors as well."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 2457.568,
+   "end": 2459.79,
+   "text": "Thank you. Thank you to all the witnesses. I appreciate it."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2461.894,
+   "end": 2464.955,
+   "text": "Thank you. Next up is the gentleman from Pennsylvania, Dr. Joyce."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2466.375,
+   "end": 2579.663,
+   "text": "Thank you, Chairman and Ranking Member, for holding today's hearing. And thank you for all of the witnesses who have agreed to testify today. When I return to my district, Pennsylvania's 13th Congressional District, I hear about the pervasive and unrelenting illegal robocalls and texts that my constituents are faced with. often on a daily basis. So many of my constituents are senior citizens. I sat down and did a senior citizen seminar twice in the district in the last month. And you hear recurrent themes. You hear the grandma, grandma, it's Mike. I'm in Mexico and I'm in jail. I need your help. I need it. It sounded just like Mike. I hear that repeatedly when I have these roundtable discussions with seniors. And it seems like the scammers are getting creative and finding actually new ways to trick us with incredible looking text messages and very convincing grandma and grandpa calls. Scammers have even learned how to incorporate AI into intimidating loved ones to convince them to turn over personal information. credit card numbers, bank numbers. Too many of my constituents are risking their retirement savings and subsequently they lose faith in the system that we have set in place to protect them. We need to do better. We need to both educate consumers and anticipate the next angle of attack that these scammers will take, particularly with the assistance of our partners in law enforcement and the DOJ. Mr. Berkew, your testimony mentioned a project piloted by the industry traceback group ITG in partnership with banks and carriers aimed at tackling fraud and consumer financial losses. Can you elaborate on the pilot goals and successes thus far, and is there collaboration with law enforcement?"
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2580.107,
+   "end": 2645.954,
+   "text": "Yeah, absolutely. I think some of the most promising work our industry is doing is partnering across sectors, because the fraudsters are hurting our collective customers, whether that's banks or the carriers and your constituents. So what we've been doing is working with banks to help them identify where their number has been spoofed in a few carriers. So working with the carriers, getting examples of calls that the carriers see from the bank's number, getting that back to the bank, and the bank can tell us, oh, those weren't us. And what we're doing with that is two things. We're able to trace that back, find out who made the calls, find out who was spoofing the number, get that information in the hands of law enforcement to take action with it, but also help the bank identify and look at those customers and say, oh, did any of these customers that got the fake call pertaining to be us have a suspicious transaction in helping to find that. And I think criminal enforcement has to be a key here because we know the scammers will use any tool available to them and they won't stop just because it gets a little harder, they keep evolving. And so the key is going after them and we stand ready to continue to support that."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2646.395,
+   "end": 2659.779,
+   "text": "And I agree, the scammers certainly have the ability to be incredibly crafty, devious and downright evil in this regard. Talk to me about how you interface with financial institutions to make them aware of these situations."
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2660.083,
+   "end": 2698.808,
+   "text": "So I think that's actually one of the promising things going on in across the industry is that we work directly with a lot of the financial institutions. We work with tech companies, others. Marriott was mentioned before we worked very closely with Marriott to trace the calls pertaining to be Marriott. So that's what we're doing, but there's broader conversations now about how the industries can even keep growing and continue to integrate. In my opening testimony, one thing I mentioned that I think Congress can do to help here is a safe harbor for that fraud information sharing, because I think there are questions about rules and risks when you do share information. So I think that's one way we can continue to lock those good partnerships."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2698.968,
+   "end": 2726.98,
+   "text": "And thank you. Thank you for being proactive in this. Mr. Wagesbach, Many of my constituents are in rural central Pennsylvania, where Internet connectivity is difficult and educational digital resources on illegal robocalls are inaccessible. How can federal agencies and industry partners coordinate efforts to better educate consumers specifically in rural areas with limited Internet access and those digital resources?"
+  },
+  {
+   "speaker": "MR. WAGUESPACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 2727.608,
+   "end": 2775.14,
+   "text": "Well, I think on leaning into what has been done since TCPA was first initiated, where you have private sector solutions going in and working with\u2014we've talked a lot about FCC and FTC, but also the local law enforcement and local financial institutions on the ground there, putting that initiative out there. Mr. Burke, you talked about some of the information sharing that are done with the banks to prevent the fraud. There's also a second level down that's a good example of the education program. Through the Bankers Association, they've armed about 2,000 banks out there to talk to their consumers. Here's a hit list of the things we will never ask you for. So if you get an email that has this, this, this, or this, ignore it. It's spam. Here's how you call us back. And so we can use the private sector, I think, to develop some of that messaging and make sure consumers can be informed of the decisions they need to be able to fight back on their own."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2775.992,
+   "end": 2781.141,
+   "text": "I thank all of the witnesses for presenting here today. Mr. Chairman, my time has expired and I yield back."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_16",
+   "confidence": "low",
+   "start": 2787.832,
+   "end": 3004.601,
+   "text": "And thanks to our chairman, Palmer, and ranking member Clark for convening this hearing today. Thank you to our witnesses for all of your testimony. I think it's been really helpful for all of us. And as we've heard throughout the morning, abusive robocalls and robotexts are not just nuisance, right? They're danger. And we need to do something about that. I appreciate the work that you are doing and also the issues that you've brought to our attention this morning and the conversation around what we can do about it. You know, I am concerned, as several of my colleagues have mentioned, that we're hearing consistently from you we need more enforcement, we need more coordination, we need adequate resourcing, and we need adequate staffing to be able to do some of the things we're doing in a complex and challenging environment where the technology is moving faster than Congress, faster than our agencies, and what we're seeing at the same time is that those resources both in terms of money and staff, are being cut from the administration as we speak. They are asking Congress to rescind additional funding. They're stopping funding. And so, you know, as several of my colleagues have noted, agencies like the FCC, the FTC, and the DOJ have actually utilized the law that we passed together, the work that we've done collaboratively to understand the problems and really conduct meaningful enforcement that has stopped scammers. And now it seems like the administration is taking the cops off the beat in this area and in many others. Mr. Winters, you noted in your testimony and you mentioned just earlier this morning that the Trump administration has taken steps to dissolve the DOJ's Consumer Protection Bureau. And I believe you just said the Consumer Protection branch of the DOJ. You just told us this morning that they had successfully prosecuted a case and stopped scammers who had I guess it was against the data brokers who sold the data of 30 million Americans. And that data winds up in the hands of criminals who use it in these scams and others. So I think it's really important that we understand that these agencies need to be fully funded and that shuttering something like the DOJ's consumer protection branch this expert-led enforcement agency really puts our communities at more risk. It's not something we should be doing. You also mentioned in your testimony that the CFPB, the Consumer Financial Protection Bureau and the work that it has done in this area, and the administration is also shuttering or attempting to shutter that agency that Congress created, and that has been really critical to protecting consumers. And that's what we're talking about in this hearing, protecting consumers, protecting American citizens from these scams. I think that what we're hearing this morning also calls on all of us on this committee to redouble our efforts. to do our work around creating comprehensive privacy laws that protect American consumers, because what I'm hearing from you and what we're seeing is that our data is being stolen, is being sold, is being used, and it's being used by these scammers. Can you take, with the time that we have, just can you talk a little bit more about cutting the DOJ's Consumer Protection Branch, as well as the CFPB, and what that would mean, Mr. Winters, in terms of protecting American consumers? In this larger context, if you want to talk, too, about just the effort to take away the and the funding for these agencies that are protecting consumers from robocalls and robo-techs that we're all clearly worried about and clearly concerned we want to address. How is this going to help or hurt us in that effort?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3005.241,
+   "end": 3091.738,
+   "text": "Yeah, absolutely, and thank you for the question. I mean, very simply, taking resources away from these agencies and in the case of the CFPB and this part of the DOJ completely trying to stop all of their work is absolutely not going to help in the fight against these harms. On the DOJ consumer protection case that I mentioned, yeah, that is a data broker that sold a list of over 30 million elderly Americans directly to a scammer. It's not just that it ended up in the scammers hands. Data brokers will sell to anyone at any time. And so what Congress needs to do for both scam reasons and lots of other reasons is pass comprehensive data privacy law with data minimization and a private right of action and a few other key things. Or at least if you want to be more focused, it should be focused on restricting the sale of consumer data. CFPB specifically, the shuttering that really cuts off a essential resource for people that are victims of scams especially. They have had counselors, people that answer the phone and take complaints and try to get things resolved for you. There's a bunch of great stories of people that had literally had their scams resolved. They got money back from their bank with the help of CFPB professionals. So they can do things on enforcement and work with financial actors where people are losing their money, but they also are just critical support and they provide also tracking of those complaints and gets it to state AGs and those who can help."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_16",
+   "confidence": "low",
+   "start": 3092.037,
+   "end": 3098.782,
+   "text": "Well, thank you, Mr. Winters. I have gone over my time. I do have more questions for the panel, so I will submit them for the record, and I will yield back. Thank you."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3099.462,
+   "end": 3101.424,
+   "text": "Thank you. Next up is Mr. Tomko."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_03",
+   "confidence": "low",
+   "start": 3106.187,
+   "end": 3163.914,
+   "text": "Thank you, Mr. Chair. Americans received over 52 billion robocalls in 2024, which is nearly 200 calls for every American adult. Americans also have lost $25 billion annually to scams that begin as spam calls. Unfortunately, we know the scammers often target older Americans who are especially vulnerable victims to these scams. Older adults in particular lost $4.9 billion. through all types of fraud last year alone. I know I listened to the exchange that you had with my colleague Representative DeGette, but I want to delve into this with a senior perspective. Certain scams put even the most technical savvy at risk, scams that in some cases mimic law enforcement, hospitals, or Medicare, or the voices of family members seeming to be in danger or in need of money. So, Mr. Winters, what specific tactics do scammers use to target seniors and other vulnerable groups?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3164.494,
+   "end": 3229.036,
+   "text": "Thank you for the question. Scammers in general capitalize on uncertainty and fear, and especially for seniors, especially those who are on a fixed income, all sorts of concerns about an unpaid bill, a toll account that you don't quite have set up yet, Medicare potential fraud and targeting, they are going to be thinking that the senior citizens are good targets for it. This is exactly why we had the case where Databroker bought a large list of senior citizens and targeted them with scams, and that's a terrible thing. And so, again, they try to capitalize on certainty and fear, and that's why you see lost bills, job opportunities, especially in this current climate where a lot of people are getting fired and the economic uncertainty is everywhere, the job opportunity scams are going to be, more people are going to fall for them because it's, you know, you want a job, you need a job, you need to pay your bills. So, you know, I think that those are some of the ways in which they're targeting everyone but, you know, are hitting seniors most."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_03",
+   "confidence": "low",
+   "start": 3229.527,
+   "end": 3236.409,
+   "text": "And what prevention strategies have been the most successful in that fight against illegal robocalls and techs?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3237.813,
+   "end": 3299.537,
+   "text": "Yeah, so, you know, there have been really strong enforcement actions by the Federal Trade Commission of voiced over internet providers. So, you know, I think the most appropriate and effective enforcement is going sort of upstream, especially when you are trying to get accountability for some of the actors that are providing the content or the delivery. or the targets of some of these scams. One other really good case was the writer case by the FTC last year where they targeted using the means and instrumentalities concept. In this case, it was a tool that generated lots of fake reviews and the FTC was cracking down on fake reviews. but you can use that same tool to generate sort of an endless list of scam texts. And that sort of, you know, is a force multiplier for scammers. And again, you know, the, the use of these AI tools makes it harder because, you know, there's no typos that it comes in, you know, perfect English and there's no, you know, these weird links that we've all sort of come accustomed to. So that makes it even tougher."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_03",
+   "confidence": "low",
+   "start": 3299.857,
+   "end": 3307.742,
+   "text": "Thank you. And Ms. Legan, how is the wireless industry working to protect that older community and otherwise more vulnerable customers?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 3309.002,
+   "end": 3350.438,
+   "text": "That's a priority for the wireless industry. And to do that, we work with AARP, and we support their National Elder Fraud Coordination Center, which works to take reports of victim losses in and then bring cases against bad actors. We also were happy to participate in the FTC's Stop Senior Scams Working Group, and we led the working group focused on text messaging issues. which was a cross-sector effort to explore ways that we could do more to protect older Americans from scams. We also participate in other working groups with consumers directly to try to push out our educational materials so that they know which text not to click on, which calls not to answer, and we have those resources on our website and our members' websites as well."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_03",
+   "confidence": "low",
+   "start": 3350.798,
+   "end": 3377.244,
+   "text": "Thank you. And the AARP that you mentioned has said that, I quote, the alarmingly high levels of fraud against older adults underscores that stronger protections are urgently needed. So as technology evolves, so must our ability to combat these illegal and harmful calls and texts. Mr. Berkew, what additional tools does the industry traceback group need to protect Americans from fraudulent calls or fraudulent texts?"
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3378.163,
+   "end": 3407.783,
+   "text": "Thank you for the question. So I mentioned in my opening testimony, I think there's ways to build on what's working and reinvest in our work. We are always adapting to the threat. A few years ago, we were only really tracing illegal robocalls. Now we're tracing threatening calls, we're tracing targeted scams, and I think that doubled last year how many we traced. So we're always adapting, and I think Congress's support through target immunity, through extending the cycle, will allow us to continue to invest and innovate."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3420.103,
+   "end": 3478.894,
+   "text": "Mr. Winters, I want folks back home to kind of understand why this problem is happening. The average American receives about 15 robocalls each month, but obviously, depending on who you are, you could be experiencing that in a day. We know that it wasn't always like this. So I want folks to understand what the root of this problem is so that they also understand what some of our solutions can be. Is it fair to say that essentially back in the day, calls used to be routed through phone wires, through your through your telecom company and so your telecom provider, whether it was Verizon or AT&T or T-Mobile, they were responsible for routing the calls and therefore they were kind of able to trace who was making them. Is that right?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3479.615,
+   "end": 3479.815,
+   "text": "Yes."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3480.546,
+   "end": 3503.557,
+   "text": "And then as internet applications started to grow, then voice service providers and calls over digital services started to really expand in their infrastructure. And so it wasn't just your cell phone provider or even your landline provider that was in charge of your phone calls. It then became kind of these other kind of internet companies, right?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3503.912,
+   "end": 3510.955,
+   "text": "Yeah, there's a lot of intermediary service providers. Sometimes a call will go through like eight or 10 of them before reaching you through AT&T or whatever."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3511.175,
+   "end": 3529.402,
+   "text": "Yeah, so it was really that switch from call and telecom providers to the expanding growth of internet providers that really kind of allowed the volume of these calls to blossom because we weren't just talking about telecom regulation but internet regulation, right?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3529.987,
+   "end": 3535.591,
+   "text": "I think that's definitely a lot of the reason to blame for those additional intermediary providers that are harder to track through."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3536.151,
+   "end": 3559.307,
+   "text": "And so it's no longer about who your personal provider is. As you said, you could have 10 of these companies routing this call. So you have the person who wants to make this robocall, and then it just leapfrogs between all these intermediary companies. Mr. Winters, how many of these intermediary companies currently exist, and does the government have any way to keep track of who these actors are?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3560.542,
+   "end": 3589.956,
+   "text": "Thanks for the question. Yeah, it is kind of an unanswerable question. I think it's probably since we've been there, there's probably additional companies that have popped up and registered on the robocall mitigation database. I think last time I checked a few days ago, it was over 9,500 of these intermediary service providers. And so there is a list online. It's not a high barrier to entry. You have to register that you are a company. You have to put a robocall mitigation plan in the form. but there's not a lot of vetting there, right? Yeah."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3590.016,
+   "end": 3601.982,
+   "text": "And if these kind of abusive companies, sure they have to register, but if we find that they're not complying, the consequence just seems to be that they get delisted from the database, correct?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3602.882,
+   "end": 3605.304,
+   "text": "Only sometimes, not even that sometimes. Okay."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3605.544,
+   "end": 3614.688,
+   "text": "Yeah. And, but without any additional penalties, is there anything to stop these companies from just immediately getting relisted?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3616.023,
+   "end": 3622.207,
+   "text": "No, you can, you know, if you are delisted you can get another corporation and set it up and sign up again."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3622.427,
+   "end": 3638.457,
+   "text": "So if you're a bad actor in this space, someone that's, you know, really perpetuating spam calls, in some cases fraudulent calls, you can be found to be breaking these rules. You can get delisted from the FCC and then you can just turn around and it's what, a hundred bucks to"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3639.404,
+   "end": 3642.266,
+   "text": "I think that's not even necessarily enforced yet, but yeah, it'll be $100."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3642.366,
+   "end": 3663.182,
+   "text": "Yeah, it's $100 and maybe you'll have to pay it, maybe not. So clearly there's an enforcement problem here in keeping these bad actors out of this space. In your opinion as a consumer protection advocate, how can we as Congress work to strengthen some of these protections, and what do you think some of the best solutions here are?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3663.667,
+   "end": 3734.849,
+   "text": "Yeah, I think particularly to the lack of accountability in the robocall mitigation database, you know, there's a few really easy things that either FCC can do or Congress can instruct the FCC to do to speed that up, I guess. You know, there is a really low barrier of right now you have to have reasonable precautions of taking, you know, to mitigate robocalls. and that standard should be increased to effective actual implementation. There should be requirements for the downstream providers, the bigger companies, to have responsibility for the calls that they're taking in from those 8 to 10 whatever plus intermediary service providers. And there is just insufficient tracking, insufficient consequences for repeat offenders even, even under the company they're doing. And one thing that we advocate for to try to increase that accountability, because it is genuinely a difficult problem to try to track all these service providers, even if there's a full-court press. But one proposal we've put out there is to implement bonding for robocall mitigation database members so that a third party is incentivized to make sure that they're actually doing what they say they're going to do and help protect consumers. So very happy to work with their office to try to make that happen. Thanks."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 3734.869,
+   "end": 3735.93,
+   "text": "Thank you very much. I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3737.88,
+   "end": 3741.223,
+   "text": "Thank you. Next up is Mr. Mullen for five minutes."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3742.104,
+   "end": 3832.416,
+   "text": "Thank you, Mr. Chair. Thank you all for being here today. Americans lose billions of dollars every year to phone-based scams. We must crack down on illegal robocalls and robotexts. With the recent enactment of laws that further empower enforcement agencies, there has been progress toward protecting people from these predatory practices. but not enough. I want to recognize former Congresswoman Anna Eshoo, who represents a district neighboring mine. She's represented that for over 30 years before her recent retirement. I want to thank her for her leadership on this issue. She introduced key legislation like the Hang Up Act and the Robocalls and Texts Act, and I'm proud to help uplift some of that work that she led on in this committee and hopefully carry it forward in the future. As we've heard today, more must be done to keep up with the rapidly advancing technology and the increasingly sophisticated tactics that scammers are using. Enforcement agencies need the tools and resources to stay ahead. The more sophisticated the methods, the more likely people fall victim to them. As more companies integrate AI into their products, it's becoming even harder for consumers to distinguish legitimate communication from fraud. Mr. Berkub, you mentioned AI-generated messages are harder to detect and can present challenges for enforcement. How can the government and industry better coordinate to establish safeguards to limit harm to people from illegal calls using AI?"
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3833.237,
+   "end": 3872.641,
+   "text": "Thank you for the question. It's the fact that the criminal actors behind these calls use a I just underscores they will use every tool every channel available to them to defraud Americans and I think that's one of the challenges we have is they aren't going the they're already violating the law with impunity they're committing fraud that's that's violation of the criminal code so that's one of the things I think we think is we do need a national strategy we do need to prioritize criminal enforcement because they're going to continue to use the tools. And from the carrier perspective, there's not going to be a good way to know which tools they're using because as Mr. Winters pointed out, they're so far upstream from where our members sit."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3874.163,
+   "end": 3892.271,
+   "text": "Thank you for that. We know that certain people in our communities are particularly vulnerable, like seniors and individuals with limited English proficiency. Mr. Winters, what can the FTC in coordination with other agencies do to be proactive in protecting vulnerable populations from these kinds of scams?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3892.952,
+   "end": 3957.095,
+   "text": "Thanks for the question. I think it is a lot of the same of working to cut off the problem at the source. So whether we're talking about an AI tool that makes it super easy to generate a million texts that threaten to be immigration enforcement or something, for example, the enforcement action should target those developers that are putting those products out there. Same thing goes for putting liability and responsibility for people throughout the call stream to make sure that the calls they're taking content from are actually doing what they're saying they're going to do. But I think that the FTC and all these state attorneys general as well can be doing more to do better investigation of the members of the robocall mitigation database, making sure that the stir-shaken protocols are implemented thoroughly and actually does what it's supposed to do. I think a lot of times we see scam calls that have the high level of attestation, despite that being the whole point. So I think that there's just a lot more that they can do together."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3958.911,
+   "end": 3979.918,
+   "text": "And you also strongly assert, Mr. Winters, in your testimony that the FTC's overall enforcement capacity has been diminished by the recent unlawful firings of two Democratic commissioners and deep staff of budget cuts at the agency. So how are those agency cuts going to hinder FTC's ability to advance its efforts to combat illegal robocalls and robotexts?"
+  },
+  {
+   "speaker": "MR. WINTERS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3980.818,
+   "end": 4021.254,
+   "text": "It will hurt their ability to do so. As we've talked about, it's already a really difficult issue, even if you are trying your best and have all the resources you can. If you are taking people away, especially of an agency like the FTC that has a really broad jurisdiction, of course you're going to have less resources, less creative cases, just because more things are being put on less people. And the priorities aren't there either. And so especially without the commissioners, the two of the five commissioners, you don't get dissent, you don't get the conversations that might generate more creative ideas or different ideas. And so between that and the staffing, it will just make it a lot harder. Thank you for that. I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4022.394,
+   "end": 4024.875,
+   "text": "Thank you. Next up is a gentleman from Texas, Mr. Fluger."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_14",
+   "confidence": "low",
+   "start": 4025.556,
+   "end": 4167.295,
+   "text": "Thank you, Mr. Chairman. Thanks for the witnesses being here. I want to take a little bit different approach on this and just talk about a little bit of the impact that I'm not sure has been fully discussed today and that is to physicians and I got a in the process of getting screenshots of the physicians in my district and one in particular who is showing me kind of the the impact of about 20 a day that they're getting that is really preventing these calls, these robocalls, are preventing that physician from being able to take calls from the ER or from labor and delivery. And it's pretty concerning. So apparently the apps that they're using to either diagnose or have conversations with their patients, the Abridge app is one of them, and then there's another app, and I'm not familiar with these, so I'm not the expert on this, But you can't use those apps when calls are coming in. And so I just wrote down from the screenshot the calls that recently came in. This was from last week on Friday. 231, 253, 257, 348, 353, 358, 359, 438, and 448. And in that period of time, starting at 230, ending at almost 5 PM, There were a number of patients that were disrupted. So I know we're beating a dead horse with just how painful these things are, but that actually is pretty serious. When they can't take a call from the labor and delivery section saying, hey, we have an incident here that you need to get up pretty quick and deliver. So I'll start with this legging and by the way, I think y'all and I know we're all working together to try to solve these but You know to what extent do you see TCPA and traced being effective and then I'll go a step further I know I mean we've had these discussions already in this hearing but you know the sense of urgency and and what else needs to be done to prevent that physician and all the other physicians from having to deal with that in the middle of what could be an emergency situation and"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4167.869,
+   "end": 4202.337,
+   "text": "Thank you for the question, and that seems like a serious issue. TRACED and the TCPA are great tools that are helpful in helping bring enforcement actions against bad actors under the TCPA if you're violating those consent, auto dialer, prerecorded voice provisions. But unfortunately bad actors don't care about the TCPA or other laws, so they're going to spam you no matter what. And that's where our work with law enforcement partnerships on the calling side through the ITG or on the texting side through the Secure Messaging Initiative to bring investigations against those bad actors so that we're stopping those at the source are really helpful."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_14",
+   "confidence": "low",
+   "start": 4203.65,
+   "end": 4204.03,
+   "text": "Yeah, go ahead."
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4204.59,
+   "end": 4215.476,
+   "text": "And I was just gonna say to support those efforts further. You know, you've heard me say throughout this hearing we we would welcome help from Congress in prioritizing resources towards enforcement to bring more cases against those bad actors."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_14",
+   "confidence": "low",
+   "start": 4215.976,
+   "end": 4239.816,
+   "text": "What do you think we can do? And anybody's open to answer this. What do you think we can do for hospitals in general? You know, for those that are providing emergency services because nobody's using a pager anymore. It's all it's all cell phone. Maybe they need to go back to that. But what can we do You know to think creatively to really stop that for those I mean every constituent of mine wants it stopped But are there specific ideas?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4241.685,
+   "end": 4262.959,
+   "text": "That's a good question. It's a really challenging issue, especially when we want to make sure that critical public safety and public health services need to get their calls through. The same tools that we apply to protect consumers can protect the personal lines of physicians and other things, called blocking, called labeling, called filtering services, and then combining that with enforcement so that we're stopping those at the source."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_14",
+   "confidence": "low",
+   "start": 4263.659,
+   "end": 4296.929,
+   "text": "This particular physician goes through deletes and reports junk and does, reports it and does all that. It sounds like it's been a continued issue. I'll go to Mr. Berku. When we look at the gaps and just kind of building on this same theme, are there specific things that you would have us do to address those gaps? And if so, maybe describe how they affect, let's just go with the physician sector, the healthcare."
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4297.23,
+   "end": 4343.617,
+   "text": "Yeah, yeah, absolutely. And I think, by the way, I think we have the right framework. Mr. Winters was talking about the RoboCall mitigation database and couldn't agree more. We need to find ways to quickly find the bad actors in that database, get them out. The FCC does require that providers have due diligence about who they take traffic from. So we're developing the data to see who keeps taking traffic from these shell companies. So I'm optimistic we'll continue to make progress. There are, as Ms. Leggin mentioned, there are blocking labeling in specific use cases. I know we work sometimes with some companies that sit on the inbound call side for a hospital and we've had successful and they have really sophisticated tools to see which is the consumer, which is not. So those are some of the things I'd recommend that the doctor looks into."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_14",
+   "confidence": "low",
+   "start": 4344.138,
+   "end": 4345.618,
+   "text": "Thank you. Times expired, yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4349.88,
+   "end": 4354.622,
+   "text": "Thank you. Next up is Mr. Allen for five minutes, please."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_02",
+   "confidence": "low",
+   "start": 4356.851,
+   "end": 4451.58,
+   "text": "I want to thank Chairman Palmer for convening this hearing, and you've probably heard this today from every district in the country, but my constituents frequently express their frustration with the persistent barrage of illegal robocalls, robo-techs, their nuisance, and their significant distress, anxiety, particularly for our elderly population because some of these folks are up to no good and are taking advantage of our constituents. These communications often exploit our most vulnerable individuals and it's really eroding our trust in the telecommunications systems I look forward to receiving updates on the progress made under existing laws and exploring actionable next steps to protect consumers and strengthen enforcement. And I want to thank our witnesses for being here with us. Mr. Berkew and Ms. Lagan, there has been a lot of public and private action in the fight against illegal robocalls, both under the Telephone Consumer Protection Act and under the traced act, generally robocall numbers have been on a downward trend over the years. If illegal robocalls trends have dropped, why am I still getting so many complaints from my constituents?"
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4452.975,
+   "end": 4497.658,
+   "text": "Yeah, I think some of the members sort of expressed that there are really positive numbers. They're 50% reduction scam robo calls, but, um, not everyone's having the same experience. Some people do get more than others. So that is an ongoing challenge. But there are, I, again, I think we have the right framework. I think we, we are tracing back those illegal calls. Some of those are legal telemarking. We're tracing them back. That information is making its way to enforcement. Um, and in terms of the scam calls in particular, We know that they're going to keep going. Just because it gets a little harder doesn't mean they say, OK, we're going to go do some other line of business. They're just going to keep coming through a new channel, through a new method, through a new shell company. And so that's really where we think the answer has to be, actually going after them with criminal enforcement. And we think that should be a priority."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_02",
+   "confidence": "low",
+   "start": 4500.861,
+   "end": 4503.683,
+   "text": "Ms. Leggin, would you care to add to that?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4504.731,
+   "end": 4544.078,
+   "text": "I agree with what Mr. Berku said. The framework that we have in place continues to show progress and we continue to build upon that with new tools and enhance those tools with machine learning and AI and the latest technologies to make them even better. And I agree that more focus on enforcement by taking those bad actors off the field is where we need help. We saw a group of state attorneys general, for example, recently get a judgment against prolific robocaller Jonathan Spiller so that that prevents him from starting new businesses or otherwise kind of popping up again after getting an enforcement action against him. So things like that will continue to help make a big difference and continue to drive those robocall numbers down."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_02",
+   "confidence": "low",
+   "start": 4544.458,
+   "end": 4547.92,
+   "text": "So we're identifying these bad actors. It's just a matter of prosecuting them?"
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4549.74,
+   "end": 4581.034,
+   "text": "Yeah, in many cases we are, or we're getting good data that can lead to further investigation. It's one of the reasons I'm actually optimistic about continuing to work across sectors because we can now combine some of our data with some data that the banks can get that through, Ms. Leggin mentioned the AARP, National Elder Coordination Council, really aggregate data so that because that's one of the challenges if it's one scam it's hard to get a prosecutor involved but if you can show it's a multi-million dollar scam you can so that's some of the work needs to go."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_02",
+   "confidence": "low",
+   "start": 4581.354,
+   "end": 4610.803,
+   "text": "Yeah well thank you. Mr. Watkinsbach in April 2025 SEC issued a notice of proposed rule making They proposed a two-year timeline for providers to continue to maintain non-IP infrastructure to either complete their IP transitions or fully implement one or more of the available non-IP caller ID authentication frameworks in their non-IP network. In your opinion, is the FCC's two-year timeline reasonable?"
+  },
+  {
+   "speaker": "MR. WAGUESPACK",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 4611.703,
+   "end": 4651.688,
+   "text": "Well, I would yield to my colleagues to the right on more of the technical timeline, because they're the ones that are going to be implementing some of that. I would say from our perspective, if I could just, since I got the mic for a second, bring in another universe of recipient of a lot of these robocalls that we haven't really addressed yet, is that what lies in between business and consumers a lot of times is small business. Because a lot of those recipients, they're kind of part consumer, part business owner. Their cell phone becomes their business phone, their residential phone, etc. They can't qualify for do not call if it's considered business or not. That is a vulnerability that we hear from a lot of our members on small business. And it's also a vulnerability that's being exploited some from some of these predatory lawsuits I mentioned earlier in my opening statement."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_02",
+   "confidence": "low",
+   "start": 4651.708,
+   "end": 4679.382,
+   "text": "All right, yeah, you've answered my second question there about- All right, sorry. No, the impact of particularly in rural areas and other non-IP networks. Ms. Legan, in your testimony, you discussed how CTIA and its wireless partners are embarking on the next generation of call identification solutions, namely branded calling. What is banded calling and how will it help reduce scam and scam calls?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4680.062,
+   "end": 4719.447,
+   "text": "Thank you for the question. CTA is building the next generation of branded calling by bringing together the wireless ecosystem players to give the consumer more information about who is calling and why. And branded calling, as the name suggests, means that the logo of the caller comes through. This framework provides verified identity of the caller and builds upon the stir-shaking framework to make that information that comes through to the caller even clearer and better. So by doing so, we help empower the consumer to make better choices about do you want to answer the call or not, and we think that will be a really helpful tool in continuing to protect consumers from scam calls."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_02",
+   "confidence": "low",
+   "start": 4719.507,
+   "end": 4722.169,
+   "text": "Good. Thank all of you, and Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4723.05,
+   "end": 4725.932,
+   "text": "Thank you. I now recognize the ranking member, Clark."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4727.16,
+   "end": 4748.551,
+   "text": "Thank you, Mr Chairman. Mr Chairman, I have a request for unanimous consent. Representative Sorenson sent a letter to the chair and myself about the importance of taking action and his bipartisan quiet on and his bipartisan quiet act, which addresses some of the issues raised here today. I asked for unanimous consent for his letter to be entered into the record."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4749.052,
+   "end": 4760.002,
+   "text": "We received the letter and seeing no objection accepted. Thank you. Next up, the gentleman from the great state of Ohio, Mr. Ruhle, for five minutes."
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4760.843,
+   "end": 4798.594,
+   "text": "Thank you, Chairman. The question will be directed at Ms. Legan. This is a bipartisan issue, and I think the most engaging, sensitive, constituents of what we have, I would say over 60. When I was young, I used to listen to a lot of talk radio in the 80s and the 90s, and it was a subject then, and it's just a subject as much right now today. They want to enjoy their peace and their tranquility. and these robocalls just keep ruining it. So what percentage of illegal robocalls and spam text messages originate abroad, and where do they primarily originate from? What part of the world?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4799.554,
+   "end": 4848.879,
+   "text": "Thank you for the question. It's a mix of robocalls and robotext that come from both the U.S. It's a mix. It comes from bad actors that are both located in the U.S. and outside the U.S., and we take seriously our work to protect consumers from illegal robocalls and robotexts that originate abroad. You know, it continues to evolve, but Southeast Asia is one area, including India, and the call centers there that Mr. Berke who mentioned earlier continues to be a source of illegal and unwanted robocalls and robotexts. So we support efforts like those at the FCC where they have memorandums of understanding with international partners, with states, to collaborate on enforcement against the bad actors located outside the US."
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4849.46,
+   "end": 4857.307,
+   "text": "Out of curiosity, do you think that America has migrated into an evolution where we've gone better than we have in the early 90s or not really?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4858.113,
+   "end": 4886.38,
+   "text": "We've definitely gotten a lot better than the early 90s, and especially over the last 10 years. On the robocall front, we've had a lot of attention to this issue from this committee through the TRACED Act, from the FCC and other agencies giving us more tools, more authority to go after bad actors in this space. And there's been a lot of innovation in the texting space as well over the years to make our onboarding, our filtering, our blocking and consumer reporting tools even better, and we continue to enhance those every day."
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4886.744,
+   "end": 4916.607,
+   "text": "Thank you so much. And then I have a question for Mr. Bercu. To fight against robocalls and spam attacks, the FCC has formed international alliances and partnerships with countries like Australia, Brazil, Canada, the EU, Romania, Singapore, just to name a few. How should we move forward with helping the FCC handle enforcement with countries that are bad players, like in Laos and in Cambodia, who seem not wanting to get involved in the government? How can we get more involved with these countries that are allowing these illegal procedures to happen?"
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4917.28,
+   "end": 4919.481,
+   "text": "Yeah, that's a great question."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4920.382,
+   "end": 4921.102,
+   "text": "Is your mic on?"
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4922.383,
+   "end": 4979.46,
+   "text": "Oh, sorry. That's a great question. So I think one of the things we'd love to see is that's why we do need a national strategy, because the same people attacking us here are also attacking consumers in Canada and UK and Thailand. I think as we go around the world, there's more of a coalition of the willing to go after the criminal actors here. you know the FCC has those MOUs with other countries but we also need it coming from the criminal law enforcement authorities at that level and working together to take down some of these entities and organized crime really is what what we're going after with those. Do you think it's obtainable? I think it's obtainable. I think we've seen some other countries take very aggressive actions. For example, Myanmar is now building out their reporting about these fraud centers in Myanmar. The Thai government shut off the power. So they are going to generators. But like, I think there's room to continue to build on those and build those collaborations because, again, those same entities are attacking us all over the world."
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4979.941,
+   "end": 4982.582,
+   "text": "Outstanding. Thank you so much. I want to yield my time back to the chair."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4983.846,
+   "end": 4984.626,
+   "text": "Thank you."
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 4984.666,
+   "end": 4986.828,
+   "text": "Next up is the gentleman from Texas for five minutes."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4986.868,
+   "end": 5012.703,
+   "text": "Mr. Weber. Thank you, Mr. Chairman. I'm coming to you. I had to be at another hearing for a long time. I apologize if this is redundant. In many cases, robocalls are so believable that millions of Americans fall prey to the various scams every year. However, the recent rise of robotexts, as we call them, adds a new layer of complexity. What makes combating spam and scam techs, why is that more difficult than robocalls?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5013.9,
+   "end": 5042.157,
+   "text": "Thank you for the question. CTA and our members throughout the messaging ecosystem take seriously our goal to protect consumers from illegal and unwanted robo-texts. Voice and text are different technologies, and they present different ways that bad actors target consumers. So we've got different problems with different solutions. So it's just a different ecosystem where we still bring blocking tools to bear in the texting space. For example, we blocked over 55 billion scam texts just last year."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5042.557,
+   "end": 5045.72,
+   "text": "But that's just one piece of the\u2014 Can I give you my cell phone and have you block some more?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5046.741,
+   "end": 5086.867,
+   "text": "Happy to help, yes. We continue to up those efforts and bring new tools to bear. In messaging, we've got tools throughout the message flow, including upfront vetting and verification services that help identify whether legitimate businesses are who they say they are and helps deter bad actors from getting on the platform in the first place. We've got sophisticated algorithms, machine learning, AI, and fraud teams that look at ways to protect consumers from unwanted and illegal text messages in the middle. And then we've got consumer reporting on the back end so that you can delete and report junk or you can forward your spam text to 7726. And the wireless industry takes those in to use to enhance our protection tools so that we're taking in that consumer feedback to make those tools even stronger."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5087.205,
+   "end": 5102.928,
+   "text": "Do you know, this is a little bit, this question may be a little bit to the left, do you know, are y'all able to determine how many techs a company sends out at any given time? They send out a million, 10 million, can you verify, identify that, know that?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5103.533,
+   "end": 5133.198,
+   "text": "So companies use a variety of different platforms to send out their communications. So to us, that's not something that we look at. What we look at is trying to make sure that we're looking for suspicious patterns, indicators of spam or other illegal things to target those to protect consumers from those. Otherwise, it's really a balance to protect consumers while also making sure that legitimate business communications go through. So like I said, we blocked $55 billion last year, but we also supported $2 trillion texts to go through. So it's always a balance."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5133.702,
+   "end": 5151.487,
+   "text": "Well, I think a train of those came to my cell phone. Mr. Berkey, I'm going to come to you. As you're probably aware, there are varying levels of jurisdiction oversight when dealing with either foreign or domestic entities. Now I missed the first half of his question. So if this is redundant, he asked you about this?"
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5151.727,
+   "end": 5153.708,
+   "text": "He might have, but I'm happy."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5153.748,
+   "end": 5159.85,
+   "text": "What are some of the unique challenges regulars and law enforcement face when dealing with foreign originating robocalls? Is that what y'all just went through?"
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5160.713,
+   "end": 5166.377,
+   "text": "We went through an aspect of that, but I'm happy to talk about it. We've traced, in our tracebacks, we've traced calls."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5166.397,
+   "end": 5169.48,
+   "text": "And how they vary from domestic ones."
+  },
+  {
+   "speaker": "MR. BERCU",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5169.707,
+   "end": 5218.625,
+   "text": "Yeah, so I think in our experience, both on what we've seen through our tracebacks, but also some public reporting, I think what we see is that illegal telemarketing, often that's homegrown and there's entities, John Spiller, Ms. Legan mentioned earlier, that might be more local, but we do see a lot of the fraud comes from abroad, especially the scaled fraud. uh... in terms of uh... other countries i think that there's the same actors are attacking everyone around the world i think there's a lot of work to be done collaboratively with other countries we've traced those we do trace those we find those entities we sometimes see entities log into our portal saying they're u s company but login from from abroad so i think we were building that data set and it can arm criminal law enforcement to go out okay very quickly our first responders medical professionals and other critical service writers often deal with individuals"
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5219.005,
+   "end": 5246.325,
+   "text": "who are at their most vulnerable, making them a prime target for potential scams and attacks. So the question's going to be, but I've got one to ask real quick, how do we address spoofing related to hospitals, police, government agencies, and other public service enemies? And I want to hone in on this as a question for the two of y'all. We'll go back to you, Ms. Lagan. How about, have y'all ever encountered what's known as swatting? And how often, or would you put a percentage on it, and what do you do about it?"
+  },
+  {
+   "speaker": "MS. LEGGIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5247.075,
+   "end": 5285.37,
+   "text": "So we take swatting very seriously. That's where someone calls in a fake emergency and has a police team go to your house. That's something where we're not really seeing that as much on wireless 911 calls as much as it's on other networks. But regardless, the same tools that protect consumers from illegal and unwanted robocalls, like call authentication like stir-shaken, call filtering, call blocking, and then tracing back calls after they've gone through to find the bad actor responsible are all things that we encourage to address swatting, as well as partnerships with law enforcement to go after that criminal activity as well."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5285.39,
+   "end": 5286.911,
+   "text": "Okay, I thank you, Mr. Chairman. I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5289.392,
+   "end": 5315.763,
+   "text": "Thank you. Seeing no other members here wishing to ask questions, I would like to thank our witnesses again for being here today. Without objection, that will be the order. Pursuant to committee rules, I remind members that they have 10 business days to submit additional questions for their record, and I ask that the witnesses submit their response within 10 business days upon receipt of the questions. Without objection, the subcommittee is adjourned."
+  }
+ ]
+}

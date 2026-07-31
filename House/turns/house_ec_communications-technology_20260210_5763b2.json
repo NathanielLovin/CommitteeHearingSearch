@@ -1,0 +1,363 @@
+{
+ "key": "house_ec_communications-technology_20260210_5763b2",
+ "title": "C&T Subcommittee Markup",
+ "chamber": "house",
+ "committee": "energycommerce/communications-technology",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 11,
+ "n_turns": 27,
+ "n_speakers": 6,
+ "unknown_word_share": 0.358,
+ "roster": {
+  "people": [
+   {
+    "name": "Richard Hudson",
+    "label": "CHAIRMAN HUDSON",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Communications and Technology",
+    "affiliation": "North Carolina",
+    "evidence": "\"Thank you, Chairman Hudson, for holding this important markup today.\" / \"In my home state of North Carolina...\""
+   },
+   {
+    "name": "Doris Matsui",
+    "label": "REP. MATSUI",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Communications and Technology",
+    "affiliation": "California",
+    "evidence": "\"I now yield five minutes to my colleague, Ranking Member Matsui, for her opening statement.\""
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "CHAIRMAN GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "Kentucky",
+    "evidence": "\"I now recognize the gentleman from Kentucky, the chairman of the full committee\" / \"I look forward to continuing to work with Chairs Guthrie and Hudson\""
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "RANKING MEMBER PALLONE",
+    "role": "member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "New Jersey",
+    "evidence": "\"I now recognize the gentleman from New Jersey, the ranking member for his opening statement.\" / \"the World Cup finals at the Meadowlands in New Jersey\""
+   },
+   {
+    "name": "Neal Dunn",
+    "label": "REP. DUNN",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "Florida",
+    "evidence": "\"The gentleman from Florida, Mr. Dunn, is recognized for his opening statement.\""
+   },
+   {
+    "name": "Jennifer McClellan",
+    "label": "REP. MCCLELLAN",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "Virginia",
+    "evidence": "\"For all purposes, General A from Virginia, seek recognition.\" ... \"I look forward to working closely with Dr. Dunn\" (bill co-lead: \"Representatives McClellan and Dunn\")"
+   },
+   {
+    "name": "Committee Clerk",
+    "label": "CLERK",
+    "role": "staff",
+    "title": "Clerk",
+    "affiliation": "House Energy and Commerce Committee",
+    "evidence": "\"the Chair calls up H.R. 7386 and asks the Clerk to report.\" \u2014 \"H.R. 7386, a bill to amend the middle class...\""
+   }
+  ],
+  "presiding": "CHAIRMAN HUDSON",
+  "notes": "Four additional members spoke but were never named in the transcript, so they are omitted per the surname rule: (1) a gentleman from Florida recognized on the bill who described Central Florida agencies in Orange, Osceola and Polk counties; (2) a gentleman from Texas who referenced Tarrant County and North Texas; (3) a gentleman from California who identified himself as an emergency physician representing California's 25th district (diarization placed his voice in the same cluster as the clerk's reading of the bill); and (4) a gentleman from Louisiana representing Louisiana's 2nd district/New Orleans. The clerk's brief reading of H.R. 7386 was included as staff though the clerk is unnamed."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "CHAIRMAN HUDSON",
+    "confidence": "high",
+    "evidence": "Presides throughout: 'The committee will come to order. The chair recognizes himself for an opening statement,' recognizes members, calls up H.R. 7386, asks Clerk to report, puts the question and adjourns \u2014 13 short administrative turns spread across the markup."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. MATSUI",
+    "confidence": "medium",
+    "evidence": "Single ~1.4 min statement immediately following the chair's opening ('Thank you very much, Mr. Chairman. I'm glad we're moving FirstNet reauthorization forward'), which is exactly the slot where the chair yields five minutes to Ranking Member Matsui."
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "CHAIRMAN GUTHRIE",
+    "confidence": "medium",
+    "evidence": "Third opening statement in order (18:58): 'Thank you, Chairman Hudson, for holding this important markup today... I want to reiterate Chairman Hudson's comments that there is still work to be [done]' \u2014 a senior chairman-level statement in the slot where the chair recognizes the full committee chairman from Kentucky."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "RANKING MEMBER PALLONE",
+    "confidence": "medium",
+    "evidence": "Fourth opening statement (20:29), longest of the opening block at 3.6 min, framed institutionally: 'Today, the subcommittee is considering bipartisan legislation introduced by Representatives McCullen [McClellan] and Dunn... Now, at the subcommittee hea[ring]' \u2014 the full committee ranking member's slot."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. DUNN",
+    "confidence": "high",
+    "evidence": "'I urge support for our bipartisan bill, the First Responder Network Authority Reauthorization Act, and I thank Representative McClellan for co-leading it with me' \u2014 the bill's other co-lead, recognized by the chair as the gentleman from Florida."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. MCCLELLAN",
+    "confidence": "medium",
+    "evidence": "Member-style statement thanking both 'Chairman Hudson and Ranking Member Matsui for prioritizing this subcommittee's work to reauthorize the First Responder Network Authority,' plus the procedural 'Speaking to the bill' \u2014 consistent with the bill's other co-lead, the only remaining named member on the roster."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Two very different contents: a clerk's reading ('H.R. 7386, a bill to amend the middle class') and then a member's on-bill remarks self-identifying as 'an emergency physician... also a disaster aid specialist,' which does not match any roster member (Dunn is separately identified in SPEAKER_08)."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "An unidentified Florida-area member ('deep freezes like we recently had in Central Florida'); Dunn's remarks are already accounted for in SPEAKER_08, and no other Florida member appears on the roster."
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Speaks of 'my district' and 'Tarrant County FirstNet... the District Attorney's Office' \u2014 a Texas member (the chair recognizes 'the gentleman from Texas'), who is not on the roster."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Moves to strike the last word and refers to 'public safety stakeholders in Louisiana... districts like mine' \u2014 an unlisted Louisiana member."
+   },
+   {
+    "cluster": "UNASSIGNED",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "A single filler syllable ('you') of essentially zero duration; no identifying content."
+   }
+  ],
+  "notes": "SPEAKER_02 appears to contain two people: the Committee Clerk's report of H.R. 7386 (short first turn) and a longer statement by an unidentified physician-member; the dominant speaker by time is the unidentified member, so the CLERK roster label is not cleanly mapped to any cluster. SPEAKER_08, SPEAKER_02, and SPEAKER_07 excerpts each also contain a bleed of the chair's recognition language ('The gentleman is recognized for five minutes'), which belongs to SPEAKER_09 (Hudson). SPEAKER_03, SPEAKER_05, and SPEAKER_07 are three distinct members (Florida, Louisiana, Texas) not included in the roster."
+ },
+ "turns": [
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 890.575,
+   "end": 891.275,
+   "text": "It's two o'clock, right?"
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 895.759,
+   "end": 1045.387,
+   "text": "Good morning. Welcome to today's, oh yeah, I forgot that one little line. The committee will come to order. The chair recognizes himself for an opening statement. Good morning and welcome to today's subcommittee markup on the First Responder Network Authority Reauthorization Act. I'm excited about our progress and taking this next big step. towards reauthorizing this important program. Last week, we heard from a great panel of witnesses who shared their expertise and experiences with FirstNet and provided input on how this legislation would improve the network and ensure it operates in the best interest of public safety. We heard directly from NTIA that not only is the FirstNet Board protected in statute, but they have no intention of dismantling or casting aside the FirstNet Board. It's actually quite the opposite. NTIA relies on the Board to provide crucial expertise and direction on the needs of public safety. This legislation not only keeps the Board, but strengthens public safety's voice by requiring two additional seats on the Board be dedicated to public safety. I want to note this vote today does not signify we're done working on this legislation. We are continuing to gather feedback from public safety groups and stakeholders about certain provisions in the legislation We'll continue to work in a bipartisan fashion, in good faith, and we will continue to work in the coming weeks to ensure that this bill is the best possible version it can be before it reaches the House floor. Reliable communications are absolutely essential for our first responders and emergencies. While a lot has been done to stand up this first-of-its-kind public safety communications network, there's more work to do to ensure the promise of FirstNet is fulfilled. In my home state of North Carolina, first responders have shared their frustrations about FirstNet not working in the immediate aftermath of Hurricane Helene. The reforms included in this legislation before us today are intended to ensure that FirstNet delivers a reliable, interoperable communications network to our first responders, and the FirstNet Authority acts in the best interest of the public safety community it serves. I want to thank my colleagues on both sides of the aisle for their continued commitment to this issue and for their work developing this proposal. I look forward to reauthorizing the First Responder Network Authority. I now yield five minutes to my colleague, Ranking Member Matsui, for her opening statement."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_01",
+   "confidence": "medium",
+   "start": 1046.147,
+   "end": 1133.123,
+   "text": "Thank you very much, Mr. Chairman. I'm glad we're moving FirstNet reauthorization forward. Keeping the public safe is one of our most fundamental responsibilities, and FirstNet is a core part of how we deliver on that duty. When lines are on the line, first responders can't afford dropped connections or delayed information. They need priority service and strong coverage, especially when local networks are overloaded or infrastructure is damaged. That's exactly why Congress created FirstNet, a nationwide broadband network built for public safety. This reauthorization takes what's working with FirstNet and makes it stronger. We need greater transparency on performance and coverage and clear accountability to the American people. We must also continue expanding interoperability so agencies can communicate seamlessly across jurisdictions and providers. We're off to a strong start, and now we need to stick the landing. As we look forward ahead to a full committee consideration of this bill, we'll keep working with public safety, industry, and other stakeholders to take in feedback and make adjustments where needed. Our goal is straightforward. A stronger FirstNet that earns trust, expands coverage, and delivers reliable connectivity for first responders in every community. Thank you, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1134.223,
+   "end": 1138.764,
+   "text": "Thank you. I now recognize the gentleman from Kentucky, the chairman of the full committee, for his opening statement."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 1138.844,
+   "end": 1224.39,
+   "text": "Thank you, Chairman Hudson, for holding this important markup today. And today we'll take the first vote to advance the First Responder Network Reauthorization Act. This legislation will ensure the first net is reauthorized for another 10 years. The bill also makes reforms to improve transparency, accountability, and leadership, but also ensures longevity and continued development of this network as technology evolves. I want to reiterate Chairman Hudson's comments that there is still work to be done on this legislation. We are continuing to hear from public safety groups and other stakeholders about ways to improve certain provisions in this legislation, and we will continue to work with them in good faith to improve the bill. We want to ensure that our first responders have the most reliable communications network when they need it most. Natural disasters like tornadoes and floods that have devastated my great commonwealth in the recent years have disrupt communications networks, cutting people off from resources and information in critical moments. They're trying to figure out where your family is is critical as well. So our work today is meant to ensure that FirstNet delivers a reliable, resilient network for public safety so they can do their jobs in these emergency situations. I want to thank the sponsors of this bill, Representative Dunn and McClellan for their work and commitment to improving public safety for first responders and all Americans. I know there is more work to be done here, and I look forward to seeing the finish legislation. And Mr. Chairman, I'll yield back."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1225.139,
+   "end": 1229.22,
+   "text": "Thank you. I now recognize the gentleman from New Jersey, the ranking member for his opening statement."
+  },
+  {
+   "speaker": "RANKING MEMBER PALLONE",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 1229.88,
+   "end": 1448.012,
+   "text": "Thank you, Chairman Hudson. Today, the subcommittee is considering bipartisan legislation introduced by Representatives McCullen and Dunn to reauthorize the First Responder Network Authority. We must reauthorize this authority to ensure we're providing first responders with reliable, interoperable communications during emergencies when it matters most. It's critical that we resolve the looming sunset of FirstNet and I commit to doing all I can to support that effort. Now, at the subcommittee hearing last week on this bill, witnesses stressed how the Nationwide Public Safety Broadband Network is an essential component of our emergency communications infrastructure. It provides an invaluable service keeping first responders connected, not just when the crisis occurs, but also supports increased connectivity during major events like the Super Bowl or the World Cup finals at the Meadowlands in New Jersey later this year. So much of FirstNet's popularity with public safety users is the fact that the network has been deployed with direct input from public safety leaders who serve on the FirstNet Board. Since the early days of planning and standing up to the network to expand coverage and upgrade services more recently, the FirstNet Board has ensured public safety has multiple seats at the table and a central role in the Authority's activities. It's critically important that we ensure the voices of public safety leaders remain at the table. That's why I'm pleased the legislation today actually improves public safety representation on the board by raising the number of board seats reserved for public safety representatives from three to five. The bill also makes a technical correction to fix the stacking of board terms so that only a portion of seats become vacant at one time. and this should address the issue of brain drain from the Board while alleviating the burden of refilling many vacancies at one time. It is also clear, however, that the original classification in law of the First Responder Network Authority as both an independent authority and an authority under the National Telecommunications and Information Administration has been a source of unnecessary confusion over the years. This unique situation has created structural problems with the First and Authority that have at times opened the door to poor decision-making and waste without any consequence for those responsible. The Department of Commerce Office of Inspector General has identified a handful of troubling circumstances and actions that make clear there is not enough oversight of the Executive Director position under the current structure, which prevents accountability when it is called for. This bill proposes to eliminate the ambiguity in current law by bringing the FirstNet Authority more formally under the purview of NTIA with the full intention of preserving the autonomy of FirstNet Authority leadership and employees over day-to-day operations, emergency response, strategic planning, and other activities they currently carry out. I appreciated feedback from witnesses and public safety stakeholders who have recommended that they can more explicitly contemplate the Division of Roles and Responsibilities in legislation. Those kinds of recommendations and others are highly useful as we move ahead with this process. I look forward to continuing to work with Chairs Guthrie and Hudson, Ranking Member Matsui, and Representatives McClelland and Dunn to continue to strengthen the bill in order to build broad support in advance of the full Committee markup and I am confident that with continued bipartisan cooperation and good faith participation by members and stakeholders alike, we will reauthorize FirstNet and guarantee first responders to not lose access to this critical service. Thank you again, Mr. Chairman. I yield back the balance of my time."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1448.492,
+   "end": 1463.121,
+   "text": "Thank you, gentlemen. The chair reminds members that pursuant to committee rules, all members' opening statements will be made part of the record. Are there any further opening statements? The gentleman from Florida, Mr. Dunn, is recognized for his opening statement."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1463.161,
+   "end": 1617.689,
+   "text": "Chairman, I move to strike the last word. The gentleman is recognized for five minutes. Three minutes. I urge support for our bipartisan bill, the First Responder Network Authority Reauthorization Act, and I thank Representative McClellan for co-leading it with me. As America nears its 25th anniversary of 9-11, it is clear we have to fulfill our duty to reauthorize our most important communications network. And I applaud the committee chairman, Hudson, Chairman Guthrie, and the ranking member, of course, my co-lead, Representative McClellan. Last week, we held a legislative hearing where we heard from Sheriff Atkinson of Walton County, Florida, NTIA, and ATT for the need to reauthorize the program. Like I stated last week, When Congress created the First Responder Network Authority, there was a clear mandate to have a public safety preemptive network that would be used exclusively for first responders on the ground. Our nation's heroes and public servants alike who were the first to respond, the first people who put their lives on the line, deserve a robust communication system. There's a very clear mandate to give our local communities the resources they need to respond to tragedies. Since 2017, when this was first awarded, this has been a tremendous success story. This public-private partnership has flourished and created new markets and strong competition. We've also learned lessons that our job as oversight of the program is critical. This includes contract transparency and maintaining accountability at all levels. The First Net is imperative to Florida's panhandle before and after during a disaster. We know all too well the effects. My district has been hit by four major hurricanes in the past eight years, most recently Helene and most devastatingly Hurricane Michael, which we're still rebuilding from in 2018. As we continue to fine-tune this legislation, I must acknowledge it is a work in progress. I'm confident that through our conversations with stakeholders and members of this committee, we will achieve success. We must ensure the members of the Board of FirstNet from our public safety communication have the authority to make crucial decisions for the integrity and continuity of the program. And I look forward to finalizing these discussions and ultimately passing a bill that everyone can support. I thank you very much, Mr. Chairman, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1618.95,
+   "end": 1631.982,
+   "text": "Thank the gentleman. Are there any further opening statements? Seeing none, the Chair calls up H.R. 7386 and asks the Clerk to report."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_02",
+   "confidence": "low",
+   "start": 1632.602,
+   "end": 1635.605,
+   "text": "H.R. 7386, a bill to amend the middle class."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1635.625,
+   "end": 1658.28,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. So ordered. Does anyone seek to be recognized on the bill? Chair recognizes the gentleman from Florida for five minutes. Thank you, Chairman. Three minutes. Five minutes. Sorry, let me get my act together here. Five minutes to speak on the bill. You are recognized."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "low",
+   "start": 1658.72,
+   "end": 1856.045,
+   "text": "Thank you, Chairman. During hurricanes, fires, even deep freezes like we recently had in Central Florida, reliable communication is critical for our brave first responders to save lives. After 9-11, with the terrorist attacks that hit both New York and D.C., Congress stepped up, creating FirstNet, with spectrum sale proceeds. There was an audacious goal, making sure every community, no matter how rural or urban or in between, gets access to dependable communications for their emergencies. Every American deserves that protection. I contacted several Central Florida agencies, and we saw there are several that use FirstNet currently. Orange County Sheriff's Department, Osceola County Emergency Management Department, the City of Kissimmee, St. Cloud, Osceola Sheriff's Department, as well as Polk Fire. We got some great feedback from our local folks. Captain Brandon Reagan from Sheriff Mina's office in Orange County said, currently, nearly half of our cellular devices operate on the FirstNet network, while all major cellular carriers provide some level of preemption during emergencies for designated customers. FirstNet is specifically designed to prioritize first responders during disaster situations. We heard an Osceola from our Emergency Management Director, Bill Litton. Yes, Emergency Management uses FirstNet for our cell phone providers. We have had good experiences with the service and the resources for FirstNet. that they can provide county pre- and post-disaster communications. He went on to talk about the reliability and how two new towers were added. And then Polk County Fire also said that the transition has been smooth and their cell service is reliable through the county. Particularly in Osceola and Polk, we have a lot of rural areas. We also heard back in the committee from Sheriff Atkinson from up in the Panhandle, especially during Hurricane Michael, which went from a Cat 1 to a Cat 5 hurricane in one day. I know Dr. Dunn remembers that terrible storm hitting his district, and it was amazing to hear how the communication stood up early on when everything else failed. He did have other advice for us that I'd encourage us to consider, which is making sure we're empowering the independent commission, which is made up of mostly first responders, to make sure public safety is the first concern. That would be consistent with Congress's intent on this. Stagger terms, five seats, three years per term, and authority to make certain decisions to make sure that public safety is first. Lastly, I was encouraged by the investments we see so far 14 billion so far with 40 billion more to go in private sector investments. The last thing that is critical is redundancy, making sure that in the rare instances where cellular fails that we have backups with satellite communications as well. And we heard about the progress on that. For that more, I'm excited to be able to support this authorization and hope we'll take up some of the other recommendations from our amazing witnesses as we get to the full committee. And I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1856.625,
+   "end": 1862.403,
+   "text": "Thank you gentlemen. Is there any further discussion on the bill? Will the purposes of the gentleman from Texas seek to be recognized?"
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "low",
+   "start": 1863.744,
+   "end": 1933.161,
+   "text": "Speak in favor of the bill, Mr. Chairman. The gentleman is recognized for five minutes. Thank you for the five minutes. I'll take three minutes, Mr. Chairman. In my district, FirstNet is not some abstract policy. It's a daily necessity. Local first responders rely on FirstNet every day to maintain secure, reliable communication during emergencies, natural disasters, and major incidents. And Tarrant County FirstNet also plays an important role in supporting the District Attorney's Office by ensuring smooth coordination with law enforcement and public safety partners, particularly during high-risk operations and large-scale investigations. I also want to recognize the strong role of the private sector partnering, supporting FirstNet in our region. Their ongoing investment, local engagement and commitment to safety, to public safety have made a meaningful difference for first responders and the broader community in North Texas. The reliability that FirstNet provides directly enhances public safety outcomes in my district. And I appreciate the continued focus on strengthening and sustaining this network for those who protect our communities. I look forward to supporting this bill for everyone back home in my district and I yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1933.681,
+   "end": 1937.762,
+   "text": "Thank you. Is there any further discussion on the bill? What purpose is the gentleman from California?"
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_02",
+   "confidence": "low",
+   "start": 1937.782,
+   "end": 2147.374,
+   "text": "I move to strike the last word. The gentleman is recognized for five minutes to speak on the bill. Thank you, Mr. Chairman. As you all know, I'm an emergency physician, but I'm also a disaster aid specialist. And when there's disaster, like 9-11 or a form of natural disaster where people are frantically calling their families to reassure that they're okay. It's been difficult for first responders to break through and that's why this FirstNet was created in the first place is to give first responders a critical access in communication that will save lives. And I've seen it in my practice. I've seen it even in disaster locations, like in Haiti, when people and health providers and first responders cannot communicate effectively, then people die. It just takes longer for them to get the care that they need. In the 25th district of California, where I live and represent and grew up, we also have our natural disasters. We have extreme heat with a lot of dust. We've had some 100-year storms that have taken down power lines. We have problems with our communication systems, reduce visibility, damaging critical equipment, stretching response times to the breaking point with these dust storms. First responders in these areas operate far from major infrastructures during wildfires, dust storms, power shutoffs, and prolonged extreme heat. For them, reliable emergency communications are not a convenience. They are life-saving and that's why reauthorizing the first responder network authority or FirstNet is so critical. FirstNet ensures that when everything else fails, first responders can still communicate. It is no longer an experiment. It is essential national infrastructure that must be maintained, monitored, and strengthened. Just six days ago, we sat in this room and discussed the importance of this bill and commitment to advancing it, and I appreciate that it reauthorizes FirstNet through 2037, providing long-term stability while prioritizing reliability, transparency, and equity. The bill addresses real operational challenges. It requires regular business continuity and disaster recovery plans, crucial because failure during emergencies put lives at risk. It ensures FirstNet can recover quickly and serve rural and tribal communities like those in my district, just as effectively as urban areas. It also gives first responders timely, accurate information through improved outage notification and status tools, allowing them to make life-saving decisions in real time. And finally, the bill addresses a critical gap. Rural areas and tribal nations often face the greatest risk with the fewest resources. Adoption gaps and cost barriers threaten interoperability. Annual reporting by geography and profession is critical and we cannot fix inequities that we cannot measure. This legislation recognizes that reliability, transparency, and accessibility must work together and first responders must be able to communicate when it matters most. That ability is essential to saving lives and keeping communities safe. I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2148.714,
+   "end": 2155.26,
+   "text": "Thank you gentlemen. Is there any further discussion on the bill? For all purposes, General A from Virginia, seek recognition."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 2157.54,
+   "end": 2158.38,
+   "text": "Speaking to the bill."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2159.04,
+   "end": 2160.361,
+   "text": "General A is recognized for five minutes."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 2160.541,
+   "end": 2309.439,
+   "text": "Thank you Chairman Hudson and Ranking Member Matsui for prioritizing this subcommittee's work to reauthorize the First Responder Network Authority and your leadership in advancing this important discussion. FirstNet remains a cornerstone of our nation's public safety communications infrastructure. Born out of the lessons of the September 11th tragedy, it was designed to ensure that first responders, no matter where they serve, have access to a reliable, interoperable and resilient communications network during our most critical moments. As natural disasters, extreme weather events and other emergencies become more frequent and complex, that mission is more important than ever. This legislation takes an important bipartisan step to ensure that our public safety community is well equipped and prepared to meet the current and evolving emergency landscape. It does so by reauthorizing FirstNet for the long term, providing certainty and stability for the public safety users who rely on the Network every day. At the same time, the bill strengthens oversight, accountability, and transparency at the FirstNet Authority. In particular, it clarifies and reinforces NTIA's oversight of the Authority, improves reporting to Congress, and provides greater visibility into the Network and its contractors' performance. These provisions are not intended to disrupt operations, but rather to allow FirstNet to continue operating in a manner that is accountable, responsive, and worthy of the trust placed in it by our first responders. Importantly, this discussion draft preserves the Network's operational continuity while ensuring that governance structures keep pace with the scale, importance, and maturity of FirstNet as a nationwide system. Oversight and stability should not be competing goals. It is important to note that this bill is not the finished product. Today's markup represents an important starting point, and I look forward to working closely with Dr. Dunn, the Chair and Ranking Member, and the public safety community so that the final legislation reflects the needs and priorities of the FirstNet Authority. the contractor, commercial partners, and most importantly, the first responders who depend on this network and life and death situations. I appreciate the committee's thoughtful consideration of this legislation and work forward to continuing this bipartisan work as the bill moves forward, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2311.059,
+   "end": 2316.562,
+   "text": "Thank you. Is there any further discussion on the bill? For what purpose does the gentleman from Louisiana seek to be recognized?"
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_05",
+   "confidence": "low",
+   "start": 2316.602,
+   "end": 2318.162,
+   "text": "Who would you strike the last word, Mr. Chairman?"
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2318.282,
+   "end": 2320.223,
+   "text": "The gentleman is recognized for five minutes to speak on the bill."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_05",
+   "confidence": "low",
+   "start": 2320.62,
+   "end": 2426.745,
+   "text": "I strongly support the extension of the FirstNet program, a vital communications resource for our first responders. Through Representatives McClellan and Dunn's bipartisan legislation, H.R. 7386, the First Responder Network Authority Reauthorization Act, public safety stakeholders in Louisiana and across the country have called on Congress to reauthorize FirstNet and to protect the program, which is so critical to protecting lives and ensuring effective emergency responses in districts like mine. I proudly represent Louisiana's second congressional district, where New Orleans is a hub for entertainment, festivals, sporting events, and concerts. The walkability of our city, combined with culture, food, and hospitality of New Orleans means that we are responsible for protecting countless mass gatherings throughout the year. In my hometown now, we're celebrating Mardi Gras, where undoubtedly our first responders will be able to test every bit of their fiber to ensure that they're keeping people safe and they have access to safe communications. Louisiana also currently faces the threats from Mother Nature, so we're always plans for the threats from hurricanes and floods when considering the security of any mass gathering. Our communities must be well equipped and prepared to respond when disasters and emergency strike, especially in our rural and underserved communities. I urge my colleagues to vote yes on this very important bill and ensure our first responders have the tools they need to protect and to serve our communities effectively and efficiently. Mr. Chairman, I yield the balance of my time."
+  },
+  {
+   "speaker": "CHAIRMAN HUDSON",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2427.165,
+   "end": 2454.32,
+   "text": "I thank the gentleman. Is there any further discussion on the bill? The question now occurs on adopting H.R. 7386. All those in favor, say aye. Aye. Those opposed, no. The ayes have it and the bill is adopted and forwarded to the full committee. Without objection, staff is authorized to make technical and conforming changes to the legislation approved by the committee today. So ordered. Without objection, committee stands adjourned."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 2459.275,
+   "end": 2459.335,
+   "text": "you"
+  }
+ ]
+}

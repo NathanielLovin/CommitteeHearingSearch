@@ -1,0 +1,1605 @@
+{
+ "key": "house_ec_health_20260415_cd4e9c",
+ "title": "Health Subcommittee: Healthier America: Legislative Proposals to Improve Public Health",
+ "chamber": "house",
+ "committee": "energycommerce/health",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 26,
+ "n_turns": 153,
+ "n_speakers": 25,
+ "unknown_word_share": 0.021,
+ "roster": {
+  "people": [
+   {
+    "name": "Morgan Griffith",
+    "label": "REP. GRIFFITH",
+    "role": "chair",
+    "title": "Chairman, Health Subcommittee",
+    "affiliation": "Virginia (R)",
+    "evidence": "Good morning Chairman Griffith, Ranking Member DeGette, Chairman Guthrie, Ranking Member Pallone"
+   },
+   {
+    "name": "Diana DeGette",
+    "label": "REP. DEGETTE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Health Subcommittee",
+    "affiliation": "Colorado (D)",
+    "evidence": "now recognize the subcommittee's ranking member representative to get of Colorado for her five-minute opening statement"
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "CHAIRMAN GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Energy and Commerce Committee",
+    "affiliation": "Kentucky (R)",
+    "evidence": "recognize the gentleman from Kentucky, the chairman of the full committee... 'thank you for your leadership, Chairman Guthrie'"
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Energy and Commerce Committee",
+    "affiliation": "New Jersey (D)",
+    "evidence": "I now recognize the ranking member of the full committee, the gentleman from New Jersey, Mr. Polone."
+   },
+   {
+    "name": "Diana Harshbarger",
+    "label": "REP. HARSHBARGER",
+    "role": "member",
+    "title": "Vice Chair, Health Subcommittee",
+    "affiliation": "Tennessee (R)",
+    "evidence": "Recognize the gentlelady from Tennessee, Ms. Harshbarger, vice chair of the subcommittee"
+   },
+   {
+    "name": "Debbie Dingell",
+    "label": "REP. DINGELL",
+    "role": "member",
+    "title": "",
+    "affiliation": "Michigan (D)",
+    "evidence": "Now I recognize the gentlelady from Michigan, Ms. Dingell, for her five minutes of questioning."
+   },
+   {
+    "name": "Buddy Carter",
+    "label": "REP. B. CARTER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Georgia (R)",
+    "evidence": "I recognize the gentleman from Georgia, the only other pharmacist in Congress... 'Thank you, Representative Carter'"
+   },
+   {
+    "name": "Robin Kelly",
+    "label": "REP. KELLY",
+    "role": "member",
+    "title": "",
+    "affiliation": "Illinois (D)",
+    "evidence": "Now I recognize the gentlelady from Illinois, Ms. Kelly. ... 'Representative Kelly, thank you so much for your efforts'"
+   },
+   {
+    "name": "Neal Dunn",
+    "label": "REP. DUNN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Florida (R)",
+    "evidence": "Now I recognize the gentleman from Florida, Dr. Dunn, for his five minutes of questioning."
+   },
+   {
+    "name": "Greg Landsman",
+    "label": "REP. LANDSMAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio (D)",
+    "evidence": "Recognize the gentleman from Ohio, Mr. Landsman, for his five minutes of questioning."
+   },
+   {
+    "name": "John Joyce",
+    "label": "REP. JOYCE",
+    "role": "member",
+    "title": "",
+    "affiliation": "Pennsylvania (R)",
+    "evidence": "Recognize the gentleman from Pennsylvania, Dr. Joyce, for his five minutes of questioning."
+   },
+   {
+    "name": "Marc Veasey",
+    "label": "REP. VEASEY",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas (D)",
+    "evidence": "Recognize the gentleman from Texas, Mr. Veazey, for his five minutes of questioning."
+   },
+   {
+    "name": "Troy Balderson",
+    "label": "REP. BALDERSON",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio (R)",
+    "evidence": "I recognize the gentleman from Ohio, Mr. Balderson, for his five minutes of questioning."
+   },
+   {
+    "name": "Troy Carter",
+    "label": "REP. T. CARTER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Louisiana (D)",
+    "evidence": "Now I recognize the gentleman of Louisiana, Mr. Carter, for his five minutes of questioning."
+   },
+   {
+    "name": "Lizzie Fletcher",
+    "label": "REP. FLETCHER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas (D)",
+    "evidence": "I now recognize the gentlelady of Texas, Ms. Fletcher, for her five minutes of questioning."
+   },
+   {
+    "name": "John James",
+    "label": "REP. JAMES",
+    "role": "member",
+    "title": "",
+    "affiliation": "Michigan (R)",
+    "evidence": "recognize the gentleman from Michigan Mr. James for his five minutes of questioning."
+   },
+   {
+    "name": "Gus Bilirakis",
+    "label": "REP. BILIRAKIS",
+    "role": "member",
+    "title": "",
+    "affiliation": "Florida (R)",
+    "evidence": "recognizes the gentleman from Florida, Mr. Bill Arrakis, for his five minutes."
+   },
+   {
+    "name": "Paul Tonko",
+    "label": "REP. TONKO",
+    "role": "member",
+    "title": "",
+    "affiliation": "New York (D)",
+    "evidence": "recognizes the gentleman from New York, Mr. Tonko, for his five minutes of questioning."
+   },
+   {
+    "name": "Jamie Ulmer",
+    "label": "MR. ULMER",
+    "role": "witness",
+    "title": "President and CEO",
+    "affiliation": "Health Care Network (FQHC, Southwest Florida)",
+    "evidence": "My name is Jamie Ulmer. I serve as President and CEO of Health Care Network, a federally qualified health center in Southwest Florida."
+   },
+   {
+    "name": "Rachel F. Brem",
+    "label": "DR. BREM",
+    "role": "witness",
+    "title": "Co-founder and Chief Medical Officer; Professor of Radiology, Vice Chair Emeritus",
+    "affiliation": "Brem Foundation to Defeat Breast Cancer; George Washington University",
+    "evidence": "I'm Dr. Rachel Brehm, Professor of Radiology and Vice Chair Emeritus at the George Washington University and proudly co-founder and Chief Medical Officer of the Brehm Foundation"
+   },
+   {
+    "name": "Holly Ahern",
+    "label": "PROF. AHERN",
+    "role": "witness",
+    "title": "Associate Professor of Microbiology; co-founder, Lyme Action Network",
+    "affiliation": "SUNY Adirondack",
+    "evidence": "Thank you Chairman Griffith and members of the committee. I am Holly Ahern... I'm Professor of Microbiology."
+   },
+   {
+    "name": "Amy L. Ronneberg",
+    "label": "MS. RONNEBERG",
+    "role": "witness",
+    "title": "Chief Executive Officer",
+    "affiliation": "National Marrow Donor Program (NMDP)",
+    "evidence": "My name is Amy Ronnenberg, Chief Executive Officer of the National Marrow Donor Program, also known as NMDP."
+   },
+   {
+    "name": "Ren\u00e9 Quashie",
+    "label": "MR. QUASHIE",
+    "role": "witness",
+    "title": "Vice President, Digital Health",
+    "affiliation": "Consumer Technology Association",
+    "evidence": "My name is Rene Quashie, and I serve as Vice President of Digital Health at the Consumer Technology Association"
+   },
+   {
+    "name": "Sandra Abrevaya",
+    "label": "MS. ABREVAYA",
+    "role": "witness",
+    "title": "Co-founder",
+    "affiliation": "I AM ALS",
+    "evidence": "Let me introduce my husband, Brian Wallach. He has ALS. ... 'my wife and caregiver, Sandra Abravaia'"
+   },
+   {
+    "name": "Brian Wallach",
+    "label": "MR. WALLACH",
+    "role": "witness",
+    "title": "Co-founder",
+    "affiliation": "I AM ALS",
+    "evidence": "he can type with his eyes... 'For eight years, I'm joined today by my wife and caregiver, Sandra Abravaia. Together, we are the co-founders of IAMALS'"
+   }
+  ],
+  "presiding": "REP. GRIFFITH",
+  "notes": "One questioning member (a physician, veteran, and former state public health director who co-leads the Early Act with Rep. Wasserman Schultz and refers to Iowa) is never named in the transcript; the chair's recognition of her is missing from the audio, so she is omitted per the surname rule. Brian Wallach's statement is delivered through an AI-generated reproduction of his voice; the rest of his testimony is read aloud by Sandra Abrevaya. Rep. Quigley was introduced as attending but does not speak."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "REP. GRIFFITH",
+    "confidence": "high",
+    "evidence": "Gavels in ('The subcommittee will come to order'), recognizes himself, runs the clock, closes the record \u2014 presiding chair; also references speaking on the floor as the chair and apologizes for mispronouncing Ms. Ahern's name."
+   },
+   {
+    "cluster": "SPEAKER_25",
+    "speaker": "REP. DEGETTE",
+    "confidence": "high",
+    "evidence": "Opening statement as second speaker, references her Denver community garden earmark and '21st Century Cures Act that former committee chairman Fred Upton and I did'; Guthrie later thanks 'the gentlelady from Colorado'."
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "CHAIRMAN GUTHRIE",
+    "confidence": "high",
+    "evidence": "Thanks 'the gentlelady from Colorado' for kind words, speaks as full committee leader ('I know the chairman, the ranking member, the full committee staff worked together'); witness replies 'thank you for your leadership, Chairman Guthrie'."
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "Full committee ranking member style opening attacking 'the Republicans' big ugly bill' and ACA credits; Ulmer answers him with 'Well, thank you, Ranking Member Pallone.'"
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "MR. ULMER",
+    "confidence": "high",
+    "evidence": "Opening witness statement on community health centers, describes 'our Wellness Warrior program' and answers members addressed to Mr. Ulmer."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "DR. BREM",
+    "confidence": "high",
+    "evidence": "'I'm Dr. Rachel Brehm, Professor of Radiology... co-founder and Chief Medical Officer of the Brehm Foundation'; answers breast cancer screening questions."
+   },
+   {
+    "cluster": "SPEAKER_23",
+    "speaker": "REP. DINGELL",
+    "confidence": "low",
+    "evidence": "Member questioning block thanking 'the ranking members, to both of you'; Democratic member speaking early in the questioning order, consistent with Ms. Dingell's slot; no self-identifying detail."
+   },
+   {
+    "cluster": "SPEAKER_22",
+    "speaker": "PROF. AHERN",
+    "confidence": "high",
+    "evidence": "'I am Holly Ahern... Professor of Microbiology... co-founder of Lyme Action Network,' discusses her daughter and Lyme-Seq test."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "MS. RONNEBERG",
+    "confidence": "high",
+    "evidence": "'My name is Amy Ronnenberg, Chief Executive Officer of the National Marrow Donor Program.'"
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "MR. QUASHIE",
+    "confidence": "high",
+    "evidence": "'My name is Rene Quashie, and I serve as Vice President of Digital Health' at CTA; answers all wearables/privacy questions."
+   },
+   {
+    "cluster": "SPEAKER_24",
+    "speaker": "MS. ABREVAYA",
+    "confidence": "high",
+    "evidence": "Introduces and speaks about Brian ('Brian is a former federal prosecutor'), answers ACT for ALS questions as the speaking co-founder of I AM ALS."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "MR. WALLACH",
+    "confidence": "high",
+    "evidence": "Single short statement in first person: 'I'm joined today by my wife and caregiver, Sandra Abravaia' \u2014 Brian Wallach's delivered statement."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. HARSHBARGER",
+    "confidence": "high",
+    "evidence": "'as a compounding pharmacist, I've done a lot of work with tick-borne illnesses'; questions on nutrition services \u2014 the vice chair and pharmacist from Tennessee."
+   },
+   {
+    "cluster": "SPEAKER_21",
+    "speaker": "REP. B. CARTER",
+    "confidence": "high",
+    "evidence": "'As a pharmacist, I served in Georgia State Legislature and have served in Congress now for 12 years'; Ulmer answers 'Thank you, Representative Carter.'"
+   },
+   {
+    "cluster": "SPEAKER_20",
+    "speaker": "REP. KELLY",
+    "confidence": "medium",
+    "evidence": "Democratic member pressing Dr. Brem on racial disparities in breast cancer diagnosis; Brem's reply 'Representative Kelly, thank you so much for your efforts... mission alignment with the Brem Foundation' matches this exchange."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. DUNN",
+    "confidence": "high",
+    "evidence": "'Dr. Brimp, your fellow alumnus, I went to GW Med School'; physician-member introducing the Facilitating Access to Innovation in Cancer Care Act with Congressman Soto (Florida)."
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "REP. LANDSMAN",
+    "confidence": "low",
+    "evidence": "Single five-minute Democratic member block supporting the bills; falls in the recognition slot between Dr. Dunn and Dr. Joyce, matching Mr. Landsman."
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. JOYCE",
+    "confidence": "high",
+    "evidence": "Turn opens with the chair's recognition of 'the gentleman from Pennsylvania, Dr. Joyce' then continues in first person about chronic disease and nutrition in medical education."
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "REP. VEASEY",
+    "confidence": "low",
+    "evidence": "Democratic member discussing 'Representative Balderson's Digital Health Screeners Act' and data privacy; occupies the recognition slot between Joyce and Balderson, matching Mr. Veasey."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. BALDERSON",
+    "confidence": "high",
+    "evidence": "Ohio member ('nearly a quarter of a million Ohioans with Alzheimer's') championing wearable/digital health screener legislation, the bill others attribute to Balderson."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. T. CARTER",
+    "confidence": "medium",
+    "evidence": "Supports H.R. 8209 'led by my colleagues, Representative Tonko and Balderson' and the ALS reauthorization; Democratic member in the slot following Balderson, matching Mr. Carter of Louisiana."
+   },
+   {
+    "cluster": "SPEAKER_19",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Self-describes as 'a physician and a former director of the Department of Public Health' who leads the Early Act with Rep. Wasserman Schultz and mentions Iowa \u2014 does not match anyone on the roster."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. FLETCHER",
+    "confidence": "low",
+    "evidence": "Single five-minute Democratic member statement thanking Griffith and DeGette and stressing 'we're an authorizing committee'; fits Ms. Fletcher's place in the recognition order."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "REP. JAMES",
+    "confidence": "medium",
+    "evidence": "'America is facing a chronic disease crisis, and Michigan is living in real time' \u2014 Michigan member speaking late in the order, matching Mr. James."
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. BILIRAKIS",
+    "confidence": "high",
+    "evidence": "Leads 'HR 5160, the Stem Cell Therapeutic and Research Reauthorization Act... with Representative Chris Smith and Doris Matsui' and praises 'Congressman Bill Young, a Floridian' \u2014 Florida member."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. TONKO",
+    "confidence": "high",
+    "evidence": "'On behalf of New York's 20th District' welcomes Professor Holly Ahern and leads the school-based health centers reauthorization with Balderson."
+   }
+  ],
+  "notes": "SPEAKER_02 (Harshbarger) includes an interjected chair line ('The gentlewoman yields back... I recognize the gentleman from Georgia, the only other pharmacist in Congress') that belongs to REP. GRIFFITH \u2014 diarization bleed. SPEAKER_13 (Joyce) likewise begins with Griffith's recognition sentence and contains Ulmer's answer ('Absolutely. It should definitely be part of their training'). SPEAKER_19 appears to be a member not on the roster (physician, former state public health director, Iowa reference \u2014 likely Rep. Miller-Meeks), so left UNKNOWN. SPEAKER_23 and SPEAKER_01 are assigned by recognition order only and are the least certain."
+ },
+ "turns": [
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 809.981,
+   "end": 1089.329,
+   "text": "The subcommittee will come to order. The chair recognizes himself for a five-minute opening statement. Today we'll examine policy proposals to improve public health. Public health initiatives are essential to improvising health outcomes, lowering long-term costs, and moving towards a healthier nation. Investments in initiatives such as disease surveillance, community-based programs, and health education enable more effective responses to both everyday health challenges and emerging threats. Early detection saves lives. By prioritizing prevention, we can help individuals make informed choices and empower them to act sooner. Over time, these efforts also help reduce strain on our health care system by decreasing avoidable hospitalizations and emergency care. Today, we'll be discussing 10 bills that address the public health and wellness of our country. One of these bills is H.R. 4348, led by Representative Chris Smith from New Jersey and Representative Doggett of Texas. This bill would reauthorize the Kay Hagan Tick Act, which developed a national strategy to address vector-borne diseases like Lyme disease, improve surveillance, and coordinate federal programs. Representative Smith has been a Lyme champion for decades, as New Jersey is one of the states most impacted by the disease. The bill is named after Senator Kay Hagan, who unfortunately passed away from complications of a tick-borne virus and I can say it right, Powassan virus. Tick-borne illnesses are spreading quickly in our country. There are many tick-borne illnesses and we have only scratched the surface in understanding these diseases that continue to have devastating impacts on our communities. Virginia consistently reports some of the highest annual rates of Lyme disease in the United States with my district of Southwest Virginia and Southside Virginia having some of the highest rates of Lyme and other tick-borne illnesses. Virginia Tech in my district is doing research on Lyme disease and other tick-borne illnesses in our various communities. We will also be discussing HR 8205, the Accelerating Access to Critical Therapy Act for ALS. The ALS act led by Representative Ken Calvert from California and Representative Quigley from Illinois would reauthorize the act for ALS program. That supports initiatives to accelerate research and expand access to investigational treatments for people living with ALS and other neurodegenerative diseases. Although progress has been made, there is still no cure for ALS. I have known a number of people. It appears that I live in a hot spot. One of my mentors, former House of Delegates member Raymond R. Robrecht, died from ALS in 1994. A swimming friend of mine in the Roanoke Valley, Rob Lawson, died from his battle with ALS in 2022. And Eric Dane, best known as Dr. Sloan, aka McSteamy, in the show Grey's Anatomy, came to many of our offices last year to advocate for ALS and share his experience. Unfortunately, he lost his battle with the disease earlier this year. We hear these heartbreaking stories too often in our communities, and this is regrettably the reality for many who are diagnosed with rare diseases and neurodegenerative diseases. I trust reauthorizing this bill can help bring hope to those families afflicted by these diseases. Another bill is HR 3747, the Accelerating Access to Dementia and Alzheimer's Providing Training Act, led by Representative Balderson from Ohio and Representative Berrigan from California. This legislation would reauthorize a program that helps increase access to specialty care services in rural and underserved areas by training clinicians through project echo models of which there are multiple in Virginia. Even though the language of some of the community health center bills are still being negotiated, I would be remiss not to mention their critical role or to mention the critical role that community health centers play in supporting our nation's health. Many of the other bills we will examine place a strong emphasis on prevention, physical activity, nutrition, education, research and innovation, workforce development, and other initiatives to uplift our nation's public health. I'm eager to hear from our witnesses about how we can improve outcomes across the country. And now, and I yield back, and now recognize the subcommittee's ranking member representative to get of Colorado for her five-minute opening statement."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_25",
+   "confidence": "high",
+   "start": 1089.532,
+   "end": 1383.897,
+   "text": "Thank you so much, Mr. Chairman. Mr. Chairman, today the bills that we are considering target many facets of public health, from school-based health centers that provide care where students spend most of their time, to increasing awareness of Alzheimer's, breast cancer, and tick-borne diseases. We're also considering legislation to reauthorize a national program to connect stem cell donors with recipients and a program supporting groundbreaking research that just may lead us to a cure for ALS. These bills extend successful programs so that they can continue to benefit the American people. Take the ADAPT Act by Congressman Balderson and Congressman Barragan, for example, which reauthorizes Project ECHO to help primary care providers deliver high-quality care to patients no matter where they live. Primary care doctors are the clinicians who are most likely to catch the warning signs of dementia, after all, And the ADAPT Act will create a new focus in Project ECHO to make sure doctors around the country are trained early and accurate on diagnosis of Alzheimer's disease, which impacts more than 7 million Americans. Take also the Act for ALS Reauthorization Act, which puts the NIH and FDA in partnership to support patient-centered drug development programs and early access to promising therapies. And I'm all too familiar, Mr. Chairman, with this disease because I lost my father-in-law to ALS. It is a devastating disease and one that we need to find a cure for. Congress passed the original act for ALS in 2021 with overwhelming bipartisan support. And this reauthorization puts us one step closer to the cure for this debilitating disease. These bills and more will allow the critical work of public health programs to continue and improve for years to come. Millions of students can continue to perceive primary and behavioral health care at school and hundreds of thousands of patients will be matched with stem cell donors. We will also consider legislation to give community health centers across the country new resources to provide comprehensive care to those who need it most. This is what our constituents demand of us as the powerful Energy and Commerce Committee and as the first branch of government. We're capable of crafting and advancing durable policy solutions to the toughest health problems, but only when we vigorously exercise the powers afforded to us in Article I of the Constitution. That means working together to strengthen trust in our government, which requires us to honestly examine its shortcomings. It means designating innovative federal programs and demanding that they be faithfully implemented. Likewise, we cannot turn a blind eye to the policies and practices that make our country sicker and more expensive. Most of all, it means being representative to the people we represent. That's why I'm so grateful that we are joined by our witness panel today who are true experts in their field. These individuals have decades of patient, provider, and innovator experience among them, and each are tireless advocates for improving health in their communities and in this country. I have to single out Dr. Bram because I'm going to tell the committee you need to believe every single thing she says because she is my doctor, so you know she's right. I look forward to hearing their perspectives today, without which we cannot effectively legislate. I want this Committee to live up to its storied history and to return to working not just on reauthorizations, but bold reforms that will improve lives. Because routine hearings to reauthorize programs that have bipartisan priorities are absolutely the bare minimum. When this subcommittee comes together to listen to experience and expertise, to follow the science where it leads, and to protect federal programs proven to work, we live up to our constitutional mandate for the betterment of the people who sent us here. Following almost a year and a half of ranked partisanship in this committee of ignoring the priorities of the people we represent, of zero accountability for the reckless administration, frankly, this hearing is a breath of fresh air. But it should be the rule, not the exception. Disease impacts everybody, not just Democrats, Republicans, or even unaffiliated people, everybody. And so, Mr. Chairman, I urge swift consideration of the bills before us today. I look forward to my colleagues' collaboration to reclaim and vigorously exercise Congress's authority on behalf of our constituents, and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 1383.917,
+   "end": 1390.658,
+   "text": "I thank the gentlelady for yielding back, and now recognize the gentleman from Kentucky, the chairman of the full committee,"
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 1391.475,
+   "end": 1549.409,
+   "text": "Thank you, Mr. Chairman. Thank you for having this hearing and thank you for all of our witnesses for being here today. And I will say there is absolutely bipartisan support to getting to solutions and getting to resolution, getting to better cures and better service. And both sides of the aisle know people, if you watch cable TV, you probably don't think so, but we absolutely work together. I know the chairman, the ranking member, the full committee staff worked together to put this hearing together, bipartisan, completely 100%. proud to say that and proud that it was. And so, because we're looking at key programs that aim to improve access to care, support efforts to combat chronic conditions, and strengthen research opportunities for certain neurodegenerative diseases. According to CDC, we spend about $4.9 trillion on healthcare costs annually. Of that cost, about 90% go towards chronic conditions. The Trump administration has placed an emphasis on helping to mitigate chronic disease, And as part of our work to advance that shared goal, we will examine policies like Nutrition Education and Chronic Disease Prevention and Community Health Centers Act, the Promoting Physical Activity for Americans Act, the School-Based Health Center Reauthorization and Early Act Reauthorization. We will also examine programs designed to increase access to life-saving treatments. For example, the Stem Cell Therapeutic and Research Reauthorization Act continues the flow of resources for the CW bill young cell transportation program, which provides assistance to patients who are in need of a bone marrow or cord blood transplant. Nearly 30,000 people in the United States have been diagnosed with ALS. This disease is devastating. It causes nerve cells to stop working and die, and ultimately leading to paralysis. And no one knows for sure what causes the condition, so we must continue to empower researchers to work to develop care. And thank you for your advocacy. I know you speak for so many people, constituents that I've gotten to know personally and well that are suffering with ALS, so thank you for being here with us again in your continued advocacy. And the Act for ALS Reauthorization will further advance the research initiatives and public-private partnerships designed to accelerate treatment for ALS. We're racing against time, we know that, and that's why we're here working together. And while there's more important work to do, each of these bills will discuss that I represent valuable steps towards a healthier, I want to thank my colleagues who are leading the discussion on these bills and on these solutions and to the many challenges and our expert witnesses and advocates who are here with us today. I appreciate it very much and I will yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 1550.135,
+   "end": 1554.616,
+   "text": "The gentleman yields back. I now recognize the ranking member of the full committee, the gentleman from New Jersey, Mr. Polone."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 1555.396,
+   "end": 1842.322,
+   "text": "Thank you, Mr. Chairman. I am pleased we are here today to discuss important legislation by decading nor what Republicans are doing to Americans' health care while touting bipartisanship. The Republicans' big ugly bill cut more than a trillion dollars from Americans' health care. Insurance premiums spiked for 20 million people because Republicans refused to extend the ACA tax credits. 15 million people are projected to lose their health care altogether. and hospitals are closing in record numbers across the country. There was a report yesterday in my home state of New Jersey that there are 15 hospitals that could face closure because of the big ugly bill. And now there are reports that Republicans intend to make further cuts and take health care away from even more people to pay for Trump's war in Iran. And in Trump's America, we can't afford health care, according to the President. But apparently we can spend a billion dollars a day in a war with Iran. In fact, Trump himself said that it's not possible for the federal government to pay for Medicaid and Medicare when we're fighting wars. So that's the environment in which we're meeting here to consider a number of bipartisan bills to reauthorize important public health programs, including the School-Based Health Center's reauthorization, led by my colleague Representative Tonko. And school-based health centers fill an important need by bringing health care right into schools. by providing a combination of primary care, mental health care, case management, dental health, and nutrition education directly. And school-based health centers reduce barriers to care, particularly for children who don't have access to a family doctor. We'll also discuss two bills that aim to expand access to care at community health centers. The Expanding Community Access to Health Services Act would increase access to mental health and substance use services and provide funding for health centers that don't already offer those services. We're also considering language that would expand nutrition education and counseling at health centers. Nutrition is a huge component of overall health, and I support the intention of integrating these services in a more comprehensive manner. However, I am concerned that the draft in its current form draws on existing funds for health centers. I hope that the Chairman and I can work together to ensure that this initiative would not in any way cut funding from existing services. We also are going to discuss two bipartisan bills that address very different diseases but share a common mission of saving lives. About 16 percent of all new breast cancer cases in our nation occur in women younger than 50, where it's likely to be found at a later stage and often more aggressive and harder to treat. The EARLY Act supports CDC-led education, outreach, and provider training to close detection gaps, empower early action by women, and ultimately save lives. And then there is the Kay Hagan TICK Act, named after the late North Carolina Senator Kay Hagan, who passed away in 2019 from a rare tick-borne virus. It takes a three-pronged approach to combating tick-related diseases with the hope of helping improve early detection, treatment, and public awareness. We are also discussing the Act for ALS Act, which we first authorized in 2021 to help foster the development of safe and effective therapies for those afflicted by ALS and other rare neurodegenerative diseases. Today, we have the co-founders of IAMALS here to speak to the impact of the law on patients, on caregivers, researchers, and the scientific understanding of ALS and other rare neurodegenerative diseases. Brian Wallach testified before our Committee on this legislation in 2021. Brian, your powerful testimony at that time, along with your advocacy, played a critical role in getting the legislation passed and signed into law. It is great to see you, and I am grateful to you for testifying again today. We will also discuss a bill related to recent FDA guidance on some digital health tools. This guidance provides clarity about FDA's thinking on which clinical decision support software functions and general wellness devices will fall outside the agency's regulatory framework. And while I believe that some of these technologies are helpful tools for consumers, can help them to manage their health, I also believe there are questions around ensuring safety of the products and privacy that need to be addressed so we can protect consumers. I don't want to take away from these bipartisan bills, they're all very important, But I have to say, in closing, again, I am very concerned about the impact of this big ugly bill on health care because it has shown how damaging it is in terms of health care around the country, in my state, and across the board. And it seems like the Republicans and the President want to continue with these cuts in health care, which is really unfortunate. I yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 1843.96,
+   "end": 1957.509,
+   "text": "That concludes our member opening statements. The chair would like to remind the members of the committee that pursuant to committee rules all members opening statements will be made a part of the record. We want to thank our witnesses for being here today and taking the time to testify in front of the subcommittee. Although it is not the practice of this subcommittee to swear in witnesses, I would remind our witnesses that knowingly and willingly making material false statements to the legislative branches against the law under Title 18 Section 1001 of the United States Code You will have an opportunity to give an opening statement followed by questions from the members. Our witnesses today are Jamie Ulmer, M.A., President and CEO, Health Care Network, Dr. Rachel Brehm, Co-founder, Chief Medical Officer, Brehm Foundation to Defeat Breast Cancer, and Professor and Vice Chair, Emeritus, the George Washington University, and Doctor to Diana DeGette. Holly Ahern, Associate Professor of Microbiology, State University of New York, Adirondack. Amy L. Rauenburg, MBA Chief Executive Officer, National Marrow Donor Program. Renee Kwashi, JD, Vice President, Digital Health Consumer Technology Association. Brian Wallach and Sandra Brevia, founders of IAMALS and who have been here before and had very moving testimony previously. So we look forward to your testimony today as well. Per committee custom, each witness will have the opportunity for a five-minute opening. statement followed by a round of questions from members. The light on the timer in front of you will turn from green to yellow when you have one minute left. I now recognize Mr. Ulmer for five minutes to give his opening statement."
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 1959.59,
+   "end": 2257.536,
+   "text": "Good morning Chairman Griffith, Ranking Member DeGette, Chairman Guthrie, Ranking Member Pallone, and members of the subcommittee. Thank you for the opportunity to testify today and for your continued bipartisan leadership and recent investments in community health centers. I also want to recognize this committee's work to secure additional funding through the Consolidated Appropriations Act. That support comes at a critical time. These resources are already making a real difference by expanding access to care, stabilizing the workforce, and helping health centers like ours remain trusted anchors in our communities. Quite simply, your support is saving lives. My name is Jamie Ulmer. I serve as President and CEO of Health Care Network, a federally qualified health center in Southwest Florida. In 2025 alone, we served more than 56,000 patients with over 220,000 visits, including nearly half of all children in our community, and delivered $19 million in uncompensated care. But what really does this look like? Recently, we worked with a young boy who had been struggling with his health and losing weight. His mother told us he wore a hoodie every single day, even in the summer, and we know how hot it is in Southwest Florida. Through consistent care, including nutrition support, behavioral health services, and a team working alongside this family, he began to improve. And one day, his mom told us something she had not seen in a long time. He stopped wearing the hoodie. For her, that was a moment that she knew he felt better, more confident, and more like himself again. That is what timely coordinated care makes possible. But there are thousands more children like him who we've not reached yet. and that is where we need your help. We know these approaches work because we see the results every day, but demand is outpacing our ability to reach everyone who needs this care. With additional investment, we can change this. Let me highlight three areas where that support would make the greatest impact. First, expanding access to care where patients are, especially in schools. Our school-based programs help students stay in class and receive care earlier, but today we're only reaching a fraction of the children who need this. With additional investment, we can bring care to more campuses, reach thousands more students, and intervene earlier before small issues become lifelong conditions. Second, investing in nutrition and prevention. Health does not begin in the exam room. It begins in the community. Programs like Our Wellness Warrior are helping families build healthier habits. But when Immokalee Our agriculture farm worker communities only grocery store closed. Families lost access to fresh, healthy food overnight. We stepped in. But we cannot meet that level of need alone. With more support, we can expand these efforts, reach families, and prevent chronic diseases before it starts, not after it becomes costly and complex. Third, strengthening behavioral health integration. Behavioral health is one of the most urgent needs we face today. We have embedded into our primary care and even our dental care, improving outcomes and reducing stigma. Last year, we delivered more than 13,000 visits, but too many patients are still waiting. With additional investment, we could expand access, strengthen the workforce, and ensure patients receive care when they need it, not when they reach a crisis. Community health centers are a proven cost-effective solution. We are already making a difference. But with sustained federal investment, we can reach more patients earlier before conditions worsen and costs escalate. Because behind every number is a story. And with your support, there can be many more stories like the young boy that I shared, where care does not just change health outcomes, it changes how someone feels about themself. Thank you again for your long standing support of health center funding, and to the members who sponsored this legislation that we're talking about today. These bills are incredibly important, and I look forward to your questions. Thank you again."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 2258.922,
+   "end": 2262.665,
+   "text": "Thank you, and Dr. Brehm, you're now recognized for your five-minute opening statement."
+  },
+  {
+   "speaker": "DR. BREM",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 2264.186,
+   "end": 2264.586,
+   "text": "Thank you."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_23",
+   "confidence": "low",
+   "start": 2265.667,
+   "end": 2266.987,
+   "text": "Good morning, Mr. Chairman."
+  },
+  {
+   "speaker": "DR. BREM",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 2268.448,
+   "end": 2530.052,
+   "text": "Thank you. Good morning, Mr. Chairman and Ranking Member DeGette. Thank you for the opportunity to address the subcommittee today. I'm Dr. Rachel Brehm, Professor of Radiology and Vice Chair Emeritus at the George Washington University and proudly co-founder and Chief Medical Officer of the Brehm Foundation to Defeat Breast Cancer. My life's work has been dedicated to ensuring that every woman has access to early detection and life-saving care for breast cancer. But this mission is not only professional, it's profoundly personal. When I was 12 years old, my mother was diagnosed with breast cancer and given just six months to live. She lived 44 years. Years later, at the age of 37, I found my own breast cancer while evaluating breast ultrasound equipment. My oldest daughter was 12 at the time. So I stand before you today as a breast cancer physician, advocate, researcher, as a daughter, a mother, and a survivor, and I know what's at stake. I'm here to offer my strongest support for the bipartisan Breast Cancer Education Awareness Requires Learning Young, the Early Act. This legislation is urgent. Cancer is no longer a disease of aging. Rates in individuals under 50 have dramatically increased, and breast cancer is now the most commonly diagnosed cancer in women aged 20 to 49. And in younger women, it's much more aggressive and more deadly. Black women under 50 are twice as likely to die from breast cancer as their white counterparts. And these are not abstract statistics, they're lives. And yet despite this reality, we have no standardized screening algorithms and no broad societal recommendation for women under the age of 40 at average risk of breast cancer. No routine screening, no safety net. This is a critical public health gap. Because there's no system, there must be awareness. When there are no guidelines, there must be education. And when there's no screening, there must be empowerment. We know that early detection saves lives. When breast cancer is detected early, survival exceeds 99 percent. When detected late, survival dramatically falls. That's the difference between life and death. While we continue to study the why, we must act on the what. And what we know is this. Early detection works. Education works. Awareness saves lives. Congress has already recognized this gap through the early act. This program provides critical education and outreach to young women, particularly those at higher risk, empowering them to understand their risk, recognize symptoms, and seek care early. At a time when there's no standardized screening recommendations for women under 40, awareness is not just helpful, it's essential. Strengthening and expanding this effort will save lives. For the past 20 years, through the Brehm Foundation, we have worked to ensure that women have access to information, screening, and care. The Early Act meets this moment. The Brehm Foundation empowers young women, clearly mission aligned with the Early Act. The Early Act builds awareness where there is currently a void. Simply put, this legislation will save lives. At the Brehm Foundation, our motto is, detect early, save lives. One in eight women in the United States will be diagnosed with breast cancer. This is not just policy, it's personal. If my mother had not been diagnosed when she was, I would not have had a mother. If my cancer had not been diagnosed early, my three daughters would not have had their mother, and I would never have had the privilege of beating, loving, and impacting my six granddaughters and four grandsons. And this is just not my story. This is the story of families across America The early act is an opportunity, an opportunity to give every woman a chance to live, to raise her family, to contribute to our society. I urge this subcommittee to act with urgency because early detection is not just a recommendation, it's a right. And it's a right that we must ensure for every woman in this country. Thank you very much."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 2533.38,
+   "end": 2541.352,
+   "text": "Thank you, and now I recognize, and I said a-hern in the introduction. Do you pronounce it a-hern? Which do you prefer?"
+  },
+  {
+   "speaker": "PROF. AHERN",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 2545.665,
+   "end": 2549.108,
+   "text": "Thank you Chairman Griffith and members of the committee. I am Holly Ahern."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 2550.269,
+   "end": 2581.153,
+   "text": "And the reason that I ask and it's kind of fitting at this hearing is that I spoke on the floor one time actually back in 2018 about an earlier bill and dealt with ALS in some ways and one of the people that I knew was an Ahern who had passed away, a lawyer in the Roanoke Valley, so that's why I just went naturally with that without looking at my phonetic notes that were given to me, and I apologize to you, but Ms. O'Hearn, the floor is yours. You have five minutes."
+  },
+  {
+   "speaker": "PROF. AHERN",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 2590.5,
+   "end": 2889.382,
+   "text": "I'm Professor of Microbiology. I'm also a Lyme disease advocate and co-founder of Lyme Action Network in New York State. I'm also co-founder and the Chief Scientific Officer of ASIS Diagnostics, a company with a mission of developing a clinically accurate and assessable diagnostic test for Lyme disease, something that is profoundly lacking. But foremost, I'm a mom who witnessed her daughter go from a vibrant college student athlete who set records and achieved all-American status in swimming to bed-bound, paralyzed on one side, hypersensitive to light and sound, and in terrible nonstop pain over the course of just a few short weeks. And this was because her case of Lyme disease was not diagnosed or appropriately treated when she was first bitten and infected by the tick. Because early diagnosis was missed, she developed a long-term chronic illness that antibiotics could not resolve. The illness goes by many names, including post-treatment Lyme disease, post-treatment Lyme disease syndrome, chronic Lyme disease, persistent Lyme disease, long Lyme, and most recently, Lyme infection-associated chronic illness, Lyme Iacchi, which is a term that was developed by the National Academy of Sciences. Currently, there are no medical consensus on the cause, diagnosis, or treatment of this illness, and patients are simply left in limbo to suffer the consequences. This is not rare. This happens to millions of people in the United States who are often misdiagnosed with other conditions, including ALS, Alzheimer's, other neurodegenerative diseases. So this is a problem that really needs to be addressed. And I would also like to point out the two young women behind me. who are working with you on the hill on this, who are also in the same camp with my daughter. Tick bites make people sick. Some tick-borne diseases cause long-term debilitating symptoms, and some are fatal, such as the Powassan virus, which took the life of Kay Hagan, a U.S. Senator. Unfortunately, the chronic illness suffered by many Lyme disease patients leads to death by suicide, and I'm profoundly grateful that my daughter was not one of those cases. Tick-borne diseases occur in all states, regardless of whether the state is considered endemic or non-endemic. For example, the risk of acquiring Lyme disease from a tick in the state of Ohio, which is considered a low-incident or non-endemic state for this disease, is now equal to that of Connecticut, the state where Lyme disease originated. This is based on research from Ohio State University showing that almost half the ticks that they captured and tested carry the bacteria that cause Lyme disease. This is compared to just 2% of the ticks that tested positive in 2010. This is a 2300% increase in the ticks that are capable of carrying and transmitting Lyme disease in only 15 years in that state. Tick surveillance could be improved if the Tick Act is passed. Ohio recorded only 1,800 cases of Lyme disease in people in 2024, in contrast to bordering highly endemic state of Pennsylvania, which reported more than 10 times those cases. Does it truly make sense that there are so few cases of Lyme disease in a state where half the ticks carry the Lyme bacteria? Or is it more likely that cases are going undiagnosed because doctors in non-endemic states like Ohio are being advised that there is no disease in their state due to spotty or incomplete surveillance data? Disease surveillance could be improved if the TICK Act passed. I included in my written testimony a recent peer-reviewed publication, which resulted from a scientific meeting at the Banbury Center at Cold Spring Harbor Laboratory. I urge everyone here to please read that paper. The bacteria that cause Lyme disease can be transmitted from mother to fetus during pregnancy, resulting in adverse outcomes, including miscarriage, stillbirth, and fetal abnormalities, and more than 50 percent of newly infected women who do not receive prompt antibiotic treatment. The prevalence and congenital risk to fetuses, newborns, infants, and children who are born to women with persistent Lyme disease and the public health impact demands further investigation. The risks of tick-borne infections during pregnancy could be investigated if the Tick Act is passed. Seventy percent of all health care decisions are based on laboratory tests. Because symptoms of Lyme disease are variable and nonspecific, laboratory tests are needed to aid diagnosis. False negative lab test results are common with Lyme disease, particularly in the early stage of infection. Based on a budget impact model developed by an independent health economics and outcomes research, healthcare costs that can be attributed to undiagnosed or misdiagnosed Lyme disease because of false negative lab test results exceeds $8 billion a year. An accurate diagnostic test that enables early diagnosis would decrease that burden by 42%. Reauthorization of the TIC Act would enable implementation of the national strategy to prevent and control vector-borne diseases in people, and that is why I hope that you will consider passing it. Thank you very much."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 2891.864,
+   "end": 2898.992,
+   "text": "Thank you. I now recognize Ms. Ronnenberg for her five minutes. You have the floor."
+  },
+  {
+   "speaker": "MS. RONNEBERG",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 2899.395,
+   "end": 3195.668,
+   "text": "Good morning, thank you Chairman Griffith and Ranking Member DeGette. My name is Amy Ronnenberg, Chief Executive Officer of the National Marrow Donor Program, also known as NMDP. I proudly lead an organization with a mission to create a world where every patient in need can receive a life-saving bone marrow transplant. We are entrusted with operating the C.W. Bill Young Cell Transplantation Program, which facilitates life-saving bone marrow and umbilical cord blood transplants for patients with blood cancers and blood disorders. This program houses the American registry of volunteer bone marrow donors and the National Cord Blood Inventory. It also seamlessly facilitates the timely delivery of life-saving cells to patients, provides end-to-end transplant journey support, and tracks outcomes to improve future treatments with NMDP's partner at the Medical College of Wisconsin. Thank you for allowing me the privilege of sharing the successes of this program that has impacted nearly 150,000 patients across the United States. A special thank you to the program's longtime champions, Congressman Chris Smith, and your colleagues on the committee, Doris Matsui, Gus Philarakis, and Debbie Dingell. They and a growing list of bipartisan co-sponsors are taking the lead to support H.R. 5160 the Stem Cell Therapeutic and Research Reauthorization Act. The program started out out of the love of a child, Laura, who needed a bone marrow transplant but did not have a donor in her family. Her parents agreed to the groundbreaking idea of using an unrelated donor cells for transplant. They found a champion in your former colleague, Congressman Bill Young, to ensure nationwide access to this life-saving option. Like Laura, 75% of patients do not have a matched donor in their family and turn to the program, which provides access to more than 40 million volunteer donors and cord blood units. In our first 33 years, the program facilitated 100,000 transplants. And since 2019, that number has grown by nearly 50,000. That's an increase of more than 30% in lives impacted since the last reauthorization, thanks to this Congressionally established program. Five years ago, only 50% of patients searching for a donor could find one. Today, thanks to NMDP-led medical research, physicians can find a match through the National Registry for 99% of their adult patients who have common blood cancers. This leap in transplant care reflects the power of sustained investment and innovation that are dramatically expanding access and improving patient outcomes. It is remarkable how far we have come. With the support of this committee, we have advanced from bake sales to support donor recruitment and physicians searching through index cards to identify matches to a modern, highly responsive national registry. Today, that registry integrates millions of donors and cord blood units worldwide into a single searchable platform, accelerating the path to transplant for patients. Because donors inevitably age off the registry, maintaining its strength requires continuous recruitment of young, healthy donors. Each year the program's robust recruitment efforts bring forward a new generation of altruistic donors, ensuring that every patient has a chance at a life-saving match. This program not only recruits donors, but it also provides unrivaled logistics to deliver life-saving cells. We have never missed a cell delivery, even during challenging times like the pandemic. This track record depends on a federally authorized infrastructure that relies on support from a wide range of federal agencies including CDC, FDA, TSA, CBP, and even the Departments of State and Defense. With your continued support, we can ensure this critically important program of your constituents does not expire at the end of the 119th Congress. Like the donors who provide life-saving cells, the couriers who deliver those cells, and the medical teams that deliver care, you are all heroes. Thank you for your service to our nation and for your steadfast commitment to the programs discussed today. I urge you to pass H.R. 5160 to continue the life-saving legacy of blood cancer and blood disorder patients. Thank you."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 3197.91,
+   "end": 3202.574,
+   "text": "And for, thank you, and for a point of personal privilege, I recognize a ranking member to get."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_25",
+   "confidence": "high",
+   "start": 3203.095,
+   "end": 3219.149,
+   "text": "Well, thank you very much, Mr. Chairman. I just wanted to introduce our wonderful colleague, Congressman Quigley, who has been, he has been tireless in working for this ALS bill, and we want to thank you for coming to be with us today. Thank you. I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 3220.591,
+   "end": 3226.315,
+   "text": "I now recognize Mr. Quashie for his five minutes opening statement. Thank you, sir. Thank you."
+  },
+  {
+   "speaker": "MR. QUASHIE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3226.796,
+   "end": 3505.043,
+   "text": "Chair Griffith, Ranking Member DeGette, and members of the committee, thank you for the opportunity to testify on legislative proposals to improve public health, including the Digital Health Screeners Act of 2026 and the promise of health wearables. We appreciate the committee's leadership on digital health issues, especially Congressman Bollerson and Congressman Kelly, who co-chaired the Congressional Digital Health Caucus. My name is Rene Quashie, and I serve as Vice President of Digital Health at the Consumer Technology Association, or CTA, the largest technology trade association in North America. CTA represents more than 1,200 member companies. Most of them are middle or small-sized businesses and startups. supporting over 17 million American jobs and driving innovation across the US economy. CTA member companies are advancing technologies that improve nutrition, fitness, mental health, care access, and chronic disease management. Nowhere is that innovation more visible than in health wearables. Wearables have evolved far beyond basic fitness tracking. Today, they can support earlier screening for disease, help individuals manage chronic conditions, and enable more informed conversations between patients and clinicians. These tools will not replace clinicians, but they can extend reach, support prevention, and help patients and providers act sooner. At the same time, policy has not kept pace with this innovation. That is why CTA welcomed the FDA's recent updates to its approach to regulating wearables and wellness products. These updates reflect the increasingly blurred lines between medical devices and consumer wellness technologies while appropriately balancing patient safety with innovation. The Digital Health Screeners Act of 2026 would codify this modernized approach. It would provide much needed clarity and certainty for developers and encourage continued innovation in low risk screening and coaching tools. CTA strongly supports this effort. We also recognize that industry must play a key role in ensuring trust and accountability, particularly for tools that do not require FDA review. As an accredited standards development organization, CTA is leading work on a new standard, wearable performance and trust, which will define best practices for validating performance and outcomes across wearable technologies. We look forward to keeping the Committee updated on this effort. While these steps represent meaningful progress, additional policy actions are needed to fully unlock the potential of health wearables. First, the United States needs a comprehensive federal data privacy framework. Today, many consumer-facing digital health technologies fall outside HIPAA, and companies must navigate a growing patchwork state laws. A national pre-emptive privacy standard would better protect consumers while enabling innovation. CTA has long supported this approach and developed voluntary guidelines to help companies implement responsible data practices. Second, we must improve interoperability. Patients and providers should be able to seamlessly and securely integrate data from wearables and personal health devices into electronic health records. Industries are already working towards this goal, but continued federal leadership will be critical to ensure consistent standards and adoption. Third, coverage and reimbursement matter. Many payers, including Medicare, still treat wearables as optional rather than essential tools for managing health. Expanding coverage for appropriate use cases would accelerate adoption and help realize the full benefits of these technologies in prevention and chronic care management. Health wearables and consumer-facing digital technologies are no longer the margins. They are widely used, increasingly sophisticated, and uniquely positioned to expand access to more preventive, personalized, and proactive care. The Digital Health Screeners Act of 2026 is an important step forward. Congress should build on this momentum by advancing clear regulatory frameworks, strengthening interoperability, supporting reimbursement, and enacting a national privacy standard. These actions will help patients support innovation and ensure the United States remains a global leader in digital health. Thank you, and I look forward to your questions."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 3506.49,
+   "end": 3516.812,
+   "text": "Thank you. I now recognize Mr. Wallach and Ms. Abrevia for their five minutes of an opening statement."
+  },
+  {
+   "speaker": "MS. ABREVAYA",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 3517.992,
+   "end": 3713.107,
+   "text": "Chairman Guthrie, Chair Griffith, Ranking Members Pallone and DeGette, and members of the subcommittee, we are deeply, deeply grateful for this committee's and subcommittee's bipartisan leadership in passing Act for ALS, known as the Accelerating Access to Critical Therapies Act, in 2021. Thank you to Congressman Quigley. The patient community in ALS could not have a better champion and huge gratitude to you and Congressman Calvert for reintroducing ACT for ALS. For those of you who are less familiar with ALS, let me share something. Today, there's a chance you could step out of this building and get hit by a car. I think we all spend an appropriate amount of time thinking about how to prevent that scenario. We teach our kids, Brian and I have eight and 10-year-old daughters, how to look both ways before you cross the street. We also acknowledge that something very tough like that could happen in our lifetime. What we don't realize is that the chances of getting diagnosed with ALS are higher than the chances of getting hit by a car. In this room, everybody present is more likely to get diagnosed with ALS than to get hit by a car. And yet, we spend almost no energy and effort as a society thinking about how to prevent ALS and how to cure it. And that is exactly, exactly why we are here today. Let me introduce my husband, Brian Wallach. He has ALS. Brian is a living miracle. Only 15% of patients live five years after diagnosis. Brian has been alive for eight years. He cannot speak or move anymore. Under very difficult circumstances, we came from Chicago, Our caregivers drove 14 hours straight with all of Brian's medical equipment. We left our 8 and 10 year old daughters with my parents. And Brian insisted on being here before you today. Because there is nothing more important than reauthorizing Act for ALS. Brian is not just a person living with ALS. He is the founder of the largest movement in ALS in our lifetime. IAMALS is a coalition of patients, caregivers, researchers, doctors, and advocates who know what is needed to find a cure. And while Brian can no longer speak using his voice, he can type with his eyes. And he wanted me to share this statement, which he typed with his eyes, and which has been generated through AI being applied to old recordings of his voice."
+  },
+  {
+   "speaker": "MR. WALLACH",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3718.229,
+   "end": 3750.538,
+   "text": "For eight years, I'm joined today by my wife and caregiver, Sandra Abravaia. Together, we are the co-founders of IAMALS, a patient-created and led organization representing the thousands of people living with ALS, their families, and their caregivers. We are here with one simple and urgent request. Reauthorize ACT for ALS. It is the single biggest investment in ALS research. Reauthorizing it is our best chance at finding a cure."
+  },
+  {
+   "speaker": "MS. ABREVAYA",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 3752.629,
+   "end": 4088.736,
+   "text": "Brian is a former federal prosecutor, a former White House lawyer, and he helped write Act for ALS with a core of dedicated champions in Congress in 2021. Why did he do that? One, because there was not enough research funding. Two, because there was no way for patients who couldn't get into clinical trials to get access to critical, promising therapies. I am now going to tell you how ACT-4 ALS is solving all of these problems. It is our best shot at curing ALS. First and most important, ACT-4 ALS is the single biggest funding mechanism for scientific research in ALS history. If we want ALS to be prioritized and drive to a cure, there is no other funding vehicle that will get us there faster, period. Anyone who stands in the way of ACT-4 ALS reauthorization is standing in the way of our best shot at survival. Let me tell you how it is advancing scientific research. A survey of clinical trial sites showed that because of Act for ALS, 25% of trial sites are able to offer expanded access programs, and 50% of trial sites are able to increase their research infrastructure. The headline here is that clinical trial sites across the country have been able to do significantly more research because of this law. This law has also funded one of the largest natural history studies for those with ALS and those developing ALS. And today, importantly, this is not just the patient and caregiver community. Everyone here should know this is leadership from the research community standing by our side. Dr. Ginzy Andrews is here in DC with us today to support reauthorization. She is the co-chair of NEALS, which is the largest coalition of clinical trial leaders in ALS. and she wants us to impart, which she will share later today again, that this is the most important vehicle for advancing scientific research in ALS. Next, let me tell you how ACT-for-ALS is keeping patients alive today. There is a horrible thing that happens to people when they get diagnosed, beyond getting diagnosed with ALS. It turns out that shortly after you are diagnosed, you no longer get qualified to get into clinical trials. Can you imagine being told that you have a terminal illness and that there are promising treatments in clinical trials, but because you've had the disease for too long, you can't get access? This law, all of you today, the leaders in this room changed that reality. Today, when patients no longer qualify for clinical trials, they have another option. They can get treatment access through the Expanded Access Program. There is huge demand for this across the country. There are wait lists of patients. And if we do not reauthorize ACT-for-ALS, Patients across the country, Bryan included, will lose access to treatments that are keeping them alive. Here is the final component, where the law gets most innovative. The Expanded Access Program is not only keeping people alive today, it is an incredibly unique way to accelerate research not just for ALS, but for Alzheimer's, Parkinson's, FTD, and beyond. Because of the Expanded Access Program, every single participant has to submit their blood to a biobank. Guess what that blood bank has turned into? The single biggest blood bank of ALS biomarker and patient samples ever achieved. Guess who else that blood bank helps? scientists working on every other neurodegenerative disease. If I want to test the validity of an Alzheimer's diagnostic test, I can go and use blood from the ALS blood bank as a neurological control and get an answer faster. By funding aggressive, targeted research, into ALS through this act, you are effectively funding the foundational science needed to develop therapies, preventions, and cures for the millions of Americans suffering from neurodegenerative diseases as a category. FTD, Alzheimer's, Parkinson's, and beyond. There is no other country doing this. We should be so proud. This is American leadership, and it has not been matched anywhere else in the world. My husband asked me to close by sharing these words from him. When I last appeared before this subcommittee in 2021, I wondered out loud if that testimony would be my last. Thanks to Act for ALS, I no longer wonder. We now believe that I can be a part of the first generation to survive ALS. What you did five years ago made it possible for us to rewrite the ALS story. Now please let us write the next chapter together and end it. Thank you."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4093.673,
+   "end": 4159.762,
+   "text": "Thank you. Thank you for your testimony. We will now begin questioning. I'd ask that members not begin a new question to our witness as their five minutes is about to expire and would encourage members to submit written questions for the record and I will now recognize myself for five minutes. Mr. Wallach and Ms. Abrevia, the Act for ALS Program accelerated drug development aligned FDA around an action plan and helped to advance new therapies for treatment of ALS, and your testimony was just incredible. And the fact that there's a chance that we can actually have survivors of ALS is amazing. But you mentioned that it provides a model for many neurological diseases. You mentioned a number. I'm also interested in Huntington's. I know two families that suffer from that, and I would like to understand how we can continue the successes we've seen with ALS and apply it to the other diseases you mentioned as well as Huntington's. Do you have any further explanation of how the program can help with advancements in Huntington's as it has for ALS?"
+  },
+  {
+   "speaker": "MS. ABREVAYA",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 4160.342,
+   "end": 4221.473,
+   "text": "Absolutely. One of the remarkable outputs from ACT for ALS is that when you fund an expanded access program, you're providing additional resources to a therapeutics company to do more research, to collect biomarker data, and to your point, Chairman Griffith, to potentially test a treatment on additional disease states. So very specifically, in the last round of Act for ALS funding, a treatment that is showing success with ALS was able to also be tested for MS. because of the resources from ACT for ALS. And so as we continue this work, if we can reauthorize ACT for ALS, we can continue to make sure that at every opportunity we have, we test treatments not just for ALS patients, but we use the resources to fuel treating and testing on similar diseases like Huntington's."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4222.108,
+   "end": 4237.083,
+   "text": "Thank you, thank you very much. Mr. Quashie, if Digital Health Screeners Act were to pass, could you give us a real-world example of how a wearable would be covered and how the bill would be beneficial to individuals?"
+  },
+  {
+   "speaker": "MR. QUASHIE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4238.682,
+   "end": 4295.293,
+   "text": "Thank you for the question, Chair Griffith. Essentially, what the bill would do is clarify what's a device and what's not a device. There was a lot of confusion about that, so I think the bill does a very good job of codifying what the FDA is doing. It also gives a reliable pathway for developers to follow as they're developing tools in terms of fitting into each category. the two categories, medical device or wellness product, which is not under FDA jurisdiction. For me, wearables, and I think CTA has been very consistent in this, I think the front lines of healthcare increasingly are not hospitals or physician's offices. They're on your wrist. They're on your finger. There are other parts of your body. Wearables are the first line. of healthcare, and we need to ensure that there's greater adoption of these tools by consumers across the board."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4296.474,
+   "end": 4388.66,
+   "text": "Yeah, you know, it's amazing some of the things that they're doing with wearables, and I just have to tell you, I had an episode about three years ago with AFib, which is one of the easy ones. When I went to see my cardiologist, didn't have to go to the emergency room, realized what was happening, took steps immediately, and then went to see the cardiologist pretty quickly. He was at first skeptical that my watch had gotten it right, and then I showed him the data, which was stored in my phone. He's like, oh, that's pretty good. And I think he was surprised at how advanced even something that's been around for a number of years has gotten. And in fact, Dr. Burgess, who was a former member of this committee, former chairman of this subcommittee, was one of the testers for a lot of different things with the watch and the wearables, but there's so many different ones today and we appreciate the work that you've done there. Ms. Ahern, I'm glad we're working on and focusing on tick-borne illnesses. The administration has done a lot to put a spotlight on that. Back in December, they hosted a Lyme disease roundtable that I participated in as well as Representative Chris Smith. And by reauthorizing the Kaye Hagan Tick Act, it will go a long way in helping the increased research and awareness into these viruses, but we'll still have a long way to go in combating these viruses because there's so many of them and in fully understanding them. You mentioned that you're working on a diagnostic test for Lyme disease. Can you elaborate on that?"
+  },
+  {
+   "speaker": "PROF. AHERN",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 4392.347,
+   "end": 4443.94,
+   "text": "Yes, so I am the chief scientific officer of a company that is working on an accurate diagnostic test. We are at the point of beginning FDA clinical trials. The test is Lyme-Seq and it is well over 90% accurate within the first few days of infection. So I did that because that was what failed my daughter. And so at that point, if she had been diagnosed and treated, we wouldn't have had to suffer through long-term chronic illness or she would not have to suffer. So there are other initiatives. This is an unmet need, a recognized unmet need. The LYMAX program is working with several teams to try, again, to develop a diagnostic test. So they're working to translate research, actually Virginia Tech is one of those places, from the laboratory space into the commercial world. So there are options coming up."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4444.32,
+   "end": 4451.469,
+   "text": "Yes, ma'am, and I have additional questions I'll ask you on the record later because my time is up and I now recognize Ms. DeGette. for her five minutes of questioning."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_25",
+   "confidence": "high",
+   "start": 4451.489,
+   "end": 4476.643,
+   "text": "Thank you so much, Mr. Chairman. So we have a couple of bills on community health centers today, and I'm very happy that we're doing that, Mr. Chairman, because in my community, community health centers are a vital part of the health care that happens. Mr. Ulmer, I want to ask you, would you say the patients that your health center sees predominantly have good or bad nutrition?"
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 4477.835,
+   "end": 4479.116,
+   "text": "I'm sorry, could you please?"
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_25",
+   "confidence": "high",
+   "start": 4479.156,
+   "end": 4483.259,
+   "text": "Yeah, what is the nutrition level of the patients that are at your health center?"
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 4483.959,
+   "end": 4498.51,
+   "text": "You know, I would say rank a member to get that our health center patients' nutrition is about average. It's not where we would like it to be, but it's about average."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_25",
+   "confidence": "high",
+   "start": 4499.03,
+   "end": 4507.196,
+   "text": "And is that in part because frequently it's difficult for them to get healthy food in the neighborhoods where they live?"
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 4507.835,
+   "end": 4543.579,
+   "text": "Absolutely. As I mentioned in my testimony, we have a agriculture farm worker community named Immokalee that produces 93% of all the tomatoes we eat in this country. Overnight, their only grocery store closed, which left them a food desert. And so to receive healthy food for them, it was tough. It was very challenging. However, as a community health center, we stepped in. We provided services with the local food bank. actually provided that food for them. Other folks stepped up in the community to provide food banks as well, and so it can be quite challenging."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_25",
+   "confidence": "high",
+   "start": 4543.619,
+   "end": 4549.583,
+   "text": "It can be challenging. It'd be helpful if they actually didn't have to rely on food banks to get healthy food. Wouldn't that be fair?"
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 4550.195,
+   "end": 4550.795,
+   "text": "That is correct."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_25",
+   "confidence": "high",
+   "start": 4550.935,
+   "end": 4595.938,
+   "text": "Now, the Nutrition Education and Chronic Disease Prevention and Community Health Centers Act authorizes CHC's to provide nutrition education and chronic disease prevention services in primary care delivery and workforce training, which is a great idea, but unfortunately the bill authorizes no additional funding for those services. We all know how community health centers have been really strapped for funding. So I guess I would ask you if we were able to provide more funding for this nutrition work and all this work, would that help you if you had more money to be able to do your job?"
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 4597.019,
+   "end": 4627.937,
+   "text": "Absolutely. First and foremost, I'd like to say that You know, the counseling that we are able to provide with dieticians, nutritionists, fresh, healthy food prescriptions, connections to food pantries, and even potentially grow to have teaching kitchens, community kitchens. And so when I look at what we provide from an education standpoint, it's not the total answer. It's a teamwork effort that includes our behavioral health counselors, our providers, as well as the dieticians."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_25",
+   "confidence": "high",
+   "start": 4628.097,
+   "end": 4630.118,
+   "text": "I got you, but how would more money help?"
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 4630.875,
+   "end": 4644.599,
+   "text": "More money would allow us to potentially provide community health kitchens, healthy food prescriptions. It would allow us to maybe even do community gardens to provide the service as well as hire more dieticians and nutritionists."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_25",
+   "confidence": "high",
+   "start": 4644.759,
+   "end": 4691.313,
+   "text": "So just last week I went in Denver. to a community garden in one of the neighborhoods where I got them $600,000 to build the community garden. But we shouldn't have to rely on congressionally-directed spending. Everybody should be able to get that. I just want to turn quickly to Mr. Wallach and Ms. Brevia because I've met you guys so many times and I want to thank you for your courage and persistence in coming today. In your testimony, you said that FDA recently asked for data from an expanded access program to supplement trial data in the approval process. Can you talk just for a little bit on how real world data from programs like expanded access can give a clear sign to the FDA? Absolutely."
+  },
+  {
+   "speaker": "MS. ABREVAYA",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 4692.433,
+   "end": 4739.282,
+   "text": "The critical data that the therapeutics company was able to secure is something called neurofilament light levels. This is actually a very relevant biomarker across all neurodegenerative diseases. So just a word to say that as through ACT-4 ALS, we understand more about neurofilament light. It will help us across all disease types. But very specifically, the data that the therapeutics company was able to collect on neurofilament light levels in patients who participated in the Expanded Access Program is now potentially going to be a part of their package for approval. And that truly was one of the dreams when this legislation was written."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_25",
+   "confidence": "high",
+   "start": 4739.502,
+   "end": 4769.893,
+   "text": "Thank you. Thank you. So I just want to say, Mr. Chairman, this was part of the 21st Century Cures Act that former committee chairman Fred Upton and I did, gave the FDA the ability to use real-world data to inform regulatory decision-making, and there's so much more that we can do. I really look forward to working with you, Chairman Guthrie, and Ranking Member Pallone on expanding these authorities because it's critical for research, and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4771.153,
+   "end": 4776.654,
+   "text": "And I look forward to working with you on that as well. Now I recognize the chairman of the full committee, Mr. Guthrie, for his five minutes of questions."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4776.674,
+   "end": 4821.166,
+   "text": "Thank you, and thank you for those kind words from the General Eddy from Colorado. Yeah, we all want to work together to move this, and it did what you and Former Chairman Upton did really changed the course of COVID and all these other things that you can really see the hard work of this committee and particularly members of this committee, the leaders of the legislation have done. And I want to thank all of you for being here. I know we talked about chronic disease and I know the Trump administration has announced new funding opportunities to expand nutrition services. We have a couple of members on our side floating ideas about how we can get more money into pockets for healthier So, Mr. Ulmer, can you speak to the current landscape of what kind of nutrition-related services are offered at community health centers, and how can health centers be better utilized to help address chronic conditions?"
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 4822.888,
+   "end": 4901.501,
+   "text": "Well, first and foremost, thank you for your leadership, Chairman Guthrie. Your longstanding support for community health centers. Currently, health centers offers a range of wide nutrition services that prevent the incidence of reduce of burdens of chronic disease. One thing I'd like to say that I mentioned in my testimony about our Wellness Warrior program that we offer, it is providing a teamwork effort of behavioral health, dietician, as well as a provider for eight year olds to 13 year olds. And what we're seeing is it's not only changing the ability for that child to remove it from having diabetes, but also the entire family. And so with more funding in this area, we're able to do something similar to our integrated behavioral health model where we have a dietician or a nutritionist right there with the provider that can do a warm handoff to that family and provide nutrition, education, counseling, and other types of clinical support for that child and for that family. We thank you for the funding that we have received. We noticed and do recognize in the President's bill that we received additional funding for nutrition, and it's definitely making an impact with our families."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4901.841,
+   "end": 4941.534,
+   "text": "Thank you. I appreciate that. And I'm going to ask Mr. Kwasi this question. So, general wellness products like wearable technologies are one of the fastest growing sectors in health technology. People are monitoring their health better. Products have potential to better understand the factors that contribute to chronic disease while helping lower health care spending. But as these technologies become more integrated into personal health management, it is important that consumers benefit from clear standards ensuring data protection and user safety. So, Mr. Quachie, can you describe how CTA is working to convene stakeholders to develop the best practices for both developers and wearers of these technologies? And then, obviously, what steps should Congress take to provide greater regulatory clarity?"
+  },
+  {
+   "speaker": "MR. QUASHIE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4943.734,
+   "end": 4998.026,
+   "text": "Thank you very much for the question. We are a longstanding standards development organization. I think we've published 35 in the digital health space, so we really believe standards are more likely to be developed at the speed of innovation compared to regulation and legislation. They can be a bridge to future regulation as agencies get their act together and regulate. And in the absence of federal action, they are guardrails. are able to tell us what good looks like in the absence of federal regulation. So for us, on the wearable side, wellness is not under FDA jurisdiction. We don't believe there should be a Wild West, so we've convened a working group to develop standards in that space to provide manufacturers, deployers, and consumers some standards and guardrails about what good looks like in the wellness space."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4998.587,
+   "end": 5024.1,
+   "text": "Okay, thank you, Ms. Aharn, right? I said that correctly. So vector-borne diseases are major causes of death and chronic illness worldwide, with reported cases doubling over the last two decades and spreading to new geographic areas. So from your perspective, what is contributing to the increase of vector-borne diseases, and what kind of knowledge gaps currently exist, and how can the public be better informed about these risks?"
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_23",
+   "confidence": "low",
+   "start": 5033.175,
+   "end": 5033.695,
+   "text": "Can you hear me now?"
+  },
+  {
+   "speaker": "PROF. AHERN",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 5033.856,
+   "end": 5085.779,
+   "text": "Okay. So I don't know that there's enough time today to actually, I could go on and on and on about this for a very long time, but one of the drivers of the increase in the numbers of tick-borne diseases is there are major environmental changes occurring, as we all know. So, you know, climate change in addition to expanding geographic distributions of, you know, most of the vectors as it gets warmer up here, even up into New York State where I live, there, you know, Insects and arachnids like ticks move up farther. So that's something that I don't know that we are going to be able to fix. It's something that needs to be addressed, certainly. And I think tick surveillance methods, such as the one I mentioned in Ohio, which shows exactly what I just said, are needed. And that is something that the TICK Act actually provides funding to work on."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5087.499,
+   "end": 5089.66,
+   "text": "Tom has expired and I'll yield back. Thank you very much."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5091.488,
+   "end": 5099.113,
+   "text": "The gentleman yields back. Now I recognize the ranking member of the full committee, Mr. Pallone, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 5099.273,
+   "end": 5161.872,
+   "text": "Thank you, Mr. Chairman. As I mentioned in my opening statement, Ensuring Community Access to Health Services Act would take the important step of requiring health centers to provide mental and behavioral health services, including substance use disorder treatment. But many health centers already provide these integrated services. In 2024, health centers treated 3.2 million people with depression and other mood disorders, 3.8 million people with anxiety disorders, and 2.8 million people with substance use disorders. However, this is only a fraction of the need As you noted in your testimony, Mr. Elmer, an estimated 7.7 million health center patients are still in need of mental health services and 5.2 million health center patients need substance use disorder treatment. So let me go to you, Mr. Elmer. What are the benefits of integrating mental and behavioral health services, including substance use treatment into the care offered by health centers? And I have three questions of you, so maybe a minute each to respond."
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5163.072,
+   "end": 5226.414,
+   "text": "Well, thank you, Ranking Member Pallone. You know, when HRSA enacted this about 25 years ago and provided the first bit of funding, what we saw is community health centers were able to initiate an integrated behavioral health model. Unfortunately, we're the only ones in the community that actually do this, and so we provide this integrated model and where a provider, a doctor, a nurse practitioner can literally hand this patient off to a licensed clinical social worker or a psychologist. Sometimes the patient doesn't even know that, but we don't have enough. And so this funding allows us the opportunity to hire more LCSWs, more clinical social workers to be able to do this type of model. In my community alone, there's like one, behavioral health counselor per 800 to 1,000 patients. The shortage is just tremendous. And so this unmet need could be closing the gap with additional funding."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 5226.927,
+   "end": 5261.43,
+   "text": "Well, thank you. And just to follow up on what you said, in 2024, more statistics here, the Health Resources and Services Administration launched an effort to expand access to these services by investing $240 million in over 400 health centers. But my understanding is that twice as many health centers applied for the funding, which demonstrates that there's still a huge need across the country. So my second question, Mr. Elmer, Why is additional funding important in the effort to expand access to mental and behavioral health services, particularly for health centers that don't provide these services, if you will?"
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5262.311,
+   "end": 5311.212,
+   "text": "Well, amazingly, about 98% of all health centers do provide behavioral health services. But that 2% is still too much. And within the ones that do provide behavioral health services, it's still a lot of people that are waiting in line. Health centers are also using this funding to step into primary care addiction therapy, where we can now treat patients who are suffering from addiction. And when you think about the funding for just the integrated model, and now we're stepping into doing primary care addiction therapy, it's obviously not enough. And so we appreciate what we've received, but we do thank you for the opportunity to receive additional funding to close that gap of where we can take care of more patients."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 5311.712,
+   "end": 5355.334,
+   "text": "All right, thank you. And let me get to the third question. We're considering draft legislation also today that would expand access to nutrition, education, and counseling services at health centers. and we know that poor diets are a huge risk factor for death and disability in the U.S. and contribute heavily to many chronic conditions. So integrating nutritional intervention into primary care is important in order to improve health outcomes. So I wanted you to comment on that, Mr. Elmer. The draft before today seeks to expand access to nutrition counseling, but it doesn't unfortunately provide additional resources. Can you speak to how increased funding could help health centers implement this nutrition initiative? You got about 45 seconds."
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5356.719,
+   "end": 5399.411,
+   "text": "Yes, well, as I mentioned before, we have a behavioral health integrated model. Why can we not do a nutritional integrated model where a dietician or a nutritionist is on the floor with the primary care provider, able to do a warm handoff with that child or that adult to create better, healthier habits? We have seen the difference of this lowering chronic disease, and so we know, because we see it every day, that this ability to receive funding to utilize our dietitians, use nutritionists on the floor to treat our patients, creates a healthier cultural habitual structures within that family and core to reduce chronic diseases. Well, thank you."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 5399.431,
+   "end": 5401.472,
+   "text": "Thank you so much and thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5402.493,
+   "end": 5409.72,
+   "text": "Thank you. The gentleman yields back now. Recognize the gentlelady from Tennessee, Ms. Harshbarger, vice chair of the subcommittee, for her five minutes."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5410.173,
+   "end": 5521.066,
+   "text": "Thank you, Mr. Chairman, and thank you to the witnesses for being here today. I appreciate your testimony because, as a compounding pharmacist, I've done a lot of work with tick-borne illnesses, making things that are not conventional therapies for those patients, and I've done a lot of end-of-life care with ALS patients, had a young 33-year-old female pharmacist who ended up with interdectoral carcinoma with no history of breast cancer, so those things, You know, they resonate with me. They're not just words that you're talking to me about. What I want to talk about today, though, is the Make America Healthy Again agenda, and at its core, it's about prevention and addressing the root causes of disease, not just treating it after the fact. And we're already seeing that approach take shape in HRSA's recent announcement, investing over $135 million to expand nutrition services and strengthen the workforce. So, Mr. Ulmer, in your testimony, you emphasized that investing in preventative services, including nutrition and primary care, is critical to reducing health care costs. And I do have a discussion draft, the Nutrition Education and Chronic Disease Prevention in Community Health Centers Act, that would help do that. It would integrate nutrition counseling into primary care, strengthen provider training, and support team-based care models at health centers nationwide. And you highlight that health centers are already achieving strong outcomes, including 72% diabetes control and 67% hypertension control, generating billions in savings. So how does integrating nutrition and lifestyle interventions into primary care drive those outcomes for patients with chronic conditions like diabetes hypertension."
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5522.027,
+   "end": 5583.252,
+   "text": "Well, thank you, Vice Chair. I want to go back to the model that I presented with our Wellness Warriors program. We literally identified children who were borderline diabetic from the ages of about 8 to 13. Our director of pediatrics brought these children in is about 200 children that we currently have that we're monitoring. We're utilizing a team effort with a dietitian, nutritionist, along with behavioral health and the provider. And what we've seen is these children have now become where they're no longer diabetic or even borderline. And the families around them are like, hold up, we want that. And so that integrated model that we were piloting with our children are now impacting the entire family. And so we're beginning to see that we need to use that dietician and nutritionist. And with additional funding, we can do an integrated model that will impact the entire family."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5583.472,
+   "end": 5588.434,
+   "text": "It's pretty amazing because families don't know what they don't know. And it's our job to help them."
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5588.994,
+   "end": 5590.355,
+   "text": "Children's can teach families."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5590.695,
+   "end": 5636.945,
+   "text": "Totally. I believe that. You also stated that prevention, particularly nutrition, helps avoid more expensive interventions later. So I guess my question, it's a two-prong question. From your experience, does expanding access to nutrition services at health centers reduce downstream costs like hospitalizations and emergency care? And do you view community health centers as one of the most effective platforms to scale nutrition-based interventions nationally, especially in rural and underserved communities? I'm in rural East Tennessee, and right next to Morgan's district, or the Chair's district in southwest Virginia. And so we have two very rural areas, sir. Did you hear?"
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5639.783,
+   "end": 5686.778,
+   "text": "We know that about 25% of all community health centers provide some type of nutrition-focused services. If we were to increase that with funding, we could see significantly more community health centers providing this service. And what we will see, as you just spoke about, is chronic diseases will begin to slowly come down. not only ER visits, but a person being diabetic, no longer being diabetic, with all of the services and all of the requirements that it takes for a diabetic patient will start to decrease. So we appreciate the funding opportunities for this because we know, we see it every day at the lowest levels of our patients becoming better and healthier."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5687.858,
+   "end": 5706.961,
+   "text": "Well, we know the importance of training too, and we need to train those staff members in the draft discussion, it allows for CHCs to affiliate with medical schools for these purposes. And we need to train our physicians in all health care and nutrition. Very little do they receive."
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 5707.779,
+   "end": 5714.482,
+   "text": "It's, I would not say a shame, but it is somewhat interesting how doctors are not trained for more hours."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5714.542,
+   "end": 5719.905,
+   "text": "I would say a shame. We should be. But we're gonna fix that too. So with that, I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5720.145,
+   "end": 5728.089,
+   "text": "The gentlelady yields back. Now I recognize the gentlelady from Michigan, Ms. Dingell, for her five minutes of questioning."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_23",
+   "confidence": "low",
+   "start": 5728.549,
+   "end": 5907.626,
+   "text": "Thank you, Mr. Chair, and thank you to the ranking members, to both of you, for holding this hearing on critical public health issues. It's essential that we prioritize robust investment and proactive efforts that empower Americans to make healthy choices, understand symptoms that may require them to seek medical attention earlier, not put it off, and have access to early detection of chronic conditions. I want to say to each of the witnesses, you represent such important work And I actually have worked in every single area, both nationally and in my district, but I've only got time to really talk about one. So I'm going to talk about the legislation I have that's on today's agenda, but thank each of you for the work that you're doing and don't stop speaking up and speaking out. We've got a job to do in funding public health. But let's talk about the Early Act, which reauthorizes and continues funding for the Breast Cancer Education and Awareness Requires Learning Young Act, a bill supporting three Centers for Disease Control and Prevention programs that empower young and high-risk women to better understand breast cancer. In the United States, the most common cancer diagnosed among women is breast cancer, as our witness said. And in this country, the average risk for a woman developing it sometime in her life is one in eight. And with the incidences rising in younger women each year, the earlier it is caught, the better the chance to survive and overcome this devastating health challenge. For breast cancer, as it is for so many diseases, Early detection and treatment starts with education and awareness. Now I've got to make a little editorial comment that, yet despite repeated refrains that we keep wanting to make America healthy again, HHS and our Secretary have continued to dismantle the programs we have in place to bolster the health of Americans, and they're making it harder to access coverage for preventative tools like diagnostic tests and primary care. I guess that nobody has told this administration that investing in prevention is not only the right thing to do, it can help save lives, but it also saves dollars. I'll stop and not say what I really want to say and move to you, Dr. Brehm. I want to turn to you with someone who deeply understands the importance of investing in early detection methods and treatment options. How do programs like those supported by the Early Act help achieve better outcomes and ultimately result in long-term savings for both individual patients and the country at large?"
+  },
+  {
+   "speaker": "DR. BREM",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 5908.762,
+   "end": 6048.683,
+   "text": "Thank you very much for that question. The early act really focuses on populations that don't have access to routine screening, young women and of course we know in underserved communities that breast cancer is not an equal opportunity disease. Not only access but access to excellent care and we know that there is a big difference difference in outcomes, whether there is just care or excellent care. But it is so often in my practice that a young woman comes to me, has been going to their physician and saying, I feel something, and they're assured that they're too young to have breast cancer. That's not the case anymore. And we know that the earlier the cancer is diagnosed, not only is the outcome better, but the cost is lower. and that the journey, the intensity of care that the patient has to go through to get to survival is much less, particularly so in the populations that are targeted by the early act, the young population and the underserved community. And education, knowledge is power. If someone keeps telling you that you're too young to have breast cancer, then you believe that because it's an authority that should know, but it is not so, and the prevalence of breast cancer in younger populations is markedly increasing, and that is not even widely known in the primary care community or in the healthcare community. So it's something that we have to target the end user, the young women and the women in underserved community, Because if they do advocate for themselves, if they do seek a second opinion, if the first one is not sufficient, because they have this education, then we will truly be able to save lives and many dollars. We are so lucky that we have targeted therapy, immunotherapy. We now have increasing biomarkers, and I'm so excited about the future with artificial intelligence, where we won't have age-related screening, but risk and biomarker-related screening. we will be able to more effectively use resources to diagnose early curable breast cancer. But we don't have any screening for these young women and underserved and so are often not, don't have access, so we have to look to the early act in education."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_23",
+   "confidence": "low",
+   "start": 6049.303,
+   "end": 6055.707,
+   "text": "Thank you, there's a lot more to be said and a lot more questions, but time's out, so I yield back. You're gonna hear from me, all of you."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6057.312,
+   "end": 6067.789,
+   "text": "The gentlewoman yields back in a big way. And I recognize the gentleman from Georgia, the only other pharmacist in Congress. The oldest pharmacist in Congress. Yeah, the oldest."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 6070.647,
+   "end": 6222.327,
+   "text": "Well, thank you all very much for being here. This is extremely important. As a pharmacist, I've served on a number of, I served in Georgia State Legislature and have served in Congress now for 12 years, and one of the most difficult, one of the most difficult things that I've had to endure is trying to explain to my colleagues who aren't necessarily health care professionals the value of well care and the value of staying healthy. That's why I'm so excited and I want to commend the administration and Secretary Kennedy for their efforts and their leadership in confronting the root causes of chronic disease. I think it's very important and as a member of the MAHA caucus, the Make America Healthy Again caucus, that's one thing that we try to push is making sure people understand the value of well care. and making sure that they understand how we can prevent chronic diseases and where they are coming from. And their agenda is really helping to shift that focus, to shift the focus to making sure they understand the benefit of nutrition, the benefit of exercise, all of those things that we all know will lead to better lives. And of course, there are situations where it can be helped, but at the same time, in a lot of these situations that can be helped. I wanna ask you, as a pharmacist I know first hand and I've seen it, I was also a nursing home consultant and worked in nursing homes as a consultant. And I saw the patient needs, especially when it came to Alzheimer's and dementia. And that's something that I've really taken a keen interest in. But we continue to struggle with that. We continue to struggle with finding a significant and growing shortage of health care providers, especially in primary care. As I say, I'm from Georgia, and it's true what they say about Georgia. There are two Georgias. There's Atlanta and everywhere else, and I represent everywhere else. South Georgia is very rural, and we do struggle with health care providers. But I'm proud, and last year I sponsored the ADAPT Act, which is being discussed here today, and I'm glad to support it again. Mr. Ulmer, let me ask you, how important is it to expand access to ongoing, specialty-informed training for frontline providers? And what role can digital health tools like case-based, peer-to-peer learning, and tele-mentoring models play in meeting that growing demand for dementia care?"
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 6224.637,
+   "end": 6287.195,
+   "text": "Thank you, Representative Carter. You know, thanks to Congress' support, health centers were first movers on adopting telehealth services in some of the items that you spoke about, such as Project ECHO, which can help bring specialists, consultants, right in our exam rooms. This type of specialty training for our challenging conditions like dementia to more of our rural and more remote areas and communities. So we appreciate your bill that this strengthens us to be able to provide more of this type of service for patients who may have dementia straight to our providers. Because as we know, we have the ability to address integrated behavioral health, We have the ability to do a lot of the different things, but when you're talking about diagnosing dementia, the provider being able to reach with one of the consultants through the ECHO program has been tremendous. This type of funding would allow us to expand that and have more providers to be able to have that direct consultation."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 6287.558,
+   "end": 6321.37,
+   "text": "Let me ask you here also that we know that early intervention is extremely important and we know that schools play a big part in that, particularly in underserved areas, that if we can catch them in their schools and underserved communities, that we can educate them and they can live healthier lifestyles and better lifestyles. So when we look at the School-Based Health Centers Reauthorization Act, How would that help in expanding centers and not only improve early intervention, but also reduce long-term health costs?"
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 6321.57,
+   "end": 6368.745,
+   "text": "I'm gonna just answer that question, if you don't mind, by an example. We started our community health center school-based program about two years ago at an elementary and middle school in one of our communities. And the superintendent said the other day in a presentation to our Chamber of Commerce, that that school was the only school and the healthiest school that when all the children returned to school, it was the only school that no child could not come back to school due to a health condition and or required vaccines. That was tremendous. If we continue the reauthorization and funding of that, we can expand that to many more schools where many more children have that type of care."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 6368.912,
+   "end": 6404.212,
+   "text": "Well, thank you for that answer, and I'm out of time, but I want to get this in because it's extremely important. This is one of the most difficult things that I've found to try to convince my colleagues of is the benefit of investing in programs like this. If we can invest in programs like this, we can save so much money in the future. Now, in all fairness to them, we're just trying to put out fires with budgets. But if we would invest more in well care, invest more in educating the value of taking care of ourselves, we could save so much money in the future. I'll end with that and yield back. Thank you, Madam Chair."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 6404.232,
+   "end": 6409.575,
+   "text": "The gentleman yields back. Now I recognize the gentlelady from Illinois, Ms. Kelly."
+  },
+  {
+   "speaker": "REP. KELLY",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 6410.796,
+   "end": 6502.865,
+   "text": "Thank you, Chair Griffith and Ranking Member DeGette for convening this hearing. I'm glad we are having a hearing on a healthier America because there's been so much done. this Congress in undermining years of bipartisan work that produce life-saving care. This administration has made false promises to the people and instead is busy driving up the healthcare costs on Americans while doing nothing to improve quality or outcomes. In a smokescreen of waste, fraud, and abuse, we have forgotten the real meaning of public health, science, and evidence-based solutions. I don't know how President Trump can say that he is making America healthier again, when one in seven adults say they have cut pills in half or skipped doses of medicine because of the cost. I am fighting to strengthen the healthcare system, not dismantle it. One way that I do it is with the Digital Health Caucus. I am proud to have co-founded and co-chair with my colleague, Congressman Troy Balderson. The work our offices do together is addressing misinformation in the health tech world and avoid leaving anyone digitally invisible. This means holding health tech companies accountable and ensuring that they serve the best interests of Americans. Mr. Quashie, FDA updated the general wellness guidance clarification that made wearable features fall outside formal regulations. What role do consensus-based standards like those developed by Consumer Technology Association play in establishing baseline expectations for performance, validation, and trust in these products?"
+  },
+  {
+   "speaker": "MR. QUASHIE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 6503.949,
+   "end": 6555.793,
+   "text": "Thank you, Congresswoman, for the question. In terms of looking at standards, we're looking at the ability for industry and other stakeholders to come together to build consensus-based guidelines to guide the industry, particularly in the absence of federal regulation or legislation. As I said earlier, standards are more likely to be developed at the speed of innovation, unlike regulation and legislation. They can also serve as bridges to future regulation, particularly when agencies are slower in coming up with regulations or guidances. I think the other thing they do in the absence of federal action, stakeholders, whether they're consumers, developers, or employers, have rules of the road. They know what good looks like and they can develop their products, deploy their products. Consumers can use their products based on that."
+  },
+  {
+   "speaker": "REP. KELLY",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 6556.61,
+   "end": 6600.402,
+   "text": "Thank you so much. There has been an undeniable attack on all health agencies by this administration in their ability to protect public health while undermining the development of safe food, drugs, and medical devices. Budget cuts and staffing reductions will lead to significant setbacks in access and innovation. Dr. Bream, as you discussed in your testimony, we know There are significant racial disparities that exist in the diagnosis of breast cancer. How do cuts in medical research and Medicaid exacerbate these disparities for black women and brown women? And I will just add, I do a lot of work around maternal mortality and morbidity, and this is Black Maternal Health Week, and I'm the chair of the Congressional Black Caucus Health Brain Trust."
+  },
+  {
+   "speaker": "DR. BREM",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6601.675,
+   "end": 6702.8,
+   "text": "Representative Kelly, thank you so much for your efforts, your work, and your mission alignment with the Brehm Foundation. We know that breast cancer is not an equal opportunity disease, that black women die 40% more frequently. We also know there are other populations that have much higher incidences of genetic mutations, like Ashkenazi Jewish women, that are associated with a tenfold increase risk, an 80% lifetime risk of developing breast cancer. We know that screening saves lives, and the screening of populations that are higher risk, the American College of Radiology now counts all black women as increased risk for breast cancer. CUTS will impact the ability to not only have mammographic screening, but of course, to have second tier screening for people at risk, like ultrasound, MRI, and contrast enhanced mammography. And we know that with these expensive limited resources, We can find cancers that mammography can't find. We know that in certain populations, women with dense breasts, mammography is still important but can be more limited. And so we need these resource-intense screening modalities to find these early curable breast cancer. And the bright light is that we'll be able to use artificial intelligence instead of age-based to really identify short-term risk and who needs screening now and not just offer it or recommend it for everybody at a certain age. So I think using artificial intelligence and imaging biomarkers will be able to more effectively and efficiently use very important resources to find early curable breast cancer."
+  },
+  {
+   "speaker": "REP. KELLY",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 6703.38,
+   "end": 6717.388,
+   "text": "Thank you so much, and thank you to all the witnesses. I understand we have the secretary coming next week, so we will ask him some of the questions and get some of the answers and the issues that you guys have raised to make sure we get the right thing done. Thank you."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 6718.11,
+   "end": 6724.355,
+   "text": "The gentlelady yields back. Now I recognize the gentleman from Florida, Dr. Dunn, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6724.675,
+   "end": 6896.003,
+   "text": "Thank you very much, Mr. Chairman. Thanks to the genius of American enterprise and innovation, there are many more tools than ever to keep our nation healthy. However, also growing are the threats and issues that jeopardize Americans' well-being. We have to learn from the dark days of SARS-CoV-2 pandemic, we lost more than 1.2 million Americans in that pandemic and still counting, with countless more impacted by economic hardship and long-haul COVID. What these health threats constantly loom in the time to start preparing is now. And that's why my colleague, Congresswoman Trahan, and I are partnering to reauthorize PAH, the Pandemic in All Hazards Preparedness Act. This legislation is critical to building durable national health security framework, and many of its authorities have actually lapsed. PAPA provides funding for programs to enhance public health response, medical countermeasures in our strategic stockpile, and deals with emerging biothreats. A recent nationwide poll found that only 9% of Americans think that America is prepared to handle a biological threat. PAPA expired at 23. And since then, the funding for the program has been haphazardly strung together through annual CRs that do not allow long-term planning or complete reauthorization. I look forward to working with my colleagues on both sides of the aisle to ensure our public health is fortified against these hazards. Also, reports are showing Americans' emotional well-being is declining. Strengthening access to mental health is critical. I'm glad to introduce for that reason the Talk Safe Act, which increases mental health care availability for millions of Americans. 60% of the counties in the United States have no psychiatrists. 80% of psychotropic medicines are prescribed by non-psychiatrists. America's mental health infrastructure probably warrants an overhaul, and the Talk Safe Act is a step in that direction. Mr. Ulmer, you mentioned in your testimony the heart wrenching statistic that more than 40 million Americans have dealt with a mental illness in the last year alone. and even more are dealing with substance abuse disorders. How critical is it that Americans dealing with mental health disorders are treated by qualified medical health professionals? And do we risk exacerbating our drug crisis if prescription is not written by qualified professionals?"
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 6898.525,
+   "end": 6953.078,
+   "text": "Thank you, Congressman Dunn. I remember not too long ago sitting and talking with you and sharing different war stories, so thank you for your service. Better mental health and substance use disorder care access is the need of the hour. And health centers are poised to deliver this care in every community across America, thanks to your support. The value of integrating, and that's the key thing, is integrating behavioral health services into primary care through health centers is that our interdisciplinary teams approach can provide this care at the highest quality. So when I think about community health centers across this country, we look at this as a team effort. It is the provider, the behavioral health counselor, whether that's an LCSW, licensed clinical social. Qualifications do seem to matter though to you as well, right? That is correct."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6953.358,
+   "end": 7002.857,
+   "text": "Okay. That is correct. I'm gonna reclaim my time. Dr. Brimp, Your fellow alumnus, I went to GW Med School. You talked earlier about ways in which important innovative technologies like genetic testing can help physicians detect cancers earlier, get patients on the right track as quickly as possible. I recently introduced the Facilitating Access to Innovation in Cancer Care Act, along with Congressman Soto, to ensure that the effect of cancer treatments are appropriately reimbursed in Medicare Part B. How quickly has the cancer innovation landscape evolved and how important is it that we continue to cultivate a reimbursement environment where innovation remains economically feasible?"
+  },
+  {
+   "speaker": "DR. BREM",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 7004.098,
+   "end": 7038.467,
+   "text": "It's very important because many a wonderful technology has not been fully integrated or integrated at all into clinical care as a result of the lack of reimbursement. Advanced care, precision medicine, which is what we're targeting now, is an expensive proposition, but is a life-saving proposition. So we have to be careful to make sure that wonderful science, the innovation of our country, is not just a science experiment, but is brought to patients as well, and that requires support of these novel and life-saving technologies."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7038.767,
+   "end": 7047.253,
+   "text": "I agree with you and my time has expired, so I'm going to dispense with the rest of the questions, but thank you, Mr. Chairman. I'll yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7047.873,
+   "end": 7053.958,
+   "text": "Thank you. Appreciate it. The gentleman yields back. Now I recognize the gentleman from Ohio, Mr. Landsman, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_12",
+   "confidence": "low",
+   "start": 7054.959,
+   "end": 7260.674,
+   "text": "Thank you Mr. Chair and thank you for this hearing and to the ranking member and the staffs and all of you for being here. These are really important bills and your testimony has been incredibly helpful. These I believe will be bipartisan in terms of the outcome here that people will support this and rightfully so. The work to improve breast cancer research, hugely important. The, you know, school-based health centers, public health work in general. the ALS research, so important, and so I'm glad we're doing this. I'm optimistic that they will pass, and the answers to the questions that folks have, you guys have been great, and I don't have any questions. I just wanna thank you for your leadership on this, and I'm optimistic, and so hopefully you leave optimistic, too, that we'll get these bills done, and I do wanna recognize the Chair's leadership on this and the ranking members. The challenge I have is that we're gonna pass these as we should. These are really important bills. But it's gonna limit, there's gonna be limited impact until we reverse these cuts that we've seen in the last years or so. The most significant is the trillion dollar cut to Medicaid and what that's going to do to folks, our hospitals and our providers. That has to get reversed. The NIH grants that RFK and this Department of HHS has canceled, I mean, you're just talking about an enormous amount of money that is no longer being used to fight these diseases and just the medical research that's not happening and how that set us back. the ACA piece, and whether it's bringing back the ACA subsidies, which tens of millions of people needed to pay for healthcare, or just having new subsidies so that people can buy healthcare is gonna be terribly important for all of the things that we're working on here today. And then we just got to stop making people sick. I mean, there's three bills on the floor this week that will make it easier for people to put pollutants in the air. And that just makes people sick. And then at the same time, they're taking away people's health care. So I think this is a good sign, this hearing, that there's an enormous amount of bipartisan work to be done to make people healthier and these are incredibly important bills. I just think we've got to also deal with the larger cuts and stop making people sick and finding ways to cut the red tape and help folks you know, expand economically without, you know, polluting the air. So that that was it for me. And I just want to thank you all again for your testimony, your bravery. and the work that you all are doing, it's so critically important. So thank you for today. I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7260.694,
+   "end": 7262.334,
+   "text": "The gentleman yields back now."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7262.394,
+   "end": 7387.406,
+   "text": "Recognize the gentleman from Pennsylvania, Dr. Joyce, for his five minutes of questioning. Thank you, Mr. Chairman. Thank you for holding this important hearing. Over the last 20 years, the prevalence of chronic disease has exploded in the United States, with nearly one in three young people suffering from one of these chronic diseases. Not only are our youth suffering from this epidemic, but it has also increased stress on our health care system, costing American public billions of dollars each year. As a nation, we spend more money on health than any other country on the face of this earth, yet our nation continues to become sicker each and every year. it is clear that simply throwing more money at the problem will not produce results. We must bring about a fundamental change to how our society looks at health and the Make America Healthy Again movement promises to bring about these changes. This involves those of us in the physician community looking inward at how we practice and how we can improve, how we can train and treat patients. Diabetes, hypertension, and obesity are among these conditions that are primary drivers of long-term healthcare spend and can, in many cases, be greatly improved by proper diet. This is why I am encouraged by the recent announcement from Secretary Kennedy and HHS that 53 medical schools are now committing to at least 40 hours of nutrition education as a part of their curriculum. This is a critical milestone. In my four years of medical school, in my six years of postgraduate medical education, I had zero hours in nutrition education and training. Secretary Kennedy recognizes this and is making those necessary changes. Mr. Ulmer, given this momentum, what more should Congress do to ensure that this becomes a universal standard across all 150 medical schools?"
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 7389.391,
+   "end": 7448.559,
+   "text": "Thank you, Representative Joyce. I'd like to first and foremost say that I significantly believe everything that you're saying and I thank you for that because nutrition in getting after what we're seeing starts at the foundation and that is that training. We're starting our new primary family medicine residency program. And in that family medicine residency program, we will have that training. We're looking at how we would use this funding for nutrition services, getting at the core of addressing our chronic diseases. The Wellness Warrior program that I spoke about with our children, addressing these nutrition services, education and counseling from an integrated model like our behavioral health will allow us to look at the foundational addressing chronic diseases before they start. We know how complex they can be, and we know how costly they can be. So thank you for that."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7448.959,
+   "end": 7525.937,
+   "text": "Recognizing what you just stated, utilizing nutrition training in your family practice program, do you feel that because so many primary care opportunities are advanced by nurse practitioners and physician assistants, that nutrition education and training should be part of their education as well? Absolutely. It should definitely be part of their training. We know that starting in medical school is important, but we also must focus on physicians caring for Americans right now, which is why I'm pleased to see that we are considering Representative Harshberger's legislation to better integrate evidence-based nutrition education into the primary care delivery system and the workforce training community health centers, which you are doing each and every day. Mr. Ulmer, given that the vast majority of our current physician workforce graduated under the old model with very little nutrition training, if at all, how is the current system encouraging existing medical professionals to obtain this education? And would you support federal incentives, such as specific reimbursement codes, to make nutrition counseling better reimbursed to support it as a viable part of a daily medical practice."
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 7527.297,
+   "end": 7565.288,
+   "text": "Thank you again. You know, when I hear these, I get extremely excited because oftentimes it's reimbursements. And when we can use a dietician to do education and work with our teams and the reimbursement rates do provide the funding, excuse me, for what we're providing our patients, it makes a tremendous difference. Also, looking at how we do our education programs with potential CEUs and allowing nutritional education programs with CEUs to be part of that, as doctors do, as nurse practitioners and PAs do receive this training, we believe that we can close the gap on what you just spoke about."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7566.045,
+   "end": 7585.593,
+   "text": "I think closing that gap, your point is incredibly well taken, and we in Congress are listening to how we can advance this, how we can work with that team approach that you discussed in medical education, in residency training, to make sure that nutrition is an integral part of healthcare. Thank you, Mr. Chairman, and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7585.613,
+   "end": 7590.575,
+   "text": "The gentleman yields back now. Recognize the gentleman from Texas, Mr. Veazey, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. VEASEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "low",
+   "start": 7590.811,
+   "end": 7796.307,
+   "text": "Thank you, Mr. Chairman. I want to discuss Representative Balderson's Digital Health Screeners Act of 2026. I think that we all know about a lot of the innovation that's out there now when it comes to wearable technology and how it's really transformed our health. What began decades ago with simple little pedometers has evolved into very sophisticated devices that can track our sleep quality, our heart rhythms, oxygen levels, and even estimate stress in real time. And these devices have become smaller, they become more affordable, and more visually appealing. And so they've moved from sort of niche products to really everyday tools that a lot of Americans use to help better their health. And today, one in three Americans use a wearable health device. And helping Americans take charge of their own health is a very important and worthwhile goal. These tools have the potential to empower individuals, improve wellness, and identify warning signs and identify the very serious conditions with early warning signs. But the potential does come with serious risk. I think that a lot of us know that these devices rely on the continuous collection of highly sensitive biometric and health-related data, often without users really fully understanding everything that they're sharing and how it's stored. And while the Digital Health Screeners Act creates a much-needed FDA regulation pathway for wearable devices. It does nothing to address the privacy of the data they collect. Much of this information exists in gray areas because many of the companies collecting it are not covered entities. And as a result, most wearable data is not considered protected health information and falls outside of the scope of HIPAA. That means that deeply personal health data can be sold or shared with third parties like advertisers and insurers, and Americans may not know that. This raises very serious concerns about how health information could be weaponized against unsuspecting Americans. In my home state of Texas, a woman can be sued or criminally prosecuted if she is suspected of seeking an abortion, even in the case of a miscarriage. So think about a woman in Texas who wears a wearable device to track her cycle for routine reasons like family planning or monitoring a health condition like PCOS and At some point, her data may show a missed or irregular period. And that could be due to a number of reasons, including stress. It could be a medical condition or some other variation. But regardless of the reason, if she is suspected of seeking an out-of-state abortion, her personal health data could be subpoenaed and used to build a case against her. And that is why I'm afraid this bill does not go far enough to ensure that is more and more health data is collected, the privacy of Americans is fully protected. And so I wanted to ask Mr. Quasi of the Consumer Technology Association, you all have developed best practices and performance standards for women's health technology. And as Americans are increasingly encouraged to wear these devices to monitor their health, can you briefly describe what steps Congress should take to protect their data."
+  },
+  {
+   "speaker": "MR. QUASHIE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 7797.12,
+   "end": 7883.9,
+   "text": "Yeah, and thank you for that, Congressman. And I agree with you about the privacy paradox we have here. And I testified at another congressional hearing last summer on this very issue. CTA has been consistent. We need to update our federal privacy approach. Unlike many other industrialized countries, the United States does not have comprehensive federal privacy laws, and we need one. because there are a lot of organizations that exist today that are dealing with sensitive data who fall outside some of the prescribed existing laws. Wearable manufacturers for the most part fall outside of HIPAA as you said and they're sort of at the mercy of a bunch of conflicting and sometimes inconsistent state laws, multiple standards, perhaps some FTC jurisdiction. I think the answer to this is comprehensive federal privacy legislation that is preemptive of state laws so everybody has one standard to follow, easy for consumers to understand, and also does not include a private right of action. The last thing the healthcare system needs is an incentive for frivolous lawsuits. We would welcome FTC or another agency to be the primary federal enforcer with some secondary enforcement from states through state attorneys general. But we do need to rethink our privacy approach."
+  },
+  {
+   "speaker": "REP. VEASEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "low",
+   "start": 7883.92,
+   "end": 7899.925,
+   "text": "Thank you very much and I really do hope that in America we wake up to this because people's personal information is very valuable and I think that if more people knew that it could be really disruptive and make people think twice before they buy these products, and obviously they're a big part of our economy. Mr. Chairman, I'll roll back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7900.446,
+   "end": 7905.768,
+   "text": "The gentleman yields back now. I recognize the gentleman from Ohio, Mr. Balderson, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7906.408,
+   "end": 7971.839,
+   "text": "Thank you, Mr. Chairman. Thank you all for being here today. Mr. Quashie, I appreciate you being here again. I'll start with you, sir. I appreciate your testimony highlighting the growing role of wearable technologies in early detection and prevention. I wear Garmin Phoenix 8. training for triathlons. Back in the late 80s, I had a monstrosity on my wrist. So for those that can relate to those days, this is all new and exciting things that are happening. I'm encouraged that this subcommittee has noticed a discussion draft. I'm leading to codify the FDA's updated general wellness guidelines, guidance, excuse me. This is a critical first step toward providing the agency with clear direction on how wearable technologies can be used appropriately. as screening tools while maintaining strong safety guardrails. Dr. Kwasi, can you discuss more broadly the health benefits wearables can provide to our constituents and follow up with that and how can they play a role in empowering patients to better track and manage their on health outcomes."
+  },
+  {
+   "speaker": "MR. QUASHIE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 7972.079,
+   "end": 7988.009,
+   "text": "Thank you for that, Congressman. Chair Griffith actually had a great use case for wearables earlier. He was wearing a device, he provided him some data about his own body, he was able to act on that data, and went to his clinician to get more information and more services. That is a perfect use case."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7988.109,
+   "end": 7989.51,
+   "text": "And he shared that story with me too."
+  },
+  {
+   "speaker": "MR. QUASHIE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 7990.351,
+   "end": 8046.885,
+   "text": "He did. And back to something I mentioned earlier, I do think wearables are now the front lines of healthcare. If you think about what the Health Services Administration has estimated that 105 million Americans or 30% of the U.S. population lives in a primary care shortage area. Access is a big issue. Many of us have had the opportunity to call our clinician and only to be told that the nearest appointment is four or six months out. Wearables are especially the new gen wearables with the new technology that can measure things such as sleep and stress and respiration and heart health are an important component in keeping people healthy, providing information that a generation ago would be unfathomable unless you actually walked into our healthcare facilities. So to us, as CTA, we think wearables have now become the frontline of healthcare."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8047.683,
+   "end": 8066.773,
+   "text": "Great, thank you. Follow-up, sir. As Congress continues working to modernize regulatory pathways for digital health, what additional steps should we consider to help ensure the FDA can effectively incorporate wearable, enable screening tools into prevention and care for earlier in the patient journey?"
+  },
+  {
+   "speaker": "MR. QUASHIE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 8067.893,
+   "end": 8093.349,
+   "text": "I think the only advice or recommendation I would have is for all of us, policymakers, stakeholders, we need to be nimble and flexible because this technology is advancing at such a pace and often legislation and regulation don't keep pace. So we need to be very nimble, we need to understand where the technology is going, and we need to be creative about potentially alternative regulatory pathways to ensure the safety of these devices."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8093.789,
+   "end": 8152.891,
+   "text": "Thank you very much. My next question is for Mr. Ulmer. Mr. Ulmer, thank you for being here today, and I know that several of my colleagues have brought up part of my questioning here, ranking member DeGette and Representative Carter from Georgia, but I do want to see if we can emphasize a little bit more, nearly a quarter of a million Ohioans are currently living with Alzheimer's or dementia-related illnesses. In rural communities, too many individuals are never diagnosed and or they are diagnosed too late. Primary care providers are often the first point of contact, yet many report they do not feel confident in diagnosing and managing dementia care. I'm proud to lead the Bipartisan ADAPT Act, which is being discussed today and would strengthen and reauthorize the Project ECHO program, a tele-mentoring model that connects frontline providers in rural communities with specialists through virtual training networks. Mr. Ulmer, from your experience, how can training models help improve the diagnosis and care for people living with Alzheimer's and other dementias?"
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 8155.292,
+   "end": 8200.93,
+   "text": "Thank you, Congressman Paulson. You know, community health centers see almost four million nationwide seniors. And when you think about dementia, our primary care providers may not necessarily be the ones who diagnose that. However, with programs like the Echo Project, we're able in our most rural areas to literally get on the phone and speak with a consultant who could diagnose our patients. So this program is crucial and we appreciate this bill because it will strengthen access to these vital services with the specialist right there immediately with our primary care providers in the exam rooms with those patients, so thank you."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8201.31,
+   "end": 8206.432,
+   "text": "Thank you, sir, and I have another follow-up question, but I'm gonna be out of time, so I will submit that. Thank you, Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 8207.075,
+   "end": 8212.657,
+   "text": "Thank you. The gentleman yields back. Now I recognize the gentleman of Louisiana, Mr. Carter, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 8212.697,
+   "end": 8381.909,
+   "text": "Thank you, Mr. Chairman and ranking member for holding this hearing. And thank you for the witnesses for joining us today. I am pleased to speak in support of H.R. 8209, the School-Based Health Center Reauthorization Act of 2026, which is being led by my colleagues, Representative Tonko and Balderson. I would also like to speak in strong support of H.R. 8205. the Accelerating Access to Critical Therapies for ALS Reauthorization Act of 2026 led by Representatives Quigley and Culvert, and share a personal story from my district. Steve Gleason was a New Orleans Saints player who blocked a punt in the very first game back in the Superdome after Hurricane Katrina. A very historic moment, a very proud moment for those of us in Louisiana. A moment that won this important game. But more importantly, it lifted the entire city. Years later, he was diagnosed with ALS, a devastating disease with no cure. Instead of retreating, he stepped forward. He has become one of the nation's leading voices for ALS awareness, dignity and care, and medical research. He turned personal struggle into public purpose. His journey reminds us that this fight is not abstract, it's real, it's urgent, and it demands stronger investment in research, treatment, and support for families facing ALS. This is about honoring courage with action, with research, with real money, fighting for a cure. I'd like to take this moment to thank Mr. Wallach for being with us here today, for sharing your testimony with us, for sharing your strength, your wife for being such a strong advocate by his side. We know this isn't easy, but this is a part of our job is to help bring awareness, research, dollars, and hope for a cure. So I urge my colleagues to fully support HR 8205. Mr. Ulmer, pivoting to school-based health care centers. Louisiana is home to approximately 268 school-based health centers, which are critical in providing primary care and behavioral health services to students and families across the state, including in my district, especially those who may otherwise not have access to healthcare or may face additional challenges such as transportation, financial constraints, language barriers, and more. How would providing additional investments to the school-based health centers program expand the availability of these services to help prevent suicide, mental health, and crises, hospitalization, and our overdoses, particularly with our young people."
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 8383.51,
+   "end": 8450.345,
+   "text": "Thank you, Representative Carter. And I want to thank you for the school-based funding from prior. The reauthorization comes at a critical time. When I think about the school-based program that we have in our community alone, this one school that we were in prior had patients who had significant behavioral health issues that were even being admitted into our behavioral health hospitals, even suicides. When we provided a provider and behavioral health counselor in our school-based health system, that stopped. Those patients, those children were able to see our providers and see our behavioral health counselors right there at that school. We had decreased all barriers to access and those patients did not miss any school time. I'd like to say at this time that school today has not had any children who have been admitted into behavioral health hospitals and definitely not any suicides. So it works. We see it work, and we thank you, and we tremendously need the reauthorization of that funding."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 8450.825,
+   "end": 8537.152,
+   "text": "Fantastic. Those are the kind of testimonies that America needs to hear, that these battles that people are facing are not insurmountable. When given the proper resources, we can make a difference. As you know, there's a large demand that was said earlier by, I think, Mr. Quashie or maybe someone else, that there's a large demand for primary care and very heavy health services and significant shortage of these providers. So only a fraction that need is currently being met, which is why I've introduced legislation to address this need. The Mental Health Workforce Act and the Community Teams Act. Can you talk about the importance of bolstering supplements and supply of healthcare providers and how investments in workforce programs would help to improve access to primary care and behavioral health services for children and families in school-based centers. We know that the need is so out of balance, particularly in the African American and minority communities where there's greater need and a very small supply of competent providers of services. We know that in healthcare, trust is very important, mental health even more. So people feel that they're in line with someone who honors their culture, their history, knows a little bit about their background. You're only about 39 seconds, so I know I've gone long, but could you please address that?"
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 8538.199,
+   "end": 8570.312,
+   "text": "Well, this is an infrastructure answer. We need more LCSWs. We need more psychologists. We need more. And the way that I believe we get more is collaborating with community health centers with our local schools who provide these counselors and be able to have an integrated model with how they rotate through our community health centers as part of the teaching health center program and how we receive our providers. Receiving more training for those counselors and those therapists will allow us to address where the gaps are."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 8570.672,
+   "end": 8593.231,
+   "text": "In the last two seconds that I have, I want to personally thank every one of you for your time, your talent, your commitment, to what is a very serious issue in our country, one that cannot be ignored. It is not partisan. It is not political. It is strictly policy, strictly personal, and it's the right thing to do. So God bless all of you."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 8593.371,
+   "end": 8598.732,
+   "text": "Mr. Chairman, I yield."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_19",
+   "confidence": "low",
+   "start": 8598.792,
+   "end": 8747.905,
+   "text": "Thank you, Mr. Chairman, and I want to thank our witnesses for testifying before the subcommittee today. As a physician and a former director of the Department of Public Health, I approach this issue with a focus on outcomes. How do we ensure that federal programs are effectively reaching patients, improving early detection, and reducing disparities in care? I'm proud to highlight my good friend and colleague, Representative Wasserman Schultz, and my bill, the Early Act, which is included in today's hearing. The Early Act is a targeted evidence-based initiative that addresses a clear gap in our healthcare system. awareness and early detection of breast cancer in young women, particularly those under age 45 who are not routinely captured by traditional screening guidelines. It's why we supported or I supported as a veteran, the MAMO Act and Service Act, which also address screening in younger women. This program works because it leverages partnerships between federal agencies, providers, and community-based organizations to deliver education that is both clinically accurate and culturally appropriate. That's especially important when we consider persistent disparities in breast cancer outcomes among minority and rural populations. From an oversight perspective, reauthorization gives this committee the opportunity to ensure that resources are being used efficiently, that outreach is data-driven, and that programs are reaching the populations most at risk. We should also be thinking about how efforts like the Early Act can better integrate with broader care delivery reforms, whether that's improving care coordination, supporting survivorship planning, or leveraging technology to expand access to information and services. Young women diagnosed with breast cancer often face more aggressive disease and unique challenges, from delayed diagnosis to complex treatment decisions that can impact fertility, employment, and long-term health. Ensuring they have access to timely information and support is not just good medicine, it's smart health policy. The Early Act reflects a bipartisan commitment to prevention, patient education, and closing gaps in care. Dr. Brim, in your testimony, you highlight that early detection leads to over 99% survival when breast cancer is caught early, but that drops significantly at later stages. From your clinical perspective, how can the early act better translate awareness into action, specifically ensuring that younger women not only understand their risk, but are actually able to access timely diagnostic services when potential concerns arise?"
+  },
+  {
+   "speaker": "DR. BREM",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 8748.172,
+   "end": 8805.743,
+   "text": "Yeah, thank you, Congresswoman. That is really a critical point of the early act, which is we don't have screening algorithms or recommendations. Not because it doesn't work, but because we don't have data and we have to act on data-driven information. But in the meantime, knowledge is available to everyone and self-awareness is really critical. There isn't a day that doesn't go by that a patient doesn't come in and say, that they feel a palpable mass without screening because either they haven't had access to care or because they're not in the age appropriate range. I'm very excited about the future when we'll be able to use imaging biomarkers to be able to more effectively allocate care, very effective care. It's important to remember that the death rate from breast cancer has gone down by 50% over the past three decades. We've made enormous headway. We still have a lot to go. We still lose 45,000 American women a year to this disease."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_19",
+   "confidence": "low",
+   "start": 8806.163,
+   "end": 8822.27,
+   "text": "Mrs. Kwasi, as Dr. Brim emphasized, early awareness is critical for younger women who are not yet eligible for routine screening. What's your opinion on how programs like the Early Act can better leverage emerging technologies to bring greater awareness and promote better health outcomes?"
+  },
+  {
+   "speaker": "MR. QUASHIE",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 8824.268,
+   "end": 8876.431,
+   "text": "I mean, this is a little bit outside my area of expertise, but I will say that we believe technology should be a growing part of prevention, should be a growing part of consumers managing their own health, being able to access information about their own health. As I said earlier before, a generation ago, if you wanted even baseline metrics of your own health, you have to walk into a healthcare facility. Now you have it on your watch, you have it on your rings, you have it in other tools that are available. And I think that is very encouraging, but having said that, I think to really gain the full potential of all these technologies, I think Congress is gonna have to address some issues. We talked about one earlier, which is privacy. We're gonna have to address interoperability, how this data is incorporated into EHRs, for example, and then covers in reimbursement."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_19",
+   "confidence": "low",
+   "start": 8876.81,
+   "end": 8900.031,
+   "text": "Thank you, and my time is running out, so Mr. Ulmer, I have a question for you, but if you could answer in writing to us that where care is limited, such as in Iowa and rural areas, can you talk about how the Early Act can lead to better overall health outcomes by greater access for women to timely follow-up care when concerns arise? If you would answer that in writing, and thank you, Mr. Chair, I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 8900.648,
+   "end": 8906.734,
+   "text": "The gentlelady yields back. I now recognize the gentlelady of Texas, Ms. Fletcher, for her five minutes of questioning."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_01",
+   "confidence": "low",
+   "start": 8907.274,
+   "end": 9217.561,
+   "text": "Well, thank you Chairman Griffith and thanks to you and Ranking Member DeGette for holding this hearing. This is really important and I appreciate all the witnesses who have shared your testimony, your experiences with us today. I couldn't agree more that the bills that we're talking about Authorizing and reauthorizing today are hugely important to my constituents at home, to everyone who's gathered here, and I think these are areas of bipartisan agreement. And we're an authorizing committee, so I look forward to authorizing and reauthorizing these important programs. But I think we also on this committee have to take our work outside of this committee room. And we have to fight for these programs and for the people who do this work and the people who benefit from this research. And that means making sure that our friends on the Appropriations Committee reject the President's budget and budget request. and propose cuts to this funding, which we have seen over the last year. And so, I really do wanna thank you Chairman Griffith for holding this hearing because I do think this is some of the important work that Congress can and must do and should be doing. And frankly, this Congress has done too little of that over the last year, not our committee in particular, but this Congress overall. And so, you know, I just don't think we can talk about these bills without acknowledging that over the last year, more than a year now, the Trump administration has cut funding for research and for other programs that protect public health across agencies and fired thousands and thousands of federal employees at these agencies. And frankly, this Congress has really done nothing to prevent the administration from cutting staff, from cutting funding for public health programs. That's changing with our appropriations now. You've heard me say before that we've really ceded a lot of the legislative authority to the president and to Secretary Kennedy, who is decimating our public health system as we speak. And so I am incredibly grateful that we are focusing today on the things that we can and should be doing And I really think, I've heard a couple people today talk about how the administration is working to make America healthy again and highlighting the ways that agencies are working to implement the president's public health agenda, including the FDA, CDC, NIH, and HRSA. But we know that the Trump administration is continuing to cut staff and funding at all of these agencies. Just this month, the president's budget request included a funding cut to the National Institutes of Health of more than 10% on top of all the cuts they made last year. And so while I'm glad that our budget didn't do that, which is our job and our prerogative, the administration keeps proposing that we do that. And we know that last year, the Trump administration still succeeded in terminating almost 2,300 NIH research grants. and eliminating almost $2.5 billion in research funding. And it's alarming to me that they're still proposing more cuts at NIH. I get to represent so many people that work at the Texas Medical Center, which is the largest medical complex in the world. Many of you all have heard me say that. We're doing cutting edge research in Houston, and I'm hearing firsthand from people doing that research that their grants are being cut, their work is being cut, it's work that can't be replicated and just picked right back up. And so some of these critically important research projects are not able to be maintained because of the decisions that this administration is making, and that includes many of the diseases that we're discussing today, including ALS and breast cancer research. These things are being attacked by this administration, so these bills are critical. The Early Act, accelerating access to critical therapies for ALS Reauthorization Act. These are essential, but I am concerned that even if these bills are passed out of this committee, the programs in them will not be funded or have the necessary staff to implement them unless we assert our authority in the appropriations process. We put the guardrails in right now to make sure that the administration cannot undo the work that our witnesses are doing, that the advocates are doing, and that this committee is doing to try to move us forward instead of backward. Now, I have a lot more to say, and clearly I'm going to run out of time to say it, but I do have some questions for the record that I will submit to our witnesses. I just want to thank you for your important work and continue to in your advocacy and in the work that you're you're doing for us. People need to see and hear you everywhere because the work that you make possible is absolutely essential for all of our communities and so I'm grateful to you and again to you Chairman Griffith for holding this hearing and with that I will yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 9217.861,
+   "end": 9222.402,
+   "text": "General A yields back now recognize the gentleman from Michigan Mr. James for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. JAMES",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 9223.783,
+   "end": 9404.962,
+   "text": "Thanks Mr. Chairman. America is facing a chronic disease crisis, and Michigan is living in real time. Nearly one in three adults in Michigan is obese, and in some communities that number climbs even higher. Childhood obesity is rising as well, setting the stage for diabetes, heart disease, and shorter life expectancies before these kids even reach adulthood. This is not just a health issue. It's a trajectory problem for an entire generation. Tick-borne illnesses, especially like Lyme disease, are rising at an alarming rate across the Great Lakes region. Cases have more than doubled in parts of the country over the past two decades, and Michigan has become a growing hotspot as ticks expand into new areas in longer seasons. Today, tens of thousands of Americans are reported with these diseases each year, including my own family. The real number is likely far higher due to underdiagnosis. This isn't just a statistic, this is a warning. Lyme disease can lead to chronic joint pain, neurological issues, and long-term disability if not caught early. And yet too many families in Michigan do not get timely diagnosis or treatment either because they don't recognize the symptoms or because the cost and complexity of care delay action. That is where transparency matters. My Patients Deserve Price Tax Act is about giving Americans clarity and control. When patients can see the real cost of testing, treatment, and follow-up care, they're more likely to seek help early, before tick bite turns into a lifelong condition, or before cancer runs rife in people's bodies. Transparency drives early intervention, and early intervention saves both lives and dollars, but we can't stop there. We also need a public health strategy that recognizes emerging threats like tick-borne diseases and responds with urgency, education, and prevention through this committee's reauthorization of tick-borne disease working groups. This will mean better awareness, better access to care, and empowering individuals with the information they need to protect themselves and their family. A healthier America is a stronger America. And if we're serious about confronting these chronic diseases, we must combine transparency, prevention, and accountability to meet the challenges that we see today, especially the ones growing right in our own backyard. to Dr. Brim. Doctor, I've just said that a healthy America is a strong, America is not just a slogan, a matter of national strength and even national defense. At a time when we're working to rebuild readiness and support our workforce, diseases like breast cancer continue to impact our families, careers, and communities across the country. From your perspective, How can expanded awareness efforts, including initiatives like a National Breast Cancer Awareness Day, combined with proactive measures like regular physical activity, improve early detection, reduce long-term mortality, and ultimately strengthen health and resilience of American people?"
+  },
+  {
+   "speaker": "DR. BREM",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 9405.285,
+   "end": 9466.736,
+   "text": "Yeah, thank you very much for that question. We know that we can decrease the risk of breast cancer with lifestyle changes, with healthy diets, with exercise. I think you bring up a great point about really educating at the workplace as well. The Brum Foundation is working together now to develop a strategic initiative to educate about breast cancer. Now I do agree that we need breast cancer awareness day, but we need education beyond that. Just having the day or the pink ribbon isn't enough. We need women to know what their risk factors are, what signs of breast cancer, how to get access care, not an easy thing. And particularly for women that are often taught to be good girls and not to advocate for themselves and to, to accept authority. So I think it's really important that we do partner in more unconventional ways with the workforce, with employers to educate women about advocating for themselves and risk factors as well as signs of early curable breast cancer."
+  },
+  {
+   "speaker": "REP. JAMES",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 9466.896,
+   "end": 9481.622,
+   "text": "Question for you, because unfortunately cancers are occurring in people who are younger and younger, would you advocate for this education to be included or encouraged in say high school health classes? or is that too early?"
+  },
+  {
+   "speaker": "DR. BREM",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 9483.203,
+   "end": 9517.356,
+   "text": "I don't know what the data would show about high school. Certainly the concept of self-awareness, health, and prevention with lifestyle changes in the high school ages is really critical. We don't develop breast cancer at that age group, but it is important to begin education, and there are initiatives. In fact, the Brehm Foundation has young programs, something that we call Check Out My Rack to really target very young women about health prevention for breast cancer and how to access care if you might have a sign or symptom of breast cancer."
+  },
+  {
+   "speaker": "REP. JAMES",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 9517.551,
+   "end": 9544.535,
+   "text": "Perfect. Thank you very much. In the last few seconds I have, I'll submit my remaining questions for the record, but I really want to commend and thank Mr. Wallach and Ms. Abrevaia for your courage, for your resilience, and for your continued advocacy, not just for your husband, but for a generation of people who are surviving with this scourge, ALS. You have our commitment. We'll continue to work with you. Thank you for being here today. Mr. Chairman, I yield."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 9544.717,
+   "end": 9549.66,
+   "text": "The gentleman who goes back now recognizes the gentleman from Florida, Mr. Bill Arrakis, for his five minutes."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 9550.4,
+   "end": 9695.705,
+   "text": "Thank you, Mr. Chairman. I appreciate it very much. Good morning again, and thank you so very much for holding this hearing. I'm proud to support many of the bills today, including HR 5160, the Stem Cell Therapeutic and Research Reauthorization Act, which I lead with my good friends. Representative Chris Smith and Doris Moutsui. This bill reauthorized the Bill Young Cell Transplantation Program named after the great Congressman Bill Young, Chairman Young, a Floridian, and again he was a former chairman of the Appropriations Committee and a great friend of the Bilirakis family. This program was created from the story of a young leukemia patient who needed a bone marrow transplant, but had no matching donors in her family. 75% of patients don't have a fully matched donor in their family, unfortunately, and turn to the National Registry for help. Thanks to the support of Congressman Young and his great staff, I'm not going to embarrass them, but they did an outstanding job. And I'm going to mention Harry because he's just such a wonderful person. And he's taking this as his initiative. And we appreciate you so much, Harry. So the experts in the field. like Dr. Joanne Kurtzberg. This program now coordinates bone marrow, blood stem cell, and cord blood transplants nationwide. Thank goodness. These programs are proven and life-saving. Nearly 150,000 transplants have been facilitated as a result of the Bill Young program. And since the bill's last reauthorization, the number of transplants facilitated through the program per year has increased by almost 40%. Timely reauthorization is critical to continue to advance science and innovation with breakthroughs that promise a donor for every patient. Wouldn't that be outstanding? I know we'll get there. So the first question is, Ms. Runenberg, can you share how bone marrow and cord blood programs have evolved and improved with scientific innovation?"
+  },
+  {
+   "speaker": "MS. RONNEBERG",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 9696.205,
+   "end": 9804.568,
+   "text": "Yes, thank you, Congressman, for your support and your question and for keeping Congressman Young's legacy alive. Appreciate it. Since our inception, and particularly in the last five years, research has been an absolute catalyst for moving this program forward. I'll start with a couple of examples. First of all, there has been incredible research with our partners from the Medical College of Wisconsin that shows a younger donor, those donors between the ages of 18 and 35, have better outcomes for patients. Not only does that help the patient, but it allows us to use the funding efficiently and effectively to make sure we have an optimal registry to help patients. Secondly, our cord blood community, they have done research and now we're able to expand a cord blood unit cells by 50 times, making one unit available for an adult transplant. And finally, with NMDP-led research, we have changed the paradigm where historically, 50% or less, you had the opportunity to find a match on the registry. That is no longer the case. Today, as an adult patient with common blood cancers and disorders, you have a 99% chance of finding a match on the registry. This is all taking us exactly in the direction you said, a place where- What a success story. It is, and it's been an incredible partnership, both from a private and from a public perspective. Congress had the foresight early on to create a single point of access that brought together not only US donors and cord blood units, but over 50 registries around the world to ensure that US patients had the best possible match."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 9804.828,
+   "end": 9852.214,
+   "text": "Incredible, incredible. Thank you very much. Thank you. I have little time here. So Miss Wallach and Miss Abriavi, I'm sorry if I mispronounce, thank you for being here and sharing your story. It's good to see you, of course. As you know, my family is personally impacted by the neurodegenerative diseases. As you know, we've talked about it. And I care deeply about these issues. So next question is, your testimony notes how investing in ALS research also means investment in Alzheimer's and Parkinson's. In addition to reauthorizing the act for ALS, do you have further recommendations for how Congress can promote innovation for these diseases?"
+  },
+  {
+   "speaker": "MS. ABREVAYA",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 9852.434,
+   "end": 9922.195,
+   "text": "Thank you so much for the question and all of your support. I think one of the examples I shared earlier, one of the great outcomes from the first five years of ACT for ALS is that it incentivized therapeutics companies to take a treatment that is working for ALS and to test it on another neurodegenerative disease. And I think that's the real opportunity ahead of us in the next 15 years is really appreciating the scientific link between FTD, Alzheimer's, Huntington's, all neurodegenerative diseases have cellular similarities, have protein dysfunction similarities. And yet I don't think to date we're doing enough to leverage what we're discovering for one disease to see if it would work for another. And so I would recommend that in addition to all that we're hoping and asking for with reauthorization of ACT-4 ALS, that Congress can further incentivize both researchers and therapeutics companies to take treatments that they're testing for one disease in the neurodegenerative category and test it for others."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 9923.496,
+   "end": 9930.602,
+   "text": "Thank you very much. I appreciate it. Absolutely. The gentleman yields back and now recognizes the gentleman from New York, Mr. Tonko, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 9930.82,
+   "end": 9975.808,
+   "text": "Thank you, Mr. Chair. I'm excited that we are holding today's hearing and considering many meaningful efforts. Let me start by saying thank you to Professor Holly Eger for joining us today and sharing your family story, your passion and expertise. It's most appreciated. On behalf of New York's 20th District, we are proud to have you here today. You have always served as a resource to me and my team. I appreciate your expertise and advocacy, and thank you and the Center for Lime Action advocates for teaching me so much on this issue and working with me to help lead the effort on the Kay Hagan Tic Act reauthorization. So, Ms. Aherne, what else do you want my colleagues to know about the need for the Tic Act?"
+  },
+  {
+   "speaker": "PROF. AHERN",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 9978.73,
+   "end": 10075.66,
+   "text": "Thank you, Congressman, very much for that. What I would really like everybody to understand is that that tick-borne diseases are not prevalent only in New York State, not only in the Northeast and the Upper Midwest, that they're everywhere. And just one epidemiological statistic that I can add to that is Lyme disease is the third most common bacterial infectious disease in this country. And everybody, you know, the thought is it's rare. You know, you're not gonna get it if you're in Ohio or other states. I'm not sure why I'm picking on Ohio. But the reality is it's number three. Number one is chlamydia. Number two is syphilis. Lyme disease is the third most common bacterial infectious disease in this country. And it causes long-term chronic illness that can drive neuroinflammatory diseases. such as infections by viruses and bacteria have been linked to Alzheimer's disease or perhaps could be drivers of the neuroinflammation and neurodegeneration that's associated with ALS, for example. It's clear that Lyme disease is a driver of PANS and PANDAS, neuropsychiatric conditions that meant too many kids suffer from. So this is not a small problem. It is a problem worthy of far more funding than the Tic Act is able to provide, but the Tic Act provides enough to get better diagnostic tools, better surveillance tools, and I would add that surveillance will follow better diagnostic tools because once we are able to diagnose this disease, the true magnitude of the disease in this country I think will become far more clear."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 10076.353,
+   "end": 10153.474,
+   "text": "Well thank you for that and also I'm a longtime supporter of the school-based health centers and I'm honored to lead the school-based health centers reauthorization bill that's being considered today. So thank you to my colleague Representative Balderson for the bipartisan partnership on this reauthorization. Through the original school-based health center program funding could be used to establish new school-based sites or to upgrade current facilities to serve additional children. Now the SVHCs are a critical tool in providing mental health care to adolescents in a location that is safe and indeed convenient. Today there are more than 2,500 school-based health centers nationwide, serving more than 6.3 million K-12 students. In the midst of our nation's overdose epidemic, these centers have become even more important, especially in communities where there is limited access to substance use and mental health care. In my district, I am especially proud of the work of health centers, including Whitney Young Health and Hometown Health, which operates multiple school-based health centers in the capital region of New York, including those in Albany, Waterloo, and Schenectady. These centers provide easy access to high-quality pediatric care. So, Mr. Ulmer, how do school-based health centers improve children's health, help schools, and then ultimately assist families?"
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 10154.793,
+   "end": 10206.85,
+   "text": "First, thank you, Congressman, and thank you for your longstanding support of community health centers. School-based health centers, I believe, from earlier discussions, is infrastructurally the way that we should go to make America healthier. When we provide providers and behavioral health counselors in the school in early stages of a child's life, we are changing habits, we are changing how a child is more nutritious, And that goes the entire life of that child to address chronic conditions. We're addressing the potential for diabetes. We're addressing behavioral health issues before they become complex and costly. So the reauthorization of this bill is critical for all community health centers across the country to provide more. And with that, we will see more school-based health centers spread across this entire country."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 10207.41,
+   "end": 10226.316,
+   "text": "Well, community health centers take care of 19% of all children in the state of New York. Still, over 50% of New York's children do not have a primary care medical home. So, Mr. Ulmer, why would increasing investment in school-based health centers help close that gap in access to pediatric care?"
+  },
+  {
+   "speaker": "MR. ULMER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 10227.715,
+   "end": 10253.144,
+   "text": "Well absolutely, I think your question in itself answers, with more funding and continued federal investments, we're able to put more providers in these critical places for our children. In Florida alone, we see 50% of all children in our community. And if we had more pediatric providers, more behavioral counselors, we could see more children in those schools as well as throughout the entire community and country."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 10253.922,
+   "end": 10270.889,
+   "text": "Thank you. Well, my time has expired, but I do want to just put a word out in support of the ADAPT Act, which is designed to close the gap that is out there in making certain that we have quality care for those living with dementia and Alzheimer's. So with that, Mr. Chair, I appreciate the time and yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 10271.329,
+   "end": 10303.88,
+   "text": "The gentleman yields back. I ask unanimous consent to insert in the record the documents included on the staff hearing documents list. Without objection, so ordered. I would like to thank all of our witnesses again for being here today. Members may have additional written questions for you. I'll remind members they have 10 business days to submit questions for the record and I ask the witnesses to respond to those questions promptly. Members should submit their questions by the close of business on Wednesday, April 29th. And without objection, subcommittee is adjourned."
+  }
+ ]
+}

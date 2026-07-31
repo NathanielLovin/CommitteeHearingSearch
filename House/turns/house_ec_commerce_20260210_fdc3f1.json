@@ -1,0 +1,2053 @@
+{
+ "key": "house_ec_commerce_20260210_fdc3f1",
+ "title": "CMT Subcommittee Markup",
+ "chamber": "house",
+ "committee": "energycommerce/commerce",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 22,
+ "n_turns": 215,
+ "n_speakers": 16,
+ "unknown_word_share": 0.092,
+ "roster": {
+  "people": [
+   {
+    "name": "Gus Bilirakis",
+    "label": "REP. BILIRAKIS",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Commerce, Manufacturing, and Trade",
+    "affiliation": "R-Florida",
+    "evidence": "Good morning, and thank you, Chairman Bilirakis, for convening the subcommittee today."
+   },
+   {
+    "name": "Jan Schakowsky",
+    "label": "REP. SCHAKOWSKY",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee",
+    "affiliation": "D-Illinois",
+    "evidence": "I will yield five minutes to the ranking member of the subcommittee, Ms. Schakowsky."
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "CHAIRMAN GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "R-Kentucky",
+    "evidence": "Now I'll recognize the chairman of the full committee, Mr. Guthrie, for his five minutes."
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "D-New Jersey",
+    "evidence": "Now I recognize the ranking member of Mr. Pallone for his opening statement."
+   },
+   {
+    "name": "Neal Dunn",
+    "label": "REP. DUNN",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-Florida",
+    "evidence": "Representative Dunn, you are recognized for three minutes.... Dr. Dunn, you're recognized to speak on the bill."
+   },
+   {
+    "name": "Debbie Dingell",
+    "label": "REP. DINGELL",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-Michigan",
+    "evidence": "Amendment to H.R. 1566 offered by Ms. Dingell, Michigan."
+   },
+   {
+    "name": "Russ Fulcher",
+    "label": "REP. FULCHER",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-Idaho",
+    "evidence": "Mr. Chair, I share Mr. Fulcher's concerns, but I support this bill"
+   },
+   {
+    "name": "Cliff Bentz",
+    "label": "REP. BENTZ",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-Oregon",
+    "evidence": "Oh, all right, Mr. Vince, you're recognized for five minutes to speak on the bill. ... Mr. Chair, I share Mr. Fulcher's concerns"
+   },
+   {
+    "name": "Erin Houchin",
+    "label": "REP. HOUCHIN",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-Indiana",
+    "evidence": "Amendment to H.R. 1566 offered by Ms. Houchin of Indiana"
+   },
+   {
+    "name": "Craig Goldman",
+    "label": "REP. GOLDMAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-Texas",
+    "evidence": "Mr. Goldman yields back."
+   },
+   {
+    "name": "Darren Soto",
+    "label": "REP. SOTO",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-Florida",
+    "evidence": "Mr. Soder, you're recognized to speak on the bill. ... In Central Florida we have SunRail, Lynx, Brightline"
+   },
+   {
+    "name": "Lori Trahan",
+    "label": "REP. TRAHAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-Massachusetts",
+    "evidence": "You're recognized, Mr. Trainor. ... I support restoring self-drive to a bipartisan project."
+   },
+   {
+    "name": "Robin Kelly",
+    "label": "REP. KELLY",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-Illinois",
+    "evidence": "Ms. Kelly, you are recognized for five minutes to speak on the bill."
+   },
+   {
+    "name": "Marc Veasey",
+    "label": "REP. VEASEY",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-Texas",
+    "evidence": "Mr. Vesey, you're recognized for five minutes to speak on the bill."
+   },
+   {
+    "name": "Kevin Mullin",
+    "label": "REP. MULLIN",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-California",
+    "evidence": "Amendment to HR 7390 offered by Mr. Mullen of California."
+   },
+   {
+    "name": "Russell Fry",
+    "label": "REP. FRY",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-South Carolina",
+    "evidence": "Amendment to H.R. 7389 offered by Mr. Frye of South Carolina."
+   },
+   {
+    "name": "Gabe Evans",
+    "label": "REP. EVANS",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-Colorado",
+    "evidence": "Mr. Evans, you're recognized for five minutes on the bill. ... Catalytic converter theft is an issue my home state of Colorado has grappled with"
+   },
+   {
+    "name": "Laurel Lee",
+    "label": "REP. LEE",
+    "role": "member",
+    "title": "",
+    "affiliation": "R-Florida",
+    "evidence": "Ms. Lee is recognized for five minutes on the bill."
+   },
+   {
+    "name": "Kathy Castor",
+    "label": "REP. CASTOR",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-Florida",
+    "evidence": "you're recognized, Ms. Castor, for five minutes on the bill."
+   },
+   {
+    "name": "Kim Schrier",
+    "label": "REP. SCHRIER",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-Washington",
+    "evidence": "Ms. Schreier, you're recognized for five minutes on the bill. ... 731 of those were in Washington state."
+   },
+   {
+    "name": "Yvette Clarke",
+    "label": "REP. CLARKE",
+    "role": "member",
+    "title": "",
+    "affiliation": "D-New York",
+    "evidence": "Representative Clark's bill, the Magnus White and Safe Streets for Everyone Act ... including my bill, the Magnus White and Safe Streets for Everyone Act on the agenda."
+   },
+   {
+    "name": "Committee Clerk",
+    "label": "CLERK",
+    "role": "staff",
+    "title": "Subcommittee Clerk",
+    "affiliation": "",
+    "evidence": "H.R. 1566. A bill to ensure consumers have access to data relating to motor vehicles."
+   }
+  ],
+  "presiding": "REP. BILIRAKIS",
+  "notes": "Rep. Bilirakis presided for nearly the entire markup; Rep. Fulcher took the gavel for the final bill (H.R. 7353) and adjournment. Several members were named only in the roll call vote and did not otherwise speak (Cammack, Obernolte, James, Kean), so they are not listed; a single 'Aye' during the roll call may have come from Rep. Cammack but is not clearly attributable. Names such as Latta, Crenshaw, Harshbarger, Neguse, Kean and Meg Weinberger were referenced but those individuals did not speak."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "REP. BILIRAKIS",
+    "confidence": "high",
+    "evidence": "Opens with 'The subcommittee will come to order. The chairman recognizes himself for an opening statement'; 95 short procedural turns ('Without objection...', 'The gentleman yields back') spread across the whole markup \u2014 the presiding chair."
+   },
+   {
+    "cluster": "SPEAKER_21",
+    "speaker": "REP. SCHAKOWSKY",
+    "confidence": "medium",
+    "evidence": "Speaks immediately after the chair's opening ('Thank you, Mr. Chairman, and I certainly agree with much of what you have said...'), the ranking member's slot; also gives the 'Nay'/'No' vote answers matching the clerk's first-called minority member, Ms. Schakowsky."
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "CHAIRMAN GUTHRIE",
+    "confidence": "high",
+    "evidence": "Says verbatim the roster evidence line 'Good morning, and thank you, Chairman Bilirakis, for convening the subcommittee today' and speaks as full-committee chairman defending the majority's process and thanking Ranking Member Pallone."
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "Speaks in the full-committee ranking member slot after Guthrie, criticizing the Trump Administration's inaction, 'I voted no on the Self-Drive Act', and championing minority bills \u2014 Pallone's opening statement and follow-ups."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "REP. DUNN",
+    "confidence": "high",
+    "evidence": "'my bipartisan bill, H.R. 1566, the Repair Act' and responds to amendments as the bill's sponsor; opening turn includes the chair's bleed-in 'Representative Dunn, you are recognized for three minutes.'"
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "REP. DINGELL",
+    "confidence": "high",
+    "evidence": "Decade of AV work with Representative Latta, 'I'm a car girl', 'my Michigan-made vehicle', and presents the connected-vehicle domestic-violence survivor bill (H.R. 2110) attributed to Mrs. Dingell."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "CLERK",
+    "confidence": "high",
+    "evidence": "Reads bill titles ('H.R. 1566. A bill to ensure consumers have access to data relating to motor vehicles.'), reports amendments, and calls the roll tallying votes."
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "REP. BILIRAKIS",
+    "confidence": "medium",
+    "evidence": "Chair-role language: 'Chair recognizes myself. I'd like to speak on this bill', 'Without objection, the first reading of the bill is dispensed with', 'The Chair calls up H.R. 7353', plus majority-position 'we strongly support' statements identical in style to SPEAKER_06."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. BENTZ",
+    "confidence": "high",
+    "evidence": "'Mr. Chair, I share Mr. Fulcher's concerns, but I support this bill' \u2014 the exact roster evidence line for Bentz."
+   },
+   {
+    "cluster": "SPEAKER_20",
+    "speaker": "REP. HOUCHIN",
+    "confidence": "high",
+    "evidence": "Offers amendments to the Repair Act on post-collision repair and recreation vehicles; Dunn replies to 'the gentlelady's amendment' addressing 'Ms. Hutchison' about RVs, matching the Houchin amendment in the roster."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Single three-minute defense of the Self-Drive Act's safety case, sounding like the bill's lead sponsor (repeatedly referred to as Mr. Latta), who is not on the roster."
+   },
+   {
+    "cluster": "SPEAKER_19",
+    "speaker": "REP. SOTO",
+    "confidence": "high",
+    "evidence": "'In Central Florida we have SunRail, Lynx, Brightline' \u2014 the roster evidence line for Soto."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. TRAHAN",
+    "confidence": "high",
+    "evidence": "'I support restoring self-drive to a bipartisan project' \u2014 the roster evidence line for Trahan, plus process critique of the Republican-only draft."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Democratic member with concerns about the Self-Drive Act who sponsors 'my bill The Safe Exit Act'; the chair refers to a gentlelady on that bill, but no roster entry identifies the Safe Exit Act sponsor."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "'The district that I represent in the North Texas region' \u2014 fits either Goldman (R-TX) or Veasey (D-TX); the excerpt does not disambiguate party or name."
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. MULLIN",
+    "confidence": "high",
+    "evidence": "Offers 'Mullen, CA underscore 059' and 'Mullen CA underscore 058' amendments and describes 'My district in the San Francisco Bay Area' as an AV epicenter."
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Democratic member thanking 'Chair Bilirakis' and raising NHTSA safety-standard concerns about AVs; nothing identifies which member."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. FRY",
+    "confidence": "high",
+    "evidence": "Calls up amendment 'Frye 119' and offers the tire testing standards amendment with tire-industry letters, matching 'Amendment to H.R. 7389 offered by Mr. Frye of South Carolina.'"
+   },
+   {
+    "cluster": "SPEAKER_22",
+    "speaker": "REP. EVANS",
+    "confidence": "medium",
+    "evidence": "Single turn speaking in favor of the PART Act on catalytic converter theft and VIN marking, matching the roster's catalytic-converter-theft attribution to Evans."
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Brief supportive statement for H.R. 2110 'led by my colleagues Mrs. Dingell and Mr. Crenshaw' \u2014 a supporter, not the sponsor; no self-identifying detail."
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "REP. SCHRIER",
+    "confidence": "high",
+    "evidence": "'731 of those were in Washington state' and thanks the chair for including the Know Before You Drive Act \u2014 the roster evidence line for Schrier."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. CLARKE",
+    "confidence": "high",
+    "evidence": "'including my bill, the Magnus White and Safe Streets for Everyone Act on the agenda' and thanks Magnus White's parents \u2014 the roster evidence line for Clarke."
+   }
+  ],
+  "notes": "SPEAKER_06 and SPEAKER_15 both perform the presiding-chair function and appear to be Bilirakis; SPEAKER_15's first turn (46:13, concerns about personal data ownership, immediately before Bentz says 'I share Mr. Fulcher's concerns') looks like Rep. Fulcher bled into that cluster, so Fulcher may have no cluster of his own. SPEAKER_05 (Dunn) and SPEAKER_07 (Pallone) each open with a fragment of the chair's recognition, another small bleed. Clusters 03, 10, 11, 16 and 17 are single- or two-turn member statements that could not be tied to specific names; the unassigned roster members are Fulcher, Goldman, Kelly, Veasey, Castor and Lee."
+ },
+ "turns": [
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 1200.184,
+   "end": 1501.573,
+   "text": "The subcommittee will come to order. The chairman recognizes himself for an opening statement. Good morning everyone and welcome. Today we will be advancing legislation aimed at modernizing and ensuring motor vehicle safety, promoting innovation, and ensuring affordability. The members of this subcommittee understand better than anyone else that this is a no partisan way to save lives. There is no partisan way to save lives, folks. In 2024, nearly 40,000 people died on our roadways. That number is staggering, but what matters most is what it represents. Families forever changed, milestones never reached, and seats left empty around the kitchen tables. That reality should drive our work here today. Meeting this moment requires practical solutions to strengthen motor vehicle safety and empower NHTSA to succeed in its mission. I'd like to highlight three solutions to bolster motor vehicle safety. First, we must address the growing risks that electric vehicle battery fires present to vehicle occupants, firefighters, and the public at large. These fires have led to serious fatalities and created dangerous conditions for firefighters, made worse by inconsistent vehicle designs and a lack of standardized response protocols. This is an area where Congress can and must bring together first responders, safety experts, NHTSA, and industry to develop real solutions. This issue has had tragic consequences. And I want to thank, again, I want to thank the Florida representative, Representative Meg Weinberger, a good friend of mine who I've worked with. I want to thank her for her leadership in bringing the attention to this particular problem and working with me on potential solutions. I'm grateful to the Chairman. for partnering with me to include a new provision in the Motor Vehicle Modernization Act that strengthens fire rescue capabilities and improves safety for first responders on the front lines. So thank you, Mr. Chairman. I appreciate it so very much. Second, we are considering the Self-Drive Act, which establishes a federal framework for the safe deployment of autonomous vehicles. I want to commend, of course, Representative Latta, Chairman Latta, for his years of dedication to this particular issue. Autonomous vehicles hold enormous potential. not just as a technological advancement, but as a tool to save lives by reducing human error, which is responsible for most crashes. AVs can prevent accidents before they happen. They also offer new mobility and independence for seniors and people with disabilities. Finally, accessibility must remain central to our approach to mobility. Today, millions of wheelchair users rely on outdated and non-standardized securement systems that are often unreliable. This has led to preventable injuries, restricted travel, and unnecessary dependence on caregivers. The Motor Vehicle Modernization Act takes an important step forward by directing NHTSA to prioritize research into automated wheelchair-securing systems. I thank the Chairman again, Chairman Guthrie, for recognizing the importance of this particular issue and including this impactful provision. I am confident that working together we can advance legislation that prioritizes safety, accessibility, and American automotive leadership. I look forward to our discussion today on how we can achieve these goals by moving these bills to the next stage of the legislative process. So with that, I will yield five minutes to the ranking member of the subcommittee, Ms. Schakowsky. You're recognized."
+  },
+  {
+   "speaker": "REP. SCHAKOWSKY",
+   "cluster": "SPEAKER_21",
+   "confidence": "medium",
+   "start": 1505.157,
+   "end": 1607.598,
+   "text": "Are we on? Thank you, Mr. Chairman, and I certainly agree with much of what you have said. We have got to reduce the number of people that lose their lives on the road. We now have about 40,000, is that right? 40,000 people who die on our roads. This is not a number that has changed all that much and it's too many and so we have to do better. And we know that we can do that and we should do that. We need the new resources to make sure that we can achieve that success. and make sure that people are safer on the road. And this is? Yeah, we need more innovation, we need more safety, and we absolutely can achieve that. So we need to work together to make that happen. And we have to make sure that safety I mean, there's a lot of issues when we're dealing with cars and moving forward, and there are changes going forward, but we need to make sure that safety is in the front line to make sure that our people are doing well. And with that, I yield."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 1610.007,
+   "end": 1618.349,
+   "text": "The gentlelady yields back. Now I'll recognize the chairman of the full committee, Mr. Guthrie, for his five minutes. You're recognized, sir."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 1618.709,
+   "end": 1744.167,
+   "text": "Good morning, and thank you, Chairman Bilirakis, for convening the subcommittee today. We are here to advance proposals to modernize the automotive industry, strengthen motor vehicle safety, and ensure the agency responsible for that mission, the National Highway Traffic Safety Administration, has the tool it needs to succeed. I want to begin by recognizing my good friend, the ranking member Frank Pallone. We share an understanding that when this committee works across the aisle, the results are lasting and durable and hope that we can bring that bipartisan spirit to the work before us today. The importance of this legislation cannot be overstated. The automotive sector is America's largest manufacturing base, supporting over 10 million jobs and contributing to more than 1 trillion to our economy. And its impact on our cultural identity is undeniable. I know firsthand the economic impact to the auto industry as in Kentucky and across the country. This is an industry that spurs kitchen table conversations in our constituents' homes. On the global stage, our strategic competitors, particularly China, are speeding ahead to expand vehicle production and accelerate innovation. As American manufacturers work hard to stay ahead, Congress must help clear the road so they can maintain their global leadership. Many of the proposals before us today do exactly that. They are designed to improve safety, promote affordability, and cement America's global automotive leadership in the years to come. This includes efforts to reform NHTSA by modernizing its research and regulatory mission, strengthening key motor vehicle programs, and advancing legislation to establish a federal framework for safety deployment of autonomous vehicles. As we move these bills forward today, there's still more work to be done, but I appreciate the opportunity to take another step in the process. Our goal is simple. to provide a set of clear, predictable solutions that allow the automotive industry to build the safest, most advanced, and most affordable cars in the world, right here at home. I look forward to working with my colleagues on both sides of the aisle to advance proposals that get this right. Thank you again, and I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 1745.068,
+   "end": 1752.193,
+   "text": "The gentleman yields back. I appreciate that. Now I recognize the ranking member of Mr. Pallone for his opening statement."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1752.672,
+   "end": 1915.153,
+   "text": "Thank you, Chairman Bilirakis. I want to start where we can all agree that 40,000 people a year dying on our roads is unacceptable. That is why this upcoming surface transportation reauthorization matters so much. It is an opportunity to save lives and put safety first. We must make progress on reducing roadway deaths. Progress requires action, not the inaction we've seen from the Trump Administration over the last year. Many of the critical safety provisions of the bipartisan infrastructure law remain unimplemented. They must be completed to protect lives. The cost of inaction and delay is not only lost lives. Car crashes cost the United States more than $390 billion. annually, and that price is paid by consumers. Safety is the most affordable option we have. That's why my Safety is Not for Sale Act advances both safety and affordability by letting consumers choose the safety features they need to protect themselves and their families without requiring them to pay for expensive luxury packages. I'm also pleased to see other bills from Democratic members included in this markup. Deaths among pedestrians and cyclists are near all-time highs, Representative Clark's bill, the Magnus White and Safe Streets for Everyone Act, honors Magnus White, a 17-year-old U.S. National Cycling Champion who was tragically killed on a designated bike path while training to represent the United States. This bill ensures that essential crash avoidance technology protects every person on our streets regardless of who they are what they wear, or their mode of transportation. Representative Mullins' bill, the Driver Technology and Pedestrian Safety Act, addresses the scourge of driver distraction and the impact of touch screens on car crashes. Representative Schreyer's Know Before You Drive Act ensures car buyers know the actual capabilities of their cars, automation rather than misleading marketing claims. Representative Kelly's Safe Exit Act will end the terrifying and unnecessary deaths caused by consumers being trapped in their cars during emergencies when power is lost. And then finally, we have Representative Dingell's Safe Access for Survivors Act, which helps ensure that survivors are not tracked their abusers through the increasing amount of data that vehicles collect. Through these bills and the surface transportation reauthorization, we have an opportunity to make choices that make our roads safer for the American people. Safety is not a partisan issue, as we know, Mr. Chairman. We must all protect our constituents, and I look forward to working on a bipartisan basis with you with Chairman Guthrie and members of the Committee on a Strong Automobile Safety Title for the Surface Transportation Reauthorization. And with that, I would yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 1915.353,
+   "end": 1925.558,
+   "text": "The Chair reminds members that pursuant to the Committee rules, all members' opening statements will be made part of the record. Are there further opening statements?"
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 1926.038,
+   "end": 2049.984,
+   "text": "Yes. Representative Dunn, you are recognized for three minutes. Thank you. I want to thank Chairman Guthrie and Chairman Bilirakis for their leadership in holding this markup today, working on behalf of Americans and with independent repair shop owners, independent dealership owners. and the aftermarket industry. My colleagues on both sides of the aisle have been impactful over the last decade of my career in Congress. Today's markup is a culmination of years of critical work on the automotive repair industry. I'm looking forward to passing my bipartisan bill, H.R. 1566, the Right to Equitable and Professional Auto Industry Repair Act. preserves consumer choice, enhances automotive safety issues affecting every American. If you own a car, a truck, or a motorcycle, this matters to you. I applaud my colleagues on ENC for supporting my legislation. It's one of the most bipartisan bills in Congress this year, and a bipartisan Senate bill accompanies it for the first time. I want to thank my colleagues sitting on this subcommittee, Representatives Diana Harshberger, Cliff Bence, Craig Goldman, Kevin Mullen, Dr. Kim Schreier, co-sponsoring this year. For most Floridians, car ownership is essential. As cars continue to become increasingly complex, they've turned into computers on wheels, which is great for innovation, but it's imperative we protect consumer choice about where we take our cars for repairs or repair it ourselves. My bill is motivated by the preservation of consumer choice as well as the restoration of a fair and open marketplace in the automotive repair industry. I look forward to having a healthy discussion about the details of this bill during the markup today. Thank you. Mr. Chair, I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2052.493,
+   "end": 2059.976,
+   "text": "Gentlemen, yields back are the further opening statements. Yes, Ms. Dingell, you're recognized. Thank you, Mr."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 2060.036,
+   "end": 2060.356,
+   "text": "Chair."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2060.436,
+   "end": 2060.796,
+   "text": "Thank you."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 2061.376,
+   "end": 2218.259,
+   "text": "I've spent my life at the heart of the American auto industry as a child to where I am now from many different perspectives. I'm a car girl is a core part of my identity. Our industry has long been treated like a ping pong ball, bouncing from administration to administration. And this uncertainty puts us at a disadvantage and does not support long-term investment, protect American jobs, or keep our industry competitive as the world continues to move towards electrification and next generation vehicle technologies. Every day we delay global competitors and foreign adversaries, including China, or most especially China, fall further ahead in EVs, autonomous vehicles, and connected technologies. Congress must act to give our industry certainty to strengthen domestic manufacturing and ensure that American workers are part of the future. We need a fully functioning NHTSA, and we must reauthorize critical safety programs in a bipartisan manner. NHTSA must finalize its congressionally mandated safety rules to prevent crashes, injuries, and death. And at the same time, autonomous vehicles and connected vehicles are not part of the far-off future. They are here today, and without strong oversight, gaps in regulation will be exploited by bad actors, foreign competitors, putting safety, privacy and American jobs at risk. Safety should never be partisan. NHTSA must have tools, resources and authority to oversee today's technologies. This includes protecting consumers, ensuring safe repair access, making life-saving technologies accessible, addressing catalytic converter theft, and safeguarding survivors from the misuse of connected vehicle technologies. For decades, this committee has delivered results by working across the aisle. Today, we must protect consumers, support innovation, and keep the American auto industry a global leader. I look forward to working on all of these bills, keeping our roads safe while ensuring that the American auto industry continues to prosper. And I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2219.479,
+   "end": 2236.289,
+   "text": "The gentlelady yields back. And are there further opening statements? None on the Republican side, Democrat side? Further opening statements? All right. Well then, we're going to go ahead. The chair calls up H.R. 1566 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2237.87,
+   "end": 2243.132,
+   "text": "H.R. 1566. A bill to ensure consumers have access to data relating to motor vehicles."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2243.232,
+   "end": 2264.557,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. So ordered. Does anyone seek to be recognized on the bill? Dr. Dunn, you're recognized to speak on the bill."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2265.437,
+   "end": 2556.812,
+   "text": "Mr. Chairman, I move to strike the last word on my bill, H.R. 1566. Thank you, Mr. Chair. As I mentioned earlier, I'm incredibly proud to pass my bipartisan bill, H.R. 1566, the Repair Act, today. I applaud my colleagues. on ENC for supporting my legislation. It's one of the most bipartisan bills in Congress this year and includes a bipartisan Senate bill as well. However, our automotive sector is facing significant marketplace regulatory challenges. My bill is motivated by the preservation of consumer choice as well as the restoration of a fair and open marketplace in the automobile repair industry. where traditionally independent repair technicians could plug into the OBD port. or easily analyzed critical repair maintenance data, the phase out of this tool of newer vehicles and connected vehicles is incredibly problematic among other tech restrictions. If you own your car, then you should own the data generated by your car, specifically critical repair, maintenance, wear or tear, calibration and recalibration of parts. This is the basic concept of ownership. I have worked with both independent repair industry and auto manufacturers. as well as dozens of other stakeholders from the autonomous vehicle industry, rental car industry, heavy-doodle vehicle industry, and independent business groups and consumer advocates. This legislation has been improved through this process, incorporates many suggestions from the automakers and franchise dealers alike. I'm committed to advancing this legislation in a way that gets it included in the safety title of the Highway Bill. I'm also committed to working with my colleagues should they have concerns with my legislation. We need to get this done right, get it done now, and finally ensure that if you own a car, you own the data it generates. Furthermore, I feel the need to address a concern often brought up by the automakers and dealers that somehow consumers choosing to get their repairs performed at an independent shop are choosing a riskier, less safe option than the dealership repairs. To be blunt, this unwarranted and unfounded claim makes my blood boil. Who's gonna repair my 1968 military Jeep manufactured by Ford in 1968? They stopped making parts for that thing 50 years ago. I'm one of the millions of vehicle owners who choose to support my local businesses. I'm offended that automakers would claim I'm making an uninformed or unsafe decision for me, my children, my grandchildren who ride in my vehicle. The simple fact is that local repair shops have less expensive repair because they offer safe, fast, accessible, and a very competitive environment in the automotive aftermarket. industry that drives innovations and also drives cost down. The attempt to obfuscate this fact by belittling these workers and business owners does not sit well with me. Next, I recall that Stellantis, formerly Chrysler, had established an entirely new vision of its company. to monetize data that the department expected revenue to be close to $20 billion annually by 2030. So, you know, I know there have been actions taken against other manufacturers for selling data without owners' knowledge or notice. These kinds of dollars are at stake in that. That's no surprise, I suppose, that the automakers would spend unlimited money to protect such a cash cow. While I think the process of collecting and selling this data is one that we should look at, my friend from Tennessee has authorized legislation to do so, I would point out my Repair Act only requires repair and maintenance data. Say again, only repair and maintenance data would be made available for the aftermarket. To set the record straight, the Repair Act has provisions under Section 2 to protect intellectual property, cybersecurity, and trade secrets. This bill also grants parity between the independent shops and the dealers by requiring the shops to purchase the repair maintenance data and fix the car. Nothing in this bill grants information for free. I look forward to addressing the concerns with the rest of my colleagues. And lastly, I'd like to yield any, a few seconds I have left."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2557.813,
+   "end": 2567.909,
+   "text": "Okay, thank you, I yield. The gentleman yields back. Now I'll recognize Mrs. Dingell for five minutes to speak on the bill."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 2568.57,
+   "end": 2571.452,
+   "text": "Thank you, Mr. Chair. I move to strike the last word."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2572.433,
+   "end": 2574.335,
+   "text": "You're recognized. You're recognized."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 2574.535,
+   "end": 2760.43,
+   "text": "I want to start by being very clear that I love my colleague and you and I both agree that consumers should have control of their data and I hope we can get a privacy bill done in this committee that does that. And I also want to say I support the right to repair. Consumers should be able to fix their vehicles where and how they choose, including at independent repair shops. And in fact, first time I've ever admitted it publicly, I take my Michigan-made vehicle that I have here to an independent repair shop because it's closer to my house and easier. But what I cannot support is HR 11566 in its current form. The bill is overly broad and risks unintended consequences for consumers and vehicle safety. Independent repair shops already have access to the same diagnostic and repair information as franchise dealers through a national memorandum of understanding between automakers and the aftermarket repair community. This MOU, in place for more than 10 years, ensures that the independent shops receive the tools, technical data, and repair instructions they need to diagnose, maintain, and repair vehicles just as dealers do. Roughly 70% of out-of-warranty repairs already happen at these independent facilities, showing that the system works. However, this is where my colleague and I want to work with him. The Repair Act goes far beyond ensuring access to repair information. It could force disclosure of proprietary data, raising serious risks to cybersecurity, vehicle safety, and consumer privacy. Even NHTSA Republican NHTSA has flagged concerns warning informal technical assistance that the bill's language could create safety and privacy risks and expose consumers to harm. This bill, as drafted, could also limit consumer choice, undermine manufacturers' repair procedures, and complicate insurance claims after a crash when families just need a straightforward and simple process. We need to ask, who is really benefiting here? Is it consumers, or is it bad actors looking to exploit and access sensitive data and systems? The MOU has worked for over a decade, so I don't understand why we overhaul a system that's already working. Consumers have choices, And independent repair shops already have the tools and information they need to do their job safely. But I want to continue working with my colleagues to get this right. In its current form, I can't support it, but I'd love to be able to get there by full committee. Thank you, Mr. Chair."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 2773.784,
+   "end": 2862.072,
+   "text": "their work on this. I too have some questions moving forward on this legislation. I've got a concern on the personal data ownership, the personal data exposure, who might have access to that. The broadness of the availability of that data and who that could go to and whether or not it could be sold or not are just some of those things that are concerning to me about it. However, this issue needs to be addressed. It needs to be brought up, and I think our good friends in Florida and Washington are rightfully doing so. I did do some of my own homework as well on this, and there is There is good access for independent repair currently and most post warranty repairs are done through independent shops and so it may not be as big of a concern as our sponsors think. However, it does need to be addressed. basically presenting notice that I want to have some further discussions before we take this through full committee. Data privacy and data access is the biggest reason for that concern. But again, this is a very worthy issue to command some committee time. So with that, Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2864.614,
+   "end": 2880.626,
+   "text": "The gentleman yields back. Any further discussion on the bill? Okay, let's move to the amended mandatory process. Oh, all right, Mr. Vince, you're recognized for five minutes to speak on the bill."
+  },
+  {
+   "speaker": "REP. BENTZ",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 2880.766,
+   "end": 2934.907,
+   "text": "Let's strike the last word, Mr. Chair. Mr. Chair, I share Mr. Fulcher's concerns, but I support this bill and I realize it's not perfect. I do want to offer for the record three articles that address the need for the bill. First, the Breitbart News article dated November 5th, 2025 entitled, Study 155 Million Vehicle Owners Face 34 Billion in Added Costs Without a Right to Repair Law. Second, a letter to Chair Guthrie and Ranking Member Pallone dated August 18, 2025, from 22 vehicle repair-oriented organizations supporting H.R. 1566. And finally, an opinion piece from the Washington Times dated October 6, 2025, entitled Congress Can Help Auto Repair Shops Keep America Running. I offer those for the record, Mr. Chair."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2935.828,
+   "end": 2955.137,
+   "text": "Without objection, I so order. Anyone else wish to speak on the bill? All right, then let's move through the amendatory process. Are there amendments to the bill? Ms. Halchen, you're recognized."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 2956.078,
+   "end": 2958.359,
+   "text": "Mr. Chairman, I have an amendment at the desk."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2958.967,
+   "end": 2963.109,
+   "text": "You're recognized. Why don't we go ahead and have the clerk read the amendment."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 2965.01,
+   "end": 2971.873,
+   "text": "Mr. Chairman, I ask unanimous... Can you specify which one? 81, Houchin 81."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2974.514,
+   "end": 2981.137,
+   "text": "Amendment to H.R. 1566 offered by Ms. Houchin of Indiana, page 21, strike lines 19."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 2981.177,
+   "end": 2984.338,
+   "text": "Mr. Chairman, I ask unanimous consent to dispense with the reading of the amendment."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2986.021,
+   "end": 2989.983,
+   "text": "So ordered. I will recognize you to explain your amendment."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 2990.383,
+   "end": 3099.265,
+   "text": "Thank you, Mr. Chairman. I certainly support the principle of right to repair. Consumers deserve choice, transparency and the ability to maintain the products they own. That said, as I've heard from stakeholders in my district and state, I am increasingly concerned that the Repair Act, as it is drafted, sweeps more broadly than intended, particularly when it comes to recreation vehicles. RVs are not simply automobiles, they are complex units that combine a vehicle with temporary living quarters. And for that reason, they have long been treated differently under the law. States have consistently exempted RVs from right to repair statutes including Massachusetts 2013 law and the industry MOU that followed also explicitly excluded RVs from the motor vehicle definition. The reason is practical. RVs include non-automotive systems, kitchens, bathrooms, HVAC, electrical and plumbing components, often manufactured and warranted by third-party suppliers. RV manufacturers do not have access to all of the real-time data or repair information for those components, nor do they control the warranties attached to them. Yet, HR 1566 assumes they do and places obligations on OEMs that, in this context, are simply unworkable. This amendment is narrowly focused. It does not weaken the right to repair for automobiles. It clarifies that federal auto right-to-repair requirements should not be extended to RVs, where the structure, supply chain, and warranty framework are fundamentally different. I appreciate the Chairman's willingness to continue working with us on these issues, And I look forward to further discussions with the committee and with Dr. Dunn as we work to refine the legislation. And I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3099.785,
+   "end": 3112.573,
+   "text": "Very good. Anyone else wish to speak on the amendment? Ms. Dingell, on this particular amendment? Okay, all right. Yes, yes. The gentleman is recognized. Dr. Dunne, you're recognized to speak on this."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3112.653,
+   "end": 3168.691,
+   "text": "Thank you, Mr. Chairman. I move to strike the last word of the gentlelady's amendment. You are recognized. Thank you, Mr. Chairman. Recreation vehicles and RVs are invaluable for many families. In fact, I own an RV myself and I use independent repair specialists to fix my family's RV. I'll be happy to work on a path forward with you, Ms. Hutchison, before we bring the bill to a full committee markup. I need to be clear that Americans and fleet owners need the ability to repair their RVs and their trucks. We drive our RV to very, very remote areas. That's kind of what you do with them. And, you know, there's simply no dealerships anywhere around when you're out there in Alaska and New Mexico. I'd be happy to look at the specifics around the RVs as you provided your amendments, see what the best solution is. Thank you, I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3169.671,
+   "end": 3172.113,
+   "text": "The gentleman yields back. I'll recognize Ms. Houch."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 3172.353,
+   "end": 3178.979,
+   "text": "Mr. Chairman, I appreciate Dr. Dunn's willingness to keep talking about this. I will ask unanimous consent to withdraw my amendment."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3179.639,
+   "end": 3193.906,
+   "text": "All right, very good. The gentlelady withdraws the amendment without objection. The amendment is withdrawn. Now I recognize, I believe Ms. Dingell, you have an amendment at the desk, is that correct?"
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 3194.186,
+   "end": 3195.207,
+   "text": "Yes, Mr. Chair."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3195.667,
+   "end": 3196.367,
+   "text": "You're recognized."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 3197.988,
+   "end": 3205.552,
+   "text": "It's Dingell, you've got the amendment. Like I've said, and I really do mean, I support the right to repair."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3208.013,
+   "end": 3210.814,
+   "text": "Yeah, the clerk will report the amendment."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3210.935,
+   "end": 3223.59,
+   "text": "Amendment to H.R. 1566 offered by Ms. Dingell, Michigan. Beginning on page two, line two, strike, employ any technological barrier or specified legal barrier that impairs the ability of and insert prohibit."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3224.791,
+   "end": 3233.939,
+   "text": "Page six, line eight. Without objection, the reading of the amendment is defensed with and the gentlelady is recognized for five minutes in support of her amendment."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 3234.519,
+   "end": 3332.613,
+   "text": "Thank you, Mr. Chair. As I have said, I support the right to repair. but I'll pose the current language in the Repair Act and have real concerns with this bill. I'm concerned about how HR 1566 is drafted and the unintended consequences it could create. That is why I'm offering an amendment to add clear protections for intellectual property. Strong IP protections are essential to innovation, cybersecurity, and vehicle safety, and nothing in this bill should undermine those safeguards. My amendment preserves existing intellectual property protections by clarifying that this legislation will not expand or limit patent, copyright, or trade secret rights under current law. It prevents the forced disclosure or licensing of proprietary materials. It also affirms that manufacturers may continue to use appropriate technological protections to secure vehicle data and safety-critical systems. I believe these provisions provide necessary clarity and guardrails, ensuring that efforts to address repair issues do not weaken IP protections or compromise safety and security. I will not be requesting a vote on my amendment today, but I ask Representative Dunn if he will work with me to address these IP concerns. And if he will, which I think he will, I will withdraw."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3332.633,
+   "end": 3335.094,
+   "text": "Representative Dunn, you're recognized."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3335.714,
+   "end": 3410.324,
+   "text": "Mr. Chairman, let me strike the last word on the gentlelady's amendment. Thank you, Mr. Chairman. Let me say I'm very happy to work with Ms. Dingell on this. With the advancements in technology, vehicle manufacturers now have the ability to limit parts availability by using technology that creates barriers which are not otherwise protected by intellectual property. One of the many examples a vehicle manufacturer can configure the network to send out authenticating pings to all parts with chips and block all parts of the vehicle that don't respond with the correct response. With the proposed changes to the bill, vehicle manufacturers are free to implement such artificial monopolies today, and in some cases, they already have. Consumers benefit from an even playing field between vehicle manufacturers and the aftermarket ecosystem and I want to make sure any changes we make to the bill do not strip the original intent. However, I value all my colleagues opinions and I look forward to working with Representative Dingell ahead of the full congressional committee markup to make the necessary changes to the bill. Thank you, and I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3410.424,
+   "end": 3418.151,
+   "text": "Thank you. Well, do you yield to Ms. Dingell? I do yield to Ms. Dingell. Does the gentleman yield to Ms. Dingell? Okay, very good. I recognize Ms. Dingell."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 3418.311,
+   "end": 3427.098,
+   "text": "I look forward to working with my colleague, and we will work together to get this to the right place. And with that, I withdraw my amendment and yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3427.218,
+   "end": 3433.723,
+   "text": "Okay, gentlelady withdraws the amendment. Yield. All right, any further amendments? Yes, Ms. Halchin, you're recognized."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 3433.743,
+   "end": 3435.224,
+   "text": "Mr. Chairman, I have an amendment at the desk."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3435.445,
+   "end": 3435.825,
+   "text": "All right."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 3436.54,
+   "end": 3438.841,
+   "text": "That is Houchin 080."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3439.021,
+   "end": 3440.641,
+   "text": "The clerk will report the amendment."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3441.882,
+   "end": 3445.423,
+   "text": "Amendment to H.R. 1566 offered by Ms. Houchin of Indiana."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3446.043,
+   "end": 3452.966,
+   "text": "Without objection, the reading of the amendment is dispensed with and the gentlelady is recognized for five minutes in support of her amendment."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 3453.366,
+   "end": 3562.287,
+   "text": "Thank you, Mr. Chairman. As I have previously said, certainly support the principle of right to repair and the work that Dr. Dunn has done on the legislation. The goal should be to empower consumers to make informed decisions that are right for them. This amendment is narrowly focused on clarifying how consumer choice operates in a post-collision context. It ensures that repair decisions are driven by safety, transparency, and informed consent, not by default insurance practices or financial pressure that might not always align with the vehicle owner's best interest. Specifically, the language makes clear that the vehicle owner should not be penalized for choosing their repair facility following documented manufacturer repair procedures, selecting replacement equipment or obtaining an independent appraisal. The amendment also establishes basic guardrails around consumer consent, If a requested repair procedure or replacement part is not reasonably available, the vehicle owner must receive written notice and provide affirmative consent before an alternative is used. This preserves flexibility while ensuring transparency about the safety implications of those decisions. Importantly, this amendment does not mandate parts, prices, labor rates, or insurance practices. It is an information and transparency fix. designed to get repairs right the first time, reduce repeat repairs and downstream liability, and ensure that a right-to-repair bill ultimately protects both consumer choice and vehicle safety. I appreciate the Chairman's willingness to continue working with us on these issues. I look forward to continuing the conversations with the Chairman and with Dr. Dunn on this amendment. And I yield back."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3567.578,
+   "end": 3621.035,
+   "text": "Thank you very much, Mr. Chairman. I move to strike the last word on the gentlelady's amendment. Thank you, Mr. Chair. I'm currently reviewing the full nine-page amendment submitted by Ms. Haushin this morning just before the meeting. I haven't had a chance to honestly read it, but I'm very happy to discuss the path forward. I'm not sure that if taking the automaker's bill text that that combats the repair act is the best place to start, which it seems like this amendment does. I understand that continued conversations around intellectual property, barriers to repair, consumer choice among other provisions in the amendment is important to other members of this committee and I'm happy to work with you on that and we'll have candid conversations with each of you after this hearing and I yield back, Mr. Chairman. Thank you."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3622.132,
+   "end": 3627.774,
+   "text": "The gentleman yields back. Any further discussion on the amendment? I recognize Ms. Houching."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 3629.154,
+   "end": 3630.574,
+   "text": "Ms. Dingell wants to be recognized."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3630.794,
+   "end": 3632.455,
+   "text": "Oh, okay. You're recognized."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 3633.375,
+   "end": 3718.34,
+   "text": "Thank you, Mr. Chairman. I'm going to be brief, but we all know I've got some concerns here, and this bill's broad approach could impose so-called repair mandates that limit consumer choice, undermine manufactured documented repair procedures, and create confusion for vehicle owners navigating the claims and repair process after collision, which is why I strongly support Representative Houston's amendment to establish clear prohibitions on certain repair mandates. This amendment would prevent penalizing vehicle owners for choosing a repair facility Authorizing repairs that foul manufacture documented procedures, selecting appropriate replacement equipment, or seeking an independent appraisal to determine the true cost of repairs. It promotes transparency and informed consent by requiring repair facilities to notify vehicle owners when requested replacement equipment or repair procedures do not exist. It also clarifies that vehicle owners should not be forced to accept a total loss determination when a vehicle can be safely and legally repaired for less than its actual cash value and the owner authorizes those repairs. I think that these are very common sense guardrails that protect consumers without imposing mandates."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 3718.4,
+   "end": 3719.581,
+   "text": "Will the gentleman yield?"
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 3719.701,
+   "end": 3720.141,
+   "text": "Of course."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 3720.681,
+   "end": 3755.437,
+   "text": "Thank you. I appreciate your support for the amendment. I would just like to note that I think the amendment is in line with consumer choice because it does not, it leaves it up to the vehicle owner and not in an insurance issue where they may or may not cover the part that the vehicle owner would like to use, and I appreciate your support for the amendment. Mr. Chairman, I am looking forward to working with Dr. Dunn on these issues, and I will ask unanimous consent to withdraw the amendment at this time."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3756.197,
+   "end": 3811.78,
+   "text": "General Ladey withdraws the amendment. Does Ms.-- Yield back to the gentleman. Yield back, okay, she yields back. All right, very good. I feel there are any other amendments. Are there any other amendments to the bill? All right. I would like to enter a statement for the record from my colleague, Representative Cain, on the Repair Act. Representative Cain is unable to be here today, but would like to enter his concerns with the Repair Act into the record. So ordered. There are no objections. So this is Mr. Cain, not myself. I'm concerned the Repair Act undermines, I don't have to read it. All right, then I won't read it, but we're gonna enter to the record. And now I'll recognize Chairman Guthrie. If there's not anyone else, Chairman Guthrie would like to speak on the bill."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3812.36,
+   "end": 3858.936,
+   "text": "Yes, I'd like to ask my good friend from Florida a question, if he'd yield to a question. So I commend Dr. Dunn for his passion for this issue and his work on this bill. been very persistent in working on this bill, and I appreciate it very much. It's important to members of this subcommittee, members of the committee, and deeply important, it's a deeply important issue, and there are many diverse, strongly held perspectives, including very vocal support for, and as we've heard, concerns with the Repair Act. And I appreciate my friend from Florida working with all sides, making progress on the Repair Act. And I asked the gentleman, would he agree to work with me and all the stakeholders at the table to work in good faith and to address concerns with the bill and find a path forward."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3859.436,
+   "end": 3863.758,
+   "text": "I would be delighted, Mr. Chairman. Thank you for the honor of the request."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3863.978,
+   "end": 3873.541,
+   "text": "My dear friend, vehicle ownership is fondly important to Americans and safety and maintenance of the vehicles goes hand in hand. And with that, I thank you for your hard work and your willingness to work together."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3873.821,
+   "end": 3919.354,
+   "text": "And I will yield back. The gentleman yields back. Anyone on the Democrat side that wishes to speak on the bill? Seeing none, anyone on the Republican side? No? Seeing none, the question now occurs on forwarding H.R. 1566 to the full committee. All those in favor say aye. All those opposed say no. All right, the ayes have it and the bill is agreed to and forwarded to the committee. Very good. Okay, what we got next is the chair calls up H.R. 7390 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3921.096,
+   "end": 3926.363,
+   "text": "H.R. 7390. Bill to amend Title 49 of the United States Code regarding the authority."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3926.403,
+   "end": 4077.637,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point so ordered. I recognize myself for five minutes to speak in support of the underlying bill, H.R. 7390. The Self-Drive Act is a vital piece of legislation that establishes a federal framework for the safe deployment of autonomous vehicles, or AVs. Make no mistake, the first and foremost priority of the Self-Drive Act is safety. Through a safety case rulemaking and the AV data repository, this bill directs NHTSA to advance AV deployment in the safest way possible. Ensuring the advancement of AVs is critical to our country. As I mentioned in my opening statement, AVs hold enormous potential as technological advancements to save and improve lives. Whether it is reducing traffic crashes and fatalities caused by human error or returning mobility and independence to seniors and people with disabilities, AVs hold hope for a safer and more accessible future for our country. We have the chance to secure that future with the bill before us. We cannot delay and let this moment, and this is life-saving technology folks, we can't let this moment pass by. No one understands this better than my good friend Bob Latta, Chairman of the Energy Committee. the sponsor of this bill as well and a champion of advancing AVs. Thank you Bob, of course, for your years of hard work and commitment to getting this done. While this bill is only sponsored by Mr. Latta, in the past it has largely been a bipartisan effort, and I expect it will be. I know we were close this time around, so I hope we can find that bipartisanship that we have had before. Let's get this done, folks. We've got to do it right, though, for our constituents and for the American people. It's long overdue. I encourage all my colleagues on both sides of the aisle to support this bill, and I yield back. Is there anyone on the Democrat side that wishes to speak on the bill? Ms. Dingell, you're recognized for five minutes to speak on the bill."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4078.157,
+   "end": 4079.257,
+   "text": "Thank you, Mr. Chair."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4079.277,
+   "end": 4079.717,
+   "text": "Of course."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4080.077,
+   "end": 4081.498,
+   "text": "I move to strike the last word."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4082.353,
+   "end": 4083.315,
+   "text": "You are recognized."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 4083.936,
+   "end": 4399.169,
+   "text": "First, I want to thank my friend and colleague, Representative Latta, for his tireless work with me on autonomous vehicle legislation over the years. We've been at this together for a decade, and I truly believe that we are going to get to a bipartisan AV framework signed into law. I am not giving up until that happens. We have literally probably had over 8,000 meetings with stakeholders over the last few years. And we're really, really trying. We've worked hard to make progress on this framework, and we should be building from where we left off, not taking a step back. And I want to emphasize the importance of continuing this work and keeping every stakeholder at the table. In 2017, this committee passed a bipartisan A.V. bill that cleared the House. A decade later, despite technological advances in real-world deployments, Congress has yet to pass a federal framework. Autonomous vehicles are no longer just a concept. They're on our streets in cities and communities and congressional districts across the country. Yet, in 2026, we're still relying on a patchwork of state laws and outdated guidance that does not reflect the realities of today's technology. Every day that we delay, American leadership, jobs, and safety are at risk. Meanwhile, our competitors are moving fast. China has a coordinated national strategy for AVs. It's deploying robotaxis, automotive freight, and large-scale testing zones. Chinese automakers are expanding into Canada and Mexico and looking for partners here. And it's only a matter of time before they really get into the U.S. market. China is positioning itself to dominate the global market and undercut American manufacturers, supply chains and workers, and wants to put us out of business. And at the same time, Chinese AVs and AV technology are already in the U.S. and they're collecting data while American companies aren't allowed to be on their roads or to test and compete abroad. Here at home, without a clear federal framework, bad actors can market vehicles in ways that mislead consumers into believing they are fully autonomous when they are not. And we have seen those accidents. That confusion is unsafe, unacceptable, and entirely preventable. But Congress cannot sit on the sidelines. If we fail to act, our competitors will define the technology and its standards, putting the American industry and American jobs at risk. And I say this to my staff every single day. Whatever we do, people must be safe. We have to make sure safety is of the utmost importance. Human error contributes to roughly 94% of the car crashes in this country. More than 40,000 people die on our roads each year. That's 100 deaths every single day. AV technology, if deployed safely and responsibly, will reduce those numbers and save lives. Congressional inaction will not make people safer. And that's why this committee and Congress must act to establish a strong federal framework that prioritizes safety, protects consumer privacy, strengthens domestic manufacturing and jobs, and secures American supply chains. Strong federal leadership is necessary to prevent bad actors from exploiting regulatory gaps, and to ensure that innovation happens responsibly here in the United States with American workers and American values. Representative Latta and I have worked closely with stakeholders, every stakeholder, to develop a bipartisan discussion draft, which was the focus of the January hearing. While today's introduced bill has provisions we can build on, our bipartisan negotiations reflect years of progress. I am committed to working with my Democratic and Republican colleagues and with all of the stakeholders who are serious about wanting to get this done to finalize a bipartisan AV framework this Congress. The safe deployment of autonomous vehicles in this country is urgent and necessary, and we must get this done. It's a safety issue. It's a national security issue. It's a competitive issue. It's an economic issue. Thank you, Mr. Chairman, and I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4399.709,
+   "end": 4410.178,
+   "text": "General Lader yields back. Can't agree more. Anyone else here on the Republican side want to talk about the bill? Anybody? Yes? You're recognized."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 4411.682,
+   "end": 4588.793,
+   "text": "Thank you, Mr. Chairman. The Self-Drive Act takes a clear approach to regulating autonomous vehicles by pairing innovation with clear enforceable safety expectations. At the core of the bill is a requirement that manufacturers develop and document a safety case for their autonomous vehicles backed by engineering data and evidence demonstrating their ability to operate safely. That includes complying with traffic laws, protecting vulnerable road users, responding to emergency vehicles, maintaining cybersecurity, and operating only within approved parameters. These requirements are enforced by the National Highway Traffic Safety Administration and subject to its civil penalty authority. The bill also modernizes vehicle design rules by allowing the removal of unnecessary manual controls while still requiring a stop mechanism for occupants. It strengthens transparency by establishing an autonomous vehicle safety data repository so the National Highway Traffic Safety Administration receives timely crash and incident data. Importantly, the legislation allows limited commercial deployment under strict federal oversight while preserving state and local authority over traffic laws, insurance, and consumer protection. China is surging, flooding the global markets with advanced technology while the U.S. falls behind due to fragmented federal guidance. The Self-Drive Act is a vital national security and important imperative. It saves countless lives, enhances mobility for all Americans, and fuels job creation. As we've heard, human error drivers are 94% of crashes that have claimed nearly 40,000 lives each year. AVs can slash this strategy by design. Visionary states like mine in Texas are pioneering AV-friendly policies, such as chaotic web and over 30 state laws, But a chaotic web of over 30 state laws breeds confusion, stalls deployment, undermines consistent safety, and erodes consumer confidence. The Self-Drive Act cuts through this red tape with a unified national framework, unleashing innovation nationwide. Autonomous vehicles aren't just a future, they're a job engine for America. We know this in Texas, generating high-wage opportunities in manufacturing, software development, testing, maintenance, and resilient supply chains. By keeping innovation and production on U.S. soil, the Self-Drive Act safeguards our economic edge against foreign rivals like China. Delaying this progress means forfeiting billions in growth and thousands of good-paying jobs in an industry exploding with incredible potential. This is a balanced framework, Mr. Chairman, that prioritizes safety, accountability, and regulatory clarity. And I yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4589.773,
+   "end": 4596.818,
+   "text": "Mr. Goldman yields back. Appreciate it. Now, anyone on the Democrat side. Mr. Soder, you're recognized to speak on the bill."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4597.999,
+   "end": 4703.592,
+   "text": "Thank you, Chairman. Autonomous vehicles are a key part of the future. transportation. We know we need to ensure strong automobile safety and data collection standards. That was something that was discussed in the committee and make sure we're improving mobility for seniors, people with disabilities, our young people, our families. In Central Florida we have SunRail, Lynx, Brightline, Beep, even Waymo is coming. And in a place like central Florida where Orange County is a thousand square miles and Osceola is 1,500 square miles and this tourism capital we need an all the above strategy and AVs will definitely be part of it. My own state of Florida put forward some bills to address liability and they should not be wholly preempted. And I know there's also deep concerns in this committee about 25% cuts to NHTSA, our vehicle safety agency, at a time when we want to go forward with a lot of this. I support the Bilirakis Amendment that will come up soon, which puts back in the safety requirements that right now are being pulled out, especially with regard to level three, four, and five automated driving systems. We need to make sure we're not preempting dealer franchise laws on the state level, and we also need to evolve our workforce, as some folks may go from being drivers to operators of a lot of these vehicles. We're part of trying to get to yes, and may not be here today, but are here in good faith to hopefully see some of these changes that will be represented in the Bill of Rights amendment, and I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4704.532,
+   "end": 4717.782,
+   "text": "The gentleman yields back. Appreciate that. And anyone on the Republican side wish to speak on the bill? No? Okay. Anybody on the Democrat side? You're recognized, Mr. Trainor."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4718.857,
+   "end": 4867.45,
+   "text": "Thank you, Mr. Chairman. I move to strike the last word. I support restoring self-drive to a bipartisan project. Without a bipartisan multi-stakeholder process, any hope for good policy is lost, and we've seen that all too often on this committee. So for a couple minutes, I'd just like to focus on our process, because process matters when we're talking about technology that will shape transportation and public safety. The bill before us is Republican-only draft led by Representative Latta, and I respect his work, but I have to say that I am disappointed that we moved away from the bipartisan approach that he and Representative Dingell championed in their earlier discussion draft. That collaboration gave this committee credibility and showed the public that we could tackle complex issues together even if that draft needed further work. Autonomous vehicles are not a partisan issue. They're already on some of our roads and early data from companies leading on safety, like Waymo, suggests that these systems can reduce serious crashes compared to human drivers. That's why Congress needs to act. But how we act will determine what we pass. If we want a durable federal framework, we need a process that invites both sides to the table, asks tough questions, and builds consensus. That means conversations where a diversity of stakeholders can weigh in. It means transparency on the regulatory model so that we know how safety cases will be produced, updated, and evaluated, and whether a safety case is even the best model, not just because it's the industry's current approach. It means certainty on liability, knowing accidents with AVs can and will happen, and clarity on preemption so that states can fill the regulatory gaps in ways that make sense. And it means real discourse on the impacts of AVs on labor, public transportation, and cybersecurity, even if answers aren't readily available. Rushing a partisan bill through markup without this strong foundation risks creating gaps and eroding trust. So I urge my colleagues, let's just recommit to a bipartisan path. Let's avoid ceding our leadership on this issue to the Senate simply because we can't work in a bipartisan fashion. Let's take the time to get this right because the public deserves a framework that is thoughtful, balanced, and built to last. Thank you. I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4867.83,
+   "end": 4876.235,
+   "text": "General Leahy yields back. Anybody on the Republican side wish to speak on the bill? All right. Ms. Kelly, you are recognized for five minutes to speak on the bill."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "low",
+   "start": 4876.788,
+   "end": 4980.124,
+   "text": "Thank you, Mr. Chair. I move to strike the last word. I so appreciate my colleagues' efforts to advance a federal framework for autonomous vehicles. While I have concerns with the Self-Drive Act as written, I believe our Committee does have an important role to play in setting federal standards to ensure continued safe deployment of autonomous vehicles. Without Congress acting in a bipartisan way to address this issue, I too worry we will cede leadership on autonomous vehicles to our foreign competitors and make the further deployment of these vehicles less safe. While there are some differences that remain, I'm hopeful my colleagues on this subcommittee, industry safety groups, and all other serious about the deployment of autonomous vehicles can continue to work in good faith to address these timely issues. I look forward to continued discussion on this topic. We must be sure that a federal autonomous vehicle framework provides opportunity for innovation and American leadership while not jeopardizing the safety of vehicle occupants, other road users, and pedestrians. In the event of a crash, we must ensure any bill moving forward will hold responsible parties accountable and protect consumers who choose to seek legal recourse for any harm they've experienced. Further, it's imperative we strengthen data collection and transparent reporting at the National Highway Traffic Safety Administration so the American public has trust in the safety of these vehicles and Congress can maintain its oversight responsibilities. This is a very important issue with almost 40,000 people dying on our roadways. Each year, we must look at all opportunities to improve the safety of our vehicles and strengthen our American industries. I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4981.615,
+   "end": 4987.86,
+   "text": "The general lady yields back and I'll recognize, I believe you have Chairman Guthrie, you're recognized for five minutes. Thank you."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 4987.88,
+   "end": 5046.086,
+   "text": "I just want to make sure the tone's right here is that the Republicans did not walk away from a bipartisan effort to do this bill. That is absolutely not what happened. People are leaving that impression. It's just wrong. Mr. Latta and others have worked very long on this process. We're trying to get to the right answer. We do know that the surface transportation bill is coming up and it's a time limit we're trying to meet. So I think you're going to hear from the tone from us today is that we are moving the bill that we have before us. We are absolutely committed to working in a bipartisan way. I think members on the other side of the aisle that have expressed interest in working on bipartisan on this will agree to that. And so the tone that we're just walking away with a partisan bill just is not accurate. It's not what happened. It's not reflect the efforts that we've made. And I really hope that we will come to a bipartisan solution as it comes to full committee, so we can move forward on this legislation. I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5047.167,
+   "end": 5057.612,
+   "text": "The gentleman yields back. Anyone on the Democrat side? Mr. Vesey, you're recognized for five minutes to speak on the bill. Mr. Chairman, I move to start the last word. You're recognized."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_11",
+   "confidence": "low",
+   "start": 5057.852,
+   "end": 5150.071,
+   "text": "Thank you, Mr. Chairman. The district that I represent in the North Texas region has truly become one of the autonomous vehicles' key hubs for testing and deployment. And so the constituents that I serve are increasingly accustomed to seeing this technology on the road. And I believe this technology has the opportunity to grow our economy and save lives. Texas has not had a day without a fatality since 2000, and it's time that this terrible streak come to an end. And while 7390, the Self-Drive Act, may still need some work, I really do believe it's critical that we show leadership and create a federal framework for autonomous vehicle deployment. This framework will, I believe, really help the public gain some trust in this industry. There's just so much out there right now with AI and AV in the world is changing. And we need to show people that we're on top of this. And additionally, I've seen the first hand potential for this technology, I believe that it's going to help enhance American national security and keep our war fighters out of harm's way. And I really do think that this is a true dual use technology. The same advancements that we see on the roadways are also going to be very critical in making sure that our military gains a cutting edge. And so I'm happy to see that the many stakeholders that have been brought, including our unions that are here today. I know the 276 that makes the leadership cars, the Suburbans in Arlington, Texas, that they're here today. I really do hope that we continue to work in a collaborative and bipartisan manner. So, Mr. Chairman, with that, I yield back. Thank you."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5151.251,
+   "end": 5168.014,
+   "text": "The gentleman yields back. Anybody on the Republican side, Democrat side? All right. I have an amendment at the desk titled Bilirakis Florida 049. So again, the clerk will report to the amendment."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5168.854,
+   "end": 5172.517,
+   "text": "Amendment in the nature of a substitute to H.R. 7390 offered by Mr. Bill."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5172.557,
+   "end": 5294.385,
+   "text": "Without objection, the reading of the amendment is dispensed with and I recognize myself for five minutes in support of the amendment. This ANES is a product of continued discussion with numerous stakeholders to further refine the Self-Drive Act and require enforceable standards and reporting requirements for autonomous vehicles. The ANES includes provisions to further strengthen the safety case, bolster crash reporting requirements, and make technical clarifications. The AINs also clarify the application of the Safeties Act makes inoperative prohibitions. We will work with stakeholders to continue to refine this provision. Finally, the AINs make several changes to preemption. The AINs clarifies that the laws regulating motor vehicle operations, dealer franchise laws and laws regulating the sale of motor vehicles will not be preempted by the bill. While I intend to withdraw the unions, the changes it contains represent important improvements to the bill and I hope they will be considered as negotiations continue. I look forward to working with my colleagues and stakeholders to further this discussion. and move forward towards a bipartisan final product. And I know that Mr. Latta, he's not on this subcommittee, has worked in a bipartisan fashion. And I mean, Ms. Dingell can attest to that. She has. So anyway, I'll yield back, and I wish to withdraw the amendment at this particular time. I wish to withdraw the amendment at this particular time. Yes, Ms. Dingell, you're recognized to speak on the bill now because I withdrew the amendment."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5294.405,
+   "end": 5296.707,
+   "text": "Okay, then I was going to support and thank you."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5296.747,
+   "end": 5297.648,
+   "text": "Yeah, go ahead, go ahead."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 5297.948,
+   "end": 5301.191,
+   "text": "It's okay, you withdrew it. Okay. They'll thank me for not speaking."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5301.371,
+   "end": 5322.657,
+   "text": "All right, no problem. I know we're going to get there, right? I know we will. All right, does anyone seek any more, anyone who wants to speak on the bill? Okay, we have an amendment. Yeah. Oh yeah, Mr. Mullen, you're recognized to offer your amendment."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5323.378,
+   "end": 5332.145,
+   "text": "Thank you, Mr. Chair. I have an amendment at the desk. Mullen, CA underscore 059. The clerk will report the amendment."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5333.606,
+   "end": 5337.729,
+   "text": "Amendment to HR 7390 offered by Mr. Mullen of California."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5338.27,
+   "end": 5345.015,
+   "text": "Without objection, the reading of the amendment is dispensed with and the gentleman is recognized for five minutes in support of his amendment."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5345.135,
+   "end": 5346.957,
+   "text": "And I move to strike the last word."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5348.093,
+   "end": 5348.773,
+   "text": "You're recognized."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5348.893,
+   "end": 5554.97,
+   "text": "Mr. Chair, I want to acknowledge the years of work that Representatives Latta and Diggle have put into this important legislative effort. I do support a bipartisan effort to establish a federal framework that protects passengers, human drivers and pedestrians and creates certainty for the industry. My district in the San Francisco Bay Area is very much an epicenter. of AV technology. We have a significant number of AVs operating in commercial service on public roads in this district. In other words, my human constituents will be immediately affected by what we do today. So to be clear, I am bullish on this technology. I have ridden in AVs and they are remarkable. And I'm proud to have some AV companies headquartered in my district. I hope one day they lead to a dramatic decrease in traffic deaths. But we are not there yet. And to know if we are getting there, we need the data. That is why for more than two years I have been calling on NHTSA to require more data from AV operators. Unfortunately, this bill includes no meaningful data reporting requirements beyond what NHTSA is already collecting about collisions, which I believe is insufficient. First, reporting on collisions alone tells us almost nothing about how safe different types of AVs are. Of course, human drivers get into accidents too. That's why we need the denominator. So we can actually calculate collisions per miles driven. While this bill does mention the need to collect vehicle miles traveled, this is meaningless without specifying that they must be miles traveled on public roads. Companies should not be able to report miles driven on test tracks or in the middle of a wide open desert. We also need an additional level of detail about where and how the miles were driven to understand the safety record of vehicles compared both to human drivers and pure companies. Second, collisions are not the only type of hazard that AVs cause. Called unplanned stoppages, sometimes AVs stop in the middle of roads and intersections and require manual intervention causing traffic jams, blocking transit lanes, and preventing first responders from getting by. We have been experiencing hundreds of incidents like this in and around my district in San Francisco and the peninsula for years now, and they are happening wherever they are being tested, yet they aren't comprehensively reported anywhere. We have no idea if the problem is getting worse or maybe even getting better. While AV companies have touted their driving record in press releases and op-eds, that is no substitute for reporting comprehensive data to a government regulator and the public. As a reminder, while the industry has touted that AVs have driven more than 145 million miles in the U.S. so far, for comparison, Californians alone drive 340 billion miles every year. That is why we need the data. To that end, my amendment would add provisions of my AV Safety Data Act to the Self-Drive Act to address the gaps in data reporting I have identified. However, I will withdraw my amendment as a sign of good faith interest in working together with my colleagues to improve the underlying bill. So Mr. Tara, I would just ask, will you and your colleagues commit to working with me to address these concerns and incorporate the solutions proposed by my AV Safety Data Act as work and discussions continue on the Self-Drive Act moving forward?"
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5555.29,
+   "end": 5556.531,
+   "text": "We most definitely will."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5557.231,
+   "end": 5557.731,
+   "text": "Thank you, sir."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5557.751,
+   "end": 5565.05,
+   "text": "The gentleman withdraws the amendment. With that, I yield back. All right, any other amendments at the desk? Mr. Mullen, you're recognized."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5566.691,
+   "end": 5573.653,
+   "text": "Thank you, Mr. Chair. I have another amendment at the desk, Mullen CA underscore 058. The clerk will report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5574.654,
+   "end": 5578.115,
+   "text": "Amendment to HR 7390 offered by Mr. Mullen of California."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5578.275,
+   "end": 5583.337,
+   "text": "Without objection, the reading of the amendment is dispensed with and the gentleman is recognized for five minutes."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5583.777,
+   "end": 5585.718,
+   "text": "And I move to strike the last word, Mr. Chair."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5585.838,
+   "end": 5586.398,
+   "text": "You're recognized."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5586.776,
+   "end": 5742.63,
+   "text": "Mr. Chair, I again want to thank Representatives Latta and Dingell for their work on the Self-Drive Act. In offering this amendment, I want to highlight another issue that I feel is currently unaddressed in the bill as written. Police, fire, and EMS personnel are often on the front lines in dealing with autonomous vehicles that break down or simply have some type of emergency. Yet these first responders, as well as follow-up second responder personnel, such as tow trucks, have very little information about how to deal with this novel technology. They arrive on the scene following a collision or when an AV is blocking an intersection, blocking a driveway or standing in the middle of traffic. For example, a little over a month ago, there was a power outage in San Francisco that led to more than 1,500 unplanned stoppages across the city, according to the AV company itself. Emergency responders had to deploy dozens of vehicles with little information about what to do and no clear plan. While this was an extreme case, public officials have been dealing with these issues for years in and around my district. There have also been various documented cases of AVs driving through construction zones or areas cornered off by police during an active shooter situation. These are understandably complicated situations for a computer to quickly react to, but they do need to be addressed. In the best case scenario, AV companies and first responder agencies are working closely together to prepare for these kinds of scenarios, but we know that whatever is currently happening is not enough, and soon many parts of the country will face the same issues. Without clear protocols for coordination, emergency responders are operating in the dark, which makes us less safe. To that end, my amendment would bolster the Self-Drive Act by requiring AV companies to develop clear protocols for how emergency responders can work with their vehicles in an emergency, communicate with AV companies in real time by establishing a 24-7 hotline, and issue requests for AVs to avoid certain areas for a period of time during an actual emergency. This amendment would also require NHTSA to establish uniform emergency response standards in the coming years so first and second responders don't have to keep track of different protocols for different operators. Again, I will withdraw my amendment as a sign of good faith interest in working together with my colleagues to improve the underlying bill. And, Mr. Chair, will you and your colleagues commit to working with me on incorporating provisions of my amendment on emergency response coordination and self-drive into discussions moving forward?"
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5742.65,
+   "end": 5788.163,
+   "text": "We certainly will. We certainly will. Thank you, sir. I know Representative Latterer is looking forward to it, so thank you. Thank you, sir. We're going to yield back. The gentleman who draws the amendment Any further amendments? Seeing none, now if there are no further discussions on the bill, seeing none, the vote occurs on the final passage of the bill. All in favor, say aye. Aye. All opposed, no. Oh, you want a roll call, okay. So a roll call has been requested. The clerk will call the roll."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5790.565,
+   "end": 5856.785,
+   "text": "Mr. Fulcher. Mr. Dunn. Mrs. Kamik. Mr. Obernolte. Mr. James. Mr. James votes aye. Mr. Bentz? Mrs. Houchin? Mrs. Houchin votes aye. Mr. Frey? Mr. Frey votes aye. Ms. Lee? Ms. Lee votes aye. Mr. Kane? Mr. Evans? Mr. Evans votes aye. Mr. Goldman? Mr. Goldman votes aye. Mr. Guthrie? Mr. Guthrie votes aye. Ms. Schakowsky?"
+  },
+  {
+   "speaker": "REP. SCHAKOWSKY",
+   "cluster": "SPEAKER_21",
+   "confidence": "medium",
+   "start": 5857.645,
+   "end": 5857.865,
+   "text": "No."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5859.366,
+   "end": 5943.961,
+   "text": "Ms. Schakowsky votes no. Ms. Castor? Ms. Castor votes no. Mr. Soto? Mr. Soto votes no. Ms. Trahan. Ms. Trahan votes no. Mr. Mullen. Mr. Mullen votes no. Ms. Clark. Ms. Clark votes no. Mrs. Dingell. Mrs. Dingell votes no. Mr. Veazey. Mr. Veazey votes no. Ms. Kelly. Ms. Kelly votes no. Ms. Schreyer. Ms. Schreyer votes no. Mr. Palone. Mr. Palone votes no. Mr. Bilirakis. Yes. Mr. Bilirakis votes aye. How's Folcher recorded? Mr. Folcher is not recorded. Folcher's aye. Mr. Folcher votes aye. How is Dr. Dunn recorded? Mr. Dunn is not recorded. Mr. Dunn votes aye. How is Mr. Bents recorded? Mr. Bents is not recorded. Mr. Bents votes aye."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5991.511,
+   "end": 5996.54,
+   "text": "How is Ms. Gammick recorded? Mrs. Kamik votes aye. Aye."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6002.063,
+   "end": 6003.524,
+   "text": "Mrs. Kamik is recorded as aye."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6014.212,
+   "end": 6015.733,
+   "text": "The clerk will report the vote."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6018.875,
+   "end": 6020.956,
+   "text": "Mr. Chairman, on that vote there were 12 ayes and 11 nos."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6023.38,
+   "end": 6036.225,
+   "text": "The ayes have it. The bill is adopted. Mr. Chairman? Yes. I now recognize the ranking member of the full committee, Mr. Pallone, for five minutes for a point of personal privilege."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6036.725,
+   "end": 6112.2,
+   "text": "Thank you, Mr. Chairman. First, I want to acknowledge the years of leadership on autonomous vehicles policy by Representative Dingell and Representative Vellata and to thank them for their work. This is an important and challenging issue and it's going to take time to get this right. I voted no on the Self-Drive Act because of concerns related to the breadth of preemption, whether the safety case and the introduce bill could meet the mark for safety if the data collection provisions are strong enough to provide transparency, and the grant of exemptions for commercial operations. I can't support the bill today, but I can commit to working with Chairmen Guthrie, Mrs. Dingell and Mr. Latta on a bipartisan path forward for a federal AV framework later this year. So Mr. Chair, I suggest that we dedicate time to this issue this summer. Summer may seem far away right now, but it really isn't. And that will give us enough time to first handle the other bills before us today, including coming to agreement on a bipartisan safety title. So I was going to ask Chairman Guthrie, can we agree to work together on AVs this summer, sooner if possible, but probably not until the summer?"
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6113.059,
+   "end": 6163.603,
+   "text": "Thank you, I recommend for Palone and I first want to say that we have been working on this for quite a bit. Today wasn't a partisan exercise has been suggested. We have been working together and I understand your concerns and we've been talking about your concerns of the self-drive act as drafted and I agree this bill will need more time. That said, I believe there remains a path forward for us to come together and continue to work on the legislation this into the summer and I want to thank Mr. Latta and Ms. Dingell for working together for so many years on this issue. and their sustained engagement reflects the importance of the policy and the care required to get it right. This subcommittee is currently managing a full agenda with several significant priorities requiring our attention. This particular matter is a complex issue requiring adequate attention to be resolved. And once we're able to complete work on these items, I commit to turning to this issue and working for a path forward. I yield back."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6163.703,
+   "end": 6174.317,
+   "text": "I appreciate that. I have to tell you that it seems so cold. It's hard to imagine a lead up to the summer, We're certainly committed to it and I appreciate what the Chairman said."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6174.697,
+   "end": 6193.421,
+   "text": "I yield back Chairman Bilirani. The Chair calls up H.R. 7389 and asks the Clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6193.481,
+   "end": 6200.329,
+   "text": "H.R. 7389, a bill to modernize the motor vehicle safety programs of the National Highway Traffic Safety Administration."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6200.389,
+   "end": 6214.993,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. So order. Does anyone seek to be recognized on the particular bill? Yeah, Chairman Godfrey, you're recognized for five minutes."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6215.013,
+   "end": 6269.48,
+   "text": "Thank you, Chairman. Our primary tasks here today are to strengthen the motor vehicle safety, modernize NHTSA, and unlock innovation in the automotive industry. The Motor Vehicle Modernization Act events is all three of these objectives. First, the bill improves roadway safety by revamping new car assessment program to incentivize automakers to deploy new safety technologies, ensure efficient and effective vehicle recall process, and improve consumer understanding of vehicle automation technologies. Second, we modernize the agency responsible for vehicle safety, NHTSA, by requiring the agency to clearly plan and prioritize its vehicle safety research and rulemaking work, regular review regulations and updates, and reduce unnecessary paperwork. And third, the bill supports the continued strength of the U.S. automotive industry by streamlining and bolstering the general exemption process and modernizing an agency critical to the success of the industry. I look forward to working with my colleagues on this issue, and I will yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6270.481,
+   "end": 6277.243,
+   "text": "The gentleman yields back. Any further discussion on the bill? Representative, of course, Ranking Member Pallone, you're recognized."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6278.212,
+   "end": 6343.997,
+   "text": "Chairman Villaraigosa, I'm going to strike the last word to speak in opposition to HRC. You are recognized. Thank you. Obviously, the surface transportation reauthorization is an opportunity to double down on safety, and I know we share the goal of keeping Americans safe on our roads, but I am concerned that several provisions in this act may lead us in the wrong direction. That includes the unprecedented expansion of exemptions from 2,500 vehicles to a a whopping 90,000 vehicles, also permitting equipment with known defects to remain on the road, and self-testing of safety features by industry and establishing a deregulatory process to roll back existing safety standards. So I look forward to bipartisan conversations on these issues and more, including how to address resource challenges at NHTSA, encouraging completion of existing rulemakings, and focusing on emergency safety issues, including through the bills before us today. So at this time, I am in opposition, but I do think that we can work together. And I yield back through my time."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6344.057,
+   "end": 6355.74,
+   "text": "The gentleman yields back. Anyone on the Republican side wish to speak on the bill? On the Democrat side, yes, you're recognized, Ms. Castor, for five minutes on the bill."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_16",
+   "confidence": "low",
+   "start": 6356.521,
+   "end": 6360.222,
+   "text": "Well, thank you, Chair Bilirakis. I move to strike the last word."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6361.182,
+   "end": 6362.563,
+   "text": "You are recognized."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_16",
+   "confidence": "low",
+   "start": 6362.583,
+   "end": 6502.306,
+   "text": "First of all, thank you for holding today's markup. I think autonomous vehicles have the potential to be a transformative technology, but they must be deployed in a way that keeps the public safe. And that's kind of the crux of the matter with this bill. For years, the National Highway Traffic Safety Administration has been charged with setting motor vehicle safety standards for all new cars. These safety standards are vital to keeping folks safe on the road. But autonomous vehicles, like regular vehicles, must comply with the motor vehicle safety standards unless a manufacturer is granted an exemption. A manufacturer can ask for an exemption for 2,500 vehicles. That gives them the ability to test and experiment for a limited period of time. The Motor Vehicle Modernization Act by Chair Guthrie contains a provision that would expand NHTSA's exemption authority by 35 times what Ranking Member Polone just called a whopping 90,000 new cars potentially operating on our roads that do not meet basic safety standards. I think that's just a bridge too far. That's just too many out there on the road, scaling so quickly would introduce risks that NHTSA would not be able to control, would magnify consequences of any flaw. And oftentimes when you're talking about AVs, you're talking about software, so think about that flaw would likely be replicated too quickly, and it could speed faster than NHTSA's ability to respond. An exemption is meant for experimentation, not for mass deployment. New car designs and systems are welcome. We need to continue innovation in America, but they must be implemented intentionally and safely. So I urge the chair to reconsider this provision and with that I yield back my time."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6503.047,
+   "end": 6527.02,
+   "text": "General Lee yields back. Anybody on the Republican side wish to speak on the bill? Seeing none, any Democrats? Seeing none, okay, we'll move to the amendatory process. For what purpose does the gentleman seek recognition? Mr. Chairman, I have an amendment at the desk titled... The Clerk will report, but go ahead, yeah."
+  },
+  {
+   "speaker": "REP. FRY",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6528.741,
+   "end": 6529.801,
+   "text": "Frye 119."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6533.362,
+   "end": 6539.178,
+   "text": "Amendment to H.R. 7389 offered by Mr. Frye of South Carolina. At the end of the bill, insert the follow-up."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6539.198,
+   "end": 6546.193,
+   "text": "Without objection, the reader of the amendment is dispensed with and the gentleman is recognized for five minutes on his amendment."
+  },
+  {
+   "speaker": "REP. FRY",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6546.589,
+   "end": 6731.703,
+   "text": "Thank you, Mr. Chairman. My amendment seeks to bring the federal motor vehicle safety standards for tires into the 21st century. Specifically, the amendment removes outdated tire testing requirements that inhibit domestic manufacturing of and consumer access to the safest and most innovative tires on the road. This amendment addresses a simple but crucial problem. Today, we are using tests designed in the 1960s that replicate common issues exclusively experienced by bias ply tires, which are different than the radial tires that we have today, to test modern high-performing tires of today. Utilizing these tests for radial tires does not provide regulators or tire manufacturers with any data of value to demonstrate tire safety. These tests and current definitions force tire engineers in the U.S. to design radial tires to pass irrelevant standards, leaving them unable to bring the safest and most innovative radial tires already available on the global market to U.S. consumers. This amendment does three things. First, it eliminates the bead unseating and plugger energy test for radial tires. Second, it refines the definition of chunking in tire endurance testing to distinguish between actual structural failures and superficial wear and tear created by laboratory equipment. And third, this amendment maintains robust safety standards. I want to be clear that this amendment does not eliminate safety testing of tire performance. In fact, safety for tire consumers is of my utmost concern. Our state relies on it. South Carolina is the top tire manufacturing state in the country, with 17 facilities across the state. In my district alone, the industry creates almost 6,000 well-paying jobs and contributes $1 billion in economic output. For the industry to continue its success in South Carolina and the United States, tire manufacturers need to continue offering consumers safe, innovative tires. But these aren't the tests that get us there. Instead, tire manufacturers conduct more rigorous safety tests on every tire on the road. High-speed performance tire endurance and low inflation pressure performance standards are thorough safety tests under existing regulations that provide clear, ample, reliable data on how modern tires perform in real-world conditions. This information provides NHTSA and tire manufacturers in South Carolina and elsewhere with the data they need to reliably evaluate tire safety. Our global competitors have already recognized this problem and are outpacing us in tire innovation and safety. Japan, for an example, eliminated these obsolete tests in 2005. The EU, the king of all regulators, and Australia don't require them at all. And Canada, our friends to the north, are finalizing similar changes right now. And data show that countries that adopted these changes more recently to conform with global norms and standards, like Japan, have seen traffic fatalities drop nearly 50%. With that, Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6733.584,
+   "end": 6741.662,
+   "text": "The gentleman yields back. Any further discussion on the amendment? on the Democrat side. Ms. Dingell, you're recognized for five minutes on the amendment."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 6742.082,
+   "end": 6744.782,
+   "text": "Thank you, Mr. Chair. I move to strike the last word."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6745.402,
+   "end": 6746.022,
+   "text": "You're recognized."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 6746.663,
+   "end": 6798.333,
+   "text": "NHTSA has spent decades creating automobile safety standards to protect consumers on the roads. Those standards have saved more than 860,000 lives and provided the United States $17 trillion in benefit since the first standard was created. They should not be rolled back without careful consideration of safety impacts by the subject matter experts at NHTSA and a plan to mitigate those impacts. That is why I have to oppose Representative Fry's amendment. This amendment would roll back such standards without sufficient NHTSA consideration, and I cannot support it. Bypassing NHTSA's expertise and process is not the way to protect the American people. and make our world safer. Thank you and I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6799.214,
+   "end": 6802.12,
+   "text": "General A yields back. Further discussion on the amendment?"
+  },
+  {
+   "speaker": "REP. FRY",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6803.302,
+   "end": 6830.236,
+   "text": "Chairman, I have unanimous consent. to submit to the record three letters of support for this amendment from the U.S. Tire Manufacturers Association, the Tire Industry Association, and the American Trucking Association. These groups represent the entire life cycle of a tire, from the manufacturer's responsible creation of the tire, to the retailers who rely on safe and dependable inventory, and of course to the people who use it the most, the American truckers, in support of this amendment."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6830.737,
+   "end": 6851.697,
+   "text": "Without objection, so ordered. Further discussion on the amendment on Democrat side? No? Republican side? Okay, if there's no further discussion, the vote occurs on the amendment. All those in favor signify by saying aye. Aye. All those opposed, nay."
+  },
+  {
+   "speaker": "REP. SCHAKOWSKY",
+   "cluster": "SPEAKER_21",
+   "confidence": "medium",
+   "start": 6852.458,
+   "end": 6852.738,
+   "text": "Nay."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6853.198,
+   "end": 6866.23,
+   "text": "The ayes have it and the amendment is agreed to. Are there further amendments? The gentleman is recognized. Mr. Chairman, I have an amendment at the desk titled fry 120."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6867.05,
+   "end": 6876.197,
+   "text": "Clerk will report. Amendment to HR 7389 offered by Mr. Fry of South Carolina. At the end of the bill, insert the following."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6877.097,
+   "end": 6884.322,
+   "text": "Without objection, the reading of the amendment is dispensed with and the gentleman is recognized for five minutes in support of his amendment."
+  },
+  {
+   "speaker": "REP. FRY",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6885.166,
+   "end": 7085.51,
+   "text": "Mr. Chairman, I'm going to withdraw this amendment at the appropriate time, but before so, I want to speak to it. This amendment takes a measured data-driven approach to provide regulatory clarity regarding a proven vehicle safety technology pulsating high-mounted stop lamps. We all know the figures regarding the increase in driver distraction on American roads. With distracted driving, whether texting or watching videos behind the wheel, we've seen a troubling rise in vehicle crashes, pedestrian industries, and even fatalities. This amendment does not mandate the use of any device. Instead, it ensures the Department of Transportation acts promptly and transparently once independent research has concluded that Congress itself directed several years ago. In fact, this amendment was drafted by 45 members on both sides of the aisle, including bipartisan members of this committee who are co-sponsors of the Collision Avoidance Systems Act, H.R. 1361. For context, which I think is important, in June of 2019, Congress directed the Department of Transportation to study pulsating brake lights, recognizing early on that this technology merited formal evaluation. Despite that direction, the agency did not initiate research until September of 2024, five years later. when it awarded the research project to Virginia Tech. This amendment requires the Secretary of Transportation to review that Virginia Tech study within 90 days of completion and make a clear evidence-based determination. It directs the Department of Transportation Secretary to either follow the technology to proceed, to update regulations accordingly as needed, or to explain in writing to members of this committee why such technology would create an overall safety risk. This is a fair and balanced compromise that reflects agency expertise, preserves the research process that Congress directed, and finally puts an end to uncertainty about this proven safety technology. The technology we're talking about is not new or experimental. It has been on the market for 25 years, installed in approximately 4 million vehicles, and has been shown to reduce rear-end collisions by more than 30 percent. Several states, including California, Maryland, Tennessee, and Texas have already authorized or approved its use. When states with very different regulatory philosophies arrive at the same safety conclusion, that tells us something important. Federal agencies agree. The Department of Transportation's Federal Motor Carrier Safety Administration has approved this technology for certain trucking fleets. largely because of the proven data showing significant reduction in rear-end collisions. This amendment promotes regulatory clarity, consumer choice, and roadway safety without new mandates, taxpayer costs, or picking winners. Most importantly, it reflects a bipartisan principle we should all share. When a safety technology demonstrably saves lives, the government should not stand in the way of updating outdated regulatory requirements. I urge my colleagues, hopefully, to work in bipartisan fashion to come up with a solution on this issue. And with that, Mr. Chairman, I yield and withdraw my amendment."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7085.53,
+   "end": 7132.944,
+   "text": "The gentleman withdraws his amendment. Any further amendments to this particular bill? Okay, the question now occurs on forwarding HR 7389 as amended to the full committee. All those in favor say aye. Aye. Those opposed, no. The ayes have it and the bill is agreed to and forwarded to the full committee. H.R. 5221 and ask the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7132.964,
+   "end": 7140.728,
+   "text": "H.R. 5221, a bill to prevent the theft of catalytic converters and other precious metal parts. and for other purposes."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7140.928,
+   "end": 7155.914,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. Does anyone want to speak on the bill? Yes, Mr. Evans, you're recognized for five minutes on the bill."
+  },
+  {
+   "speaker": "REP. EVANS",
+   "cluster": "SPEAKER_22",
+   "confidence": "medium",
+   "start": 7157.114,
+   "end": 7309.209,
+   "text": "Thank you, Mr. Chairman, Ranking Member, for holding this important markup today. I just wanted to take a moment to briefly speak in favor of the bipartisan Preventing Auto Recycling Theft Act, or PART Act, This important bill would provide law enforcement with the tools to trace stolen catalytic converters back to the source. Currently, catalytic converters are not one of the 18 vehicle parts required to be marked with a VIN or a number traceable to a VIN. Law enforcement groups have gone under the record to state that including that tracing in legislation is critical to helping defer the theft and trafficking of stolen catalytic converters, which makes it easier to prosecute the criminals that are committing these crimes. Catalytic converter theft is an issue my home state of Colorado has grappled with in addition to car thefts as a result of statewide soft on crime policies. In fact, our Attorney General, Phil Weiser, just a few years ago remarked that car thieves should be kept in jail only after, quote, someone commits a third or a fourth car theft in three months, end quotes. He went on to identify the best way of combating catalytic converter theft as, quote, purchasing insurance that covers your catalytic converter if stolen, end quote. As a police officer in the Denver metro area for over 10 years, I saw the results of this soft on crime approach. It's partly why insurance costs have skyrocketed in Colorado, making our state the fifth most expensive state for auto insurance. Additionally, vehicles typically can't be driven without a catalytic converter. And supply chain backlogs, coupled with heavy-handed bureaucratic red tape and overregulation, can result in a nine-month delay in getting a replacement catalytic converter. I've seen it happen. Lack of transportation results in missed doctors appointments, lost wages, difficulty getting kids to school, and so many other negative outcomes. In contrast to a soft-on-crime approach, this bill takes the problem seriously by actually increasing criminal penalties for this kind of crime, while also providing assistance to eligible entities like auto repair shops and service centers to be able to stamp the VIN on catalytic converters, which helps law enforcement track that stolen piece of equipment. My constituents deserve real solutions, which the PART Act helps to deliver with a national framework to combat catalytic converter theft. I'm proud to support this bipartisan bill and I urge my colleagues to join me today in voting it out of committee. Thank you and yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7309.41,
+   "end": 7316.013,
+   "text": "The gentleman yields back. Any further discussion on this particular bill? Ms. Dingell, you're recognized for five minutes on the bill."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7316.553,
+   "end": 7319.194,
+   "text": "Thank you, Mr. Chair. I move to strike the last word."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7319.474,
+   "end": 7320.275,
+   "text": "You're recognized."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7320.882,
+   "end": 7441.623,
+   "text": "Cadillac converter theft, thank you for that. Cadillac converter theft has surged in recent years, driven by the skyrocketing value of precious metals. Since the pandemic, thieves have targeted vehicles in neighborhoods, parking lots, and driveways, often stealing converters in just minutes. These crimes are costly, disruptive, and quite frankly, what's becoming very worrisome, they're turning violent. They also frequently cross state lines, making investigation and prosecution difficult for local law enforcement. For criminals, a stolen catalytic converter brings in $20 to $350 on the black market. For consumers, the cost is far higher. Replacing that stolen converter can exceed $2,500, and repair costs often rise due to the additional vehicle damage. Many victims also never report these crimes. because insurance deductibles or premium increases outweigh the value of a claim. As a result, this burden falls hardest on people who can least afford it. The bipartisan PART Act offers a common-sense solution. It requires new vehicles to have catalytic converters stamped with unique, traceable identifying numbers, establishes a grant program to mark converters already on the road at no cost to consumers, and creates clear federal criminal penalties for the theft, sale, or trafficking of stolen catalytic converters. By approving traceability and transparency in the resale market, this will help deter theft, protect consumers, and equip law enforcement with the tools they need. I urge all of my colleagues to support the PART Act. Thank you, Mr. Chair, and I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7441.783,
+   "end": 7485.324,
+   "text": "The gentleman yields back. Anyone further on the bill? No further discussion on both sides? All right. No amendments? I understand no amendments. Is that correct? No one wishes to offer amendments? Okay, the question now occurs on forwarding HR 5221 to the full committee. All those in favor say aye. Aye. Those opposed, no. The ayes have it and the bill is agreed to and forwarded to the full committee. Next, we're going to call up H.R. 2110 and ask the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7487.125,
+   "end": 7496.811,
+   "text": "H.R. 2110, a bill to establish a process for survivors to request the termination or disabling of connected vehicle services that abusers misuse and for other purposes."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7497.611,
+   "end": 7514.417,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point so ordered. Does anyone wish to speak on the bill? Yes, they're recognized. Ms. Lee is recognized for five minutes on the bill."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 7515.618,
+   "end": 7584.888,
+   "text": "Thank you, Mr. Chairman. I speak in support of HR 2110, the Safe Vehicle Access for Survivors Act, led by my colleagues Mrs. Dingell and Mr. Crenshaw. Thank you both for your bipartisan leadership on this incredibly important issue. The Safe Vehicle Access for Survivors Act requires manufacturers who produce connected vehicles to terminate or disable a domestic abuser's access to a vehicle's connected capabilities and data at the request of a domestic violence survivor. This bill takes a concrete step to protect and empower survivors of domestic violence to step away from their abusers. The freedom of a vehicle can be literally life-saving for a victim, and any abuser access to the connected capabilities or data can put that victim's life in danger. Being able to cut off that access is critical, and this bill will help and save domestic violence victims across the country. I am proud to support this bill. And again, I thank the co-sponsors for their leadership on such a profoundly important issue. I urge my colleagues to support this legislation and I yield back the balance of my time."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7586.048,
+   "end": 7591.749,
+   "text": "General Lay yields back. We appreciate that. And Ms. Dingell, you're recognized for five minutes on the bill."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7592.67,
+   "end": 7595.15,
+   "text": "Thank you, Mr. Chair. I move to strike the last word."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7595.59,
+   "end": 7596.731,
+   "text": "You are recognized."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7596.851,
+   "end": 7750.45,
+   "text": "Thank you. colleague for your support and for speaking for this. As vehicles become more connected and increasingly reliant on wireless technologies, we have to be clear-eyed on how these tools can be misused, especially against survivors of domestic violence. While connected vehicle services can improve convenience and safety, survivors have reported abusers exploiting these technologies to track their movements, monitor where they go, and even remotely lock or disable their vehicles. These are not hypothetical risks. They are real and they are frightening experiences that place survivors in immediate danger. Yet today, there is no clear, confidential, or survivor-centered process for someone to cut off an abuser's access to connected vehicle technologies. This gap leaves survivors incredibly vulnerable. It also puts automakers and service providers in an impossible position without guidance on how to respond quickly and responsibly. That is why I introduced the bipartisan Safe Vehicle Access for Survivors Act with my co-lead and friend, Representative Crenshaw. This legislation is about putting survivors first. It creates secure, survivor-centered pathway to disable connective vehicle access when it is being used as a tool of coercion, stalking, or control, while respecting privacy, due process, and providing clarity for the industry. I have spent my life and my career standing with survivors of domestic violence. I know what it's like, that fear, when someone wants to do harm. And I believe deeply that safety must come first. Innovation should never come at the expense of someone's ability to escape abuse and live without fear. As connected vehicle technologies continue to expand, the risk of misuse will only grow if we fail to act. This bill ensures that survivor safety is built into the future of mobility, and I urge my colleagues to support the Safe Vehicle Access for Survivors Act. Thank you, Mr. Chair, and I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7751.211,
+   "end": 7778.27,
+   "text": "General Lee yields back. Any further discussion on the bill? No? Okay. The question now occurs on forwarding H.R. 2110 to the full committee. All those in favor say aye. Aye. Those opposed, no? The ayes have it and the bill is agreed to and forwarded to the full committee. The chair calls up H.R. 6688 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7781.169,
+   "end": 7787.993,
+   "text": "H.R. 6688, ability to require the National Highway Traffic Safety Administration to establish guidelines for advanced drivers."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7788.013,
+   "end": 7799.92,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. So order. Anyone seek recognition on the bill? Ms. Dingell, you're recognized."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7800.361,
+   "end": 7803.983,
+   "text": "Thank you, Mr. Chair. I move to strike the last one."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7804.003,
+   "end": 7804.823,
+   "text": "You are recognized."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7805.524,
+   "end": 7894.67,
+   "text": "The ADS and Functionality and Integrity Act directs DOT to study the costs safety needs and feasibility of establishing standards related to the calibration and functionality of advanced driver assistance systems following vehicle modification and then instructs NHTSA to issue and enforce related guidelines. While I appreciate the bill's intent as vehicle technology continues to become more complex, there are important questions we should work through to ensure any approach strengthens safety. ADA aspect performance can vary significantly based on system integration, vehicle configuration, and operating conditions, which makes it difficult to anticipate outcomes across modification scenarios. In many cases, the data needed to support prescriptive requirement does not yet exist, and a uniform one-size-fits-all framework could risk improper calibration or unintended safety consequences. These requirements could result in the broad distribution of sensitive information that, again, raises real privacy and security considerations. I would ask that I could work on this bill with Representatives Harshberger and Obernolte as it moves through the committee process to just make sure we're getting it right. Thank you, and I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7895.39,
+   "end": 7933.638,
+   "text": "General Lately yields back. Any further discussion on the bill? All right, any amendments to the bill? If there are no amendments, the question now occurs on forwarding H.R. 6688 to the full committee. All those in favor say aye. Aye. All those opposed, no. The ayes have it and the bill is agreed to and forward to the full committee. Now we're rolling. Okay. The Chair calls up H.R. 3360 and asks the Clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7933.678,
+   "end": 7937.959,
+   "text": "H.R. 3360, a bill to direct the Secretary of Transportation to conduct the study."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7938.699,
+   "end": 7952.325,
+   "text": "Without rejection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. So, anyone wish to speak on the bill? Yes, Representative Marlin, you're recognized. Speak on the bill."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7953.445,
+   "end": 8101.55,
+   "text": "Move to strike the last word. I want to thank the chair, ranking member of both majority and minority committee staff for their work on helping us come to a bipartisan agreement on H.R. 3360, the Driver Technology and Pedestrian Safety Act. And I also extend my gratitude to Representative Keene for his partnership on this and welcome his amendment. The Driver Technology and Pedestrian Safety Act is a straightforward bill that would direct NHTSA to study the effects of in-vehicle technology changes and their possible impact on driver distraction and pedestrian safety. We know the driver experience has been changing. Knobs, switches, and dials used to be the norm. Now, large screens control everything from climate control, the radio, podcasts, navigation, phone calls, and car performance monitoring. We have been telling drivers for years to put their phone screens down, and yet now ever-present screens in the face of every driver has quickly become the norm. We do not yet know what the effect this has on driver behavior, or if there are ways to improve the experience. Under my bill, NHTSA would be required to research touchscreen technologies, user interface design, and other changing conditions on traffic injuries and fatalities, and report back to Congress on any recommendations the agency may have to address its findings. There is a growing realization in the field that we may be inadvertently increasing distraction when drivers are forced to rely on screens too heavily. Just last year, the European New Car Assessment Program started encouraging carmakers to maintain physical controls for key functions. The reality is we don't yet know what impact touch screens have or whether there are certain user interfaces that work better than others. What we do know is that more research is needed. That is why I urge passage of the Driver Technology and Pedestrian Safety Act. And before closing, I also want to thank the organizations that have either supported this effort or provided invaluable technical assistance, including AAA Foundation for Traffic Safety, Advocates for Highway and Auto Safety, National Safety Council, Center for Auto Safety, Consumer Reports, and the National Academies. With that, I encourage all my colleagues to support this effort as well, and I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8102.291,
+   "end": 8115.355,
+   "text": "The gentleman yields back. Any further discussion on the bill? Seeing none, Mr. Chairman, let's see, for what purpose does the gentleman seek recognition?"
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8116.298,
+   "end": 8123.049,
+   "text": "Mr. Chairman, I have an amendment in the nature of a substitute at the desk titled Cane 047."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8123.61,
+   "end": 8130.252,
+   "text": "The clerk will report the amendment. Amendment in the nature of a substitute to H.R. 3360 offered by Mr. Dunn of Florida."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8130.312,
+   "end": 8135.997,
+   "text": "Without objection, the reading of the amendment is dispossessed with and the gentleman is recognized for five minutes in support of his..."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8136.017,
+   "end": 8249.578,
+   "text": "Thank you, Mr. Chairman. This amendment in the nature of a substitute reflects a bipartisan agreement on Mr. Mullen's bill and I am happy to introduce this amendment and move forward with a strong bipartisan product. The underlying bill gets a critical issue, driver distraction. All too often drivers get distracted and while typically we think of phones or other things being a source of distraction, it's crucial that we evaluate driver control technology inside the vehicle as a potential source of distraction. Directing NHTSA to study and report on these technologies is a common sense step in evaluating driver distraction. The amendment makes some simple but important changes to how we direct NHTSA to examine this. First, we clarify the scope of the study and make sure that NHTSA accounts for different ages and levels of experiences with the drivers, the number of passenger motor vehicles on the road, and any existing relevant information studies or resources that may aid the study. we are careful not to be too prescriptive or proscriptive in what the report should include. By providing nits of flexibility, we don't prejudice the results of the study, ensuring that the results are truly based on proven scientific research. With these changes and the common sense nature of the underlying bill, the following product will speak for itself a strong bipartisan thorough approach to addressing driver distraction and keeping our roads safe. And I want to thank my colleague Mr. Mullen for working across the aisle with us on this important issue. I'm looking forward to seeing this sensible legislation move forward. I encourage all of my colleagues to support the amendment and the underlying bill."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8251.94,
+   "end": 8326.267,
+   "text": "Thank you. The gentleman yields back. I appreciate the doctor and support the Ains, obviously. Anyone else want to speak on the Ains? Okay. Is there further discussion? No. If there's no further discussion on the Ains, the vote occurs on the amendment. All those in favor signify by saying aye. Aye. All those opposed? Nay. Okay, the ayes have it. and the amendment is agreed to. Any further amendments on the particular bill? All right. So we will vote on the bill. The question now occurs on 3360 as amended to the full committee. All those in favor say aye. Aye. Those opposed, no. The ayes have it and the bill is agreed to and forwarded to the full committee. The Chair calls up H.R. 3385 and asks the Clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8326.327,
+   "end": 8334.493,
+   "text": "H.R. 3385, a bill to direct the Secretary of Transportation to issue certain regulations to update the definition of a motorcycle and further purposes."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8334.988,
+   "end": 8405.114,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point, so ordered. Anyone want to talk on the bill? Discussion on the bill? Anybody see any amendments offered on the bill? No amendments? All right. The question now occurs on forward the H.R. 3385 to the full committee. All those in favor say aye. Those opposed say no. The ayes have it and the bill is agreed to and forward to the full committee. The chair calls up H.R. 7372 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8405.174,
+   "end": 8413.977,
+   "text": "H.R. 7372, a bill to ensure that life-saving motor safety vehicle features are offered independently of convenience and luxury features and for other purposes."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8415.215,
+   "end": 8429.607,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point so ordered. Anyone wish to speak on the bill? Yes, Mr. Pallone, you are recognized for five minutes on the bill."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 8430.327,
+   "end": 8490.872,
+   "text": "Thank you, Mr. Chairman. The Safety is Not for Sale Act will make safety features more accessible and affordable for American consumers. Research by Consumer Reports and the National Consumers League has found that life-saving car safety features are often sold only on luxury models or as part of expensive add-on packages with other features like heated seats. At a time when Americans are struggling with rising costs, the status quo puts car buyers in an impossible situation, forced to sacrifice safety in order to afford the purchase of a car. So, my proposal, the Safety is Not for Sale Act, promotes affordability and consumer choice. It lets consumers buying a new car choose proven safety features to protect their families without having to pay for luxury finishes or convenience features like leather seats or a moonroof. So, I urge my colleagues to support this bill and ensure that auto safety does not become a victim in our current affordability crisis. With that, Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8491.548,
+   "end": 8578.619,
+   "text": "The gentleman yields back. I wish to speak on the bill. We support increasing transparency so consumers understand which features are included and excluded when they purchase a vehicle. I'm speaking on behalf of myself and the Republicans on my side of the aisle. There is no evidence that separating the sale of safety and convenience features will incentivize consumers to purchase safety features. In fact, it could disincentivize consumers from adopting safety features, as some consumers may choose to purchase only convenience features rather than safety features. Further, the bill allows the FTC to define a safety feature and area outside the FTC's core expertise. Finally, any legislation in this space should set a clear national standard to prevent a patchwork of conflicting state laws. To prevent unintended consequences, we need to first evaluate the impact of this concept before imposing a new requirement. While we have concerns with this legislation, we will continue to work in good faith with our minority colleagues on this particular issue ahead of full committee markup. Anyone else wish to speak? Yes, Ms. Dingell, you're recognized to speak on the bill."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 8579.517,
+   "end": 8581.878,
+   "text": "Thank you, Mr. Chair. I move to strike the last word."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8582.118,
+   "end": 8583.759,
+   "text": "Absolutely. You're recognized."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 8584.039,
+   "end": 8676.82,
+   "text": "Thank you. Many proven safety technologies, like blind spot warning, lane keeping assist, and collision warnings, save lives by reducing crashes, injuries, and fatalities. Yet, far too often, automakers sell these life-saving features as part of, you can only get it as part of an expensive option or trim packages, forcing consumers to pay hundreds or even thousands of dollars just to access basic protections. Bundling safety features with luxury or convenience upgrade limits access for everyday drivers and treats essential technologies as optional perks. Too many consumers are forced to choose between safety and affordability, and many go without these protections because they can't afford the packages. The Safety is Not for Sale Act addresses this problem. It requires that optional safety features be offered separately or included as standard equipment. It also ensures clear disclosure of costs and gives enforcement authority to the FTC and the State Attorney Generals by making safety features accessible to all drivers. This legislation protects families and encourages safer vehicles on the roads. Safety should never be optional, and I urge my colleagues to support this bill. Thank you, Mr. Chair, and I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8677.24,
+   "end": 8709.227,
+   "text": "The general lady yields back. Any further discussion on the bill? Any amendments to the bill? Seeing none, the question now occurs on forwarding H.R. 7372 to the full committee. All those in favor say aye. Those opposed, no. The ayes have it and the bill was agreed to and forwarded to the full committee. The chair calls up H.R. 7377 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8713.904,
+   "end": 8714.565,
+   "text": "H.R."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8714.605,
+   "end": 8736.879,
+   "text": "7377, a bill to inform consumers about the capabilities and limitations of partially- Without objection, the first reading of the bill is dispensed with, and the bill will be open for amendment at any point, so order. Anyone seek to be recognized on the bill? Ms. Schreier, you're recognized for five minutes on the bill."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 8738.26,
+   "end": 8884.173,
+   "text": "Thank you, Mr. Chairman, and thank you, Ranking Member, for including the Know Before You Drive Act in the markup today. Road safety continues to be a serious concern for communities across the country and for Washington State. And while the rates of fatal car crashes are thankfully in decline, that decline is nowhere near fast enough. In 2024, NHTSA estimates that there were over 39,000 deaths from car crashes across the U.S., and 731 of those were in Washington state. There is so much more that we can do to save lives on the road, and driver assistance technology can play a big role. Automated driver assistance systems, or ADAS, can be very effective tools when used correctly. ADAS systems are increasingly common safety features, like collision warnings, collision interventions, and adaptive cruise control. But these systems are only safe if drivers know how to use them properly. They're meant to support drivers, not to replace them. And so over-reliance on these safety features can be really dangerous. And we've already seen crashes and fatalities happen when drivers relied too heavily on their ADAS features. What's even worse is that some manufacturers have exaggerated the capability and level of autonomy that these ADAS symptoms provide, suggesting that A combination of systems like automatic emergency braking and lane control are effectively driving the car themselves is both dangerous and irresponsible. And that's why the Know Before You Drive Act makes it explicitly illegal for manufacturers to exaggerate the capabilities of their safety systems. My bill also requires manufacturers to provide clear, easy to understand explanations of what these automated systems are capable of and what drivers are still responsible for on the road when these systems are operating. Giving consumers a better understanding of the safety technology that they're using will make them safer drivers and prevent avoidable crashes and fatalities. I encourage my colleagues to vote this bill and empower drivers with the information they need to use these tools and drive safely. Thank you. I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8884.973,
+   "end": 8940.203,
+   "text": "General Lee yields back. I'll recognize myself to speak on the bill. I'd like to speak on this particular bill. We support efforts to help drivers better understand what their cars can do and what they can't do. However, labels alone will not fix confusion about complex technologies. rapid technological changes, and vehicle risk, making the notification procedures obsolete shortly after the vehicle is sold. Instead of imposing a rigid FTC requirement, NHTSA should convene stakeholders to develop a strategy and solutions to educate consumers about the limitations and capabilities of motor vehicles with automation. While we have concerns with this legislation, we will continue to work in good faith with our minority colleagues on this particular issue."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 8959.022,
+   "end": 9056.981,
+   "text": "Thank you. The Know Before You Drive Act is an important step to protect consumers and it improves vehicle safety. As advanced driver assistance systems, or ADS, become more common, it can be difficult for drivers to understand what these technologies can and cannot do. Some systems provide helpful features like lane keeping or adaptive cruise control, but people do not understand they are not fully automated driving systems. Misunderstanding these capabilities can put drivers, passengers, and others on the road at risk. This bill requires manufacturers to clearly disclose the features and limitations of ADS before a sale so consumers know exactly what they are getting. It also prohibits marketing that could lead a reasonable person to believe a car can drive itself, which is of concern. And we've seen this in widely advertised systems. By improving, I mean it is resulting in accidents. By improving transparency, the Know Before You Drive Act allows drivers to make informed decisions, prevents dangerous misuse of technology, and gives regulators the tools to enforce these protections. Regulators need that ability. Drivers deserve to know what their vehicles can safely do. I urge my colleagues to support this bill. Thank you, and I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 9058.5,
+   "end": 9092.734,
+   "text": "General Lader yields back. Any further discussion on the bill? Seeing none, amendments to the bill? Seeing none, the question now occurs on forwarding H.R. 7377 to the full committee. All those in favor say aye. All those opposed, no. No. The ayes have it and the bill is agreed to and forwarded to the full committee. The chair calls up H.R. 6947 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 9093.955,
+   "end": 9103.803,
+   "text": "H.R. 6947, the bill to amend Title 49 of the United States Code to require each new motor vehicle to be equipped with a manual door release."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 9103.823,
+   "end": 9116.573,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. So does anyone seek to be recognized on the bill? Yes, Ms. Kelly, you're recognized for five minutes on the bill."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "low",
+   "start": 9120.705,
+   "end": 9270.175,
+   "text": "Mr. Chair, I appreciate the subcommittee's deliberations to make our vehicles and roadways safer for all Americans, and I'm thankful that my bill The Safe Exit Act is being considered at today's markup. The Safe Exit Act works to address the fundamental safety need in newer vehicles. For some vehicle models, battery-powered doors with electric door latches can fail in the event of a crash or battery failure. This issue has contributed to the death of over 15 people, leaving families hurting and searching for answers. This problem is preventable, and it is enabled by poor design choices. My bill provides a basic solution, one that has existed in the vehicles for many decades, a mechanical mechanism to open the door. For newer vehicles utilizing electric door latches, it is imperative to include an accessible mechanical release as a backup in emergency situations. For vehicles with electric door latches, passengers can become trapped and escape from their vehicles delayed by tough, defined, or inconsistent mechanical releases. This issue has been well documented in the media, and I applaud the National Highway and Traffic Safety Administration for investigating these concerning reports. But it's time to take action on this critical safety failure. Both China and the European Union are working to address these issues ahead of the United States. This is unacceptable, giving our nation's longstanding excellence in both automotive manufacturing and safety. It is essential that vehicles have accessible and easy-to-find mechanical releases to ensure the safety of all passengers. Should a passenger be unable to exit safely themselves, we must establish vehicle standards that will allow emergency responders to quickly rescue these passengers. My bill would do just that by requiring the NHTSA to issue a final rule amending Standard 206 to establish these performance and labeling requirements. Specifically, my bill requires a power-independent, accessible manual release for each door, means for emergency responder access to the vehicle, and labeling requirements within the vehicle to ensure all passengers can easily locate the mechanical release. The Safe Exit Act will save lives and prevent further senseless tragedies from happening. I look forward to working with the members of the subcommittee to address this timely issue, and I urge my colleagues to support this legislation. Thank you, and I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 9270.704,
+   "end": 9364.653,
+   "text": "General Leahy yields back, I recognize myself to speak on the bill. We agree with the bill's intent, ensuring that drivers can exit their vehicles and first responders can quickly gain access in the event of a power failure are critical to safety. However, the bill raises significant unintended consequences, including allowing bad actors to unlock and break into a car and potentially restricting the use of rear child safety locks. For these reasons, we should allow safety experts to conduct research and ensure that any research provides the factual basis to set smart and flexible standards. Further, Chairman Guthrie's Motor Vehicle Modernization Act includes a provision that establishes a working group of first responders, automakers, and other stakeholders to develop solutions to address first responder access to vehicles. following a crash. While we have concerns with this legislation, we will continue to work with our minority colleagues to address this issue. And I do want to thank Representative Kelly for offering the particular bill. So let's get this done. But again, we've got to work with both sides and find some common ground and build a consensus. So I appreciate you offering it. Anyone else here?"
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 9365.173,
+   "end": 9365.393,
+   "text": "Yes."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 9366.862,
+   "end": 9368.662,
+   "text": "You are recognized, Ms. Dingell."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 9370.043,
+   "end": 9374.504,
+   "text": "I know you're sick of hearing from me, Ms. Dingell. I moved to strike the last word."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 9375.804,
+   "end": 9376.624,
+   "text": "You are recognized."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 9376.724,
+   "end": 9458.441,
+   "text": "I love you, and I love you that it takes time. People are dying right now, and nobody will let me say which manufacturer that builds in the United States but doesn't have union workers. The Safe Exit Act addresses a very basic yet urgent safety issue. It ensures that every driver and passenger can get out of their vehicle in an emergency. As more vehicles rely on electronic door latches, we have to make sure there's always a clear manual backup when these systems fail. This bill directs NHTSA to update safety standards so vehicles with electronic door latches include an accessible manual exit and allows first responders to quickly access the passenger compartment. It isn't theoretical. As Robin talked about, many of you know, in 2021, a young college student died after crashing his vehicle and being unable to open the door as the car caught fire. It was trapped inside of it because the electronic door system failed. Since 2016, there have been at least 15 other similar incidences in which people died after being unable to escape vehicles equipped with electronic door latches when the power was lost."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_16",
+   "confidence": "low",
+   "start": 9459.342,
+   "end": 9461.444,
+   "text": "These tragedies make one thing clear."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 9462.044,
+   "end": 9513.839,
+   "text": "These systems must work in emergencies. When things fail, for example, after a crash, during a fire, in flooding, or in extreme cold, we're experiencing this right now, people need a reliable mechanical way out. And quite frankly, if you're in vehicles, you're a passenger, and you need a quick escape, it can be frightening too. Some manufacturers have taken steps to address this, and I applaud them. There are others that have not, and this puts families at risk. Safety should not depend on the make of a car. The Safe Exit Act will save lives, and Congress has a responsibility to act. I urge my colleagues to support this legislation. Thank you, and I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 9513.859,
+   "end": 9543.434,
+   "text": "The gentlelady yields back. Any further discussion on the bill? Amendments to the bill? Seeing none, the question now occurs on forwarding HR 6947 to the full committee. All those in favor say aye. All those in favor say aye. All those opposed, no. The ayes have it and the bill is agreed to and forwarded to the full committee."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 9568.193,
+   "end": 9571.274,
+   "text": "The Chair calls up H.R. 7353 and asks the Clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 9572.755,
+   "end": 9582.498,
+   "text": "H.R. 7353, a bill to amend Title 49 of the United States Code to require an automatic emergency braking system and similar crash avoidance technology equipped with..."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 9583.238,
+   "end": 9601.014,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point. So ordered. Does anyone seek recognition on the bill? For what purpose does gentlelady seek recognition?"
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 9601.514,
+   "end": 9603.796,
+   "text": "Mr. Chairman, I move to strike the last word."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 9603.936,
+   "end": 9605.697,
+   "text": "You're recognized to speak for five minutes on the bill."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 9610.159,
+   "end": 9812.29,
+   "text": "Good afternoon, and thank you to Chairman and Ranking Member Tchaikovsky for holding this markup today, for including my bill, the Magnus White and Safe Streets for Everyone Act on the agenda. I'd like to thank Jill and Michael White parents of Magnus White, who are here with us today, for being here and for their tireless efforts to improve the standards for automatic emergency braking technology that could have saved Magnus's life. For those of you who don't know, Magnus White was a 17-year-old U.S. National Cycling Champion in the summer of 2023 while on his final training ride before representing the United States at the Mountain Bike World Championships, Magnus was tragically struck and killed by a reckless driver while on a designated bike route. Advanced safety features like automatic braking, emergency braking systems could have prevented this tragedy. That is why Congressman Joe Neguse and I are honored to join the White family in their fight and put forth this legislation that would require NHTSA to amend the current motor vehicle standard for automatic emergency braking systems to ensure they can detect cyclists and other vulnerable road users regardless of lighting conditions, skin tone, or clothing. Let's be clear. Roadway fatalities are a very real and very preventable pro problem, excuse me, and yet they're happening all over this country. Even more concerning is the disproportionate impact these tragedies have on communities of color. In a 2024 report, Berkeley University found that black Americans are four times more likely to die when cycling and face more than twice the risk in overall roadway fatalities. This is not a coincidence. Historical redlining and disinvestment continue to impact present-day inequities, especially in transportation and infrastructure. Communities of color have historically been marginalized and are more likely to have fewer transit options, broken or missing sidewalks, poor lighting at night, and unsafe street crossings, along with far fewer traffic calming measures like speed bumps. When our streets are not designed with safety in mind, speeding is encouraged and pedestrians and cyclists are placed at greater risk. And I cannot stress this enough, the technology already exists. These safety systems are being tested and deployed today in Europe. The Magnus White and Safe Streets for Everyone Act is long overdue and integral to the safety of all road users, whether they are inside a vehicle or outside of one. I encourage my colleagues to support this legislation and to work with me and Congressman Neguse to prioritize safety and honor Magnus's legacy. With that, Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 9812.791,
+   "end": 9905.768,
+   "text": "Thank you. Is there any further discussion on the bill? Chair recognizes myself. I'd like to speak on this bill. We strongly support enhancing vehicle technology that better protects pedestrians and cyclists, and we share the goal of this legislation. However, the technology still needs real-world testing and research before mandates are pursued. Also, the bill that is drafted may face significant challenges meeting the SAFETY Act's rulemaking requirements given engineering and other practical realities. Moving too quickly risks producing rules that neither function or intended to keep up with innovation. Finally, NHTSA is currently rewriting the automatic emergency braking rule. It is critical that the agency prioritize getting that rule right first before initiating a new rulemaking. While we have concerns with this legislation, we will continue to work in good faith with our minority colleagues to find solutions to protect vulnerable road users. Any further discussion? Okay, seeing none, the question now occurs on forwarding H.R. 7353 to the full committee. All those in favor say aye. Aye. Those opposed, no. The ayes have it and the bill is agreed to and forwarded to the full committee. Okay, without objection, staff are authorized to make technical and conforming changes to the legislation approved by the committee today. So ordered. Without objection, subcommittee stands adjourned."
+  }
+ ]
+}

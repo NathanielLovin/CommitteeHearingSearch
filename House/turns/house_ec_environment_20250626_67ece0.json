@@ -1,0 +1,2229 @@
+{
+ "key": "house_ec_environment_20250626_67ece0",
+ "title": "Environment Hearing: A Decade Later: A Review of Congressional Action, Environmental Protection Agency Rules, and Beneficial Use Opportunities for Coal Ash",
+ "chamber": "house",
+ "committee": "energycommerce/environment",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 26,
+ "n_turns": 233,
+ "n_speakers": 23,
+ "unknown_word_share": 0.002,
+ "roster": {
+  "people": [
+   {
+    "name": "Morgan Griffith",
+    "label": "REP. GRIFFITH",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Environment",
+    "affiliation": "Virginia (R)",
+    "evidence": "\"The subcommittee on environment will now come to order. The chair recognizes himself\" / \"Chairman Griffith, Ranking Member Tonko, and members of the subcommittee\""
+   },
+   {
+    "name": "Paul Tonko",
+    "label": "REP. TONKO",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Environment",
+    "affiliation": "New York (D)",
+    "evidence": "\"now recognize the ranking member, Mr. Tonko of New York, for his five-minute opening statement\""
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "REP. GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "Kentucky (R)",
+    "evidence": "\"the chairman of the full committee, the gentleman from Kentucky\" / \"The Chair now recognizes the Chair of the full committee, Representative Guthrie\""
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "New Jersey (D)",
+    "evidence": "\"the ranking member of the full committee, Representative Palone, for five minutes of questioning\""
+   },
+   {
+    "name": "Dan Crenshaw",
+    "label": "REP. CRENSHAW",
+    "role": "member",
+    "title": "Vice Chairman, Subcommittee on Environment",
+    "affiliation": "Texas (R)",
+    "evidence": "\"I now recognize the Vice Chairman of the Subcommittee, the gentleman from Texas, Mr. Crenshaw.\""
+   },
+   {
+    "name": "Raul Ruiz",
+    "label": "REP. RUIZ",
+    "role": "member",
+    "title": "",
+    "affiliation": "California (D)",
+    "evidence": "\"Now I recognize Mr. Ruiz for his five minutes of questioning.\""
+   },
+   {
+    "name": "Bob Latta",
+    "label": "REP. LATTA",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio (R)",
+    "evidence": "\"I now recognize Mr. Ladd of Ohio for his five minutes of questions.\""
+   },
+   {
+    "name": "Scott Peters",
+    "label": "REP. PETERS",
+    "role": "member",
+    "title": "",
+    "affiliation": "California (D)",
+    "evidence": "\"recognize the other gentleman from California, Mr. Peters, for five minutes of questioning\""
+   },
+   {
+    "name": "John Joyce",
+    "label": "REP. JOYCE",
+    "role": "member",
+    "title": "",
+    "affiliation": "Pennsylvania (R)",
+    "evidence": "\"Mr. Joyce of Pennsylvania.\" / \"Thank you, Chairman Griffith and Ranking Member Tonka\""
+   },
+   {
+    "name": "Jake Auchincloss",
+    "label": "REP. AUCHINCLOSS",
+    "role": "member",
+    "title": "",
+    "affiliation": "Massachusetts (D)",
+    "evidence": "\"recognize mister all can close for his for massachusetts for his five minutes\" / \"I represent Brayton Point in Somerset, Massachusetts\""
+   },
+   {
+    "name": "Randy Weber",
+    "label": "REP. WEBER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas (R)",
+    "evidence": "\"Recognize the gentleman from Texas, Mr. Weber, for his five minutes of questioning.\""
+   },
+   {
+    "name": "Rob Menendez",
+    "label": "REP. MENENDEZ",
+    "role": "member",
+    "title": "",
+    "affiliation": "New Jersey (D)",
+    "evidence": "\"recognized the gentleman from New Jersey, Mr. Menendez, for his five minutes of questioning\""
+   },
+   {
+    "name": "August Pfluger",
+    "label": "REP. PFLUGER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas (R)",
+    "evidence": "\"recognizes the other gentleman ... from Texas, Mr. Fluger for his five minutes of questioning\""
+   },
+   {
+    "name": "Greg Landsman",
+    "label": "REP. LANDSMAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio (D)",
+    "evidence": "\"Recognize the gentleman from Ohio, Mr. Landsman, for his five minutes of questioning.\""
+   },
+   {
+    "name": "Gabe Evans",
+    "label": "REP. EVANS",
+    "role": "member",
+    "title": "",
+    "affiliation": "Colorado (R)",
+    "evidence": "\"recognize the gentleman from Colorado, Mr. Evans, for his five minutes of questioning\" / \"I represent Colorado's 8th Congressional District\""
+   },
+   {
+    "name": "Troy Carter",
+    "label": "REP. CARTER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Louisiana (D)",
+    "evidence": "\"Recognize the gentleman from Louisiana, Mr. Carter, for his five minutes of questioning.\""
+   },
+   {
+    "name": "Mariannette Miller-Meeks",
+    "label": "REP. MILLER-MEEKS",
+    "role": "member",
+    "title": "",
+    "affiliation": "Iowa (R)",
+    "evidence": "\"Now recognize the gentlelady from Iowa, Ms. Miller-Meeks, for five minutes of questioning.\""
+   },
+   {
+    "name": "Nanette Barragan",
+    "label": "REP. BARRAGAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "California (D)",
+    "evidence": "\"Recognize the gentlelady from California, Ms. Baragon.\""
+   },
+   {
+    "name": "Darren Soto",
+    "label": "REP. SOTO",
+    "role": "member",
+    "title": "",
+    "affiliation": "Florida (D)",
+    "evidence": "\"recognizes the gentleman from Florida, Mr. Soto, for his five minutes of questioning\""
+   },
+   {
+    "name": "Michelle Freark",
+    "label": "MS. FREARK",
+    "role": "witness",
+    "title": "Executive Director of Regulatory Affairs and Corporate Services",
+    "affiliation": "Arizona Electric Power Cooperative (AEPCO)",
+    "evidence": "\"My name is Michelle Friark, and I serve as the Executive Director of Regulatory Affairs and Corporate Services at Arizona Electric Power Cooperative.\""
+   },
+   {
+    "name": "Dave Glatt",
+    "label": "MR. GLATT",
+    "role": "witness",
+    "title": "Director, North Dakota Department of Environmental Quality",
+    "affiliation": "State of North Dakota",
+    "evidence": "\"My name is Dave Glott. I'm director of the North Dakota Department of Environmental Quality\""
+   },
+   {
+    "name": "Lisa Evans",
+    "label": "MS. EVANS",
+    "role": "witness",
+    "title": "Senior Counsel/Senior Attorney",
+    "affiliation": "Earthjustice",
+    "evidence": "\"I am Lisa Evans, Senior Counsel for Earth Justice, the nation's largest nonprofit environmental law firm.\""
+   },
+   {
+    "name": "Thomas Adams",
+    "label": "MR. ADAMS",
+    "role": "witness",
+    "title": "Executive Director",
+    "affiliation": "American Coal Ash Association",
+    "evidence": "\"My name is Thomas Adams. I am Executive Director of the American Coal Ash Association.\""
+   }
+  ],
+  "presiding": "REP. GRIFFITH",
+  "notes": "A second voice briefly presided during Rep. Tonko's and Rep. Guthrie's question rounds (saying 'Without objection' and recognizing Reps. Guthrie and Pallone) and was addressed by witness Glatt as 'Mr. Vice Chair'; this is most likely Vice Chairman Crenshaw, but the diarization treats it as a distinct voice and no name is spoken, so no separate person was added. Early pre-gavel chatter (audio checks, 'Thank you') is unattributable. Rep. Palmer is mentioned only as submitting documents and does not speak."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "UNASSIGNED",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Only filler acknowledgements ('Thank you.') before the gavel; no identifying content."
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Pre-hearing room chatter ('We'll be right back', 'I photographed a lot of this committee') \u2014 likely staff/press, not a roster member."
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. GRIFFITH",
+    "confidence": "high",
+    "evidence": "'The subcommittee on environment will now come to order. The chair recognizes himself'; gavels, reminds members of 10 business days, mentions radon mitigation in 'my district' \u2014 presiding chair."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "REP. TONKO",
+    "confidence": "high",
+    "evidence": "Second speaker after the chair's opening; Democratic opening statement on public health downsides of coal, repeatedly asks 'Mr. Chair' to insert ECOS testimony into the record \u2014 ranking member role."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. GUTHRIE",
+    "confidence": "medium",
+    "evidence": "Republican opening statement decrying 'the Obama administration's war on coal' (Kentucky coal interests), then a full round of questions to Freark, Adams and Glatt in the full-committee-chair slot."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. PALLONE",
+    "confidence": "medium",
+    "evidence": "Democratic opening statement on coal ash toxicity, later 'I mentioned in my opening statement that Administrator Zeldin...' and WIN Act questioning in the full-committee ranking member's slot."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "MS. FREARK",
+    "confidence": "high",
+    "evidence": "'My name is Michelle Friark, and I serve as the Executive Director of Regulatory Affairs... at Arizona Electric Power Cooperative.'"
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "MR. GLATT",
+    "confidence": "high",
+    "evidence": "'My name is Dave Glott. I'm director of the North Dakota Department of Environmental Quality... just over 42 years.'"
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "MS. EVANS",
+    "confidence": "high",
+    "evidence": "'I am Lisa Evans, Senior Counsel for Earth Justice...' \u2014 long witness answers on legacy ponds and litigation against EPA."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "MR. ADAMS",
+    "confidence": "high",
+    "evidence": "'My name is Thomas Adams. I am Executive Director of the American Coal Ash Association.'"
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "REP. GRIFFITH",
+    "confidence": "medium",
+    "evidence": "Presiding-chair housekeeping ('Without objection', 'The chair now recognizes the ranking member of the full committee, Representative Palone') \u2014 same function as SPEAKER_14."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. CRENSHAW",
+    "confidence": "medium",
+    "evidence": "Republican member questioning on grid reliability and base load right after the full committee leaders \u2014 the vice chairman's slot; addresses Adams and 'Mr. Gladwell' (Glatt)."
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "REP. RUIZ",
+    "confidence": "high",
+    "evidence": "Physician-style questions on stillbirths, lead/arsenic and cerebral damage, plus detailed knowledge of closed-loop lithium extraction from brine/geothermal (Salton Sea) \u2014 Ruiz of California."
+   },
+   {
+    "cluster": "SPEAKER_23",
+    "speaker": "REP. LATTA",
+    "confidence": "medium",
+    "evidence": "'we had hearings in our energy subcommittee... we had all the RTOs and the ISOs here' and data-center load growth; questions Freark and 'Mr. Galat' in the slot after Ruiz where Latta of Ohio was recognized."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. PETERS",
+    "confidence": "high",
+    "evidence": "'In San Diego, we've long incentivized...' \u2014 Peters of California."
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. JOYCE",
+    "confidence": "high",
+    "evidence": "'Thank you, Chairman Griffith and Ranking Member Tonka... For years, from Pennsylvania, I recognized that coal-fired power generation facilities have worked in Pennsylvania.'"
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. AUCHINCLOSS",
+    "confidence": "high",
+    "evidence": "'I represent Brayton Point in Somerset, Massachusetts' and 'my constituents in Somerset'."
+   },
+   {
+    "cluster": "SPEAKER_22",
+    "speaker": "REP. WEBER",
+    "confidence": "high",
+    "evidence": "'Oklahoma, Georgia, and my home state of Texas, have EPA approved... CCR permit programs'; folksy exchange with Glatt and Freark."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. MENENDEZ",
+    "confidence": "high",
+    "evidence": "'I want to make sure that the folks at home in New Jersey get a sense of what this means for them.'"
+   },
+   {
+    "cluster": "SPEAKER_20",
+    "speaker": "REP. PFLUGER",
+    "confidence": "medium",
+    "evidence": "Republican questioning on the $214 million compliance cost and 'unregulated groundwater' rebuttal, in the slot immediately after Menendez where the other Texas member was recognized."
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "REP. LANDSMAN",
+    "confidence": "medium",
+    "evidence": "Democratic member urging that beneficial-use benefits be separated from disposal protections; occupies the slot after the Texas member where Landsman of Ohio was recognized."
+   },
+   {
+    "cluster": "SPEAKER_24",
+    "speaker": "REP. EVANS",
+    "confidence": "high",
+    "evidence": "'I represent Colorado's 8th Congressional District, North Denver suburbs up to Greeley' \u2014 cement/concrete production questions to Adams."
+   },
+   {
+    "cluster": "SPEAKER_21",
+    "speaker": "REP. CARTER",
+    "confidence": "high",
+    "evidence": "'I represent a district in Louisiana where families live in the shadow of aging industrial facilities'; presses a witness on using coal ash in his backyard."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. MILLER-MEEKS",
+    "confidence": "high",
+    "evidence": "'As a representative from Iowa, I understand the critical importance of striking the right balance...'"
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "REP. BARRAGAN",
+    "confidence": "high",
+    "evidence": "Opens with her own name being recognized ('Ms. Baragon. Thank you, Mr. Chairman') and criticizes the hearing title's 'beneficial use' framing."
+   },
+   {
+    "cluster": "SPEAKER_19",
+    "speaker": "REP. SOTO",
+    "confidence": "high",
+    "evidence": "'most of the makeup in Central Florida... we're working with the Orlando Utility Commission to retire their last coal plant.'"
+   }
+  ],
+  "notes": "SPEAKER_06 appears to be the same person as SPEAKER_14 (Chairman Griffith) \u2014 a small split containing only gavel/recognition lines ('Without objection', recognizing Pallone and Guthrie). SPEAKER_16 (Ruiz) contains one stray chair line ('I now recognize Mr. Lavin'), a diarization bleed of Griffith into that cluster. Party/slot ordering was used to distinguish Guthrie (SPEAKER_04) from Pallone (SPEAKER_08) and for Crenshaw, Latta, Pfluger and Landsman, so those are medium confidence."
+ },
+ "turns": [
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 1140.485,
+   "end": 1140.806,
+   "text": "Yeah."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 1160.527,
+   "end": 1162.108,
+   "text": "We'll be right back."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 1187.618,
+   "end": 1188.358,
+   "text": "Thank you."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 1215.172,
+   "end": 1215.652,
+   "text": "Yes."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 1254.516,
+   "end": 1315.118,
+   "text": "Thank you. Thank you. Thank you."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 1355.79,
+   "end": 1366.035,
+   "text": "Mr. Usher. Thanks so much. Appreciate it. I photographed a lot of this committee."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 1410.579,
+   "end": 1442.502,
+   "text": "Thank you. Thank you."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 1521.065,
+   "end": 1522.433,
+   "text": "Thank you."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 1579.85,
+   "end": 1868.509,
+   "text": "I would ask all of our guests today to please take their seats. The subcommittee on environment will now come to order. The chair recognizes himself. Four or five minute opening statement. Today the subcommittee will examine coal ash management practices and innovative ways people are utilizing coal waste. Coal historically has played a major role in keeping our lights on and powering our large industries and our hospitals, et cetera. Currently, there are over 200 coal-fired electric power plants in the United States and a fair amount of individual boilers that use coal for fuel. Coal's fuel storage attributes and its dispatchable power qualities continue to make it a crucial component of our domestic electric power mix. Today's hearing will focus on one of the byproducts of coal use, coal combustion residuals, commonly called CCR or coal ash. The Environmental Protection Agency, or the EPA, first began regulating coal combustion residuals from electric utilities in 2014 under its Resource Conservation and Recovery Act, or RCRA, powers, subtitle D authority, to regulate solid waste. In 2016, the Water Infrastructure Improvements for the Nation Act amended RCRA to grant the EPA the authority to approve state CCR permit programs if a state chose to run its own program. However, nearly a decade later, only three state programs have been approved. Hopefully today we'll learn more about states permitting programs and how EPA is using its CCR permitting approval authority. Unfortunately, the Biden-Harris administration pressed necessary coal ash regulations into its wider attempts to force a transition to renewable energy by imposing unreasonable and onerous regulations on disfavored traditional energy resources like coal. This attack on coal included a 2024 rule regulating inactive coal, combustion residual storage sites, or legacy impoundments, as well as sites where coal ash had previously been placed. known as coal combustion residuals management units. Utilities warned that this unworkable rule would impose needless and unplanned costs on ratepayers who are already facing excessive increases in their rates. Today, we will learn more about the problems with the current regulatory landscape and the cost it imposes on power generation and, in turn, ratepayers. Thankfully, in March of this year, the EPA announced that it's reviewing this rule and plans to propose amendments within the next year. Additionally, EPA has announced it plans to prioritize working with states on their permit programs to hopefully facilitate more state management of coal ash disposal. I'm encouraged by the Trump administration's apparent willingness to listen to the states and their utilities and hope that the EPA can work with them and not against them as partners in protecting our environment. I also hope to learn more today about opportunities to improve the reuse of coal byproducts. In addition to this primary use, coal byproducts can be reused for many purposes, such as cement manufacturing, drywall manufacturing, road paving, and producing concrete. And yesterday, I read an article about using it in wastewater treatment facilities to get out dyes and certain heavy metals. This recycling, known as beneficial use, can not only save costs, but also result in lower emissions. Many may be surprised to hear that there is a thriving coal ash reuse industry in the United States. According to the American Coal Ash Association, 69% of all coal ash produced in 2023 was recycled. In addition to these established uses in construction, agriculture, waste management, and mining, new uses are emerging. For example, research from the University of Texas found that as much as 11 million tons of rare earth elements Rare earth elements can be found and be accessible in coal ash in the United States. In fact, researchers from Virginia Tech located in my home district and where one of my children graduate, one is attending and one hopes to attend, they are leading projects to analyze the presence of critical minerals and rare earth elements in coal byproducts. According to the US Geological Survey, the United States currently relies on imports for 80% of its supply of rare earth elements, with 70% of those imports coming from China. Our regulatory policies for coal combustion residuals management must facilitate continued beneficial use. I look forward to today's discussion of how we can address shortcomings of our current approach to coal combustion residuals management and innovation in how our country deals with waste. And with that, I yield back and now recognize the ranking member, Mr. Tonko of New York, for his five-minute opening statement."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 1868.529,
+   "end": 2181.091,
+   "text": "Thank you, Mr. Chair. Yesterday, the committee marked up more than a dozen energy bills several of which had the goal of continuing the operation of uncompetitive coal-fired power plants. But one issue that was seriously overlooked in yesterday's debate was the public health and environmental threats posed by these generators. We should not lose sight of the serious downsides to burning coal. Air pollution is often the first thing discussed, including emissions of particulate matter, mercury and other hazardous air pollutants, as well as tremendous amounts of climate pollution. But we cannot forget that these power plants also create waste, known as coal combustion residuals or coal ash. And for far too long, this waste has not been disposed of safely, leading to groundwater contamination and other environmental damage. These contaminations are not only dangerous, but they also are costly and difficult to remediate. In 2008, a major Tennessee Valley Authority coal ash impoundment failed, resulting in over a billion gallons of slurry polluting the environment, which took years and more than a billion dollars to clean up. And while high-profile incidents like TDAs grab headlines, lower levels of contamination near these sites are unfortunately extremely common. Analysis from the Environmental Integrity Project in Earth Justice found that 91 percent of U.S. coal plants are causing unsafe levels of groundwater contamination. EPA acknowledged these risks and finalized a rule in 2015 to support the safe disposal of coal combustion residuals. This rule sought to prevent the disposal of coal ash in unlined ponds and require monitoring of groundwater and cleanup of contamination. But unfortunately, the 2015 rule did not apply to landfills that had ceased receiving coal ash or generating facilities that had ceased operating prior to the rule's finalization. In 2024, EPA finalized another rule to cover these so-called legacy sites excluded from the 2015 rule. And I'm very concerned that several industry groups have already begun a lobbying campaign to roll back this rule. Like so many of EPA's previously announced deregulatory efforts, a weakening of either the 2015 or 2024 rule would represent an effort to shield polluters from costs associated with reasonable steps to protect public health and the environment. In this case, ensuring the safe disposal and management of coal ash waste. At yesterday's markup, we heard a lot of talk about subsidizing electricity producers, about whether renewables should receive subsidies, and whether or not fossil fuel generators currently receive subsidies at all. And I want to make it clear, they absolutely do. When we socialize the cost of the environmental and public health harms caused by coal-fired power plants onto everyday Americans, especially those living near these sites, we are providing coal plant operators with a massive subsidy. When coal ash leaches into people's water supplies, they pay a price, including the healthcare costs and health outcomes associated with failing to address the safe disposal of this waste. But I understand that there may be different approaches as to how to effectively manage this waste. So in addition to EPA's regulatory actions in 2015, Congress passed the Water Infrastructure Improvements for the Nation Act or the WIN Act. The WIN Act allows states with EPA's approval to manage disposal of coal ash through a permitting program. provided the state's standards are as protective as federal standards. Cooperative federalism is a hallmark of our nation's successful environmental laws, and I do believe states can play an important role in addressing coal ash waste. However, I am incredibly concerned by the President's Fiscal Year 2026 budget request, which included a $1 billion proposed cut to EPA's categorical grants that states rely upon to implement and enforce environmental laws. This is part of a troubling trend from the administration, which is also apparent in the majority's budget bill that pushes more costs onto states, which will make the successful implementation of state-led environmental programs that more difficult. If we want states to be effective partners in environmental protection, we must ensure they have the resources and capacity necessary to do the job. Finally, understand that much of today's hearing will focus on the beneficial uses of coal ash. I want to be clear that I am by no means opposed to beneficial uses, provided that these uses are proven to not harm public health and the environment. Finding effective methods to use coal ash is worth continuing to pursue. However, careful consideration of these potential uses must be a priority. Unfortunately, the Trump administration's efforts to undermine EPA's scientific capacity by significantly shrinking the Office of Research and Development and attacking the agency's scientific integrity policy is a serious cause for concern. I worry that this could undermine EPA's ability to conduct independent scientific assessments of the risks of potential beneficial uses. I want to encourage members on both sides of the aisle who want to see more safe, beneficial uses of coal ash to oppose the mass layoffs and reorganization of EPA. With that, Mr. Chair, I look forward to today's discussion, and with that, yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 2181.806,
+   "end": 2187.768,
+   "text": "Gentlemen yields back now recognize the chairman of the full committee, the gentleman from Kentucky, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 2188.048,
+   "end": 2310.962,
+   "text": "Thank you, Mr. Chairman, and thank you to all of our witnesses for being here. We appreciate you being here today. Coal ash is produced by coal-fired electric power plants. In 2014, EPA issued its first rule regulating coal ash as a non-hazardous waste under the Resources Conservation and Recovery Act. This is one of the rules issued as part of the Obama administration's war on coal. There were immediate concerns about how the rule would be implemented, about how it did not take into account regional differences, and how it would affect the electric power supply. Congress amended RCRA in 2016 to make it easier for states to regulate coal ash through permit programs based on their local conditions, but it has been difficult for states to get the necessary approval from EPA. This is the committee's first hearing on coal ash in about 10 years. The Biden administration continued the attack on fossil fuels, issuing a rule in April 2024 that expanded the scope of the Obama-era rule to facilities that were already closed. I co-sponsored subcommittee chairman Griffith's resolution last Congress to overturn that rule. And I welcome the steps EPA Administrator Zellin has announced to prioritize the approval of state programs and to review the deadlines and requirements imposed on electric utilities by the Biden administration's 2024 rule. Today, we will hear from top environmental regulator in North Dakota and from rural electric co-op in Arizona about their experiences with EPA and how the coal ash program can be improved. We will also hear about the environmental and other benefits of using coal ash in road and other infrastructure projects, and how this unassuming material may be an important domestic source of rare earth elements needed to power artificial intelligence economy and international security. I look forward to the hearing from our witnesses. I absolutely appreciate each and every one of you for being here today. I look forward to your opening statements and our discussion, and I will yield back the balance of my time."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 2317.947,
+   "end": 2586.908,
+   "text": "Thank you, Mr. Chairman. Today the subcommittee is examining coal ash regulations at the EPA. Coal ash is a waste product generated from burning coal for energy. It's radioactive and contains toxic contaminants like arsenic, lead, mercury, and chromium. Some power plants dispose of coal ash and surface impoundments, storing the waste in ponds at operating or inactive facilities. And this poses serious risk to the surrounding communities, threatening human health and the environment. Contaminants can leach into groundwater and drinking water supplies or become airborne as toxic dust. Aging or deficient impoundments can fail structurally, resulting in catastrophic floods of toxic sludge entering neighboring communities. The EPA first determined that national disposal criteria were needed for coal ash 25 years ago, and this led to regulations starting in 2015, and then Congress acted nine years ago with passage of the Water Infrastructure Improvements for the Nation, or I guess the WIN Act. This law gave states the ability to create their own coal ash management programs as long as they provide equal or greater protection to federal standards. And last year, EPA finally updated their rule to include all the legacy coal ash waste sites under their purview. Now the passage of this law now provides us many data points to measure the success of state and federal regulations to manage coal ash waste and protect surrounding communities. Unfortunately, the data doesn't paint a good picture. There have been countless examples of weak state enforcement, large-scale releases of toxic sludge, and public health harms. According to industry's own data, over 90% of coal plants have reported groundwater contamination from their coal ash storage sites, and we still see coal ash stored in unlined pits that leach into groundwater or that gets blown into neighboring communities. To protect the health and safety of those living near coal ash sites, we need strong federal standards for the disposal and management of this toxic waste and strong enforcement of those standards at the state and federal level. But EPA's budget proposal and staffing cuts make it clear that federal enforcement is not a priority. The Trump administration is hurting EPA's ability to ensure coal ash disposal and pollution do not put Americans' health at risk. At a time when the administration should be ensuring states are following the law, EPA Administrator Zeldin is instead turning over responsibility of coal ash management to states. And this is an abdication of responsibility considering the well-documented pattern of states allowing this toxic pollution to continue unabated. The Republican majority is also likely to discuss the beneficial uses of coal ash and explore additional opportunities to divert more of this waste from ponds or landfills. And I agree that coal ash recycling helps decrease Americans' exposure to this toxic substance, but it's critical that we follow the science to ensure the uses don't cause further harm and contamination. While using encapsulated coal ash in construction materials can be a good recycling method for this waste, using unencapsulated coal ash as ground fill is not. And while pilot projects extracting critical minerals from coal ash are promising, they should not be touted as a reason to prop up uneconomic outdated and high polluting coal ash plants. Now I heard the chairman of the full committee talk about Biden and the war on coal. Look, I don't think there's anyone who wants a war on coal. I think the problem is that if there's anything, the war has been against the impact of coal harming people. There's nothing wrong with using a fossil fuel, in this case coal or any, for energy purposes, but we can't have it cause harm to our health and safety, not only to the people who live there, downwind, whatever, but in this case, You know, clear contamination from coal ash. So as we discuss this issue, let's not forget the broader legacy of coal and what any possible resurgence would mean for communities across the country. We're not saying there shouldn't be a resurgence, but there can't be a resurgence of the harm. We'd see an increase in black lung disease in young people. more air pollution related deaths, and increased cancer rates from exposure to coal ash fill. We can't afford to repeat the mistakes of the past. That's all we're saying. You find beneficial uses, fine, but not things that are going to harm people in hopes of a different outcome. You're not going to have a different outcome. We know what the results are from some of this damage. I look forward to hearing from our witnesses and I yield back the balance of my time, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 2587.137,
+   "end": 2651.107,
+   "text": "The gentleman yields back. We now conclude with member opening statements. The chair would like to remind members that pursuant to committee rules, all members' opening statements will be made a part of the record. I want to thank our witnesses for being here today and taking the time to testify before the subcommittee, although it is not the practice of this subcommittee to swear in witnesses. I would remind our witnesses that knowingly and willfully, making materially false statements to the legislative branches against the law under Title 18, Section 1001 of the United States Code, you will have an opportunity to give an opening statement followed by questions from members. Today our witnesses are Mrs. Michelle Frearch, executive director of regulatory affairs and corporate services at arizona gnt cooperative mr dave glatt director of the at the north dakota department of environmental quality miss lisa evans senior attorney at earth justice welcome and mr tom adams executive director at the american coal ash association we appreciate all of you being here today and i now recognize mrs free arch for five minutes to give an opening statement"
+  },
+  {
+   "speaker": "MS. FREARK",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 2654.022,
+   "end": 2927.683,
+   "text": "Chairman Griffith, Ranking Member Tonko, and members of the subcommittee, thank you for the opportunity to testify before you today. My name is Michelle Friark, and I serve as the Executive Director of Regulatory Affairs and Corporate Services at Arizona Electric Power Cooperative. APCO is a member-owned, not-for-profit generation and transmission cooperative based in Benson, Arizona. APCO's purpose is to generate electricity and transmit it to distribution cooperatives that deliver power to end-use consumers in Arizona, Nevada, New Mexico, and California. APCO's service area includes cost-sensitive rural and disadvantaged communities, and we are committed to balancing our environmental stewardship with the cooperative's mission to provide safe, reliable, and competitively priced power to its members. Reliable and affordable electricity is essential to America's economic growth, and as our nation increasingly relies on electricity to power our economy, Keeping the lights on has never been more important or more challenging. Over the next five years, the North American Electric Reliability Corporation forecasts that all parts of several states are at high risk of rolling blackouts during normal peak conditions. This problem is compounded by the rapid growth of data centers in rural areas. Some forecasts project data centers will consume 9% of all U.S. electric generation by 2030. In APCO service territory alone, there are currently over 3 gigawatts of capacity demand for development. APCO is presently constructing new natural gas units and solar plus battery energy storage systems to expand and diversify our generation portfolio. Renewable energy sources like solar and batteries can play a strategic role in the western energy grid, but reliable and dispatchable generation sources, including coal and natural gas, are necessary to carry out our mission of providing safe, reliable, competitively-priced powered electric co-ops in the southwest. Because electric co-ops are owned and governed by the consumer members we serve, we have a vested interest in protecting and maintaining the environment within our communities. Just as all generation sources have some form of waste, coal ash, also referred to as coal combustion residuals or CCR, is a byproduct of coal-fired electric generation. APCO has a robust CCR compliance program to comply with all operational monitoring, reporting, and recordkeeping requirements of federal CCR regulation and has worked closely with the EPA to comply with such regulations. APCO's current and past CCR disposal activities are also robustly regulated under Arizona's aquifer protection program administered by the Arizona Department of Environmental Quality which requires frequent groundwater monitoring and CCR unit maintenance and inspections to reduce the potential discharge of pollutants to the greatest degree achievable. Additionally, APCO currently exceeds federal CCR regulation beneficial use provisions by selling 90% plus of our fly ash to a third party owned by the Salt River Pima-Maricopa Indian Community for alternative uses, reducing the amount of CCR that is disposed in our impoundments. Federal action and inaction regulating coal combustion residuals has resulted in unworkable and unreasonable regulatory requirements for the power sector, making it more difficult for electric co-ops to serve their consumer members and your constituents. The EPA's legacy rule finalized last year established regulatory requirements for two new classes of CCR units. but fails to consider the diverse characteristics, sizes, and relative risks of sites. Instead, its one-size-fits-all approach will result in massive costs to the utility industry that will ultimately be borne by rural end consumers and which will exacerbate challenges to the reliable delivery of electricity. Furthermore, federal CCR regulations are currently self-implementing, which means that utilities are unable to work with state or federal regulators to tailor regulatory requirements to site-specific conditions through permit programs unlike with other federal environmental programs. This is despite the fact that our state has effectively regulated CCR for decades. Without a federal permitting in place, enforcement is presently serving as an ill-fitting substitute in exposing power companies to a great deal of uncertainty. We commend the EPA's decision to reconsider the harmful legacy rule, but urge EPA to delay upcoming deadlines while they determine what to do with the requirements. We also urge the Administration and Congress to support site-specific, risk-based federal and state CCR programs as mandated by the Wind Act of 2016 to support our country's rapidly growing energy demands while maintaining important environmental protections. Thank you for the opportunity to testify on this important issue. I look forward to answering any questions."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 2928.704,
+   "end": 2931.186,
+   "text": "Thank you. Mr. Glatt, you are now recognized."
+  },
+  {
+   "speaker": "MR. GLATT",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2932.668,
+   "end": 3255.224,
+   "text": "Morning, Chairman Griffith and members of the subcommittee on environment. My name is Dave Glott. I'm director of the North Dakota Department of Environmental Quality and have been with the department for just over 42 years. Thank you for the opportunity to testify today on this important issue. What I'd like to do today is testify, my testimony will highlight North Dakota's experience with the regulation of beneficial use of coal ash and the federal coal combustion residuals program review process. In addition, I will touch on the more recent interest in rare earth mineral extraction from coal deposits and coal ash. North Dakota is known for its agriculture and energy dominance. It is home to abundant natural resources of lignite coal deposits and significant oil and gas reserves. Since the 1980s, North Dakota has regulated coal ash at several mine mouth electric generation facilities, ensuring the protection of public and environmental health through comprehensive rules, which identify appropriate landfill locations through a multi-interstate agency review process, require groundwater monitoring and routine reporting, restrict permit lengths to a maximum of 10 years, require 30-year post-closure monitoring and financial assurance, require landfill cells to be engineered to ensure slope stability, liner suitability, and cap integrity, require public review and participation in the permit process. The state rules have, for over four decades, proven to be effective in the protection of the environment and public health. With the proven success of North Dakota's CCR program, there was the belief that seeking federal program approval would have its challenges, but overall would be a straightforward process. Unfortunately, our assessment could not have been more wrong as the state has spent over five years seeking federal primacy approval with the process ongoing. Since the state initiated its quest for CCR federal program approval pre-2020, there have been over three different draft submittals, a change in North Dakota law in reference to a groundwater definition, and several rounds of last final comments with no defined outcome. The federal review and approval process can be characterized as frustrating, unnecessarily long, time-consuming, and at times not rooted in sound science and the law. Federal comments relating to program implementation were provided without visiting the North Dakota facilities, resulting in some comments being seen as inappropriate based on existing site conditions, such as recommending placing monitoring wells that would have been in the middle of a haul road on severe side slopes or that would have pierced the landfill liner. We believe site-specific knowledge of local climate, geology, facility design and operations is critical in the proper regulation of facilities. To improve the review and approval process and incentivize states to seek federal program approval, we suggest the following. Visit the state seeking federal program approval to get an understanding of the regulatory and physical state specific conditions. Respect and acknowledge state expertise. Comply with law and rigid timelines. Avoid agenda-driven processes by following applicable science and the law. Have clearly defined outcomes and goals. Acknowledge state sovereignty. Pursue a doctrine of cooperative federalism. In addition to the North Dakota history of the regulation of handling storage and disposal of coal ash, we regulate the beneficial use of certain coal ash materials. We believe coal ash can exhibit certain beneficial use characteristics and is not appropriate to regulate as a hazardous waste. State law outlines the legislative intent that coal combustion residuals can be beneficially used in concrete, construction applications, and other innovative uses. To ensure coal ash is beneficially used and does not impart undue public or environmental risk, we require periodic laboratory testing of all coal ashes relating to leachability of trace metals and other physical characteristics, including radioactive characteristics. Product testing and approval are required before a beneficial use application and required not less than every five years or sooner if feed source or EGU environmental controls change. Fly ash, it can be used for a lot of, ash can be used for a lot of beneficial uses, which you described today, such as concrete admixture, we use it for abandoned mines, and some of the ash has actually been used for sand traps at golf courses. In the United States, there is a growing concern regarding our dependence on imported rare earth minerals, especially those from our foreign adversaries. These rare earth minerals are critical to modern technology. They are needed for technological advancements, manufacturing, and most importantly, national defense and security. North Dakota is ready to step up to meet this growing demand. We are exploring the potential of coal and coal ash products. In our most recent legislative session, we passed a bill that would allow coal companies to further explore mining these rare earth minerals in the United States. In our state, we have a fantastic team of researchers from state agencies to our universities and the Energy and Environmental Research Center at the University of North Dakota in Grand Forks, looking at the potential of North Dakota lignite to supply marketable quantities of 14 rare earth and other critical minerals. We know rare earth elements are found in CCR and coal seam."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3255.304,
+   "end": 3257.684,
+   "text": "Mr. Ladd, if you could if you could conclude your comments."
+  },
+  {
+   "speaker": "MR. GLATT",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3258.124,
+   "end": 3271.707,
+   "text": "Yep, one sentence. Thank you. We have potential to redefine traditional uses of coal towards meeting the U.S. demand for these elements and we are in the process of researching and improving our recovery potential. Thank you."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3272.327,
+   "end": 3275.148,
+   "text": "And Ms. Evans, you are now recognized for your five minute opening statement."
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3276.568,
+   "end": 3598.442,
+   "text": "Chairman and members of the subcommittee, thank you for this opportunity to address the threats from coal ash to health, environment, and the economy. I am Lisa Evans, Senior Counsel for Earth Justice, the nation's largest nonprofit environmental law firm. I worked previously as an Assistant Regional Counsel for U.S. EPA enforcing hazardous waste laws. My fellow panelists would have you ignore the hazardous constituents in coal ash. They don't want to talk about the hundreds of leaking toxic dumps created by the coal power industry. But ignoring this is to allow the utility industry to continue to pollute our water. As ranking members Tonko and Palone mentioned but it bears repeating, 91% of U.S. coal plants are today contaminating groundwater with hazardous pollutants above federal safe standards. This is based on industry data from nearly 300 coal plants in 43 states. Coal ash contains hazardous substances including arsenic, chromium, cobalt, lead, lithium, radium and more. These cause a long list of serious health problems many types of cancer, heart and thyroid disease, respiratory problems, damage to the brain and reproductive organs. Colash can harm every major organ in the human body. Colash is also one of the largest sources of industrial toxic waste. U.S. coal plants produce nearly 70 million tons each year, enough to fill train cars stretching round trip from Washington, D.C. to Los Angeles. We can't recycle our way out of the toxic mess created by the coal industry. While we support the reuse of ash into products like concrete and wallboard, where the waste is encapsulated and unable to leach toxic chemicals, these products use less than 40% of the coal ash generated each year. Reuse can't solve the problems posed by the millions of tons of toxic waste sitting currently in leaking ash dumps. The American Colash Association claims that colash is just like dirt, but I don't want this arsenic-laden radioactive dirt anywhere near my children or grandchildren, and I don't think you do either. The utility and colash recycling industries don't want DPA rules to address practices given the misleading label of quote beneficial use. But what is beneficial use? It's not what's happening in Michigan City, Indiana, where NIPSCO dumped two million tons of coal ash directly into Lake Michigan to make more land for its power plant. The people of Michigan City do not benefit from the toxic mess held back by aging steel piles. The structural fill is leaking toxic chemicals into their drinking water source and following a stream where locals fish. Benefits of use also did not occur in Morrisville, North Carolina, where a million tons of arsenic-laden radioactive coal ash from Duke Energy was used as a substitute for soil at the high school, homes, a public park, a daycare center, and roads. Ask the Mooresville teenager whose friends have died of thyroid cancer. The only people who benefit from so-called beneficial use of coal ash when it's used as a replacement for dirt is the industry who profits on the backs of the communities left with the toxic mess that has been moved from power plants into people's backyards. Americans near the almost 1,000 regulated coal ash dumps and countless more places where toxic ash was used as soil need your help to ensure that there are strong laws to stop coal plants from polluting our water. But the utility industry is pushing back to weakened current laws. They told EPA to back off enforcement. In response, the Trump administration promptly abandoned EPA's National Enforcement Initiative, which made coal ash a priority. Trump's reckless U-turn gives industry a free pass to continue to violate essential safeguards. The coal industry is demanding the federal government outsource its oversight to state coal ash permit programs. In response, the Trump administration is speeding the approval process in coal-friendly states where coal ash programs are less protective than the federal rule. Once these programs are approved and lax permits are issued, residents will suffer. The coal industry is calling on EPA also to delay for an indefinite time the cleanup of hundreds of coal ash dumps newly regulated in 2024. Lastly, the coal industry wants EPA to ignore science because they don't like what it says about coal ash. Recently, EPA found that coal ash was much more dangerous than previously thought because of elevated arsenic and radioactivity. Coal ash pollution is a problem that recycling cannot solve. The solution requires federal and state regulators and members of Congress to place public health above polluters' pocketbooks. Thank you."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3599.682,
+   "end": 3603.485,
+   "text": "The gentlelady yields back. Now I recognize Mr. Adams for his five-minute opening statement."
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 3605.586,
+   "end": 3901.054,
+   "text": "Chairman Griffith, ranking member Tom Cohen, members of the subcommittee, we'd like to thank you for organizing a hearing to focus on beneficial use of coal ash. This is a topic that is often overlooked in the heated debates over coal-fueled electricity and coal ash disposal regulations. My name is Thomas Adams. I am Executive Director of the American Coal Ash Association. Our mission is to encourage the beneficial use of coal ash in ways that are environmentally responsible, technically appropriate, and promoting more sustainable activities in construction and other uses. Coal ash beneficial use already constitutes one of America's greatest recycling success stories. Over the past several decades, hundreds of millions of tons of coal ash have been used to construct resilient infrastructure and manufacture more sustainable building materials. In doing so, our nation has conserved natural resources, reduced energy and water consumption, and significantly reduced greenhouse gas emissions from production of materials coal ash replaces when used in concrete. My written testimony contains details about coal ash beneficial use trends and steps that can be taken to become even more effective in utilizing this important resource. But please permit me to highlight a few key points. First of all, utilizing materials that otherwise go to waste is not a new concept. Solid waste regulation is under the Resource Conservation and Recovery Act. Let me repeat that. Resource Conservation and Recovery Act. Beneficial use of materials like coal ash is not an afterthought. It was one of the central goals established when it enacted our nation's guide for environmental regulations when Congress acted on this in the mid-'70s. Second, the reasons for using coal ash go beyond the apparent environmental benefits of building fewer landfills, conserving natural resources, and reducing greenhouse gas emissions by millions of tons per year. Improved product performance was the driving factor behind the development of an industry that today beneficially uses nearly 70 percent of the nation's new ash production and has begun harvesting millions of tons of previously disposed ash for the same purposes. It is a fact that concrete made with coal ash is stronger and more durable than concrete made with cement alone, all while significantly reducing concrete's carbon footprint. Harvesting previously disposed coal ash is a rapidly growing activity, accounting for approximately 4 million tons of utilization in 2023, with numerous additional harvesting projects coming online since that time and more coming in the next two years. With more than 2 billion tons of previously disposed ash in the United States, this represents an abundant and secure domestic resource. Those who would argue against harvesting coal ash are four continuing to rely on imported cementitious materials and exporting the environmental impacts of those manufacturing those materials when imported. This is probably a good place to emphasize an important point. Coal ash is not toxic. Coal ash contains only trace amounts of metals of potential concern. A 2012 study by the U.S. Geological Survey data concluded that metals are found in coal ash at levels similar to levels in ordinary soils and rock throughout the United States. Coal ash is no more toxic than the materials it replaces when used in manufacturing products. Furthermore, EPA itself has validated the safety of coal ash beneficial use and risk evaluations of major uses, including fly ash used in concrete and synthetic gypsum used in wallboard, as well as synthetic gypsum used in agriculture. ACAA has utilized EPA's risk evaluation methodology to validate the safety of ash used in controlled low-strength materials, also known as flowable fill. Finally, the potential opportunity to simultaneously extract rare earth elements from coal ash resource provides additional incentive for regulators and other policymakers to return to the resource conservation and recovery mindset that was present at the outset of the Nation's solid waste regulatory structure. Careful development of these extraction technologies could reduce America's dependence on foreign supply of critical materials while maintaining the ability to use the bulk of the resource for traditional beneficial uses like cement and concrete. ACAA encourages policymakers at all levels to identify and remove regulatory barriers and to take a more active role in encouraging coal ash beneficial use. For those who are concerned about issues related to coal ash disposal, may I offer one suggestion? The best solution to coal ash disposal problems is to quit throwing it away. Thank you."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3901.074,
+   "end": 3923.231,
+   "text": "The gentleman yields back. I thank you all for your testimony. We will now move into the question and answer portion of the hearing, and I will begin the questioning and recognize myself for five minutes. Mr. Adams, we heard the comments both from the diocese and from other witnesses that coal ash has radioactive elements in it. Is that predominantly radon?"
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 3924.191,
+   "end": 3938.503,
+   "text": "Radon is present, as are a number of other things, and radon testing is required across this country. In some places you cannot get a residential mortgage without doing radon testing prior to executing the mortgage. So this is a material that's known and it's being addressed."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3938.663,
+   "end": 4000.284,
+   "text": "I was going to say it apparently is in a significant portion of my district in the clays. and other rock material and so when I bought my house the testing was done and we had to have a radon mitigation uh... unit put into the house it's fairly simple but we had to have it put in it wasn't very expensive but still uh... and we have nothing we're not anywhere near coal ash uh... uh... pond or a coal generating facility but there was the radon alright let me get to the questions I originally had as you know Mr. Adams congress reinforced The coal ash solid waste determination in 2016 by mending the Resource Conservation and Recovery Act or RCRA to have states and utilities look at contamination risk and make sure coal ash ponds are structurally safe. I do agree we need to make sure that coal ash ponds don't fail. Could you explain how the EPA's coal combustion residual rule under the Biden administration didn't take into account the advantages of beneficial use and restricted what types of CCR, coal combustion residual sites, are considered harvestable?"
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 4000.844,
+   "end": 4053.015,
+   "text": "Yes, when the rules were put together, we raised the issue of harvesting as an opportunity to take the materials out of disposal units, landfills and ponds, and put them into beneficial use. At that point in time, the rule was at review at Office of Management and Budget, and they basically listened to us and said, we don't have time to really investigate this in this rulemaking for this particular rule. So we raised the issue of harvesting way back when, when the rule was being put together, and it was ignored. Today, we're getting that industry off the ground. And it's proving to be very successful and increasing. And it is removing ash from storage units in several places around the country already this coming year, about 5 million tons, which will grow in the next coming years as well."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 4053.719,
+   "end": 4078.557,
+   "text": "I appreciate that. Ms. Frearch, last year the Biden EPA issued the legacy coal combustion residual rule that was not based site-specific risk. If some of those coal ash sites don't pose a significant risk, shouldn't they be evaluated on a risk-based standard under the Resource Conservation and Recovery Act, or RCRA, to understand if the costs are being spent to actually address contamination or potential contamination?"
+  },
+  {
+   "speaker": "MS. FREARK",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4079.987,
+   "end": 4125.724,
+   "text": "Thank you for the question. Yes, we agree that without having the risk-based site-specific conditions, it was a one-size-fits-all approach. So the sweeping part of the legacy rule was all the new classes of existing impoundments at inactive or active sites just kind of got swept into one class and not evaluated on a site-specific basis. Whereas APCO has closed in place impoundments that were closed under a state permitted program with post-closure monitoring that would be considered a CCR management unit today under the legacy rule. So why would you want to reopen something that's already been closed when it met standards for the states?"
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 4127.021,
+   "end": 4148.524,
+   "text": "I appreciate that. Mr. Glatt, can you explain to me why was coal ash restricted for some other uses in the 2024 rule when in 2015 regulation, EPA specifically mentions how coal ash has beneficial uses and is not, let me repeat, not classified as hazardous waste?"
+  },
+  {
+   "speaker": "MR. GLATT",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 4150.726,
+   "end": 4179.129,
+   "text": "Mr. Chairman, I struggle with that a lot, is that sometimes I wonder where the science is in all of this as we move forward. And at times I felt those decisions were arbitrary, not really looking at the science behind really what the risks were associated with coal ash. And so I can't tell you why they went that direction other than I do think they ignored some of the science and actual work that was being done in the states on this issue."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 4179.697,
+   "end": 4187.468,
+   "text": "Now, can you explain how each site is different and how you'd expect to evaluate a coal ash site? And I assume you do that in your state."
+  },
+  {
+   "speaker": "MR. GLATT",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 4188.265,
+   "end": 4213.182,
+   "text": "Mr. Chairman, yes we do. You have to look at everything site-specific. North Dakota geology is different from the east part of the state to the west part of the state. North Dakota geology is different than West Virginia geology. And so you have to look at site-specific conditions and really what the risk is. And then based on that, then you come up with a plan that's protective of the environment and public health. The states need that flexibility."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 4215.196,
+   "end": 4221.06,
+   "text": "I appreciate it. I now yield back my time being up, and I recognize the ranking member, Mr. Tonko, for his five minutes of questions."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4221.241,
+   "end": 4234.27,
+   "text": "Thank you, Mr. Chair. Ms. Evans, let's start with a few basic questions about why coal ash was regulated in the first place. Can you explain how coal ash may pose a threat to our health and our environment if it contaminates groundwater?"
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 4246.591,
+   "end": 4256.255,
+   "text": "And the reason we need the mic on is the folks watching on C-SPAN later tonight or tomorrow, next week, can't hear you if you don't talk into the mic."
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 4256.275,
+   "end": 4267.14,
+   "text": "My button does not seem to work very well. So I believe the question was, is the button red?"
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 4271.142,
+   "end": 4280.469,
+   "text": "None of them are lighting. We'll be up in our time. We reset your time, if you would please go forward."
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 4280.489,
+   "end": 4285.473,
+   "text": "Could we have the question again, please?"
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4285.513,
+   "end": 4291.978,
+   "text": "Sure. Can you explain how coal ash may pose a threat to our health and our environment if it contaminates groundwater?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 4303.29,
+   "end": 4389.287,
+   "text": "The threat to groundwater and to surface water and to air and soil through mismanagement of the disposal of coal ash is rampant throughout the United States. One of the biggest problems is that the states have not regulated coal ash during the start of the burning of coal. So we've been burning coal in the United States at coal-fired power plants since the early 1900s. uh... for the entirety of the time until two thousand fifteen when the federal government stepped in there was just a patchwork of mostly very poor state regulations and in fact in some states there is no regulations at all so what you had was the dumping of this toxic material into unlined pits, whether wet or dry, throughout the U.S., creating this huge legacy of pollution. And the reason why coal ash is so dangerous is that coal naturally contains hazardous pollutants, and when you burn it, those pollutants are concentrated in the coal ash. And not only are they concentrated, but they're in a form that when water hits it, it weaponizes those constituents. So those hazardous constituents flow into water, and when you have a unlined dump, you have rain coming in, you have groundwater coming in from the bottom and the sides, you have the hazardous contamination coming out."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4389.587,
+   "end": 4414.973,
+   "text": "Thank you. Well, it seems that lining ponds where coal ash is stored and requiring monitoring of nearby groundwater is a pretty common sense approach to protect water quality. If there was already a 20---- If there was already a 2015 coal ash rule that did this, can you give us a sense of why the Biden administration felt it was necessary to finalize another coal ash rule in 2024?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 4417.0,
+   "end": 4511.35,
+   "text": "Sure. Well, this answer has two parts. First, the 2015 rule entirely left out what we call legacy ponds, which are the older coal ash ponds at facilities that no longer generated electricity after October of 2015, the effective date of the 2015 rule. Those ponds, which are about 200 throughout the United States, fell out of that regulation. We sued EPA because that made no sense and left a huge universe of potentially polluting dump sites. The DC Court of Appeals agreed with us and required EPA to regulate those legacy ponds. So that's part of the 2024 rule. Those 200-some ponds will now be regulated, or are now regulated. The second part of the 2024 rule is all of the old dry disposal areas at the power plant sites. Those were also not covered under the 2015 rule if they didn't receive waste after the effective date. But industry data showed that those units are polluting as well. So we sued to get those included so that corrective action cleanup could be site wide. not at individual units. The way the 2015 rule worked is it would be as if the LA firemen addressed one house, doused that, and left the other ones burning. You have to address the entire site to make sure that the groundwater is remediated."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4511.47,
+   "end": 4539.873,
+   "text": "Thank you. And I mentioned earlier that I'm very concerned by the President's budget request, which includes major cuts to grant programs that states rely upon. If enacted, it would fundamentally change cooperative federalism as we know it, all while we see a much more lax approach to enforcement at the federal level. I would like to insert, Mr. Chair, into the record testimony from the Environmental Council of States to the House Committee on Appropriations from earlier this year."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 4540.59,
+   "end": 4541.37,
+   "text": "Without objection?"
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4541.691,
+   "end": 4570.507,
+   "text": "Thank you. ECOS testified, and I quote, states carry out more than 90% of the nation's federal environmental laws. Dramatic cuts to EPA that are passed along to states will incapacitate state environmental programs while creating massive uncertainty for state legislatures and businesses. So I'd also like to insert into the record, Mr. Chair, an article from the Inside EPA titled North Dakota DEQ chief eager to work with EPA amid budget cut worries."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 4570.965,
+   "end": 4571.706,
+   "text": "Without objection."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4572.407,
+   "end": 4587.127,
+   "text": "Thank you. Mr. Glatt, is it safe to say you agree with the previous quote from ECOS that if the proposed EPA budget cuts go into effect, it will impact your state's ability to properly administer environmental programs like the CCR permit program?"
+  },
+  {
+   "speaker": "MR. GLATT",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 4589.674,
+   "end": 4601.462,
+   "text": "Mr. Vice Chair, it has the potential to do that. I guess we're going to have to see what the cuts are, the magnitude and where they're at. But I will tell you that the state will step up and take care of the problem if EPA does not fund us."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4601.982,
+   "end": 4613.249,
+   "text": "Yeah. I noted in that article that you were quoted as saying the budget cuts, I quote, will have a very negative impact on the states. And with that, I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 4613.79,
+   "end": 4621.965,
+   "text": "The gentleman yields. The Chair now recognizes the Chair of the full committee, Representative Guthrie, for five minutes of questioning."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4622.185,
+   "end": 4643.015,
+   "text": "Thank you very much. I appreciate it. Mr. Freart, based on your experience, does the 2024 Legacy Collast Rule require the closure of coalesce sites even if they are not causing harm to human health and the environment? And can you share your views on how much it will cost to comply with this rule and what it would mean for your co-op members?"
+  },
+  {
+   "speaker": "MS. FREARK",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4645.636,
+   "end": 4747.152,
+   "text": "Congressman, thank you for the question. I can speak from my perspective at Arizona Electric Power Cooperative. The 2024 legacy rule would require us to identify through a facility evaluation procedure if we have any of those new classes of legacy facilities at our site or, like I mentioned before, our closed in-place facilities that were closed historically under a state program. We would not have to reclose them as long as they met the current EPA standards, but we would have to include those as our existing facilities, our compliance for groundwater monitoring, which we do under the state program, so it would have to be rolled up into our existing CCR compliance program and not under the state program. As far as cost, I can tell you just working through over the last several months on, the legacy rule requires these steps of analysis to get through, and we are spending a substantial amount of resources to complete those deadlines because those deadlines still exist today without the repeal going through. And so, as we work through expending our funds to complete those mechanisms of requirements, we are unable to put those dollars towards other infrastructure that would be more necessary. So, we're reviewing ponds that do not have an impact to the environment, have been monitored since they've been closed since 2005. under a state program for just essentially checking a box under the federal CCR rule that is duplicative of what we've been doing."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4747.833,
+   "end": 4769.037,
+   "text": "So you're required to do something that's going to cost you money that's not going to have any benefit to the health and human health. So could you, so EPA is reviewing 224 Legacy Standard. What recommendations do you have for EPA in considering the cost and benefits? of any amendments they may propose? What do you think they should look at as they consider?"
+  },
+  {
+   "speaker": "MS. FREARK",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4772.729,
+   "end": 4821.513,
+   "text": "Given I've been on the practitioner side doing boots on the ground work at our cold combustion residual surface impoundments for nearly 21 years, I think going back to those site-specific risk-based programs, identify those, identify the uniqueness of all these sites. They're very different, as Mr. Glant has identified. continue to be able to approve the funds for the development of those programs for EPA, remind EPA that they need to implement the WIN Act of 2016, and delaying these compliance deadlines for the legacy rule need to be considered just so that we're not doing unnecessary work right now, that if it goes away, we've expended all these resources for no reason."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4821.613,
+   "end": 4831.27,
+   "text": "All right, thank you. So Mr. Glatt, you mentioned EPA has never visited the state throughout the approval process. Did EPA adequately consider state experience regulating call ash when reviewing your application?"
+  },
+  {
+   "speaker": "MR. GLATT",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 4832.512,
+   "end": 4859.583,
+   "text": "uh... represents not in our experience it was pretty much a top-down do as we say uh... it became very clear they were uh... book smart practical down uh... in my terminology is that you really need to get out to the site and take a look at what the totality of the site is uh... geology wise monitoring and to really get a feel before you can start commenting but they had no lack of comments without coming up to the site"
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4860.0,
+   "end": 4886.247,
+   "text": "Thank you, and so Mr. Adams, my great friend sitting to my immediate left, my good friend from Alabama, talks about critical, where are the minerals, critical minerals. My, all the time, and appropriately so because it is a dire national security issue we have to focus on, can you share your views on what the sort of coal ash is to sort the rare earth elements and what are the barriers that you have, regulatory barriers for recovering those?"
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 4886.908,
+   "end": 4932.367,
+   "text": "Well, right now the biggest challenge is to develop extraction technology that is going to be appropriate for the material that's left behind, if you will, if we extract the rare earth elements and we create a waste product that is truly hazardous, then we haven't done ourselves much good, really. We've solved one problem partially and created another one that's much bigger. So the technology research is really what's being focused on right now is finding a way to extract these materials. without causing harm to the residual material. So that's where the market is right now. And there's a lot of work going on. I can say that. A lot of ideas out there, but nobody's really pinned it down as yet."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4932.667,
+   "end": 4934.568,
+   "text": "Thank you. My time has expired. Now, you're back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 4936.808,
+   "end": 4943.63,
+   "text": "The gentleman yields back. The chair now recognizes the ranking member of the full committee, Representative Palone, for five minutes of questioning."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 4944.271,
+   "end": 4991.576,
+   "text": "Thank you, Mr. Chairman. I wanted to focus on the track record of coal ash management over the past few years and how we should approach this waste product given its toxic nature and risk it poses for public health and safety. When Congress passed the WIN Act, we gave states the ability to create their own coal ash permit programs subject to EPA approval. And the law was structured this way to address one of the primary concerns that states could not or would not maintain the same level of protection that would otherwise be required by the federal government. So I just have a series of questions of Mrs. Evans. Since the law's enactment, your organization has expressed concerns with some of the state petitions. So first, why do you think some states are not prepared to manage coalition on their own, if you will?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 4992.356,
+   "end": 5140.587,
+   "text": "I think it's a matter of inadequate rules, perhaps inadequate approach, and inadequate resources. So first, In order for EPA to approve a state under the WIN Act, the regulations have to be at least as protective as the federal rule, and the implementation of those regulations in the state must indicate that the state is applying these rules to ensure that every coal ash dump in the state is following those rules. In multiple states, not just North Dakota, and we're preparing comments on that proposed approval, but in Alabama is a good example of a state that had exactly the same rules as the federal rules. but the way in which they applied them left dumps violating the CCR rule in very important ways, whether it was by closing coal ash ponds in groundwater so that they would leak perpetually, perhaps approving inadequate groundwater monitoring systems, and that cannot stand. Approving a state that does not ensure that each coal ash unit complies with federal rules is approving a plan, a state program that's not as protective. And once EPA approves the state program, it's very difficult to roll that back. The WIN Act says that EPA must evaluate the programs, but only once every 12 years. And so you're going to have generations of folks that are going to be dealing with permits and with oversight that simply is not adequate. We're seeing that in Georgia. So Georgia has a partial approval. They've had it for many years now. And what we're seeing in Georgia is that the state is approving permits for inadequate groundwater monitoring systems, so we won't know how much hazardous contaminants are leaving the dumps, and also the disposal of ash and groundwater at at least two facilities. So that is totally unacceptable, and we don't, Earthjustice doesn't want to see that happen in the states that are currently interested, which are coal-friendly, coal-burning, they have many coal-burning units, and we fear for the protection of residents in those states."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 5140.986,
+   "end": 5182.823,
+   "text": "Well, I think you answered my second question with what you said as well. But let me go to my last question. I mentioned in my opening statement that Administrator Zeldin has decided to turn over coalition enforcement responsibilities to the states. He also committed to quickly consider North Dakota's application for a state coalition permit program. And EPA granted North Dakota conditional approval in May, and it signaled it has posed or poised to take similar actions on other state applications. So my question, Ms. Evans, in your opinion, how could public health and safety be impacted by a shift to state enforcement of coal ash, especially for communities in the states that are seeking program approval from EPA, if you will?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 5183.003,
+   "end": 5245.197,
+   "text": "You know, one thing that can occur is that enforcement simply won't happen. The states, as you mentioned earlier, are really stretched for funding. The funds for solid waste versus funds for hazardous waste in states is minuscule. So they've got programs that may not be able to get the inspectors out to determine whether there is compliance at the facility. And if there's not compliance, you're going to have environmental damage. You're going to have contaminants leaving those those coal ash dumps, entering groundwater, entering the air, fouling rivers, it is going to happen. It's happened at almost every site that we've seen in the United States. So there's no mystery here. What is needed are federal or state programs that follow the requirements of the 2015 and 2024 rules because those rules were meant to detect the pollution, stop the pollution, and require cleanup."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 5245.921,
+   "end": 5247.982,
+   "text": "Thank you so much. Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 5248.422,
+   "end": 5254.784,
+   "text": "The gentleman yields back. I now recognize the Vice Chairman of the Subcommittee, the gentleman from Texas, Mr. Crenshaw."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 5255.324,
+   "end": 5347.1,
+   "text": "Thank you, Mr. Chairman, and thank you to our witnesses for being here. It's an important hearing. I think we all agree that we don't want our environment destroyed by coal ash or these byproducts. Obviously, some disagreement as to whether that's happening at the scale of some claim. We also have to, of course, think about grid reliability. That's a common theme on this committee. Grid reliability and people's power turning on is incredibly important. And base load power just disappearing is a pretty exceptional matter, to say the least. And it shouldn't happen without some careful thought. And I think many of these regulations are perhaps unnecessary. And also not taking into account another theme which has been talked about, which is The overlooked aspect of this, which is that these CCP byproducts are indeed strategic resources that need to be utilized. They can be utilized to reduce greenhouse gas emissions, strengthen our critical infrastructure, help keep reliable power plants online. It contains rare earth elements and critical minerals essential for defense, semiconductor production, clean energy tech. Tapping into that potential could reduce our dangerous dependence on China and strengthen America's industrial base and national security base, all while still keeping the environment clean. Mr. Adams, could you speak to that for just a minute about these byproducts and why the EPA even labels them as a product for good reason?"
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5348.061,
+   "end": 5399.85,
+   "text": "Well, certainly when you talk about a product, you're talking about something that has market value. If you talk about them merely as residual materials, it doesn't indicate anything to the marketplace if there is any economic value to them. EPA itself said that this was a number of years ago that this industry had a value of about $23 billion in direct and indirect expense, and that was over 10 years ago. That has only grown a great deal as the value of these materials has started to increase and approach the pricing that we see for commodities like Portland cement. So it has really developed into a much bigger economic factor all by itself than just a waste material that you would have if you regarded the material as just something we need to get rid of and get out of the way and get it out of our mind. It is a resource."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 5405.312,
+   "end": 5431.3,
+   "text": "claims the opposite, says that uses of coal ash such as mining projects, structural fills, agriculture applications, says they're sham, sham recycling. And when coal ash is placed on the ground, dangerous pollutants such as arsenic, boron, cobalt, lithium, mercury, radium will leak into the groundwater. You cited a number of studies about the safety of the reuse of coal ash in your written testimony, so I wanted to give you an opportunity to talk to us about that."
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5431.455,
+   "end": 5480.736,
+   "text": "Well, as I referenced there, and I'll reference again, the USGS study that is in our written testimony indicated that you'll find arsenic and all these other things that you just talked about is common background material in soil and rock around the country. It was referenced earlier, I believe by Chairman Griffith, that when you get to radon, that's in soils in his area, and there's no coal-fired power plant anywhere around. So you run into these situations where background is automatically assigned to coal ash if there happens to be a plant somewhere. And it's not in the case in many, many cases. So when we're looking at these kinds of claims, you have to look at what the background is in the area to make a legitimate, honest evaluation of whether there's any kind of problem there."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 5480.976,
+   "end": 5489.898,
+   "text": "Okay, I appreciate that. Mr. Gladwell, quickly give you a chance to just tell us some of the safe and beneficial uses that we could be looking to across industry."
+  },
+  {
+   "speaker": "MR. GLATT",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5490.583,
+   "end": 5521.891,
+   "text": "We currently, Vice Chair, we currently use it for admixture to concrete. We use it for flowable fill for abandoning mines. We use it in soil stabilization and I will say that before it gets to that point, first the coal ash has to show a beneficial characteristic. It can't be just waste disposal. It has to be a beneficial use. Then we go through testing to make sure it will not leach these products into the environment. Once it goes through all that testing and it is shown to be a beneficial use, then we approve it to move ahead with concrete and all the things I mentioned."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 5523.311,
+   "end": 5533.334,
+   "text": "Okay. I appreciate it. I yield back. The gentleman yields back. Now I recognize Mr. Ruiz for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5533.414,
+   "end": 5555.463,
+   "text": "Thank you, Mr. Chairman. It's interesting that we're having this discussion about protecting the environment, protecting health from coal ash, and yet we're also saying that there's actually no harm to the public's health because the materials exist in the surrounding environment."
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 5556.722,
+   "end": 5691.692,
+   "text": "then uh... you know it it's sort of speaking from two sides of the mouth but uh... miss evans what is the public health effect of coal ash well I would first like to say that I vehemently disagree and I said this in my testimony that coal ash is similar to dirt uh... the I think the statistics that Mr. Adams has provided are extremely misleading and I'd like to provide some supplementary information to indicate, to illustrate this. I have worked at numerous coal ash waste sites, some of which are Superfund sites, where the data shows that coal ash contains magnitudes more hazardous contaminants than is found in the surrounding soil. So you take the town of Pine Superfund site, uh... where you have on playgrounds i believe the arsenic uh... approached that same six hundred parts per million uh... i know they had eight hundred eighty eight parts per million uh... in other areas and playground at six hundred parts from the and that is nowhere near average arsenic content of soil which should be around between six and ten. So we don't have a substance that's like dirt. All coal ashes are different and not all coal ashes are going to be extremely high in arsenic and radioactivity. But EPA has found, let's take radioactivity, EPA has found that the average coal ash has radioactivity of over six picocuries per gram peak and how much radioactivity do you find in dirt? one to three so you have and then you can get much more i've seen fourteen in mooresville sitting on top of the dirt i think we had over eight eight to nine picocuries per gram. So this is not average dirt. That's already almost three times the radioactivity that you find in dirt. So I think we have a real problem here with the understanding of what is the threat from coal ash."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5691.992,
+   "end": 5693.533,
+   "text": "And so what are the health impacts?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 5694.873,
+   "end": 5723.818,
+   "text": "So the health impacts, I mean, they're myriad. And one problem with colash is that it has so many toxic elements. And these toxic elements can work together. The cumulative effect can be more than a single contaminant. So for instance, arsenic causes cancer. Radium causes cancer. And about seven other colash contaminants cause cancer. You have them all together. That is a cancer-causing material."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5723.958,
+   "end": 5726.401,
+   "text": "What are the effects on pregnant women and children?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 5727.084,
+   "end": 5749.199,
+   "text": "So if you mention children and pregnant women, the ingestion of toxic chemicals is much more harmful to a fetus than it would be to an adult. A child playing in contaminated dirt is going to be more sensitive to the radioactivity or the arsenic or other contaminants. So surely you've got more vulnerable populations."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5749.239,
+   "end": 5805.321,
+   "text": "More risk for stillbirths, spontaneous abortions, malformations. in children with chronic consumption of lead and arsenic could lead to cerebral damage, developmental delays, not doing well in school, not really growing at the pace that they can. So I'm not sure who here would want to have coal ash. Show me, anybody raise your hands if you'd like to live next to a coal ash dump. I don't think anybody would like to live next to a coal ash dump. And the ash, the fine particle too are so small that if the wind blows it, right, you breathe it, it goes straight into your lungs. What do you propose that we do with this coal ash, Ms. Evans?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 5806.021,
+   "end": 5845.853,
+   "text": "Well, the answer is Part that can be recycled into encapsulated products should be put into encapsulated products that do not leach. But there's a big difference between putting kolash in a product, encapsulating it, then using it as a unencapsulated material, such as a structural fill, mine fill, I would posit that using it in the sand trap would cause potential harm to inhalation of particulates, whether it's just simply particulate matter, 2.5, or the other hazardous contaminants of coal ash."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 5845.994,
+   "end": 5856.236,
+   "text": "Thank you. I yield back. I would point out to the gentleman that lithium is one of the contaminants listed in Ms. Evans' chart and we certainly wouldn't want to encapsulate the Salton Sea."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5856.296,
+   "end": 5882.727,
+   "text": "I now recognize Mr. Lavin. Yes, I'll Lavin. This is what's very important to understand is that the lithium extracted from brine, from geothermal, is in a closed loop circuit. So lithium doesn't get exposed to the air, nor does dust. So it's encapsulated. It's a filtration system that you pull out the filter and then you keep it. So it's not exposed to the air."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 5885.132,
+   "end": 5889.794,
+   "text": "I appreciate that, it's encapsulated, and I now recognize Mr. Ladd of Ohio for his five minutes of questions."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_23",
+   "confidence": "medium",
+   "start": 5889.914,
+   "end": 5959.455,
+   "text": "Well, thank you very much, Mr. Chairman, and thanks very much for our witnesses for being with us today. If I could start, Ms. Friark, with you for some questions. You'd mentioned about, you know, the power needs that you're looking at in the increase, because especially with the data centers coming online. And we had hearings in our energy subcommittee not too long ago where we had all the RTOs and the ISOs here in the country before us, but they said the same thing. We have to be producing more power in this country because of really the influx of all of the data centers coming online. But at the same time, we can't be taking generation offline. And it's the estimations out there is that we're talking about maybe in the future, and probably all coal, they're looking at about 115 gigawatts going offline. But at the same time, we need 150 gigawatts on top of what we're already producing. So really, if that would happen, we're really, really short. So quick question. Do you know what your energy mix is for the co-op?"
+  },
+  {
+   "speaker": "MS. FREARK",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 5963.533,
+   "end": 6026.273,
+   "text": "Congressman, we've had, so Arizona Electric Power Cooperative owns and operates only one generating facility where we have traditionally we had coal, natural gas. We've implemented very large scale solar and battery energy projects. We've converted one of the coal units to natural gas for regional haze back in 2017. And so we have one remaining coal unit at our facility. So we've been expanding and diversifying our portfolio over time, but that dispatchable resource of base load generation coal is critical, so that we can continue to serve our members with affordable, reliable power. And it ensures that we can have fuel on the ground, that's a critical component of coal unit is that we can have coal on the ground without intermittent pipeline issues, intermittent renewable resources. So coal is critical. Although we've backed down, as I've mentioned, the conversion of one unit, that one remaining coal unit is critical for our report."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_23",
+   "confidence": "medium",
+   "start": 6026.634,
+   "end": 6037.223,
+   "text": "Let me ask this then, with the new coal combustion residuals requirements, how is that going to affect your decisions in the future with that one remaining facility?"
+  },
+  {
+   "speaker": "MS. FREARK",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 6040.211,
+   "end": 6081.621,
+   "text": "So under the coal combustion residual rule, we will continue to monitor post closure. So if we had to close our remaining coal unit, we would still have 30 years of post closure monitoring closure of those facilities. So it would be beneficial to APCO and its members to continue to be able to operate that coal unit responsibly disposing of coal ash in our lined impoundments that have 30 years of operation with, you know, groundwater monitoring, and so to prematurely close those would cost in the tens of millions of dollars that would be borne by rural end-use consumers."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_23",
+   "confidence": "medium",
+   "start": 6082.262,
+   "end": 6092.148,
+   "text": "Thank you very much. Mr. Galat, do you believe the 2024 amendments strike the right balance between environmental protection and operational feasibility?"
+  },
+  {
+   "speaker": "MR. GLATT",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 6096.463,
+   "end": 6119.38,
+   "text": "Do you believe that the 2024 amendments strike the right balance between environmental protection and operational feasibility I Don't believe it does it's like it should I think there should be a little more acknowledgement of the work that's done beforehand So the risk is pretty minor. I don't think EPA has acknowledged that I"
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_23",
+   "confidence": "medium",
+   "start": 6120.477,
+   "end": 6142.144,
+   "text": "And let me follow up. I think the chairman of the full committee was getting into this. You stated that, you know, that the federal review and approval is frustrating. It's not rooted in sound science and law. Could you, in my last 50 seconds, maybe touch on that?"
+  },
+  {
+   "speaker": "MR. GLATT",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 6142.628,
+   "end": 6187.044,
+   "text": "Sure. Going through this whole process, we had indications that our program was approvable. It went beyond what EPA had required. But they said they would not approve it because they had concerns regarding implementation. We answered their questions through several different rounds regarding implementation and yet they wouldn't approve. The frustrating part was they would not give any rationale why they felt that the implementation wasn't there. We felt that we went way beyond what EPA required and showed the documentation have the science and yet there still was no approval. That's where the frustration came."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_23",
+   "confidence": "medium",
+   "start": 6188.113,
+   "end": 6191.054,
+   "text": "Well, Mr. Chairman, my time has expired and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6191.074,
+   "end": 6196.735,
+   "text": "The gentleman yields back and now I recognize the other gentleman from California, Mr. Peters, for five minutes of questioning."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6196.915,
+   "end": 6347.302,
+   "text": "Thank you very much, Mr. Chairman. A century of burning coal ash or coal across the United States has generated roughly 5 billion tons of coal ash and there's merit in examining how we can safely manage and even repurpose coal ash. Reusing coal combustion residuals or coal ash in concrete, drywall, or other applications can reduce landfill use and even lower emissions relative to conventional production methods so long as manufacturers take the proper precautions. In San Diego, we've long incentivized the use of low carbon construction materials. But as we explore the beneficial uses of coal ash, we can't use them to justify extending the life of outdated and expensive coal power generation. Coal generation has declined by over 60% since 2008, not as a result of government regulation because it's been outcompeted. Natural gas, wind, and solar are now the cheapest sources of new electricity in most regions of the country. Coal plants are aging, expensive to maintain, and increasingly reliant on subsidies or taxpayer support to stay online. All this evidence has made it clear coal has not declined based on some conspiracy or clean energy bias, but because of well-documented market factors. Additionally, arguments for using coal ash as a domestic supply of rare earth minerals are unconvincing to me. The concentration of rare earth materials in coal ash is far lower than in commercially mined deposits. Despite years of research, no commercial scale rare earth recovery operation from coal ash has proven technically or financially viable. We are nowhere near being able to use coal ash as a reliable domestic source of critical minerals and there are better options to shore up our supply chain. Investing in coal ash as a rare earth source is a distraction from cleaner, more financially viable solutions and an attempt to artificially bolster the industry. While recycling and reuse is an important solution for existing waste stockpiles, We should not reverse engineer the need to burn more coal. The goal should be to manage legacy waste responsibly, not to prop up an unviable energy source. We need to build our energy policy around an all-of-above approach, an all-of-above approach that deals in reality, one that provides the security and reliability we so desperately need to meet rising energy demand. Ms. Evans, to be clear, do any of the beneficial uses of coal ash require that we continue burning coal or can they be supplied entirely from existing waste stockpiles?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 6348.423,
+   "end": 6365.775,
+   "text": "They can be supplied from existing waste. waste deposits. There is so much waste. Mr. Adams said 2 billion. I have heard the estimate 3 billion. There is an abundance of coal ash that could be used, and it would never be necessary to burn coal for those products."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6366.195,
+   "end": 6374.619,
+   "text": "And you agree that coal generation has declined primarily due to market competition from cheaper and cleaner energy like wind, solar, natural gas, rather than because of regulations?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 6375.38,
+   "end": 6377.221,
+   "text": "Absolutely. And that is what the experts say."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6378.304,
+   "end": 6382.267,
+   "text": "Is there any long-term scenario in which coal becomes a competitive critical energy source again?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 6382.287,
+   "end": 6402.861,
+   "text": "Ms. DeParle. I don't see it. I mean, I see that the price of wind and solar is dropping. It has shown itself to be more reliable. The battery storage will be a faster solution than the building of new power plants. And I don't see where coal fits into that scenario."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6403.101,
+   "end": 6403.802,
+   "text": "Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6406.878,
+   "end": 6415.762,
+   "text": "The gentleman yields back and now recognizes the gentleman from Pennsylvania, Mr.-- not here. Oh, there he is. I missed him. I thought you'd be on the top row, Mr. Joyce. Mr. Joyce of Pennsylvania."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6416.242,
+   "end": 6502.423,
+   "text": "Thank you, Chairman Griffith and Ranking Member Tonka, and thank you for our witnesses for appearing here today. For years, from Pennsylvania, I recognized that coal-fired power generation facilities have worked in Pennsylvania and throughout the entire United States, and they have worked to properly manage coal combustion residuals, or coal ash. This has long been done either through disposal and monitoring or through beneficial uses, such as the making of concrete or construction applications, as in drywall production. With the EPA's finalized 2024 Legacy CCR role, electric utilities will be faced with burdensome costs for sites where coal ash has already been safely disposed of and environmental concerns mitigated. and beneficial uses with programs that will be subjected to harsh regulations despite the evidence that they pose little or absolutely no environmental or health or safety risks. To start, I want to be clear on both the effectiveness of current methods of coal ash disposal and the beneficial use. Mr. Adams, in your written testimony, you discuss how the regulatory treatment of beneficial use has been impacted by environmental organizations raising false alarms about the supposed toxicity of coal ash. Can you clarify how coal ash is safely used in other commercial applications?"
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 6503.924,
+   "end": 6580.318,
+   "text": "Certainly, we know that from decades of use in concrete that this material performs and it performs just as expected. EPA itself ran a risk evaluation of this material and found that there is no difference in the performance of concrete with fly ash and without fly ash. That was EPA's own work. In addition, if you look at what EPA has done over the years in terms of regulating coal ash, back in 1993, the EPA made a determination that coal ash did not warrant treatment as a subtitle C hazardous waste under RECRA. based on toxicity. They repeated that ruling again in the year 2000, both under President Clinton and Administrator Carol Browner, that coal ash did not warrant management under Subtitle C as a hazardous waste. And it was repeated one more time in 2015. So if we hear all these claims of coal ash being hazardous and toxic, EPA hasn't made that claim yet, and they've looked at it really since 1980 when the Beville Amendment was passed declaring coal ash to be exempt from hazardous waste management. So as we look at all these applications and we hear all these claims, EPA has not found that to be the case."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6581.849,
+   "end": 6605.78,
+   "text": "The 2024 legacy role created a new definition, CCR management units or CCRMU. Mr. Adams, has the expansion of federal regulation to CCRMU potentially undermined opportunities for the beneficial uses, beneficial uses that we talk about, you just mentioned with the use in concrete, I talked about in drywall production. Are we stifling innovation?"
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 6606.601,
+   "end": 6631.303,
+   "text": "It's an interesting attempt that the 2024 rule has a risk assessment which is terribly flawed to supplement its claims in that rule. Beneficial use will be impacted by it, but EPA's done a nice job of trying to draw fences around things and create back doors, if you will, to restrict beneficial use and based on that flawed risk assessment."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6632.213,
+   "end": 6645.419,
+   "text": "You also noted, Mr. Adams, in your remarks, that the EPA used flawed risk adjustment in justifying that role. And I think that's what you were just mentioning. Can you further explain some of your major concerns with that risk management, that risk assessment?"
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 6645.679,
+   "end": 6661.146,
+   "text": "Well, for example, it claims that arsenic is many, many more times more dangerous than it ever has been before. What changed? Nobody has been able to explain to us what changed to make arsenic more concentrated, more of a danger than it has been"
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 6662.503,
+   "end": 6724.97,
+   "text": "for decades and centuries actually uh... we run into things like that in the report that uh... actually give people rise for concern when there's really no change at all what that has happened there from your testimony both written and stated orally a federal regulation which fails to consider state or facility specific characteristics and that imposes strict regulations not based on any real finding of risk is not the way to handle CCR. The EPA announced earlier this year that they are reviewing this rule to determine what regulatory relief is appropriate. I look forward to that determination and to working with my colleagues on this committee to ensure that electric utilities, especially in rural areas that need that increased electrification in America, are not burdened by this unnecessary cost. Thank you all for appearing today. My time has expired. Thank you, Mr. Chairman, and I yield back. jamming is back and now recognize mister all can close for his for massachusetts for his five minutes uh... thank you chairman"
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6726.635,
+   "end": 6776.373,
+   "text": "I represent Brayton Point in Somerset, Massachusetts, which formerly was the site of a coal-fired power plant. It was going to become the site and a clean energy hub for offshore wind interconnection until the manufactured chaos from this administration issued a moratorium on offshore wind and has canceled that manufacturing opportunity. Before it ceased operations in 2017 as a coal-fired power plant, Brayton Point used lined landfills for coal ash. The last of them are due for final closure this year. Ms. Evans, first of all, thank you for joining us. Can you describe how these proposed changes might affect Brayton Point and surrounding areas?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 6781.741,
+   "end": 6849.919,
+   "text": "Sure. Excuse me with the mic. The Brayton Point, and I know a little bit about this because I have some history on the original Massachusetts DEP actions at the site. uh... brain point had operated on mines collage ponds and also oil combustion ponds and so there's quite a bit of uh... contamination on the site which uh... most of which was removed uh... however britain uh... point power plant continue to operate continue to do more waste disposal and now there is still uh... remaining ground water contamination and background water flows into mount hope bay which is a day shared by Rhode Island as well as Massachusetts and it's a valuable estuary for fish spawning and growth. The new requirements will be very important to cleaning up Brayton Point. So Brayton Point is an excellent example of a very large power plant that over decades has produced waste, some of which was placed in unlined ponds, now lined landfills, and other waste disposal areas at the site."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6850.399,
+   "end": 6857.223,
+   "text": "And am I correct, ma'am, that we're still showing excess arsenic and lithium and other chemicals in the groundwater?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 6857.343,
+   "end": 6901.071,
+   "text": "Yes, I believe so. That's what the groundwater monitoring reports say. So what you have is, it's obvious that whatever cleanup that they did pursuant to a Massachusetts order has not cleaned up the site in a way that makes it a safe site for the citizens in your district, for the people of Rhode Island, for the fish in the estuary. And the legacy rule is really meant to address that. The legacy rule requires a power plan owner to look at the site as a whole and do a facility evaluation report where it will find where are all those old disposal areas that are likely contributing to the problem."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6901.322,
+   "end": 6906.846,
+   "text": "And I believe that for Brayton Point, there could be as many as 12 of those coal ash dump sites that would be newly regulated under the 2024 rule."
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 6906.987,
+   "end": 6912.571,
+   "text": "Right, which is not unusual, because a lot of these plants have been operating for almost 100 years."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6912.751,
+   "end": 6925.522,
+   "text": "So in some ways, Brayton Point encapsulates the benefit of this legacy rule, and that it's not just a go forward, it's also a look back, and as you said, treat the site holistically to ensure that there's not continuing groundwater contamination, or discharge into Mount Hope Bay."
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 6925.862,
+   "end": 6926.062,
+   "text": "Right."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6928.211,
+   "end": 6933.834,
+   "text": "So do you believe the 2024 rule and its faithful execution is critical to the complete and long-term cleanup of the site?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 6934.795,
+   "end": 6969.021,
+   "text": "It's absolutely critical, and it's critical that we don't delay its execution. EPA was very late to the game regulating coal ash in the first place. RCRA was passed in 1976, but it took them decades to get a federal coal ash rule. So we are way behind in stopping coal ash contamination. and coal ash contamination groundwater keeps moving. How much has it gotten into Mount Hope Bay? How much is in the sediments? How much more will get in if industry is successful in delaying the legacy rule?"
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6969.401,
+   "end": 6980.089,
+   "text": "And can you just describe for my constituents in Somerset and surrounding environs, what does that groundwater contamination mean for them? What does it affect for their quality of life?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 6980.452,
+   "end": 7021.52,
+   "text": "Yeah, I mean, it'll be different at each site. From the little I know about Brayton Point, I know that the groundwater flows to the bay. So if that bay is an area where young fish are, one, will the young fish not survive? Will there be less fish to eat and to enjoy? The fish that survive, a lot of the coal ash contaminants like arsenic and selenium are biocumulative, so those fish may be tainted and be unable to be consumed. In environmental justice areas or poor areas, you have people who are subsistence fishermen. And they may not, there might be public advisories, but they may eat the fish anyway."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 7022.0,
+   "end": 7025.162,
+   "text": "I'm going to have to yield my time. Thank you, Ms. Evans, for your input on this."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7025.182,
+   "end": 7030.285,
+   "text": "The gentleman yields now. Recognize the gentleman from Texas, Mr. Weber, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7033.014,
+   "end": 7060.161,
+   "text": "Thank you, Mr. Chairman. I'm going to come to you, Mr. Glatt. Only three states currently, Oklahoma, Georgia, and my home state of Texas, have EPA approved coal combustion residuals, CCR permit programs, meaning that these states, we've talked about this, rather than the federal government oversee these programs. It's my understanding that North Dakota is in line to become the fourth state should its approval be granted. Has that happened?"
+  },
+  {
+   "speaker": "MR. GLATT",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 7061.395,
+   "end": 7064.977,
+   "text": "They're in the process now with a public hearing scheduled for July 8th."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7065.518,
+   "end": 7075.785,
+   "text": "July 8th, okay. Can you elaborate on exactly how this process has gone with the EPA? How much time do you need?"
+  },
+  {
+   "speaker": "MR. GLATT",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 7076.545,
+   "end": 7091.351,
+   "text": "It's been very frustrating. We were led to believe that we complied with all of the elements required and then there's always one more thing and one more thing. And we got the feeling that they never had any intent to approve the program."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7092.011,
+   "end": 7096.213,
+   "text": "Was that in the previous administration or the current one? Previous. Has it changed?"
+  },
+  {
+   "speaker": "MR. GLATT",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 7096.912,
+   "end": 7112.042,
+   "text": "It has now. They've looked at the program. They said it's approvable. The previous administration said it was approvable as well, but they always had one more thing to deal with. Now we are going through the process, and we fully expect that we will get approval."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7113.903,
+   "end": 7116.865,
+   "text": "So are you familiar with the phrase, it's morning in America again?"
+  },
+  {
+   "speaker": "MR. GLATT",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 7117.932,
+   "end": 7119.072,
+   "text": "Yes, I have heard that."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7119.092,
+   "end": 7130.056,
+   "text": "I think a lot of people are. Has North Dakota engaged with other CCR-authorized states to learn best practices regarding that application process and program information? I guess, are you hiring out to them?"
+  },
+  {
+   "speaker": "MR. GLATT",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 7131.897,
+   "end": 7153.037,
+   "text": "Yeah, we are in contact and conversation, but understanding that every state's a little bit different. and they approach it differently. Where we can find commonalities and benefit from those other states, we adopt that. But we understand that North Dakota is not Oklahoma, is not Texas, and they do things for their own reasons. But we keep an eye on what other states do."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7153.41,
+   "end": 7185.308,
+   "text": "So y'all can, you can learn from, you know, each other basically. Correct. Okay. Is it Free Arc? Is that how you say that? Okay, I'm coming to you next. You ready? Okay. According to Arizona Electric Power Cooperative's website, the Apache generation station has this steam generating unit that's powered by coal. You're aware of that. Yes, sir. In your testimony, you emphasized the importance of affordable electricity, particularly given that one-third of, how do you all say that, APCO?"
+  },
+  {
+   "speaker": "MS. FREARK",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7185.528,
+   "end": 7185.888,
+   "text": "APCO."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7186.088,
+   "end": 7201.713,
+   "text": "APCO was my next guess. One-third of APCO's customers live below the federal poverty line. Can you share in further detail how this coal-fired unit, as well as coal units nationwide, contribute to keeping electricity rates affordable?"
+  },
+  {
+   "speaker": "MS. FREARK",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7203.697,
+   "end": 7243.215,
+   "text": "As I mentioned before, our mission is to provide safe, reliable, and affordable electricity. As you pointed out, we have a third of our member residential customers live below federal poverty line. It's hot in Arizona, so the summer heat demands cause demand for reliability events. partnered with potential wildfires. So it is critical that we continue to be able to have that base load generation to be able to provide affordable electricity that isn't subject to the market so that our members can afford to keep the lights on."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7244.787,
+   "end": 7252.917,
+   "text": "As I said to Mr. Glatt, so do you reach out with some of your other colleagues at other different states? Is there an organization of the co-ops?"
+  },
+  {
+   "speaker": "MS. FREARK",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7252.937,
+   "end": 7253.377,
+   "text": "There is."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7253.818,
+   "end": 7254.579,
+   "text": "What's the name of it?"
+  },
+  {
+   "speaker": "MS. FREARK",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7255.727,
+   "end": 7294.094,
+   "text": "We have, on the high level basis, we have the National Rural Electric Cooperative Association, and then within that we have different organizations, and one of them is the National Rural Electric Environmental Association. So we coordinate, collaborate on what's happening in all the states, what's working, what's not, and we also do that within our own home state. We have all the Arizona utilities, whether it's co-ops, public power, IOUs, we work together to ensure that we have sensible regulation that we can, You know, we may not always see eye to eye, but we can come together in those times where it makes sense to work with our regulators, work with others as they develop rulemaking."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7294.794,
+   "end": 7308.617,
+   "text": "And most of those meetings, I guess you said you coordinate or cooperate with them. When you talk about meeting with the regulators and the other states, you're finding that pretty much everybody wants to do the right thing for their customers and the environment. Would you agree?"
+  },
+  {
+   "speaker": "MS. FREARK",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7309.097,
+   "end": 7309.897,
+   "text": "I would agree with that."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7310.544,
+   "end": 7319.698,
+   "text": "And so I guess I've got 19 seconds. So did you find the same thing in the previous administration? Has it lightened up a bit in this administration?"
+  },
+  {
+   "speaker": "MS. FREARK",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7319.97,
+   "end": 7332.133,
+   "text": "The last administration, absolutely not. It was block walls put up, zero communication. This new administration, we've already been able to coordinate with them and have those conversations."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 7332.353,
+   "end": 7336.374,
+   "text": "Are you familiar with appraisers in Morning in America? Yes. I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7336.394,
+   "end": 7342.635,
+   "text": "The gentleman who's back now recognized the gentleman from New Jersey, Mr. Menendez, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7343.295,
+   "end": 7422.011,
+   "text": "Thank you, Chairman. We have to legislate for the realities of a changing climate. We're here today in the midst of a historic heat wave that has stressed our energy infrastructure and endangered the health of millions of Americans. And it's caused in large part by the greenhouse gases accumulating in our planet's atmosphere. Greenhouse gas is disproportionately released by the combustion of coal. And today we're focusing on another harmful aspect of burning coal, it's residuals coal ash. EPA has made important strides over the last decade to regulate coal ash. but 91% of coal-fired power plants continue to leak toxic radioactive pollutants into water that eventually comes out of our kitchen tap. Meanwhile, climate change is accelerating and intensifying natural disasters, sea level and groundwater rise, and flooding, all of which worsen the risk of a spill and increase the threat that these sites pose to our communities. In my coastal district, we have low-lying coal ash landfills in Jersey City that will become even more susceptible to flooding and sea level rise over the coming decades. If these sites, which previously showed evidence of contamination, already pollute our community under normal circumstances, another major weather event or a six-foot increase in sea level would cause catastrophic damage. Ms. Evans, can you briefly describe how climate change impacts coal ash management?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 7423.993,
+   "end": 7498.591,
+   "text": "Thank you, and this is an important question, because coal ash dump sites are uniquely vulnerable to climate change. Coal plants have to be built near a water source, so they are near the shorelines of lakes, rivers, and the oceans. We know that these waters are rising. And in some instances, groundwater is rising as well. A couple of statistics, we have 74% of co-plants have a landfill or a pond within a quarter mile of the surface water, and 57%, almost 60%. have a land for a pond within 50, I'm sorry, 500 feet of surface water. So these units are very, very close to water and many, especially ponds, have been built in the floodplains. The risk is not hypothetical. We have had hurricanes, Hurricane Florence in the Carolinas, that flooded Colash Ponds. So we know that the more intense storms can do extensive damage to coal ash ponds and landfills and cause significant releases. So the sooner we can get this ash out of the floodplain to protect it from the sea rise and the intense storms, the better."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7498.931,
+   "end": 7523.808,
+   "text": "Right, and you see these once-in-a-lifetime weather events, but they're changing sort of what communities they're impacting, what states they're impacting, right? So it impacts sort of how we think about the management of these sites and perhaps areas that have not previously been impacted could be and you can see really harmful outcomes for those surrounding communities. How does robust enforcement of coal ash pollution regulations help mitigate these climate-related risks?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 7525.409,
+   "end": 7561.676,
+   "text": "Well, the coal ash ponds that are poorly sited, that are in floodplains, that have their ash in contact with groundwater, need to be closed. And in many cases, they need to have their ash removed and redeposited in a safe area, in a line landfill, or you know the ash may be used to create encapsulated products such as concrete but in no event should that the ash be left at the shoreline and the CCR rule, the original in 2015, requires the safe closure of those sites."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7561.856,
+   "end": 7567.68,
+   "text": "Right, and should federal standards and enforcement be strengthened to address the impacts we anticipate from a changing climate?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 7568.556,
+   "end": 7569.517,
+   "text": "I'm sorry, can you repeat that?"
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7569.557,
+   "end": 7576.325,
+   "text": "Sure. Just yes or no. Should federal standards and enforcement be strengthened to address the impacts we anticipate from a changing climate?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 7576.465,
+   "end": 7576.725,
+   "text": "Yes."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7577.406,
+   "end": 7606.004,
+   "text": "I agree. Instead of taking common sense, data-driven action, the Trump administration is cutting staff and funds at the EPA. It rolled back federal requirements on coal ash regulation enforcement. delegating authority to states that have proven records of failing to meet federal standards as required by law. In your view, will weakening EPA's ability to enforce existing coal ash pollution standards intensify climate-related risk at these sites and ultimately endanger the clean drinking water that so many of our families rely on, just yes or no?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 7606.344,
+   "end": 7606.564,
+   "text": "Yes."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7607.224,
+   "end": 7618.639,
+   "text": "And to close out, I want to make sure that the folks at home in New Jersey get a sense of what this means for them. Can you touch on what increased groundwater contamination would mean for families and communities that live in proximity to coal ash waste?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 7619.98,
+   "end": 7645.331,
+   "text": "If those communities use the groundwater for drinking water, that can absolutely impact their health, that can harm their health. For communities that don't yet use the groundwater, the groundwater is an incredibly important resource. And so if the groundwater is not currently being used for drinking water, irrigation, that doesn't mean that it should be poisoned and polluted by contaminants. I agree with you. Thanks so much. I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7645.624,
+   "end": 7652.448,
+   "text": "Chairman yields back now recognizes the other gentleman or another gentleman from Texas, Mr. Fluger for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 7652.728,
+   "end": 7665.175,
+   "text": "Thank you, Mr. Chairman. Let's just follow up with that line of questioning and I'll go to Mr. Glatt and Ms. Friark. Are there other communities that that are drinking contaminated groundwater because they're not regulated appropriately, Mr. Glatt?"
+  },
+  {
+   "speaker": "MR. GLATT",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 7665.455,
+   "end": 7665.615,
+   "text": "No."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 7666.035,
+   "end": 7690.463,
+   "text": "Yeah, Ms. Friark? No. I mean, this is just insane that we're sitting here talking about, you know, unregulated groundwater. I mean, no, that's not the case. So that was not my line of questioning. But I just, I couldn't help but correct the record here that is there a threat because of our regulatory posture, Mr. Glatt?"
+  },
+  {
+   "speaker": "MR. GLATT",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 7691.984,
+   "end": 7694.906,
+   "text": "No, based on the state program there is not a threat."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 7694.946,
+   "end": 7706.415,
+   "text": "Talk to us about the expense and you've touched on this today, but I want to get back to what will this rule do in terms of cost and then in terms of effectiveness?"
+  },
+  {
+   "speaker": "MR. GLATT",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 7707.655,
+   "end": 7734.408,
+   "text": "As far as the baseline CCR rule and the state adopting that, I don't see that as being a whole lot. I think the concern is with the legacy rule of having to go back and look at landfills that were appropriately closed that do not pose a risk now. We have the concern that if we had to go back in and somebody saw the need to dig that back up, that would create a greater environmental hazard than what they have today."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 7734.643,
+   "end": 7786.743,
+   "text": "Yeah, just can't get around ourselves for making smart decisions on that. So Mr. Frearke, let's go on the line of questioning on cost. And we know that they're going to be significant. And they estimated the cost would be at a minimum $214 million per year with only $53 million in benefits. That's the Biden administration. And this ultimately impacts the ability to provide energy to our communities. So you noted in your written testimony that Arizona Electric Power Cooperative is incurring significant expenses to comply with the legacy rule and its deadlines. And again, you've touched on this already today, but I want to make this point. Can you describe some of the major expenses that this rule has imposed, and do you think that these costs will produce commensurate benefits on the other side of it?"
+  },
+  {
+   "speaker": "MS. FREARK",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 7788.878,
+   "end": 7894.445,
+   "text": "So far, as others have mentioned, there's a laundry list of things that we have to do under the legacy rule. So every single one of those steps incurs costs with outside professionals, qualified professional engineers, consultants to help. We're a rural co-op. We have a very small staff, so we don't have the bandwidth to perform it all ourselves, so we rely on those outside resources. So you're talking about contracting with ongoing support to do facility evaluation. And when we talk about the facility evaluation, it's of the entire site. We own 4,000 acres. So evaluation of the entire site, where we have the plant proper area, but you're looking at the entire site, going back to historical records, any project, anywhere where you could have found that CCR materials may have been used. So that has taken us months and hundreds of thousands of dollars to get through. That report is not yet done. and we're in the final completions of it, but then moving from there, then once you identify those new classes of units that they identified in the rule, then you will have to institute groundwater monitoring, public websites, and there's just a laundry list, again, of items that would have to be included just to regulate something that, for instance, again, like our facility, we have closed-in-place ponds. that we would have to re-look back, which is insane that you're going to look back. Those were closed in 2005, have not had an impact to groundwater, human health, and we're not near any surface waters. So we have a really different geologic site condition with the risk. And if you measure the risk based on that, it's very different."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 7895.285,
+   "end": 7905.174,
+   "text": "Thank you. Mr. Adams, some of my questions for you were already asked. I'll give you the last minute to tell the committee anything. Any follow-up statements?"
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7905.214,
+   "end": 7953.696,
+   "text": "Yeah, I think it's kind of interesting that we've spent a great deal of time today talking about disposal and disposal regulations and disposal impacts and all that kind of thing. And a lot less time talking about beneficial use and the things that are really benefiting not only the construction industry but society in general in terms of greenhouse gas reduction. We're taking materials out of landfills and ponds. returning those facilities to more palatable uses for parks and green spaces and things like that. We're doing a lot of good things through beneficial use, but we spent a heck of a lot more time today talking about things that have more to do with disposal and less about beneficial use than we hoped, but we'd like to come back and reengage and talk more about beneficial use. Thank you."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 7953.916,
+   "end": 7955.277,
+   "text": "I thank the witnesses and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7956.222,
+   "end": 7961.884,
+   "text": "The gentleman yields back now. Recognize the gentleman from Ohio, Mr. Landsman, for his five minutes of questioning. Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 7962.344,
+   "end": 8061.738,
+   "text": "I agree the beneficial use conversation is super important. I suspect we can get closer to having a meaningful conversation about that when we resolve some of the legitimate questions about the leftover coal ash and how we manage that so that it does not undermine public health. So I think those are the concerns, obviously, that this committee is in a position to resolve. We know that this leads to some toxins that can get into the air, into the drinking water, et cetera. And I do think it's important to acknowledge the unsafe disposal of coal ash is something we have to take on. And the worry with the administration at the moment is that the attempt to gut the EPA and indiscriminately fire all kinds of people. Part of what government does is mitigate risk. That's why we invest collectively so that we can do all kinds of things, knowing that government is going to help mitigate risk. And that's what my line of questions are as it relates to this conversation. Ms. Evans, the regulatory standards, which ones should be strengthened or introduced to ensure that the coal ash is managed safely?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 8065.453,
+   "end": 8100.901,
+   "text": "it's essential that the coal ash rule complies with the statute and the statute under subtitle d non-hazardous waste requires that there be no reasonable probability of harm so the uh... the ccr rule in two thousand fifteen in two thousand twenty four uh... generally followed those constraints i think the problem is not right now do we need additional rules certainly uh... we can still close some gaps The problem is the administration and enforcement of the current CCR rule."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 8101.081,
+   "end": 8113.707,
+   "text": "So to that end, what are the most responsible strategies to ensure or prevent the contamination of air and water? I mean, what would be the top two or three that matter most?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 8113.727,
+   "end": 8159.511,
+   "text": "Yeah, and that's easy. That's a question that could have been answered 50 years ago, 70 years ago. When you have a waste that releases its toxics when it is in contact with water, you put it in and it caps a safe, dry place above groundwater, lined. Since all landfills eventually leak, you want a leak detection system, and you want to be monitoring that for all of the contaminants that are in the waste, and when you find any leaks, you want it to be crowded to immediately address them. So this is not rocket science. We don't need new technology to keep communities safe from coal ash. We just need the utilities to follow the rules that we've already got on the books. And we're not seeing that happen."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 8161.112,
+   "end": 8225.096,
+   "text": "Super helpful. That to me is also a conversation we should have, which is where are we doing that? Because it is very straightforward in terms of the dry space, the lining that contaminant, and then having basic technology and making sure that the disposal is done in this way. As we move forward, I hope that's also part of the conversation. Maybe we separate them out so we can talk about the benefits separately from just making sure that we're protecting people. Because it's very difficult to get to a conversation just about the benefits if there are remaining questions around making sure people aren't dealing with contaminated air or water and obviously we would be making this a lot easier if there wasn't this attack at the EPA. Yeah, I have 38 seconds so they're yours."
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 8225.116,
+   "end": 8241.189,
+   "text": "Yes, let me make an important correction to my answer is that you asked what else does EPA need to do. They absolutely need to prohibit the use of structural fill or fill or use of coal ash and dirt. And I apologize that I forgot to say that."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 8241.89,
+   "end": 8242.25,
+   "text": "Thank you."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 8242.55,
+   "end": 8248.734,
+   "text": "I yield back. The gentleman yields back. Now I recognize the gentleman from Colorado, Mr. Evans, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. EVANS",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 8248.754,
+   "end": 8260.762,
+   "text": "Thank you, of course, to the Chair, to the ranking member, and to our witnesses for coming today. First question to you, Mr. Adams. How much concrete does the United States use versus some of our global competitors, specifically China, on an annual basis?"
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 8262.023,
+   "end": 8263.784,
+   "text": "How much concrete in terms of cubic yards?"
+  },
+  {
+   "speaker": "REP. EVANS",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 8264.535,
+   "end": 8266.296,
+   "text": "Yeah, in cubic yards or however you want to measure it."
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 8266.316,
+   "end": 8269.799,
+   "text": "We're about, I believe, about one-tenth of what China uses."
+  },
+  {
+   "speaker": "REP. EVANS",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 8270.639,
+   "end": 8285.489,
+   "text": "Yeah, so I've heard about the same, anywhere from one-tenth to one-twentieth of what China uses. And can you just speak very briefly to the environmental standards that are in place around how we produce and use concrete versus how China is producing and using concrete at 10 to 20 times the scale we are?"
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 8286.99,
+   "end": 8347.052,
+   "text": "I have no knowledge of the Chinese market. I can only speak to the U.S. market. The U.S. market is very much committed these days to carbon reduction, to sustainable business practices that include use of these kinds of materials like coal ash and things like that, to reducing the amount of Portland cement, which is very intensive in terms of CO2 emissions. So the cement industry and the concrete industry both have roadmaps which are very, very similar to accomplish this carbon reduction objective that they have. And in order to do that, an important part of those roadmaps is the increased use of materials like coal ash and reducing them on a Portland cement, which is very CO2 intensive, and causing the carbon footprint of concrete construction to come down. We are very committed to that. I don't see there is any indication that I have read anywhere that the Chinese market is interested in that at all."
+  },
+  {
+   "speaker": "REP. EVANS",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 8348.144,
+   "end": 8461.849,
+   "text": "Yeah, and thank you for that and I would tend to agree with that, you know, so I represent Colorado's 8th Congressional District, North Denver suburbs up to Greeley, Colorado, one of the fastest growing areas in the country. And so we have a massive footprint in our area dedicated to producing the raw materials that build Colorado to include a lot of concrete and cement production in the area. And I know that our producers are working as hard as they can because we all want clean air, clean land, and clean water. And we also have the technology these days to see where a lot of the pollution is coming from. In my area, double-digit percentages of pollution along the Colorado Front Range are coming from China. And the fact is, if we don't produce things in the United States, it's not like we get suddenly clean air, clean land, clean water. That production is going to go other places, and we're still going to inherit the pollution of that. So thank you for all of the work. that the Concrete Association has done to make sure that we are being good environmental stewards here in the United States, recognizing that we are not in a vacuum, that there are other competitors around the world who do not have the same commitment to environmental or social responsibility that we have in the United States. And so I would like to hear you talk a little bit more about specifically the topic before us today, using things like coal ash or fly ash in the production of cement and then ultimately concrete. Particularly for my area, that's a major concern because of the housing shortage that we have. We know that houses need foundations. Foundations are typically built out of cement and concrete. So can you talk about the process to bring that ash to the market and how cement and concrete producers are in a position to environmentally and socially responsibly use some of these byproducts of energy production in the United States with keeping in the back of our mind that our global competitors don't have the same commitment to environmental and social responsibility that we have."
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 8462.61,
+   "end": 8526.34,
+   "text": "Great question. I'll try to answer it very quickly here. The industry is working hard on carbon reduction by using, one of the most important things is using supplementary cementitious materials of which coal ash is one. These are all materials which enhance the performance of cement that's added to concrete. Currently, in terms of fly ash and coal ash, the usage rate around the U.S. is about 15 percent of the total cementitious material put into concrete. In order to meet the goals of these roadmaps that I referred to, experts in this area estimate that we are going to have to get the supplementary cementitious material content from 15 percent to at least 35 percent. So that means we are going to have to come up with new sources of materials to add to concrete, to reduce the carbon footprint of our construction. And that is going to mean we are going to need things like more harvesting, a lot more harvesting, to feed the market with these materials that are going to allow them to make that goal a reality."
+  },
+  {
+   "speaker": "REP. EVANS",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 8527.421,
+   "end": 8529.881,
+   "text": "20 seconds. Anything else you would like to add?"
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 8530.001,
+   "end": 8555.506,
+   "text": "I would say that in terms of helping the industry, Finding ways to support beneficial use by harvesting the material, adjusting deadlines for closure of facilities and that kind of thing that are already harvesting operations would be greatly helpful instead of causing these facilities to close prematurely, leaving material in those landfills and ponds that could be removed and put into concrete and real beneficial use."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 8556.327,
+   "end": 8563.03,
+   "text": "Thank you. Yield back. The gentleman yields back now. Recognize the gentleman from Louisiana, Mr. Carter, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 8563.573,
+   "end": 8671.428,
+   "text": "Thank you, Mr. Chairman, and thank you to all of our witnesses for being here today. I represent a district in Louisiana where families live in the shadow of aging industrial facilities. And I know when we talk about coal ash, we're talking about more than just byproducts. We're talking about public health. Coal ash is a radioactive waste product, and exposure has been shown to raise the risk of cancer and other health problems. And yet, What's strikingly absent from most of today's testimony is any serious discussion about the health and safety of the communities living near coal-powered plants and facilities that use coal ash. We cannot ignore the human cost of these so-called beneficial uses. We should focus on reducing pollution at the source by accelerating the transition of cleaner, cheaper, and more sustainable energy, but instead The Trump administration is pushing policies that force aging, inefficient coal plants to continue operating, regardless of the cost or the public health issues. If you want to talk about beneficial use, let's talk about the benefit of clean air, safe water, and lower utility bills. We owe it to our constituents to pursue an energy policy that protects both their health, their wallets, and their families' growth. uh... miss evans would you agree that low-income communities of color often disproportionately impacted by coal ash ponds absolutely why should federal government have strong rules if states have their own coal ash management programs will state"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 8671.88,
+   "end": 8677.222,
+   "text": "coal ash management programs have been shown to be ineffective and inadequate."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 8677.983,
+   "end": 8687.927,
+   "text": "How does the Trump administration's recent push to eliminate state and tribal assistance grants impact the ability of states to maintain or take delegated programs like coal ash management?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 8689.167,
+   "end": 8730.017,
+   "text": "I think that Mr. Glatt would agree that a good state coal ash programs needs resources. So starving states of resources needed to conduct inspections, launch enforcement actions, uh... do the technical uh... evaluations needed in any uh... oversight of disposal uh... you know has requires trained professionals and and lots of resources thank you mister adams miss adams in your testimony you state that coal ash is basically similar regular soil quick question would you move your family near coal ash detention pond would you drink groundwater that was impacted by these ponds"
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 8730.733,
+   "end": 8738.275,
+   "text": "No, just as people would not move their family near a municipal solid waste facility. It's not where you would move your family."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 8739.435,
+   "end": 8742.556,
+   "text": "In fact, in many cases... Why not? It's not safe?"
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 8742.576,
+   "end": 8744.237,
+   "text": "It's just unattractive."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 8744.437,
+   "end": 8765.099,
+   "text": "It's unattractive. But many people are forced to be in that situation because they're forced to because of their economies, because of their situations, because of their economic or the colors of their skin. So let's be real and let's be honest about where we are. How would you feel, would you feel comfortable with coal ash being used to fill, to use fill in your backyard?"
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 8766.16,
+   "end": 8772.426,
+   "text": "Depends on what the application was and what they asked. Let's say you were planting vegetables. No, no, you can't say all answers. Yes, I can. No, you cannot."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 8772.506,
+   "end": 8776.569,
+   "text": "Sir, it's my time. Sir, I'm reclaiming my time. I'm reclaiming my time."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 8776.849,
+   "end": 8779.852,
+   "text": "The gentleman has reclaimed his time."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 8779.872,
+   "end": 8874.087,
+   "text": "I'm asking you a question, sir, and you can answer it or you can choose not to. Would you use coal ash to plant vegetables in your backyard? Yes or no? No. OK, thank you. I find it hard to believe that we know what we know about the impacts of our health, our home values. Living near these facilities, burning coal releases harmful pollutants in the air, including particulate matter, nitrogen dioxide, sulfide dioxide, and heavy materials like mercury. These pollutants can lead to respiratory illness, heart disease, neurological damage, and even premature death. Unlined ponds allowing contaminants to leach into groundwater and drinking water with the ash sometimes becoming airborne as toxic dust. Aging or deficient coal ash impoundments can fail structurally resulting in catastrophic floods of toxic sludge entering neighboring communities. America needs to move forward with clean power for the sake of our communities and future generations instead of looking for excuses to cling to the 19th century technologies. Mr. Adams, surely you are aware that EPA has updated its 2024 study, yet your testimony, you cite findings from a 2000 and a 2012 report. The 2024 report assesses and amplifies the harms of coal ash. My time has expired, I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 8875.235,
+   "end": 8882.239,
+   "text": "This gentleman yields back. Now recognize the gentlelady from Iowa, Ms. Miller-Meeks, for five minutes of questioning."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8882.279,
+   "end": 8936.115,
+   "text": "Thank you so much, Mr. Chairman, and I want to thank all of our witnesses for being here today. As a representative from Iowa, I understand the critical importance of striking the right balance between protecting our natural resources and promoting practical, science-based solutions to manage industrial byproducts, coal ash being a prime example. So today I'm looking forward to a productive discussion on how we can continue regulating coal ash safely and effectively while supporting innovation and economic growth. Mr. Adams, the 2024 legacy rule defines CCR management units broadly enough to potentially regulate foundational materials under buildings, roads, and even rail spurs. Has ACAA documented examples of beneficial use projects in which this overbroad definition created legal or financial uncertainty, perhaps delaying or canceling investment?"
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 8936.696,
+   "end": 8971.7,
+   "text": "We have not done specific detailing of that kind of information that you're looking for. We're working on some things to that effect, but we do know that basically what we're looking at is some beneficial uses are okay inside the fence line of the power plant, but now they want to make them not okay outside the fence line of the power plant. What's the difference? These are the kinds of flaws that are in the 2024 rule, in addition to that risk assessment, that need to be fixed and need to be looked at more closely to make the rule effective and do the thing it's supposed to do."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8972.26,
+   "end": 8996.382,
+   "text": "Rather than arbitrary and capricious, I'm insinuating from your comment. Mr. Glatt, you testified that federal reviewers submitted recommendations such as well placements without visiting North Dakota sites. In your view, what are the practical consequences of remote, one-size-fits-all federal assessments that ignore site-specific geology, design, or hydrology?"
+  },
+  {
+   "speaker": "MR. GLATT",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 8997.098,
+   "end": 9005.845,
+   "text": "Well, without looking at the full site and having a good appreciation of all those things you just indicated, you can come up with erroneous conclusions or bad design."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9007.126,
+   "end": 9039.21,
+   "text": "Thank you. Ms. Friark, APCO sells over 90% of its fly ash for beneficial reuse, reducing the amount of coal ash needing disposal. However, the EPA's new definition of CCR management units appears to threaten the viability of such practices by expanding what qualifies as a regulated unit. Could you elaborate on how this undermines the incentive to beneficially reuse coal ash and whether the EPA provided any justification in its risk analysis for this change?"
+  },
+  {
+   "speaker": "MS. FREARK",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 9042.681,
+   "end": 9084.63,
+   "text": "Congresswoman, for our facility, even under the legacy rule, we would still be able to sell the fly ash. As I mentioned, we only have one remaining coal unit that burns coal, so our coal ash, obviously over time, has decreased. But we do everything that we can to get as much of the fly ash into spec for the beneficial reuse, which is adjacent to our facility. So nothing is handled on the ground. It's all sluiced over there, or the excess is sluiced to our ponds. The material that they take is sent over via pipe to their facility, so nothing's ever touching the ground. It goes straight to silos and then shipped off site."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9086.394,
+   "end": 9102.036,
+   "text": "Mr. Glatt, how does your state's periodic product testing regime ensure that beneficial use of coal ash doesn't pose a risk to soil, water, or public health, particularly in rural areas where ash might be used for haul roads or land reclamation?"
+  },
+  {
+   "speaker": "MR. GLATT",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 9102.356,
+   "end": 9122.327,
+   "text": "We take a look at all the different ash characteristics, make sure that it doesn't leach the chemicals, the compounds that were of concern. We also look at the radioactivity of the material to make sure it doesn't impart a negative impact that way. Once it pass all those tests being within standards, then the product is deemed safe for beneficial use."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9123.007,
+   "end": 9136.484,
+   "text": "And Mr. Adams, you mentioned that the EPA's coal ash risk assessment used to justify the 2024 rule is significantly flawed. Could you describe the primary errors or assumptions that concern your association?"
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 9137.169,
+   "end": 9163.161,
+   "text": "I think we can just start with the arsenic claim that the arsenic is much more intense than we previously thought. I didn't see any science there to support that. It's just a claim. And we can go through the rule and come up with others in there that are just as questionable. However, when you start right there, you really have to wonder about if science has been applied to all the others."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 9165.222,
+   "end": 9166.423,
+   "text": "Thank you very much. I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 9167.232,
+   "end": 9171.454,
+   "text": "The gentlelady yields back now. Recognize the gentlelady from California, Ms. Baragon."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 9171.474,
+   "end": 9249.89,
+   "text": "Ms. Baragon. Thank you, Mr. Chairman. When I saw the title of the hearing, I thought it was a mistake. I looked at it and said, beneficial use opportunities for coal ash as if this toxic waste is a gift to the hundreds of communities with polluted groundwater from coal ash landfills. The Energy and Commerce Committee here in the Environmental Subcommittee is tasked with protecting clean air and water. Instead, Republicans want to highlight how we can promote the use of coal ash. What I have believed and have seen the reality to be is over 90% of monitor coal ash sites contaminate groundwater and enforcement has been weak in communities that live near these sites often are low income or they're communities of color and they bear the brunt of increased health impacts. Ms. Evans, I want to follow up on a conversation my colleague started but ran out of time on And that is, you know, one of our other witnesses next to you has cited the outdated EPA assessment that coal ash is not hazardous. Yet a 2024 EPA assessment studied coal ash that is mixed with clean surface soil in residential areas and found that even a small amount of coal ash can result in elevated cancer risk. Can you speak to the health risk found in this assessment?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 9251.56,
+   "end": 9398.577,
+   "text": "yes i think that uh... uh... perhaps the objections are both to the findings regarding uh... radioactivity and arsenic uh... and regarding arsenic uh... the e p a did a full uh... new tax a logical assessment of arsenic which involves uh... you know through peer review and through many years the assessment of new scientific studies so it's not that arsenic has changed it's that the medical evidence of development of cancer, development of heart disease has been recognized and it's been recognized to occur at much lower levels of exposure. So in fact the conclusions of the EPA new IRIS study was that the cancer potency of arsenic is 21 percent higher, 21 times higher than previously acknowledged. and that heart disease which was not acknowledged to be an impact of arsenic exposure is evident by the medical evidence. So these are science-based conclusions. As for radioactivity, which was extremely troubling in the EPA final risk assessment, you're right that EPA looked at the average level of radioactivity in coal ash. They looked at what does that mean when that radioactivity is used as fill at differing concentrations. So they weren't even looking at what I see routinely happening in the field is that you use coal ash as a substitute for dirt. Not that you're mixing dirt with the coal ash. You know, I think the point of these companies is to use as much coal ash as possible. But in any case, The risk of one in 10,000 cancers is sort of the hallmark limit whereby EPA gets very concerned and starts to regulate. That's been exceeded by coal ash mixed with soil at 11% when you have a certain amount of radioactivity in the ash and then it goes down from there. But 11% of coal ash in the structural fill uh... you know is is very unusual it's usually much more so it was a very concerning conclusions on the part of the P.A. is to the safety of Colesh used this film."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 9399.247,
+   "end": 9402.668,
+   "text": "And is it fair for the EPA to update their science and understanding of this risk over ten years?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 9403.049,
+   "end": 9403.409,
+   "text": "I'm sorry?"
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 9404.269,
+   "end": 9409.091,
+   "text": "Would it be fair for the EPA to update their science and their understanding of the risk over ten years?"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 9410.131,
+   "end": 9432.875,
+   "text": "Absolutely. And the EPA has been doing that routinely. I don't know what the, well I know what the impact of Trump's decimating the Office of Research and Development, we won't have these updates. But it's absolutely critical to keep looking at this as the medical evidence indicates things are either less or more dangerous."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 9433.436,
+   "end": 9490.653,
+   "text": "Thank you. You know, when constituents watch these hearings and they hear a witness say something like, well, coal ash is not toxic, that can translate to them as, oh, this isn't harmful for me, oh, this is actually okay for me. Yet the EPA's own website, why does EPA regulate coal ash, it says coal ash contains contaminants like mercury, cadmium, and arsenic. Without proper management, these contaminants can pollute waterways, groundwater, drinking water, and the air. And so I think if a constituent would read that, would say, hold on a second, actually, This is something that's going to cause me harm. So it's concerning when we have statements like that made and then they're misinterpreted from constituents. There's clear evidence that there's harm in this and that's why there's a need to regulate and it's unfortunate we're not talking about more of the harms as opposed to how there's beneficial use as if to suggest we should burn more to get more coal ash. Thank you and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 9490.933,
+   "end": 9496.316,
+   "text": "The gentlelady yields back and now recognizes the gentleman from Florida, Mr. Soto, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 9498.502,
+   "end": 9617.469,
+   "text": "thank you mister chairman you know yesterday we saw legislation to keep unnecessary dirty coal plants online so the committee got to have a wonderful comprehensive update on the massive expansions we've seen on solar, wind, hydro, and finally seeing up some improvements on nuclear as well. Of course, the natural gas, a key bridge fuel that we'll see for the foreseeable future, and that is most of the makeup in Central Florida. So there's no need to keep open aging coal plants when cleaner fuels are available. And it's not just about the air pollution. We heard about it today. It's not just about climate change, which are two compelling reasons. It's about the coal ash, 6.1 million tons of it in Florida, and then 800 tons of it produced every day in my family's native island of Puerto Rico. These are things that we pay close attention to. You look at the kilowatt hours, solar, 6 to 10 cents a kilowatt hour, nuclear, 3 to 10 cents a kilowatt hour, natural gas, 6.5 cents per kilowatt hour, coal, 14 cents. And because of the carbon capture, the storage, costs associated with it. And that's why a lot of us are compelled to help stop the bleeding, to make sure we keep the Inflation Reduction Act, which some of these things are done away with in the one big ugly bill. And so it would be great to hear from Ms. Evans, you know we we see some of these systems leachate collection systems that are aren't there then landfills that are online what what are the true costs of uh... of colas that isn't contained for community the cost can be extremely high and you look at uh... the town of pines which had a partially online landfill uh... their entire groundwater was contaminated at the time became a superfund site"
+  },
+  {
+   "speaker": "MS. EVANS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 9617.876,
+   "end": 9654.592,
+   "text": "I'm sure no one can sell or can't get the right price for their house in Pines. And they had a double whammy in that Colesh was used as fill throughout the town in their backyards and public playgrounds. And so they have contamination throughout the town. The town was declared a Superfund site in 2001 and 24 years later they still have not finished the cleanup. So if you're talking about cost to a small community, you know, that tears at the very fabric, you know, of their health, their economy, and their well-being."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 9654.932,
+   "end": 9727.278,
+   "text": "And we see in central Florida we're working with the Orlando Utility Commission to retire their last coal plant. They have natural gas plants, they're boosting solar, they're looking to also by nuclear generation that is being invested in. And so we see how we could get beyond this, but then we're talking about literally millions of tons of coal ash that's still there. Now, Mr. Adams, I certainly agree with you that we need to do something with a lot of these millions of tons of coal ash left. Some of it will be that we have to store it, but I see in my own district fly ash being used by Cemex to help with road building. It's not the base material, but it does help, and they sure use a lot of it. And then it's been mentioned a little bit already, rare earth metals. Lathanide, yttrium, scandium, and I'm sure a few other very complicated metals that are hard to announce. And electronics, superconductors, lasers, aluminum alloys for aerospace, and sporting goods. So if we were to use some of this coal ash, and I know it is already starting to happen, for rare earth metals, what do you think should be the best practices as we do that?"
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 9728.158,
+   "end": 9742.587,
+   "text": "I am not familiar with what the extraction technologies are. And then the processing, we have got three levels here. You have got the mining of the material, where are you going to find the resource, and when you find it, how do you extract it to the condition?"
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 9742.862,
+   "end": 9746.748,
+   "text": "I mean through coal ash."
+  },
+  {
+   "speaker": "MR. ADAMS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 9746.969,
+   "end": 9782.81,
+   "text": "It's finding the materials that are rich in these particular elements and on the periodic table. It's easy to find them 57 through 71. That's all you got to remember. You don't have to pronounce them. But in terms of coal ash, it's still being studied closely. As I mentioned earlier in the hearing, no one's found a good extraction technology yet that doesn't give us the rare earth elements we're looking for without creating another problem, another big problem. So the research continues, and there are people out there who think they may have the answer. I haven't seen it yet."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 9783.167,
+   "end": 9796.39,
+   "text": "Well you may have bipartisan support for efforts like this so I suggest you all keep working on it and with the example fly ash that is an example of one that's being used right now in the district. Thank you and I yield back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 9797.33,
+   "end": 9842.788,
+   "text": "Gentlemen yields back. Seeing no further witnesses or members to ask questions I would like to thank our witnesses for being here today. Members may have additional questions for you. I'll remind the members that they have 10 business days to submit additional questions for the record and I would ask our witnesses to do their best to submit responses within 10 days of receipt of the questions from the members. And I appreciate that. I ask unanimous consent to insert in the record the documents included on the staff hearing documents list including some documents from Mr. Palmer that were added during the hearing. Without objection, that will be the order And without objection, the subcommittee is adjourned."
+  }
+ ]
+}

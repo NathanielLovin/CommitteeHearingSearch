@@ -1,0 +1,211 @@
+{
+ "key": "house_ec_full-committee_20260720_695912",
+ "title": "Full Committee Markup",
+ "chamber": "house",
+ "committee": "energycommerce/full-committee",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 7,
+ "n_turns": 13,
+ "n_speakers": 5,
+ "unknown_word_share": 0.25,
+ "roster": {
+  "people": [
+   {
+    "name": "Brett Guthrie",
+    "label": "CHAIRMAN GUTHRIE",
+    "role": "chair",
+    "title": "Chairman, House Committee on Energy and Commerce",
+    "affiliation": "R-KY",
+    "evidence": "Well, thank you, Chairman Guthrie. This markup comes at a time when Americans are grappling with skyrocketing electricity bills."
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "ranking_member",
+    "title": "Ranking Member, House Committee on Energy and Commerce",
+    "affiliation": "D-NJ",
+    "evidence": "I now yield five minutes to my friend and collaborator, the gentleman from New Jersey, ranking member Paul."
+   },
+   {
+    "name": "Gary Palmer",
+    "label": "REP. PALMER",
+    "role": "member",
+    "title": "Chairman, Subcommittee on Environment",
+    "affiliation": "R-AL",
+    "evidence": "Oh, Mr. Palmer. So the gentleman from Alabama is recognized for three minutes for an opening statement. ... I'd like to speak in support of my bill, H.R. 9617, the Coordinating and Harnessing America's Recovery of Minerals"
+   },
+   {
+    "name": "Paul Tonko",
+    "label": "REP. TONKO",
+    "role": "member",
+    "title": "Ranking Member, Subcommittee on Environment",
+    "affiliation": "D-NY",
+    "evidence": "That's actually my co-sponsor is the ranking member, Mr. Tonko, from New York.\" / \"the chair recognizes the gentleman from New York for three minutes\" \u2014 \"let me begin by thanking subcommittee chair Palmer\""
+   },
+   {
+    "name": "Kathy Castor",
+    "label": "REP. CASTOR",
+    "role": "member",
+    "title": "Ranking Member, Subcommittee on Energy",
+    "affiliation": "D-FL",
+    "evidence": "the Energy Subcommittee's ranking member, the General Lady from Florida's 14th Congressional District ... 'gentlelady from Florida is recognized' ... 'I regret that my Expediting Generator Interconnection Procedures Act was not incorporated'"
+   }
+  ],
+  "presiding": "CHAIRMAN GUTHRIE",
+  "notes": "Two additional speakers could not be named from the transcript and were therefore omitted: (1) 'the gentleman from Ohio,' who spoke as Energy Subcommittee chair about the seven energy bills, and (2) 'the gentlelady from California,' who spoke about data center impacts. Neither is given a surname anywhere in the audio transcript. Persons mentioned but not speaking: Congressman Evans (co-lead of the Ratepayer Protection Act) and Julie Shamash (Tyler's mother)."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "CHAIRMAN GUTHRIE",
+    "confidence": "high",
+    "evidence": "Presides throughout: opens the markup ('today's start to the full committee markup of 29 bills'), recognizes members for three-minute opening statements, and recesses the committee until 10 a.m. \u2014 classic presiding-chair turn shape with many short turns."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. PALLONE",
+    "confidence": "medium",
+    "evidence": "Second substantive speaker, immediately after the chair's opening, with a ~5 minute Democratic overview turn ('Thank you, Mr. Chairman. This week we will be marking up bills out of our... subcommittees on energy, ... environment, and our health subcommittee'), consistent with the full-committee ranking member's opening."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Republican member praising 'seven bills we have advanced through the Energy Subcommittee' \u2014 appears to be the Energy Subcommittee chair (the chair recognized 'the gentleman from Ohio'), who is not on the provided roster."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. CASTOR",
+    "confidence": "medium",
+    "evidence": "Single Democratic opening statement occurring where the chair recognizes 'the gentlelady from Florida'; content on data-center-driven electricity costs and the Ratepayer Protection Act matches the Energy Subcommittee ranking member's stated concerns."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. PALMER",
+    "confidence": "high",
+    "evidence": "Says 'I'd like to speak in support of my bill, H.R. 9617, the Coordinating and Harnessing America's Recovery of Minerals' and names Mr. Tonko as his co-sponsor \u2014 exactly the roster evidence for Palmer."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. TONKO",
+    "confidence": "high",
+    "evidence": "Opens 'let me begin by thanking subcommittee chair Palmer as well as the majority and minority staffs' and discusses the CHARM and MRATI Acts from the environment subcommittee \u2014 the roster's quoted Tonko statement."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Thanks 'Chairman Guthrie' (so not the chair) and says 'I'm leading the Bipartisan Ratepayer Protection Act with Congressman Evans'; corresponds to the chair recognizing 'the gentlelady from California', who is not on the roster."
+   }
+  ],
+  "notes": "The roster's 'evidence' line for CHAIRMAN GUTHRIE actually quotes a member thanking Guthrie (the gentlelady from California, SPEAKER_01), so it should not be used to identify Guthrie; SPEAKER_06 is the presiding chair. Two single-turn clusters (SPEAKER_05, likely the Ohio Energy Subcommittee chair, and SPEAKER_01, the gentlelady from California) are members not included in the roster and are left UNKNOWN. No clusters appear to be split versions of the same speaker."
+ },
+ "turns": [
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 648.643,
+   "end": 848.526,
+   "text": "All of you for attending today's start to the full committee markup of 29 bills focused on our work to strengthen our grid, protect American families from higher costs, and keep communities safe from illicit drugs and support patients across the country. Our communities are focused this Congress on winning the race to AI dominance while securing our grid. But to help ensure that our communities are not paying for the associated electricity costs of the new data centers, I'm glad we could find bipartisan support for the Ratepayer Protection Act. The bill encourages states to consider establishing large load tariffs so that data centers are paying for the necessary grid upgrades and electricity and consumers don't shoulder the cost. Further, we will consider legislation to modernize our grid infrastructure to ensure communities have access to the power they need 365 days a year into the foreseeable future. We know it takes energy to move commerce, so today we will consider reauthorizing of FEMA's pipeline safety program to ensure the continued delivery of energy American families can depend on. We're also considering two bipartisan bills to strengthen our domestic critical mineral supply chains and break our dependence on foreign adversaries like China. The United States is 100% import reliant for 13 critical minerals, which is a vulnerability China has already shown it is willing to exploit. The two bills direct the EPA to coordinate federal efforts to recover critical minerals from materials that have been discarded and support technologies to recover critical minerals from contaminated materials. Demonstrating the breadth of the committee's jurisdiction, we also vote on bills in this markup that further our ongoing commitment to safeguarding American communities from the threats of dangerous substances and illicit pill presses. We are considering bills to appropriately schedule xylosine, while maintaining access for legitimate use and enact class-wide rescheduling of nidoxines to protect against emerging threats. We will also consider Tyler's Law, named after Tyler Shamash, who was killed by fentanyl poisoning after being admitted to a hospital that did not test for fentanyl. Thank you to Tyler's mom, Julie, for being with us today. Maybe she'll be here tomorrow. She was here last week, the week when we didn't have the hearing. I know she came by to see us all. So the legislation will help us study the utilization of fentanyl testing in hospitals and help save lives. A handful of bills will help crack down on the production of counterfeit substances and support the DEA in conducting oversight of a closed system of distribution for appeal presses and their components. And finally, we will consider the bipartisan Lower Costs, More Transparency Act, which seeks to address a wide array of challenges that exist with price transparency in our American healthcare system. The legislation will require hospitals and insurance companies to publicly and clearly disclose actual benefits and procedure prices. As you can tell by the length of my opening statement today, we have a significant amount of work to do this week, and I strongly urge my colleagues to support these bills as we work towards a safer, more affordable, and healthier America. I now yield five minutes to my friend and collaborator, the gentleman from New Jersey, ranking member Paul."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 850.247,
+   "end": 1136.222,
+   "text": "Thank you, Mr. Chairman. This week we will be marking up bills out of our energy and commerce, I mean out of our subcommittees on energy, our subcommittee on the environment, and our health subcommittee. We will begin with the energy bills and I am deeply concerned about the impact that unrestricted data center growth is having on our communities. We need to be putting real, substantial guardrails in place to restrict their impacts on our air, our water, our power grid, and on our monthly power bills. And if Congress doesn't act to put sufficient guardrails in place, we may need a moratorium on data centers. The bills before us today are a good start in addressing the impact that data centers have on our power bills, but they don't go far enough to ensure that big tech and other data center owners fully pay for the energy use and demand that they create. And the bills finally put some meat on the bones of Trump's empty promise through an executive order. that big tech would, quote, pay their fair share. I'm pleased that we'll be marking up a pipeline safety bill, and I thank the Chairman and his staff for their willingness to work in a bipartisan manner on this legislation. The compromise we reach is certainly not a perfect one, but it represents a huge improvement from the initial bill, and I look forward to conversations with our colleagues in the Senate and on the Transportation and Infrastructure Committee on how to make the final bill even better. I'm disappointed that Ranking Member Castor's bill to speed up the process to connect power plants to the grid was not included in this markup. Our nation's grid is in crisis and we need more power. And Republicans have made the crisis even worse, in my opinion, with their big ugly bill that eliminated incentives to build cleaner and cheaper power. The Republican majority should work with Ranking Member Castro so we can move her bill forward soon. We will also consider two bipartisan bills out of our Environment Subcommittee. They represent a shared commitment to finding creative and efficient ways to boost our domestic critical mineral supply and reduce our dependence on foreign adversaries, namely China, the minerals we need to power the transition to cost-cutting clean energy. And these bills are a win for our environment and a win for the domestic supply chain, promoting resource efficiency and reducing the need to mine new minerals. Turning to health, I am pleased we are marking up H.R. 9393, the Lower Cost, More Transparency Act, which I introduced with the Chairman. The bill brings greater transparency to the health care system by codifying and strengthening the requirements for both hospitals and insurers to display price information in easy-to-understand formats for consumers. This is going to help both consumers and employers save money on health care services. I am also pleased with the inclusion of several bills that will improve transparency of the Medicare Advantage program. by requiring insurance companies to report data on supplemental benefits and spending on medical services. We will also consider several bills to help lower Americans' drug costs. This includes legislation to align the Food and Drug Administration statutes with the growing scientific knowledge about biologics to reduce costs and to enable more competition by bringing more products to market. This also includes efforts to prevent gaming that otherwise delays generic drugs from coming to market. I am also pleased we are considering a bill that would require community health centers to offer behavioral health and substance use disorder services and provide funding for centers that don't already offer these services. I have some concerns about the measure targeting pill press machines. They share a common design stricter sentences and harder enforcement hand, but this strategy of stricter sentences and harder enforcement has never really dismantled the illicit manufacturing trade. Instead, it has swelled the incarcerated population and left the drug market free to reshape itself while fatalities continue to rise. I also have concerns about H.R. 7970, the STOP Niteazine Act. While I share my colleagues' urgency about these dangerously potent synthetic opioids, the public health and research stakeholders have raised serious concerns about how placing the entire Niteazine class permanently into Schedule I would subject researchers to complex registration and compliance rules. This would slow the very work needed to develop better overdose treatments and anecdotes. Scheduling and prosecution alone are not going to solve the problem of illicit drug use, and communities need more prevention, education, and treatment support. But with that, I yield back, Mr. Chairman. Overall, I'm pleased with the markup today, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 1136.483,
+   "end": 1150.582,
+   "text": "Thank you. The gentleman yields back, and the chair reminds members that pursuant to committee rules, all members' opening statements will be made part of the record. Are there further opening statements? The gentleman from Ohio is recognized for three minutes for an opening statement."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_05",
+   "confidence": "low",
+   "start": 1150.622,
+   "end": 1289.755,
+   "text": "Well, thank you, Mr. Chairman, for holding this week's full committee markup, which includes seven bills we have advanced through the Energy Subcommittee. The legislation under considered continues our work to ensure energy affordability for families and energy resources to power next-generation industries like AI and domestic manufacturing. Several of the bills will help modernize our grid and deploy critical technologies onto the system that can lower costs for households and fuel economic growth. The Advanced Transmission and Reduced Rates Act, AI, for the Grid Act and High Capacity Grid Act will help usher in a grid bill for the 21st century. Alongside these efforts, the Load Forecasting Enhancement Act and the Ratepayer Protection Act will ensure more effective planning practices and long-term certainty for necessary investments in appropriate state regulatory practices that protect residential ratepayers from the costs caused by new large data centers. Also under consideration is H.R. 9338, the Pipeline Safety Authorization Act, which reauthorizes PHMSA's Pipeline Safety Program for five years. This streamlined bill will enable PHMSA to refocus on safety as its essential mission while making common sense changes to ensure PHMSA can regulate efficiently while maintaining and improving safety. An amendment in the nature of a substitute to this bill reflects several months of bipartisan work, and I'm pleased that this committee was able to work across the aisle to come to a bipartisan solution to ensure the safe deployment and oversight of our pipeline infrastructure. Lastly, I'd like to thank the Energy Subcommittee's ranking member, the General Lady from Florida's 14th Congressional District, for her continued willingness to work with us on other legislation regarding the power sector. I continue to commit to working in good faith to identify an agreeable approach to address her policy proposals. The legislation will take these important steps to protect ratepayers, improve planning, and build the grid capacity we need for the future. I urge my colleagues to support these bills that we have under consideration. And, Mr. Chairman, I yield back the balance of my time."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 1289.775,
+   "end": 1296.218,
+   "text": "The gentleman yields back and the Chair recognizes the gentlelady from California for three minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 1296.618,
+   "end": 1429.311,
+   "text": "Thank you, Mr. Chairman. I am glad this Committee has finally taken action to control rising electricity costs. Nobody should be paying higher energy bills because of data centers. Tech companies are making money hand over fist. They can afford to pay for the necessary upgrades to our electric grid to support their data centers. I support the Ratepayer Protection Act and the Protecting Families from AI Data Center Energy Costs Act. I think these are good starting points, but it's not enough. The American people expect our government to do more to protect the public from data center impacts. Data centers should be using clean power. We've seen some companies running dirty diesel and gas generators nonstop polluting neighboring communities and threatening public health. We have to do something to protect these communities. It is not just about energy. Data centers shouldn't jeopardize local water supplies. And like the electric grid, tech companies need to pay for any necessary upgrades to local water infrastructure, ensuring families and small businesses aren't left covering the cost of higher water bills. We also need to be thoughtful about where these facilities are built. We shouldn't be cutting down healthy forests or filling in wetlands to build data centers. We should be building these facilities on brownfields or other disturbed lands. And most of all, nobody should be doing these deals in the dead of night. Tech companies need to be open and transparent with local communities. Tech companies must treat communities with respect and invest in the communities they want to build in. So I'm glad we're holding this markup to protect Americans from higher energy costs, but we need to think bigger. We need a comprehensive framework for how data centers should be sited, built, and operated. because the American people are fed up, and it's our job to protect our constituents. And this Committee between the Communications and Technology Subcommittee and the Energy and Environment Subcommittees has wide-ranging jurisdiction over data centers. So I hope we can work together on a broader framework that addresses the full scope of impacts that communities are facing across the country. Thank you, Mr. Chairman, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 1430.106,
+   "end": 1457.11,
+   "text": "Thank you. The gentlelady goes back and the chair recognized. The gentleman from Georgia have an opening statement? Opening statement? The gentleman from Alabama. Anybody seek an opening statement on the Republican side? Seeing none, the gentleman from New York is recognized. Oh, Mr. Palmer. So the gentleman from Alabama is recognized for three minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1458.155,
+   "end": 1624.954,
+   "text": "Thank you, Mr. Chairman. I'd like to speak in support of my bill, H.R. 9617, the Coordinating and Harnessing America's Recovery of Minerals, or CHARMAC. That's actually my co-sponsor is the ranking member, Mr. Tonko, from New York. Very grateful for his support on this and our collaborative work on it. Demand for critical minerals and products utilizing them is increasing. But we continue to rely on foreign adversaries such as China for those materials and refining capacity. In 2025, China was the leading producer of 30 of 44 critical minerals and processed 90 percent of the global rare earth element supply and 60 to 70 percent of the global lithium and cobalt supply. As the International Energy Agency stated in its annual Global Critical Minerals Outlook for 2026, 2025 marked the year when the economic risk of highly concentrated supply chains materialized at scale. Last year, China imposed major export controls on seven heavy rare earth elements sending shock waves through downstream industries such as auto production. However, the report noted that recycling could play an increasingly important role and easing supply chain strains, with secondary supply potentially doubling its contribution by 2040. Recovery of critical minerals from sources already in the country could contribute to securing domestic supply chains. Efforts are already underway to recycle electronic waste, identify rare earth elements and coal combustion residuals, and recover previously ignored minerals from legacy mine waste. However, these undertakings will require coordination across the federal government. That's why Representative Tonko and I have introduced the CHARM Act. It requires the Environmental Protection Agency, or the EPA, to consult with other federal agencies in developing a national critical mineral recovery strategy In developing this strategy, EPA will identify its own programs and authorities that could increase recovery of critical minerals from discarded materials, as well as those at other federal agencies. It will also identify legal and technological barriers to expanding recovery opportunities for critical minerals. EPA will also consult with heads of other federal agencies to identify new non-traditional domestic sources of critical minerals. As I've explained, our vulnerable supply chains are an alarming threat to our health and safety, economic leadership, and national security. So I'm proud that we could come together in a bipartisan manner to advance this legislation. I thank my colleague, Representative Tonko, ranking member of the Subcommittee on Environment, for leading the CHARM Act with me. I encourage my colleagues to support this bipartisan legislation. I appreciate it, Mr. Chairman. I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 1625.395,
+   "end": 1629.458,
+   "text": "The gentleman yields back, and the chair recognizes the gentleman from New York for three minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 1630.227,
+   "end": 1759.915,
+   "text": "Thank you Mr. Chair and let me begin by thanking subcommittee chair Palmer as well as the majority and minority staffs for working together on two bipartisan bills that were advanced out of the environmental subcommittee just last week. The CHARM Act and the MRATI Act are good first steps to help meet our nation's growing critical mineral demands from untapped domestic sources. Far too many valuable materials end up in landfills or other waste piles. It is clear we need a national strategy to enable better collection and recycling of these minerals because despite being discarded, they represent tremendous opportunities. Many companies recognize this and are developing exciting and environmentally beneficial technologies that can be piloted to improve the recoverability of critical materials, including through innovative techniques like mineralization. So I do support EPA taking a more proactive role, as envisioned by these two bills, to support the dual goal of environmental remediation and responsible critical mineral reuse. Again, my thanks to Chair Palmer in regard to that effort. This can truly be a win-win and I hope we will continue to work together to ensure that we unlock these supplies responsibly while maintaining high levels of environmental and worker protections. I would like to also briefly mention my support for several of the energy bills being considered today. With that said, this Committee has a responsibility to examine the many ways in which the explosive growth of data centers and artificial intelligence are impacting our constituents' lives and livelihoods. Simply put, we're not doing what this moment demands of us. A PURPA-111D amendment is a good first step, but it cannot be our only step. And I would encourage everyone to commit to working on meaningful federal standards that not only fully address electricity cost issues, but also these facilities' air emissions, water usage, and much more that can impact our communities and our people. So with that, I thank you, Mr. Chair, and yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 1760.347,
+   "end": 1768.207,
+   "text": "Thank you, the gentleman yields back any opening statements on the Republican side? Seeing none, gentlelady from Florida is recognized for three minutes for an opening statement."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "low",
+   "start": 1768.514,
+   "end": 1992.605,
+   "text": "Well, thank you, Chairman Guthrie. This markup comes at a time when Americans are grappling with skyrocketing electricity bills. And now hyperscale data centers could send costs soaring even further unless we act. We've got to ensure that our neighbors back home are not forced to pay more. That's why I'm leading the Bipartisan Ratepayer Protection Act with Congressman Evans. And it says that if a company wants to build a data center, they should pay for the power and the grid upgrades that they need. Not families, not farmers, not small businesses and communities. When a data center or other large load comes online, it can trigger massive upgrades like new power plants, transmission lines, local transformers. And typically, those costs are passed on to all ratepayers. But that's not fair. Our neighbors should not be stuck paying for the energy infrastructure for the wealthiest companies in the entire world. The Raypayer Protection Act says that the data center pays for its own upgrades, not the rest of us. It's about fairness. It's about making sure that when data center corporations demand more electricity, they don't pass the cost on to people who are already struggling with high electric bills. It's about protecting our communities from hidden rate hikes and ensuring that the benefits of AI and innovation are shared by all, not just the corporations and big tech companies. Yes, we are racing to lead the world in AI, but that race shouldn't come on the backs of families and small businesses. Instead, the benefits of AI and more affordable energy should reach everyone. That's what the Ratepayer Protection Act does, make sure that our grid serves everyone, and that the companies who benefit from it pay their fair share. And I believe that the majority should be doing more at this time to lower household electric bills that have risen 18% since January 2025, adding and adding to the pain recently of the President's war in Iran that's now costing us hundreds and hundreds of dollars more on gasoline, and prices are spiking again this week. One way we can lower energy prices is by unlocking the over 2,000 gigawatts of energy waiting to connect to the U.S. grid, the interconnection process. It is broken. It often takes years to conduct the necessary studies to connect new energy generation resources. Most projects that apply for interconnection are ultimately withdrawn due to delay. Sometimes they have to start over from scratch. This results in higher costs for everyone. That's why business as usual is not enough, and I regret that my Expediting Generator Interconnection Procedures Act was not incorporated into this markup. I did hear the comments of the ranking member, and I appreciate that, but this would have been some low-hanging fruit for us to work together in a bipartisan way to lower electric bills at a time when they are just sky high. Other than that, Mr. Chairman, the bipartisan bills are good for steps, yet they do fall short at this time of energy inflation and higher electric bills. I think we can move forward, but let's pledge to work together to lower cost and upgrade our grid and energy system so we can deliver more affordable and reliable energy. Thank you, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 1993.025,
+   "end": 2018.552,
+   "text": "Thank you. The gentlelady yields back. Is there any further opening statements on the Republican side? Seeing none, on the Democrat side? Seeing no opening statements. So now let's see no further opening statements. We will recess for the evening and resume 10 a.m. tomorrow, Tuesday the July the 21st. The committee will stand in recess."
+  }
+ ]
+}

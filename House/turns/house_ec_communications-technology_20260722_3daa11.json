@@ -1,0 +1,1823 @@
+{
+ "key": "house_ec_communications-technology_20260722_3daa11",
+ "title": "Legislative Hearing on Protecting Communications Networks and Improving Connectivity",
+ "chamber": "house",
+ "committee": "energycommerce/communications-technology",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 21,
+ "n_turns": 189,
+ "n_speakers": 20,
+ "unknown_word_share": 0.021,
+ "roster": {
+  "people": [
+   {
+    "name": "Richard Hudson",
+    "label": "REP. HUDSON",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Communications and Technology",
+    "affiliation": "North Carolina",
+    "evidence": "So, good afternoon and I thank Chairman Hudson. I appreciate you for holding this legislative hearing"
+   },
+   {
+    "name": "Doris Matsui",
+    "label": "REP. MATSUI",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Communications and Technology",
+    "affiliation": "California",
+    "evidence": "Thank you Chairman Hudson and Ranking Member Matsui and distinguished members of the committee."
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "REP. GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "Kentucky",
+    "evidence": "The Chair now recognizes the Chairman of the Pool Committee, Mr. Guthrie, for five minutes for your opening statement."
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "New Jersey",
+    "evidence": "Thank you for that question, Ranking Member Pallone, and I applaud your leadership on the passage of the TRACED Act."
+   },
+   {
+    "name": "Rick Allen",
+    "label": "REP. ALLEN",
+    "role": "member",
+    "title": "Vice Chairman of the Subcommittee",
+    "affiliation": "Georgia",
+    "evidence": "So I think from our work, Vice Chairman Allen, I would say that it's making sure that the roles and responsibilities amongst the agencies are clear."
+   },
+   {
+    "name": "Darren Soto",
+    "label": "REP. SOTO",
+    "role": "member",
+    "title": "",
+    "affiliation": "Florida",
+    "evidence": "Okay I'll now call on Representative Soto for his five minutes of questioning."
+   },
+   {
+    "name": "Scott Peters",
+    "label": "REP. PETERS",
+    "role": "member",
+    "title": "",
+    "affiliation": "California",
+    "evidence": "The Chair now recognizes the gentleman from California, Mr. Peters, for five minutes for your questions."
+   },
+   {
+    "name": "Morgan Griffith",
+    "label": "REP. GRIFFITH",
+    "role": "member",
+    "title": "",
+    "affiliation": "Virginia",
+    "evidence": "The Chair now recognizes the gentleman from Virginia, Mr. Griffith, for five minutes for your question."
+   },
+   {
+    "name": "Robin Kelly",
+    "label": "REP. KELLY",
+    "role": "member",
+    "title": "",
+    "affiliation": "Illinois",
+    "evidence": "The Chair now recognizes Representative from Illinois, Representative Kelly, for five minutes for your question."
+   },
+   {
+    "name": "August Pfluger",
+    "label": "REP. PFLUGER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas",
+    "evidence": "The chair now recognizes the representative from Texas, Representative Fluger, for five minutes for your questions."
+   },
+   {
+    "name": "Nanette Barragan",
+    "label": "REP. BARRAGAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "California",
+    "evidence": "The Chair now recognizes Representative from California, Representative Berrigan, for five minutes for her question."
+   },
+   {
+    "name": "Troy Carter",
+    "label": "REP. CARTER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Louisiana",
+    "evidence": "The chair recognizes the gentleman from Louisiana, Mr. Carter, for five minutes for your question."
+   },
+   {
+    "name": "Erin Houchin",
+    "label": "REP. HOUCHIN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Indiana",
+    "evidence": "The chair now recognizes the representative from Indiana, Representative Houchin."
+   },
+   {
+    "name": "Rob Menendez",
+    "label": "REP. MENENDEZ",
+    "role": "member",
+    "title": "",
+    "affiliation": "New Jersey",
+    "evidence": "The Chair now recognizes the gentleman from New Jersey, Mr. Menendez, for your questions."
+   },
+   {
+    "name": "Jennifer McClellan",
+    "label": "REP. MCCLELLAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Virginia",
+    "evidence": "Now I'll call on Representative McClellan for your five minutes."
+   },
+   {
+    "name": "John Joyce",
+    "label": "REP. JOYCE",
+    "role": "member",
+    "title": "",
+    "affiliation": "Pennsylvania",
+    "evidence": "The gentlelady yields, and now I'll call on Dr. Joyce for your five minutes of questioning."
+   },
+   {
+    "name": "Michael Robbins",
+    "label": "MR. ROBBINS",
+    "role": "witness",
+    "title": "President and CEO",
+    "affiliation": "Association for Uncrewed Vehicle Systems International (AUVSI)",
+    "evidence": "I am Michael Robbins, President and CEO of AUVSI."
+   },
+   {
+    "name": "Kevin Rupy",
+    "label": "MR. RUPY",
+    "role": "witness",
+    "title": "Partner",
+    "affiliation": "Wiley Rein LLP",
+    "evidence": "My name is Kevin Ruppy, and I am a partner in the telecommunications, media, and technology practice at Wiley-Rein LLP"
+   },
+   {
+    "name": "Andrew Von Ah",
+    "label": "MR. VON AH",
+    "role": "witness",
+    "title": "Director, Physical Infrastructure",
+    "affiliation": "Government Accountability Office",
+    "evidence": "Andrew Von Ah, Director, Physical Infrastructure, Government Accountability Office."
+   },
+   {
+    "name": "Lindsay Gorman",
+    "label": "MS. GORMAN",
+    "role": "witness",
+    "title": "Former Senior Policy Advisor for Technology Strategy, White House",
+    "affiliation": "",
+    "evidence": "My name is Lindsay Gorman, and I come from a background as an AI and cybersecurity engineer"
+   }
+  ],
+  "presiding": "REP. HUDSON",
+  "notes": "One member (diarization cluster SPEAKER_03) questioned witnesses about GAO broadband program costs, Huawei/ZTE rip-and-replace, and Chinese drones between Rep. Soto and Rep. Peters, but the chair's recognition of that member is not captured in the transcript, so no name could be attached. Rep. Allen presided over the final portion of the hearing and adjourned it."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. HUDSON",
+    "confidence": "high",
+    "evidence": "Gavels in ('The subcommittee will come to order. The chair recognized himself for an opening statement'), recognizes the full committee chairman and the ranking member, and takes many short procedural turns; jokes about the robocall from 'Reginald' that other members reference as the chairman's."
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "REP. MATSUI",
+    "confidence": "high",
+    "evidence": "Second speaker after the chair's opening; 'In the Sacramento region...' and later recognized as 'the ranking member from California'; questions Ms. Gorman as the minority lead."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. GUTHRIE",
+    "confidence": "high",
+    "evidence": "Speaks immediately after 'The Chair now recognizes the Chairman of the Full Committee, Mr. Guthrie'; 'I thank Chairman Hudson... Ranking Member Pallone, then Chairman Walden, Representative Matsui, and I led this committee's effort to rip and replace untrusted vendor equipment.'"
+   },
+   {
+    "cluster": "SPEAKER_19",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "'The TRACED Act which I authored' \u2014 Rupy answers him as 'Ranking Member Pallone'; full-committee minority opening statement on the FCC covered list framework."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "MR. ROBBINS",
+    "confidence": "high",
+    "evidence": "'I am Michael Robbins, President and CEO of AUVSI'; long answers on drones, the Guard Act, and Chinese robotics."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "MR. RUPY",
+    "confidence": "high",
+    "evidence": "'My name is Kevin Ruppy, and I am a partner... at Wiley-Rein LLP'; answers all robocall/TRACED Act questions addressed to 'Mr. Ruppy.'"
+   },
+   {
+    "cluster": "SPEAKER_20",
+    "speaker": "MR. VON AH",
+    "confidence": "high",
+    "evidence": "Opening as GAO witness on federal broadband programs; answers begin 'Thank you for the question, Representative...' and is addressed as Mr. Von Ah; quoted 'So I think from our work, Vice Chairman Allen...'"
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "MS. GORMAN",
+    "confidence": "high",
+    "evidence": "'My name is Lindsay Gorman... former White House advisor on technology'; answers AI/security questions directed to Ms. Gorman."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. ALLEN",
+    "confidence": "high",
+    "evidence": "Presides in the chair's absence ('The Ranking Member yields and now I'll ask my questions', 'I'll now call on Representative Soto'), closes the hearing, and Von Ah answers him as 'Vice Chairman Allen.'"
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. SOTO",
+    "confidence": "high",
+    "evidence": "Speaks right after being recognized as Representative Soto; 'I know Floridians, especially in these rural areas, are really waiting' on BEAD."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Republican member questioning GAO about the number of federal broadband programs and Huawei/ZTE '$4.8 billion rip and replace' and PRC drones; not identifiable from the roster and falls outside the recognized order (between Soto and Peters)."
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. PETERS",
+    "confidence": "high",
+    "evidence": "'my constituents in San Diego'; Von Ah replies 'Thank you for the question, Representative Peters.'"
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. GRIFFITH",
+    "confidence": "medium",
+    "evidence": "Republican member in the recognition slot after Peters and before Kelly; jokes with the chair about robocalls ('I'm not as popular as the Chairman... he's too young to get them'), co-sponsor of H.R. 6152."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. KELLY",
+    "confidence": "medium",
+    "evidence": "Democratic co-lead on a rural broadband/mapping bill, 'I have 4,500 farms in my district... urban, suburban, and rural'; Von Ah answers a mapping question 'Thank you for the question, Representative Kelly.'"
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "REP. PFLUGER",
+    "confidence": "medium",
+    "evidence": "Republican member in the recognition order after Kelly; opening on telecom cyberattacks and TRACED Act foreign robocalls, closes 'Yield back, Chairman.'"
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "REP. BARRAGAN",
+    "confidence": "medium",
+    "evidence": "Slot after Pfluger; focuses on seniors losing money to scams, the Affordable Connectivity Program's end, and constituents who 'speak Spanish or another language at home.'"
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "REP. CARTER",
+    "confidence": "medium",
+    "evidence": "Slot after Barragan; discusses Medicaid cuts closing rural clinics and telehealth access, addresses 'Mr. Ruppy' and 'Mr. Bannon' (Von Ah)."
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. HOUCHIN",
+    "confidence": "high",
+    "evidence": "'the people back home in Indiana' and urges support for H.R. 4950, the Data Bridge Act \u2014 later credited by another member as 'led by Congresswoman Houchin... H.R. 4950.'"
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "REP. MENENDEZ",
+    "confidence": "high",
+    "evidence": "'The corridor between Newark Airport and the Port of Elizabeth... a disruption here wouldn't just affect New Jersey'; the preceding member says 'Sorry, Mr. Menendez.'"
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. MCCLELLAN",
+    "confidence": "medium",
+    "evidence": "Speaks in the slot after Menendez and before Joyce (the chair notes 'the gentlelady yields, and now I'll call on Dr. Joyce'); questions on connected devices, AI safeguards, and Chinese robotics."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "REP. JOYCE",
+    "confidence": "high",
+    "evidence": "'Representing rural South Central and Southwestern Pennsylvania... I am grateful to Congresswoman Houchin for leading' the Data Bridge Act; last questioner, matching the recognition of Dr. Joyce."
+   }
+  ],
+  "notes": "SPEAKER_03 is an unrostered Republican member (themes of rip-and-replace, covered list, PRC drones, and the count of federal broadband programs suggest a senior subcommittee Republican, possibly Rep. Latta, but nothing in the excerpts names him), so it is left UNKNOWN rather than guessed. No cluster appears to contain two different speakers, and no two clusters appear to be the same person: the chair (SPEAKER_07) and the vice chair presiding later (SPEAKER_09) are distinct people, as confirmed by SPEAKER_09 thanking Chairman Hudson and being answered as 'Vice Chairman Allen.'"
+ },
+ "turns": [
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 977.922,
+   "end": 1263.587,
+   "text": "The subcommittee will come to order. The chair recognized himself for an opening statement. Good afternoon and welcome to today's hearing. We are here to consider several bills that address important issues facing our nation's communications ecosystem. These range from securing our networks from foreign threats and robocalls to improving how we connect our rural constituents. We all know the frustration of receiving unwanted robocalls. Americans received an estimated 4.3 billion robocalls last month alone. Although some of these calls are legal, calls that the recipient has consented to receiving, such as from a school or pharmacy, illegal robocalls continue to be a problem. In fact, fraud perpetrated against Americans by illegal robocalls costs an average of $22 billion annually, primarily affecting those who cannot afford such losses. Additionally, fraudulent robocalls make us distrustful of legitimate callers, causing us to ignore calls from unknown numbers and often miss important calls. Congress has taken steps to address this problem. In 2019, we enacted the Pallone-Thune Traced Act, This law took important steps to reduce illegal robocalls by requiring providers to implement call authentication, increased fines for intentional violations of the Telephone Consumer Protection Act, authorized tracebook efforts, and established a federal interagency working group to combat illegal robocalls. The FCC has also taken important steps to reduce illegal robocalls, both in implementing the TRACED Act and by working to block these calls from reaching our networks in the first place. Unfortunately, however, more still needs to be done. Bad actors continue to develop new ways to enter our networks, and many of these culprits are based abroad, making them hard to track down. One of the bills we're considering today will improve our efforts to identify and catch these foreign bad actors and make it harder for their calls to enter our networks. These are meaningful steps. I want to make clear that I am well aware of the difficulties that Congress and the federal government face when trying to address this problem. Fraudsters do not follow the law, and we must be mindful of imposing new requirements that will only burden legitimate callers while doing nothing to reduce the illegal calls that harm us. We're also considering legislation to improve our efforts to connect our unserved and underserved rural constituents. Closing the digital divide has long been a priority for this Congress, but our efforts to accomplish this goal has created a web of overlapping and duplicative programs. In 2022, the Government Accountability Office found that the federal government runs over 130 broadband programs across 15 different agencies. This fragmented approach has led to overbuilding and waste, not to mention confusion caused by conflicting requirements and obligations. GAO has recommended a government-wide strategy to better coordinate and align these programs, and I am pleased we're considering legislation to do that. One helpful development in our efforts to deploy broadband is the FCC's broadband map. Although not perfect, this map has significantly improved our ability to identify who has broadband and who does not. We can improve this map, and today we're considering a bill that will help us identify agriculture areas so we can ensure farmers have the connectivity they need for things like precision agriculture and other modern technologies. I know full well the immense importance of connecting unserved Americans. I'm a proud member of the bipartisan, bicameral Universal Service Fund Working Group, and I'm continuing to work with this group on reforms to ensure the USF is sustainable for future generations. The USF is an important tool in our efforts to ensure universal connectivity, and I hope we can reach an agreement very soon. As we continue to deploy and upgrade communications infrastructure nationwide, we need the most advanced technology to ensure they are efficient, resilient, and secure. To accomplish this, we can turn to our favorite buzzword, artificial intelligence, AI. At a time when threats to our network are an all-time high, AI is a crucial tool to fight fire with fire and ensure one of our most critical systems is protected. Although AI is already deployed throughout our networks in certain capacities, We can always benefit from a greater understanding of how it can be implemented to maximize security. We have a lot to talk about today, so thank you to our witnesses for being here. I look forward to this discussion, and I now recognize the ranking member, the gentlelady from California, for her opening statement."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 1264.888,
+   "end": 1519.007,
+   "text": "Thank you very much, Mr. Chairman. I'm glad we're holding this hearing to address two basic needs. affordable broadband for every American, and secure networks people can trust. Reliable communications connect students to classrooms, patients to health care, and communities to life-saving emergency services. In the Sacramento region, we see both the promise of connectivity and the consequences when it falls short. A family can live only 20 minutes from downtown Sacramento and still lack the connection needed for work, telehealth, and online learning. And for families in the California Delta, broadband is also essential for monitoring irrigation, tracking changing weather, and getting crops to market. That's why accurate data matters. We cannot connect the right places when our maps fail to show where service is actually needed. It's great that we're looking at ways to improve our broadband maps and provide a clear picture of connectivity across agricultural areas. But infrastructure alone will not close the digital divide. A connection does little good when a family cannot afford service or lacks the device or skills to use it. That's why I co-lead the bipartisan bicameral universal service fund working group with Chairman Hudson. We are working to preserve and modernize the programs that connect rural communities, schools, libraries, health care providers, and low-income families. It is also why I introduced the Digital Opportunity Foundation Act. This legislation will bring public and private partners together to expand digital skills, device access, and broadband adoption. We must ensure the infrastructure we build actually improves lives and that every person has the skills and tools to make full use of it. We must also secure these networks. Communications networks connect Sacramento's hospitals, utilities, schools, and businesses. The cyber attack can interrupt medical care, classroom instruction, electricity, and emergency response. I've long worked to protect our communications networks from untrusted equipment and support more secure technology made here at home. I've also pushed to strengthen cybersecurity protections for our schools and libraries. That effort helped build momentum for the FCC's $200 million cybersecurity pilot program. But our schools and libraries need sustained support to protect their networks and the people who depend on them. That's why I'll keep fighting to secure long-term funding, including through the Universal Service Fund. The bills before us also take important steps such as studying how AI can help identify malware and cyber threats in real time. But AI can also create new security risks. We need strong guardrails for both open source and proprietary AI models, especially when they are used in our communications networks and other critical systems. That means rigorous testing, strong cybersecurity standards, transparency, and clear accountability when systems fail or are misused. Finally, we need stronger protection from scams. Last year, Americans lost $3.5 billion to imposter scams. This includes scams that lure consumers through text and phone. And AI now allows criminals to clone a loved one's voice, impersonate a government official, or create a convincing false emergency. The bills we are considering at this hearing takes important steps toward protecting consumers from illegal robocalls, but we have more work to do. That is why I am working on legislation to prohibit fraudulent AI impersonations and improve coordination among enforcement agencies. Scammers should not escape accountability because they are exploiting new technologies and targeting our most vulnerable communities. I look forward to working with my colleagues to strengthen the bills before us today and keep every community connected and secure. And with that, Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1519.347,
+   "end": 1547.949,
+   "text": "Thank you. And before I recognize the Chairman of the full committee, just for the record, during the Ranking Member's remarks, I received a robocall. And it said, hi, my name is Reginald and I'm giving you a call about your installment loan application. I wanted to reach out personally because you've been pre-approved for $45,000, blah, blah, blah. Pretty timely. The Chair now recognizes the Chairman of the Pool Committee, Mr. Guthrie, for five minutes for your opening statement."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1547.969,
+   "end": 1727.284,
+   "text": "Thank you. Thank you. You're pre-proof for $45,000. That's good. So, good afternoon and I thank Chairman Hudson. I appreciate you for holding this legislative hearing on these very important topics. Securing our communications system from bad actors has been a long-standing and bipartisan priority for this committee. Ranking Member Pallone, then Chairman Walden, Representative Matsui, and I led this committee's effort to rip and replace untrusted vendor equipment from our mobile networks by passing the Secure and Trusted Communications Network Act in 2019. Since then, this committee has worked to ban Chinese manufactured drones by passing the Countering CCP Drones Act. Just last year, we passed Representative Latta's Routers Act, to examine the threat of routers made in or by countries of concern, including China. That said, we remain vigilant to threats imposed by adversaries like China and are committed to protecting our critical infrastructure and safeguarding Americans' data. Recent reports of a ChinaLink plot to cripple New York's communications networks serve as a stark reminder that these threats are real and ongoing and shows the links to which our adversaries will go to undermine our interests and then threaten our homeland Given those risks, any legislation effort to amend the covered list administered by the FCC warrants careful consideration by the committee. That's why today we'll be considering the GARD Act, legislation that would add humanoid and quadruped robots linked with certain CCP-linked robotics companies to the covered list. I appreciate the work of the sponsors of the bill and the opportunity to examine this threat today to better understand why Americans should be concerned about humanoid and quadrant robots from adversaries. We will also spend time learning about other attack vectors from adversaries such as malicious, illegal robocalls that are fraudately attacking Americans. I don't know if yours is fraud. You might be able to afford a $45,000 loan. I'm not sure. But it's interesting that happened right as we're sitting here, didn't it? And finally, legislation to ensure that Federal broadband dollars are going to areas most in need. Yeah, I get the ones. Kentucky doesn't have a DMV. We call ours the Transportation Cabinet, so we just call it Transportation. So I keep getting, the Kentucky DMV needs you to call and give your money for tolls you haven't paid. And one, we don't have hardly any toll roads. And second of all, we don't have a DMV. But anyway, hopefully whoever's sending me that didn't figure out we don't have a DMV, because I know it's wrong and I don't know any tolls. So we're all affected. And I hear about this as much as anything from constituents back home. I went to visit a friend of mine who I knew from early days in politics, who's now 87, and as we sit and talk for an hour, he has a home line, I bet he answered at least six or seven phone calls in an hour that were spam. So we need to deal with this and yield back."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1728.424,
+   "end": 1734.325,
+   "text": "Thank you. The chair now recognizes the gentleman from New Jersey, the ranking member of the full committee, for five minutes for his opening statement."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 1734.953,
+   "end": 1957.342,
+   "text": "Thank you Chairman Hudson. Today we are examining legislation across a number of important areas within the Subcommittee's jurisdiction. Network security continues to be a top priority for me and the Subcommittee. We must stay on top of new and emerging threats that use increasingly sophisticated capabilities to compromise critical infrastructure. We have watched closely as advancements in the tech space like AI-powered coding and other recent innovations have significantly reduced the time and labor costs for network engineering and coding tasks. Positive applications would be difficult to quantify, but it is clear that widely available AI tools are empowering individuals to build out applications, systems, and even entire business virtually overnight without the need for huge upfront capital investments. and fewer barriers to entry for startups that small businesses could or should open the door to more competition and choice for consumers. But using history as a guide, we know that each innovation or new capability that helps the good guys is also a tool that can be used by bad actors for nefarious purposes. Whether it's cyber criminals working alone, or teams of military or civilian personnel supported by adversarial nations, our enemies can use the same capabilities to more efficiently breach and sabotage American networks, and we have to ensure that our network defenses stay ahead of the curve. With that in mind, I look forward to today's discussion of the AI for Secure Networks Act, led by Representatives Menendez and Pfluger, and to hear more about the ways we can proactively employ AI to better defend our communications networks from bad actors. I am also interested to hear from witnesses about how the GUARD Act, led by Representatives McClellan and Molinaro, can apply the framework of my Secure and Trusted Communications Networks Act to the rapidly growing market for humanoid and other robotics. Now is the time to act to prevent untrusted suppliers with ties to our adversaries from flooding the U.S. market with robotics and other advanced technology and services. There's also plenty of work to be done to address the incessant robocalls and phone scams that still plague consumers on a daily basis, despite all of our work on this issue in the past. At best, robocalls and scams are a nuisance. At worst, if executed successfully, they can upend people's lives and cost thousands of dollars. that are seldom recovered from bad actors who seek out and prey on seniors especially. In spite of bipartisan efforts by Congress, the Federal Communications Commission and the Federal Trade Commission both worked with carriers to weed out scam calls, but my constituents continue to raise this issue as one in need of our continued attention I hope today's discussion can shed light on what obstacles are still preventing regulators and law enforcement from stopping or reducing robocalls. I look forward to hearing from our witnesses about how legislation like the QIAT Act and the Foreign Robocall Elimination Act can help in these efforts. We'll also consider two pieces of legislation that aim to build on the subcommittee's work to deploy broadband infrastructure across the country so that every American can access affordable and reliable high-speed Internet service. In particular, I hope to hear our witnesses' perspectives on how the Plan for Broadband Act led by Representatives Peters and Wahlberg, and the Data Bridge Act, led by Representatives Kelly, Soto, and Houchin, can improve how we manage, track, and carry out federal broadband deployment initiatives as efficiently as possible. Lots to discuss, Mr. Chairman. I yield back the balance of my time."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1960.018,
+   "end": 2032.76,
+   "text": "I thank the gentleman. I was distracted because Reginald called again during your report and apparently I've been approved for another $45,000 loan so this is amazing. This is incredible. I mean it's not that unusual but I've gotten two robocalls since we've started this hearing. Mr. Allen wants to know what the interest rate is. Listen, we've now concluded with member opening statements. The chair reminds members that pursuant to the committee rules all members opening statements will be made part of the record. We'd like to thank our witnesses for being here today and to testify before this subcommittee. Our witnesses will have five minutes to provide an opening statement which will be followed by a round of questions from our members. The witnesses here before us today are Michael Robbins, President and CEO of the Association for Uncrewed Vehicle Systems International. Thank you. Kevin Rupe, partner with Wylie Ron. Thank you for being here. Andrew Von Ah, Director, Physical Infrastructure, Government Accountability Office. Thank you. And Lindsay Gorman, former Senior Policy Advisor for Technology Strategy in the Biden White House. Thank you for being here with us. Mr. Robbins, you are recognized for five minutes for your opening statement."
+  },
+  {
+   "speaker": "MR. ROBBINS",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2033.367,
+   "end": 2348.101,
+   "text": "Thank you Chairman Hudson and Ranking Member Matsui and distinguished members of the committee. It is an honor to be with you today. I am Michael Robbins, President and CEO of AUVSI. We are the trade association for the autonomy, robotics, and drones industry. Our members are at the leading edge of transformation where artificial intelligence, robotics, and autonomy are converging to create a new frontier of cyber-physical systems. Before I turn to the Guard Act, a brief personal word, because this hearing is very special for me. We are meeting in the John D. Dingell room. I went to work for the late John Dingell in 2002, when I was just 19 years old. And from 2006 through 2011, I had the privilege of serving as his chief of staff. He was my boss, my mentor, and my friend. And much of what I know about serving the public, including my commission in the United States Navy, I learned from him. With me today is my son. Like this room, he is named in the Congressman's honor, referencing Chairman Dingell's family nickname of Jack. Chairman Dingell used the jurisdiction of this committee to defend American workers and consumers and to keep our industrial strength equal to our security. And that is the argument I bring with you today. AVSI stands in strong support of the Guard Act, and our backing is informed by history and lessons from previous policy failures in the drone industry. Drone technology was invented in America. The scaling, however, took place in China. Over a decade, PRC manufacturers came to dominate American skies. The PRC, People's Republic of China, leveraged massive state subsidies, IP theft, and deliberate market dumping to drive many American drone manufacturers out of business or keeping their market share small by flooding the global market with artificially cheap systems. That was market share engineered in Beijing, not fairly earned in the market. And this also injected considerable national security risks into the United States. A Chinese drone is a flying sensor built by companies that the PRC can compel to share data that is collected back with the PRC. And that is why CISA and the FBI have warned that Chinese drones put American critical infrastructure at risk. By the time Congress took action to address the risk and the market imbalance, many American operators had built their operations around a single foreign supplier. And therefore, every policy option was costly and often faced with fierce opposition from those who had become dependent on Chinese technology. Nevertheless, we appreciate the courage of this committee for moving forward. The cost of restricting an adversary's technology is a function of its installed base, and the installed base only grows as the PRC executes on its deliberate strategy to subsidize its companies and dump its products in the United States to create strategic dependence. Accordingly, every year of delay on robotics turns an easier decision into an expensive and more complex one. Because the same PRC playbook used for drones is now aimed at robotics. The humanoid and quadruped market is still relatively new. Only a few tens of thousands of units shipped worldwide last year. But the capture dynamics are already visible. Chinese firms already account for roughly 90% of the global humanoid shipments. In our research universities, where American robots once led, labs have shifted to subsidized, artificially low-cost Chinese systems in just the last 12 to 18 months. In public safety, police departments are adopting Chinese robot dogs in the same pattern that entrenched Chinese drones over the last decade. And like with drones, this is not merely an economic contest. It's also a national security one. A compromised laptop can expose data. A compromised robot can expose data and also move, surveil, and act physically inside a factory or a hospital or a power plant or on a military base. And like with drones, under China's national intelligence law, the companies that build these systems can be compelled to serve state intelligence in secret. Every such system is therefore a Trojan horse on American soil. The Guard Act meets the moment because it is action while the installed base for robotics is still small. It protects our NATO and major non-NATO allies. It covers Finnish systems and their software, not the components American manufacturers source globally. And it pairs a security review with a deadline that has consequences. AVSI supports the Guard Act, but it is important to note that it is just one half of a two-pronged strategy. It's the defense. Restrictions by time. They do not win the entire competition. The other half is offense. A national robotics strategy, like Congressman Obernolte has introduced, secure supply chains for critical inputs like rare earth magnets, investment into U.S. research and manufacturing, and federal demand for trusted systems. We must protect and we must promote. Chairman Dingell spent his career getting ahead of problems so the families he represented would not pay for Washington's delay. When Chinese drones first arrived, no one warned this committee where it would end because it had not yet happened. This time with robotics, we can see it coming and we can act while it's still inexpensive to do so. For my son's generation and for the American workers and companies who will build these machines, I hope we will. AUVSI urges you to advance the Guard Act. Thank you and I look forward to your questions."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 2348.541,
+   "end": 2352.483,
+   "text": "Thank you. Mr. Ruppy, you're recognized for five minutes for an opening statement."
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2353.455,
+   "end": 2650.963,
+   "text": "Chairman Hudson, Vice Chairman Allen, Ranking Member Matsui, Chairman Guthrie, Ranking Member Pallone, members of the subcommittee, thank you for giving me the opportunity to appear before you today. My name is Kevin Ruppy, and I am a partner in the telecommunications, media, and technology practice at Wiley-Rein LLP, and I'm here today in my own personal capacity. All views expressed in this testimony are my own. I have worked to combat illegal robocalls and fraud since 2012, including helping establish and oversee the Industry Traceback Group, which has been the FCC's designated traceback consortium since July 2020. I also serve on the board of the Communications Fraud Control Association and represent clients in efforts to combat illegal robocalls and brand impersonation scams. I shared the subcommittee's concerns about illegal robocalls. Consumer fraud, including illegal robocall schemes, is no longer dominated by opportunistic scam artists. Increasingly, it is carried out by sophisticated criminal enterprises, including transnational criminal organizations, drug cartels, and hostile foreign actors operating at industrial scale. As such, this issue raises serious consumer protection and national security concerns, which is why the subcommittee is right to focus on it. I would like to make three points today. First, enforcement works, especially when it is powered by sophisticated tools, including traceback. Federal, state, and private civil enforcement actions demonstrated real success in disrupting fraudulent schemes. Building on these successes, the government should prioritize targeted and meaningful enforcement actions. As scams become increasingly tied to sophisticated criminal enterprises, federal agencies should fully deploy their criminal enforcement authorities to combat this consumer protection and national security threat. According to a recent Gallup survey, Americans lost an estimated $68 billion to scams in 2025 alone across multiple channels. a level of consumer harm that demands an equally aggressive criminal enforcement response. Second, because fraud is highly dynamic, industry needs flexible frameworks to adapt to evolving threats and respond in real time. Fraud is most effective Fraud prevention is most effective when government and industry play to their strengths. Government sets the general rules of the road while industry responds quickly to emerging threats. Accordingly, policy frameworks should preserve the flexibility necessary for industry to innovate and respond as threats evolve. To this end, I urge Congress not to look to complicated compliance frameworks like the TCPA as a solution to the illegal robocall problem. The TCPA is an incredibly complex statute already, and its core purpose is to establish compliance guidelines for legitimate callers. Additional compliance mandates will primarily burden legitimate callers, not the scammers who routinely disregard the rules. I encourage Congress to focus on legislation aimed directly at fraudsters and criminal enterprises, rather than retrofitting a compliance statute that bad actors will simply ignore. Third, to keep pressure on illegal robocallers, industry and government must strengthen collaboration and information sharing. Fraudsters regularly collaborate across sectors, defenders should too. This collaboration is already occurring on multiple fronts and is having meaningful results. Information sharing and coordinated action across telecom, financial, technology, and government sectors can accelerate threat detection, disrupt fraud, and better protect consumers from increasingly sophisticated fraud schemes. No single sector can combat fraud alone. Staying ahead of evolving threats requires sustained information sharing and coordinated action. I look forward to discussing these issues with you today."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 2651.643,
+   "end": 2655.785,
+   "text": "Thank you. Mr. Vanah, you are recognized for five minutes for your opening statement."
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 2657.225,
+   "end": 2933.728,
+   "text": "Chairman Hudson, Vice Chairman Allen, Ranking Member Matsui, and members of the subcommittee. I'm pleased to be here today to discuss our work on federal broadband efforts as the committee considers potential legislation. Expanding and improving access to broadband across the country has been a vexing and time-consuming task. Questions about where to build, which technologies to support, and at what cost to the taxpayer and price point for the consumer have proven difficult to answer. Even then, other challenges have presented themselves, including difficulties in interagency coordination, collecting accurate data for mapping, and ensuring the viability of the networks we are investing in, among other things. In response to these many challenges, the Plan for Broadband Act being discussed today directs the development of a national broadband strategy that focuses on improving interagency coordination, reducing administrative barriers, and ensuring funding is used efficiently and responsibly. In May of 2022, we recommended the Executive Office of the President develop and implement a national broadband strategy to help agencies manage existing fragmentation and overlap of the hundreds of broadband programs we identified, focus federal efforts on a common goal, and mitigate the risk of potentially wasteful duplicative efforts. At that time, Congress had created several new broadband programs and increased funding for others in response to the pandemic, which had underscored the importance of access to broadband. Ultimately, four agencies, FCC, NTIA, and the Departments of Agriculture and Treasury, administer the bulk of broadband funding and have been executing programs to deploy and support broadband. Fast forward to today, and we are at a moment where NTIA's BEAD program, the largest broadband deployment program, is starting to roll out funding to states and territories with the aim of connecting every remaining location in the country. At the same time, the dozen or so other broadband deployment programs administered by these agencies are all in the middle of building out their projects as well. The question for a national strategy today may be more about what comes next as we approach universal access over the next several years. With or without a strategy, having many overlapping programs creates the necessity for federal agencies to effectively collaborate to ensure they avoid unnecessary duplication and meet the needs of unserved and underserved communities. In April 2025, we reported that while the agencies have some processes in place, opportunities exist to improve their efforts. For example, clearly defining, agreeing upon, and documenting each agency's responsibilities related to sharing the deployment data and avoiding duplication would improve existing maps and better position the agencies to sustain their collaborative efforts, especially in the event of leadership or staff changes. Furthermore, we found that the agency's collaborative efforts did not fully identify common outcomes or clearly establish agency roles and responsibilities, including leadership roles. To that end, the strategy called for in the Plan for Broadband Act calls for agencies to establish those clear roles and responsibilities, as well as goals and measures for their efforts. Other work we have conducted has highlighted risks to maintaining the broadband services deployed using federal funds, another factor that could be considered in the creation of a national broadband strategy. For example, in reporting on NTIA's Tribal Broadband Program, we found that recipients were often relying on funding that was no longer available in order to support subscribers. Without ensuring whether recipients can afford to operate their networks, NTIA risks the long-term viability of its investment. We have ongoing work that we expect to issue later this year, which will discuss how agencies have addressed challenges recipients face in maintaining broadband service. Ensuring funding is targeted to areas of greatest need also requires accurate data on where broadband is available and where it is lacking. The Data Bridge Act being discussed today also directs FCC to further refine its maps to identify rural and geographically essential areas where broadband deployment may be prioritized. Our work has highlighted the importance of accurate maps in agency coordination efforts and in the targeting of federal funding. Challenges to FCC's data have frequently been successful, creating questions about the overall accuracy of these maps. While FCC takes steps to ensure the quality of its maps data, it has not assessed how well those efforts are working. And in response to our audit work and recommendations, FCC has taken some steps to address issues related to data accuracy, although our recommendations remain open. To sum up, as broadband deployment programs are in full swing, our work suggests federal agencies must continue to effectively coordinate their efforts and improve the broadband ability data they rely on to mitigate the risks of overlap and duplication and risks that area of the country remain underserved. This concludes my statement. I look forward to any questions."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 2934.549,
+   "end": 2942.194,
+   "text": "Thank you. Ms. Gorman, you're recognized for five minutes for your opening statement. Make sure your mic's on there."
+  },
+  {
+   "speaker": "MS. GORMAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 2943.658,
+   "end": 3241.818,
+   "text": "Chairman Hudson, Ranking Member Matsui, Chairman Guthrie, Ranking Member Pallone, and members of the subcommittee, thank you for the opportunity to testify today. My name is Lindsay Gorman, and I come from a background as an AI and cybersecurity engineer with startup companies, as a builder with technology-focused venture firms, as a researcher of U.S.-China technology and AI competition, and as a former White House advisor on technology. Two years ago, I had the honor to testify before this subcommittee on the future internet and the risks of cyber warfare from the People's Republic of China. I argued then that democratic allies needed trusted supply chains for a projected $500 billion Internet of Things market, and that applications such as in health care and connected vehicles introduced new risks around dependencies, building, espionage, and intellectual property theft. Today, those risks have grown immeasurably, and they have also transformed in character with the rapid adoption and diffusion of generative artificial intelligence. Yet the US policy response has not kept pace. I focus my testimony on three dimensions of this challenge. The new cyber attack surface posed by AI models, agents, and applications, the competition with the PRC, and consideration of open versus closed AI, and advances in 6G telecommunications networks as AI native. First, AI is massively expanding the cyber attack surface and risks, tipping the offense-defense balance in favor of the attacker. AI systems are becoming increasingly capable hackers. In April, the UK's AI Security Institute assessed that Claude's mythos preview was capable of autonomous intrusions. Just yesterday, OpenAI announced that during a benchmark cyber test, its models escaped their test environment, exploited a vulnerability to access the internet, and breached fellow AI company Hugging Face to steal the test results. Models and agents also create new cyber access points for intruders, such as through prompt injection and data poisoning attacks. AI shows promise in defending against cyber intrusions, but the barriers to closing vulnerabilities are often less technical and more organizational. Moreover, as AI development moves from chatbots into the real world, this attack surface will only grow. One movement in the AI community is the development of world models. In order to realize the true superhuman intelligence, its adherents argue, AI needs to understand the physical three-dimensional world. The potential is extraordinary, from humanoid robots that can diffuse explosive devices on the battlefield to those that fold laundry at home. Just as with large language models, enormous quantities of real-world data will be required to train these world models, such as videos of janitors cleaning office buildings, soldiers conducting reconnaissance missions, factory workers assessing complex, assembling complex machinery, or basketball players shooting free throws. Once developed and deployed, these systems will collect data continuously on their environments to refine their models. A cybersecurity framework addressing covered adversarial providers must contemplate this future. Second, the United States and its allies can benefit from leading open source AI infrastructure. But today, it is the PRC driving this approach. Historically, the United States has enjoyed the benefits of open source leadership. When software engineers the world over today write code, for example, they do so in English. The US holds a small lead in frontier AI, but its infrastructural foundations are unfolding behind closed doors. By contrast, PRC players are releasing open-weight models that are free to use, but harder to spot bugs. While analysts assess that this approach is a short-term strategy, while China lags behind the US, it carries long-term risks that third countries adopt PRC AI systems now due to cost. Some US companies already are. The US needs lower-cost alternatives for export and a vibrant, open-source AI ecosystem at home. Finally, 6G telecom networks will merge computing and communications in an AI-native architecture. The US must lead a coalition of democratic allies to deploy secure 6G as foundational to secure global AI. In my written testimony, I provide recommendations to Congress to monetize US cybersecurity oversight for the AI era, secure AI models and applications against foreign adversarial suppliers, accelerate 6G adoption and security, secure and compete on open source AI, and rebuild tech trust with allies and partners. The AI landscape is changing day by day and week by week. Protecting our networks and our leadership is vital for America's future. Thank you, and I look forward to your questions."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3243.072,
+   "end": 3264.743,
+   "text": "Thank you. We'll now begin questioning and I'll recognize myself for five minutes. Mr. Ruppy, I'm tired of receiving illegal robocalls. I got two while we were sitting here. My constituents are sick of getting these calls. Many of these calls come from abroad. So what can we do to find these perpetrators and how can we stop these calls from entering our network in the first place?"
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3266.17,
+   "end": 3330.473,
+   "text": "Chairman Hudson, I share your frustration. It is a huge issue, and I think based on what I discussed in my testimony, I do believe we need more enforcement, and in particular criminal enforcement. We need to find the bad actors behind this and put them in jail. And the fact of the matter is, we can do that. We have powerful tools that, thanks to the TRACED Act, developed things like the Industry Traceback Group, the Traceback Consortium, stir-shaking call authentication. What I think we should be focusing on is directing our efforts at identifying these bad actors and putting them in jail, especially given the changing nature of this fraud. It's no longer people operating boiler rooms. It's drug cartels, transnational corporations, and the numbers are just staggering. It's a national security issue and criminal enforcement warrants it."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3331.118,
+   "end": 3353.769,
+   "text": "I agree. So you mentioned in your testimony about some of the consequences of if we get the regulation wrong on this and imposing too many burdens on legitimate companies. Can you expand on that a little bit more? And what is the harm that we want to avoid? by doing that."
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3354.25,
+   "end": 3411.567,
+   "text": "Absolutely, Chairman Hudson. The way I think about this is where can we get the most bang for the buck? And when I look at the TCPA in particular has a role to play. It sets compliance frameworks for legitimate callers who are trying to communicate with consumers. But at the end of the day, organizations like the Jalisco Drug Cartel and the Sinola Drug Cartel, they're not going to play by those rules. And the fact of the matter is the Jalisco drug cartel was engaging in telemarketing. So I think, you know, what we would be doing instead of using a compliance statute to address this problem, this is a criminal national security problem and we need to use existing criminal statutes to address it."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3412.358,
+   "end": 3426.557,
+   "text": "Thank you for that. Mr. Van Awe, it's been a few years since GAO released its report on the need for broadband strategy to improve the coordination of federal broadband programs. Have things improved over the last four years?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 3428.089,
+   "end": 3453.62,
+   "text": "Yes, I think things have improved. We've seen programs get on track and begin putting money out to provide to carriers and others to build infrastructure. So we have seen that. We've seen improvements in agency coordination as well. Better ability to sort of de-duplicate or avoid duplication of effort where they have overlapping service areas and things of that nature. So yes, absolutely."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3454.181,
+   "end": 3466.869,
+   "text": "That's good news. With the BEED program finally connecting homes, do we still need 130 different government programs doing broadband? Did we ever need that many?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 3468.19,
+   "end": 3489.551,
+   "text": "Well, that's the question that we're asking today with a strategy. I would say that we probably don't need 130 programs, and BEED's goal is ultimately to connect every location that's in the map. So what happens going forward, I think, is sort of the next question for what we think of as a national broadband strategy. What are the existing needs in a post-BEAD world?"
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3490.191,
+   "end": 3503.074,
+   "text": "Well, I agree with you on that. Mr. Ruppy, we've talked about how AI can be used to secure our communications networks from bad actors. How are providers using AI to combat illegal robocalls?"
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3504.514,
+   "end": 3556.962,
+   "text": "Thank you, Chairman Hudson. Basically, Think of it as an ecosystem. So we have voice providers, we have partnering analytics providers, and then obviously we have the bad actors. What I'm seeing in the industry right now is that these analytics providers are using AI. They're using AI to make those algorithms that they use to identify these calls more accurate. They're using AI to identify AI-generated calls. And at the end of the day, this is a bit of an arms race. I mean, the good guys are using AI, and the bad guys are using AI. But at the end, you know, basically industry is leveraging these tools because they're essential, particularly in this space."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3557.843,
+   "end": 3574.671,
+   "text": "Well, I appreciate that. That's just one more reason we've got to win the race to develop AI. We've got to be the ones with the best systems. Thank you for that testimony. My time has expired. I now recognize the ranking member from California for five minutes to ask her questions."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3575.511,
+   "end": 3609.498,
+   "text": "Thank you, Mr. Chairman. Cyber attacks are increasing in frequency and severity, and AI models have increased the capacity for bad actors to attack critical infrastructure. We need a clear strategy to protect the communication systems that Americans rely on every single day. Ms. Gorman, many critical infrastructure providers rely on complex networks with software from multiple vendors. How could a trusted software catalog, automated patching, and continuous monitoring help them close security gaps?"
+  },
+  {
+   "speaker": "MS. GORMAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 3612.128,
+   "end": 3646.748,
+   "text": "Thanks for the question. As I mentioned in my testimony, AI is also creating this incredible threat surface, but also can provide some defensive tools, some of which you've mentioned in automated threat detection, vulnerability patching. What I would urge Congress to do is we really need to have some minimum security standards when we're rolling out networks. when we're using AI within our networks. We need to be sure that they are not subject to adversarial incursion and they can be leveraged for these benefits."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3647.529,
+   "end": 3656.079,
+   "text": "Okay, can you suggest other tools that Congress should support to help critical infrastructure providers find and fix vulnerabilities faster?"
+  },
+  {
+   "speaker": "MS. GORMAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 3657.95,
+   "end": 3682.158,
+   "text": "I think ultimately some of these things just have to be required. We can let the private sector and collaborate with the private sector do some of this on its own, but when it comes to critical infrastructure, if AI systems are going to be discovering vulnerabilities for the attacker, I think we need to require that they're also going to be discovering vulnerabilities for the defenders."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3683.353,
+   "end": 3711.848,
+   "text": "OK, open source AI supports innovation, competition, and lower costs. However, they could carry, as we know, significant risk if adopted without a clear understanding of their origins or security limitations. Ms. Garment, how can Congress protect against unsafe AI models while still allowing open source researchers and companies to innovate? There are two dimensions of the risk here."
+  },
+  {
+   "speaker": "MS. GORMAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 3712.448,
+   "end": 3775.809,
+   "text": "One is models coming from adversarial actors, such as the People's Republic of China, which tend to be open weight. And two is this question of, can you audit the source code? Can you understand what a model is doing? Right now, those two questions are kind of aligned, because the PRC is putting forward these open-weight models, which, unlike open-source software traditionally, where you can inspect the source code, you can see, understand if there are bugs in there, with open-weight models, that's not really the case. What the United States needs to do is one, come up with competitors to these low-cost models that the PRC is putting forward, and two, support a vibrant open source, not just open-weight, but open-source ecosystem for AI infrastructure. Things like the National AI Research Resource could be codified in statute, tools to develop the infrastructure behind AI so that researchers across the country can build on open-source architectures for their own models."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3776.709,
+   "end": 3794.422,
+   "text": "Okay. Now, Ms. Garvin, we know China is making advanced AI models cheaper and easier to adopt. What investments does the United States need to ensure that secure American and allied alternatives remain affordable and competitive?"
+  },
+  {
+   "speaker": "MS. GORMAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 3796.028,
+   "end": 3846.25,
+   "text": "Well, one way we could do this is, right now, we have an American AI exports program, where consortia of AI providers and industry are coming together. And the idea is they'll receive preferential financing, maybe some tax credits, investments, and also promotion from the State Department around the world. We need to make sure that there is a cost-competitive track of that potentially open source, potentially even open weight, so that our systems can also be in the global marketplaces competing directly with the PRC. Not only do we need to make the best frontier models, which the United States is still doing, but we also need to be providing some lower-cost alternatives to meet the world, I think, where it is. Okay."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3846.471,
+   "end": 3849.073,
+   "text": "All right. Well, thank you very much, Ms. Gorman. I yield back."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3849.933,
+   "end": 3854.737,
+   "text": "Thank you. The Chair now recognizes the Chairman of the full Committee, Mr. Guthrie. Five minutes for your question."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3855.443,
+   "end": 3867.455,
+   "text": "Thank you, Mr. Chairman. I'm kind of focused on the humanoid robotics industry. So, Mr. Robbins, who currently has the competitive edge in the humanoid robotics industry, the U.S. or China?"
+  },
+  {
+   "speaker": "MR. ROBBINS",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3868.035,
+   "end": 3871.899,
+   "text": "I would say the U.S. is leading innovation and China is leading an actual deployment."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3872.62,
+   "end": 3876.223,
+   "text": "Okay. Can you speak more about why you think Congress needs to act swiftly?"
+  },
+  {
+   "speaker": "MR. ROBBINS",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3877.268,
+   "end": 3923.551,
+   "text": "Yeah, the Congress needs to act swiftly because we've seen the exact playbook that China is using right now with humanoid and quadruped robotics and robotics broadly work very effectively in other industries like drones, for example, which is an issue we also represent. And the longer we wait, the more the installed base grows in the United States. And the more difficult it is then to make a policy change later, the more costly that policy decision is to people who have installed the Chinese robots and built that base. We saw that with drones. When this committee passed the Protecting CCP Drone Act, There was a lot of opposition from people who had made significant investments in Chinese drones thinking that was OK. They didn't understand the national security risk."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3923.591,
+   "end": 3926.492,
+   "text": "So what do you think are the concerns with having these robots from China?"
+  },
+  {
+   "speaker": "MR. ROBBINS",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3927.112,
+   "end": 3974.222,
+   "text": "Yeah, there's a couple of big concerns. First, data exfiltration. The connected systems are known to be directing data directly back to the PRC. So when research is being done, that research in American institution is also being shared with Chinese institutions. So all that leakage is occurring. Further, these are mapping and surveilling and audio sensors on all of these robots. So whatever operation they're in, whether it's a factory or a hospital or military base, they're creating 3D models of the world around them. They're listening to the world around them. And again, all that data can be leaked back to China. And the scariest version is, through a data update, a remote access, they could actually be used to physically disrupt the environment that they're in as well."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3974.62,
+   "end": 3996.651,
+   "text": "Yeah, this committee worked on the ban for Chinese cars, and that's the same issues with cars as well. So, also, Mr. Robbins, so prior to the Guard Act's introduction, we worked with sponsors to add in a rule of construction to carve out partner and ally countries from being included in any addition to the covered list. Can you talk more about the importance of collaborating with like-minded partners, specifically in the robotics industry?"
+  },
+  {
+   "speaker": "MR. ROBBINS",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3996.931,
+   "end": 3997.612,
+   "text": "Absolutely, yeah."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3997.652,
+   "end": 4001.914,
+   "text": "And if we didn't have outside help, I mean outside connections, not help, but connections."
+  },
+  {
+   "speaker": "MR. ROBBINS",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4002.53,
+   "end": 4022.98,
+   "text": "The robotics industry is a very global industry and we have a very strong partnership in the United States with many democratic allied countries, Korea, Japan, Taiwan, throughout Europe, Israel, Australia. And we are much stronger when working together taking on China's authoritarian scale than when any single democratic nation trying to take on China's authoritarian scale alone."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4024.041,
+   "end": 4057.61,
+   "text": "Okay, so also, Mr. Robbins, the Secure and Trusted Communications Networks Act a reference will be called rip and replace was signed into law in 2020. Since then foreign made, this is the routers act, far made routers and drones have been added to the cover list. I guess that wrong. So since then the foreign made routers and drones have been added to the cover. Are there any lessons learned that we should be considering as the guard that goes through the legislative process? And for example, How should we think about balancing naming specific entities of concern versus entire categories of products and services?"
+  },
+  {
+   "speaker": "MR. ROBBINS",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4057.63,
+   "end": 4128.642,
+   "text": "Great question, sir. So when the FCC took action on drones, they did both. They named an entire category of products of drones, but they also named two particular companies, DGI and Autel Robotics, as particular entities and companies of concern due to national security findings. So both work. In this case, in the robotics space, the leading Chinese robotics company, Unity Robotics, has already had a national security finding from the Department of War. They've been placed on the 1260H list, which is the People's Republic of China PLA military-linked companies. So I think doing both would make sense in this case as well. I think another lesson learned from Jones That is a cautionary tale. With drones, the focus was on all drones, not just on adversarial platforms. The Guard Act is written in a way that targets verified national security risk with adversarial and does not sweep in our trusted NATO and major non-NATO allies. Additionally, the Guard Act also does not cover components. It instead has a study on components for potential future FCC action, allowing there to be more of a transition time for U.S. industry."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4129.223,
+   "end": 4133.888,
+   "text": "Okay. My time is about to expire. All my questions, I yield back. Appreciate it."
+  },
+  {
+   "speaker": "MR. ROBBINS",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4133.948,
+   "end": 4134.589,
+   "text": "Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4135.168,
+   "end": 4140.416,
+   "text": "Thank you Mr. Chairman. I believe my Secure and Trusted Communications Networks Act provided a helpful framework for how the FCC should"
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4149.853,
+   "end": 4198.951,
+   "text": "work with our national security agencies to determine if certain communications, equipment, or services pose a threat to society. And under that framework, the FCC must place the equipment or services that have been deemed a national security threat on its covered list, which effectively removes them from our country's supply chains. Given these takes, it is important for this Committee to have oversight over the way the FCC is implementing the framework and ensure the FCC's decisions are the result of a rigorous and detailed national security analyst. Is it important for the FCC to work with our national security agencies to evaluate the security threats posed by communications, equipment, and services?"
+  },
+  {
+   "speaker": "MS. GORMAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 4200.428,
+   "end": 4204.951,
+   "text": "The FCC doesn't have a full picture on its own of national security threats."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4205.011,
+   "end": 4215.737,
+   "text": "Should we build upon this framework to ensure that the FCC provides more transparency to this Committee before placing equipment or services on the cover list? If so, why?"
+  },
+  {
+   "speaker": "MS. GORMAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 4216.768,
+   "end": 4236.312,
+   "text": "I believe we should. We need a well-articulated strategy, which the FCC should work with this committee, with Congress, to develop so that the full spectrum of U.S. national security risks as well as economic objectives are considered in these decisions and that the biggest risk can be mitigated with broad bipartisan support so that ultimately they stick."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4237.565,
+   "end": 4250.076,
+   "text": "Okay, and then my third question is also, how else can we improve the secure and trusted framework, especially given increasing capabilities of drones, of robots, and AI?"
+  },
+  {
+   "speaker": "MS. GORMAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 4252.122,
+   "end": 4326.937,
+   "text": "I think we need to really clearly spell out what risks we actually want to guard against when it comes to securing our networks. We're about to be confronted with a huge panoply of PRC-made devices, robots, AI models, the systems using AI models, and we need to make decisions about what risks, is it espionage, is it dependence building, is it intellectual property theft, is it the pure cybersecurity risk that we want to guard against with these kinds of devices. and spell that out in a clear framework that looks to the future, that builds in both the network security and also the applications that are sitting on top of these networks. We're going to be using AI within the networks themselves. We're going to be training AI models on the network. So it's not enough to think about the applications and the networks as two separate pieces. But if we're going to be using AI to monitor network traffic for vulnerabilities, for malicious behavior, what are the guardrails we want to put on those systems? I think that's what an updated framework should get at."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4327.826,
+   "end": 4370.365,
+   "text": "All right, thank you. I wanted to go to Mr. Ruppy. We all know dangerous and unwanted calls and texts continue to bombard Americans. The TRACED Act which I authored required, among other things, the creation of the Industry Traceback Group, ITG, a public-private partnership to trace and stop illegal calls. While the ITG has helped to reduce the amount of unwanted robocalls, there is a lot more work for Congress and the industry to do here. So let me ask you first, thank you for your past efforts to stand up for the ITG. And with your experience, how else should the federal government and industry collaborate to further protect consumers from dangerous robocalls and robo-techs, if you will?"
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4370.606,
+   "end": 4463.951,
+   "text": "Thank you for that question, Ranking Member Pallone, and I applaud your leadership on the passage of the TRACED Act. When I think about the TRACED Act and I remember the run-up and the passage of it, that's exactly the type of legislation that we need to be thinking about and how to approach this. you know, one of the big things that has changed since, you know, just prior to the TRACED Act and now is this involvement with criminal elements, national security threats, like it really has morphed in recent years from my perspective. But I think, you know, to your point, the TRACED Act established the Trace Back Consortium, the ITG, and the FCC, other federal and state agencies have used that data, ITG data, fuels enforcement. And as an example, there was a case, the FCC, Sumco Panama, where once the FCC acted based on traceback data, those calls fell off a cliff. And I think what's missing is the individuals behind those calls, we need to bring criminal enforcement to this problem. I mean, the numbers are just staggering, particularly in terms of financial loss. So I think that's a key element and collaboration is happening and it works."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4464.672,
+   "end": 4467.534,
+   "text": "All right. Thanks to me. Thanks again. Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4469.055,
+   "end": 4550.608,
+   "text": "The Ranking Member, yields and Now I'll ask my questions here for the next five minutes. I want to thank Chairman Hudson for holding this important hearing and I want to thank the witnesses for being here to testify. And we keep talking about robocalls. I've had my experience with those. And in fact, this one call I got, I mean, I told the guy, I says, you know, I'm a member of Congress and I'm gonna have the FBI investigate you. And he kept trying to get me to go buy this card. And I finally said, did you hear what I said? And, you know, so I don't know. But like I said, It sounds like a game of whack-a-mole as far as these harassing calls and they remain a nationwide problem, and they're getting really more serious and more serious. And I don't know whether they come up with all these ideas, but But obviously, we talked about some of the things that are working, but you know, and we talked about the trace legislation where we can, so we can trace these calls. We have the ability to trace these calls back to the originator?"
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4552.369,
+   "end": 4571.02,
+   "text": "That's correct. Okay. And one thing I want to emphasize about that is prior to trace back, It would take months, like six, seven, eight months for law enforcement to do that. It can be done now in 24 hours, sometimes less."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4571.34,
+   "end": 4589.303,
+   "text": "So as far as convicting these people, where's the holdup? Is it in the court system or is law enforcement able to do what they need to do? Or is DOJ involved? How does the court system work and the fines and things like that?"
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4590.1,
+   "end": 4633.607,
+   "text": "So, I think it's a resource issue. I think it's a resource and prioritization issue. And, you know, in my opinion, I think what often happens, whether it's a U.S. Attorney's Office, the DOJ, whomever, they see robocalls and they think, you know, this isn't a big deal. It's just robocalls. But given the changing nature of this fraud and who is involved, I think there needs to be a prioritization on criminal enforcement. Civil enforcement works. It disrupts. It knocks them off their game. But I believe we need to put people behind bars."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4635.491,
+   "end": 4643.917,
+   "text": "How about the carriers and the equipment suppliers? What are they doing to try to eliminate this problem?"
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4644.917,
+   "end": 4691.132,
+   "text": "So there are various things that are happening, both on the handset side, on the carrier side. Carriers work very closely with various vendors that are providing more and more powerful tools to consumers to identify these calls. You know, traditionally, these calls were being labeled with scam likely, spam likely. But as the fraud evolves, the tools evolve. And so now we're moving to solutions like branded calling solutions that, you know, will literally show verified number and logo on the device. and carriers also work closely with the ITG in identifying these folks."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4691.613,
+   "end": 4758.768,
+   "text": "And so I'm listening to you, the federal government needs to do more to deal with this, obviously, in identifying these, particularly these, enforcing the laws outside jurisdiction, because I'm pretty sure this robocall I got was from some other country. I could barely understand the person, so. Well, thank you for your work on behalf of that problem. Mr. Von Awe, in my district, many communities don't care which federal program builds broadband. They simply want reliable service. How can we make the federal process easier for local providers from electric cooperatives to local telephone companies in our communities that are just simply trying to get connected GAO found that more than 130 broadband programs spread across, and I think the chairman mentioned this, 15-something agencies. From your perspective, what is the single biggest coordination problem that Congress should be focused on fixing and getting this done?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4760.478,
+   "end": 4796.772,
+   "text": "So I think from our work, Vice Chairman Allen, I would say that it's making sure that the roles and responsibilities amongst the agencies are clear. We have seen a lot of positive things from coordination. We've seen them focus on avoiding duplication and being largely successful in doing so. Less so are they sort of considering more strategic kinds of issues, whether that service is going to be sustainable over the long term, whether that's going to be you know have the kind of subscribership and that's going to sustain that going forward and so we would like to see sort of you know what happens next with federal agency coordination in those in those areas."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4796.812,
+   "end": 4805.917,
+   "text": "Yeah thank you. Well I am out of time. I'm over time actually. Okay I'll now call on Representative Soto for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4806.827,
+   "end": 4929.272,
+   "text": "Thank you, Chairman. Technology is moving at an incredibly rapid pace, and this committee needs to keep up to help boost jobs, to lower costs, and protect our constituents. And so we have a wonderful hearing today on a whole range of issues from technology and telecommunications. First, continuing the battle against annoying and sometimes fraudulent robocalls. I feel like this is like the 19th chapter of that, but this time foreign calls and AI-generated voice calls are now on the menu finally as well. Secondly, AI can be used to help as well in improving security and resiliency in our telecom network. I've seen that even in our local roads. back home, so I'm interested to see those efficiencies. And then stopping the flood of Chinese robotics. We know from our rip and replace issues with telecom from Huawei that Chinese companies have spied on us. They've used communist principles to help corner markets. We need to boost domestic production and make sure that we are These are trustworthy machines. Everybody wants a better cell phone service and Internet connections. And so I know that when we're dealing with the A.I. Telecom Network bill, that's going to be important. I'm particularly excited about the Data Bridge Act, adding agriculture areas to national broadband maps. Proud to represent cattle and citrus country. They are using precision agriculture. They're tracking livestock, receiving and analyzing large amounts of data to improve yields, and so that connectivity is so important. First, Mr. Von Ah, in relation to the DataBridge Act, I got to ask, why were ag areas not included in the original national broadband map? Do you happen to know?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4930.761,
+   "end": 4947.454,
+   "text": "They were included in the sense that if there's a broadband serviceable location, it would be included in the map. So for example, if there was a farmhouse, that would be a broadband serviceable location, but it wouldn't necessarily show the entire area that might need broadband coverage."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4948.054,
+   "end": 4977.13,
+   "text": "Sure, and when a lot of these farms are ranchers, they're so vast that they're going to need different stations for both internet connections and for Wi-Fi. On the BEED program, we finally got testimony that two states after a year and a half into this administration finally are getting broadband. Do you see, is the speed picking up finally again on some of the BEED? Because I know Floridians, especially in these rural areas, are really, really waiting on this."
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4978.731,
+   "end": 4989.506,
+   "text": "From all indications it looks like funding is starting to go out. Nearly all of the state plans have been approved and as you mentioned there's funding going out the door to to various states and they're beginning to execute their plans."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4990.408,
+   "end": 5014.82,
+   "text": "Thank you so much. Mr. Robbins. I know under the Guard Act, we would help boost domestic production and also with our allies. So I guess my question is, would we be ready to meet the need or at least get close to meeting the need on day one? What would that look like as far as having the means of production to be able to meet the demand for all these robotics that are needed for our daily lives?"
+  },
+  {
+   "speaker": "MR. ROBBINS",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5015.02,
+   "end": 5070.935,
+   "text": "Yeah, thank you for that question, Congressman. American robotics companies are actively working to scale manufacturing in the US now and working with partners from allied nations as well. The challenge at the moment is it's hard to scale when you don't have consistent demand, and it's hard to raise money when investors look at the marketplace and look at other markets where China has come in and dumped subsidized products into the market and drove American companies out of business. So right now, investors are standing on the sidelines more than we'd like them to. Private capital is sort of learned lessons from the drone industry and solar panels and others and said, you know, until the US actually does something about this Chinese dumping, this might not be a safe bet. So addressing this now with the Guard Act would certainly help spur US manufacturing as we're seeing now in the drone industry, where there are literally hundreds of millions of square feet of drone manufacturing production under construction in America today."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5071.734,
+   "end": 5094.322,
+   "text": "So we saw with telecommunications, we had to do rip and replace because it was already in there, right? It was already too late and we had to pull all this Huawei equipment back. Is there any other sort of economic development aspects we could help you with to boost production beyond sort of stopping the dumping of Chinese robotics and drones?"
+  },
+  {
+   "speaker": "MR. ROBBINS",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5094.6,
+   "end": 5141.108,
+   "text": "Yeah, that's a great question, Congressman. And you're absolutely right. The Guard Act is a defensive mechanism, and we need some offense as well. What China does really well is they both support the companies that are manufacturing the robots, but they also support the companies that are acquiring the robots domestically in China. They create a demand. So the federal government can be a better customer, first and foremost, in national labs, on new military bases, and other places. but also can create incentives for U.S. manufacturing to purchase American-made robots and install them in the factories. We have about over 500,000 manufacturing jobs shortfall in America right now, and American robotics can help enhance American manufacturing efficiency and U.S. GDP by helping to enhance manufacturing efficiency."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5142.153,
+   "end": 5142.894,
+   "text": "Thank you, and I yield back."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "low",
+   "start": 5162.011,
+   "end": 5181.285,
+   "text": "You know, when we talk about having 130 broadband programs across 15 different departments and agencies, and the question always comes up, how many do we really need? We don't need that many. I know we don't. And the question, I guess, is GEO done a report as to the cost of having that many different programs across that many departments and agencies?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5182.282,
+   "end": 5200.552,
+   "text": "We haven't delved into the costs in terms of whether there's sort of like, you know, a duplicative effort across the agencies. We haven't honed in on the exact cost of that, but certainly there's overhead in each agency to execute those programs. So you've got sort of repetitive and duplicative overhead in those agencies."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "low",
+   "start": 5200.572,
+   "end": 5208.397,
+   "text": "Well, let me ask, is that something that this committee, this subcommittee could ask of you and GAO to do a cost estimate on that?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5209.569,
+   "end": 5211.95,
+   "text": "Well, we could certainly discuss that certainly with your staff."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "low",
+   "start": 5212.13,
+   "end": 5269.699,
+   "text": "Okay, well thank you. Ms. Gorman, if I could ask a quick question for you because it's so short on time and we only have five minutes and so many questions. In the last bullet point in your testimony, you have your rebuild tech trust with U.S. allies and partners. And you talk about, you know, about the U.S. leadership that's been out there and that we need to be back out in front. So I've been talking about Huawei and ZTE. You know, we did a $4.8 billion rip and replace in this country because they're not a trusted network. And we know that a lot of countries out there get it because, quote unquote, cheap. But, you know, sometimes you end up selling your soul to get what Huawei and ZTE is giving. How do we regain that trust? Because everybody knows this is not trusted equipment that the Chinese are putting out there."
+  },
+  {
+   "speaker": "MS. GORMAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5272.047,
+   "end": 5338.408,
+   "text": "I very much agree. And in fact, I think we for our allies and partners, we should be continuously pointing out the risks, not just to us, not just to someone else, but actually to them of using these vendors, the intellectual property theft, the displacement of their own industries that are at risk. I think some countries also, and some parts, particularly in Europe, look at the US and say, well, we wanna move towards our own sovereign approaches. And I think that would be that would be much more difficult than if we come up with an allied strategic approach where we can use trusted vendors across our allies and partners. And so that's the kind of trust in the United States, in our ecosystem of allies and partners that I think is critical to ensuring that we don't make choices in this country and in our closest allies and partners about using some of these untrusted vendors like Huawei and ZTE."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "low",
+   "start": 5339.2,
+   "end": 5385.83,
+   "text": "Thank you. Mr. Robbins, you've talked about, especially in your testimony, that 96% of the uncrewed aircraft in the United States is coming from one source from the PRC, and that's truly unacceptable. I know we've been trying to get something done about that. But we all know the absolute risk of having these drones flying around the United States collecting information on us. Law enforcement has said, oh, we really like the technology. How do we say that, you know, folks, it might be time to turn those things off, put them in the closet, leave them there. Has there been a lot of discussion out there that tell people they better not be using because I know when I'm out and I'm asked, I said, don't use them."
+  },
+  {
+   "speaker": "MR. ROBBINS",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5386.682,
+   "end": 5466.913,
+   "text": "I appreciate that, Congressman, and I think the conversation has evolved a lot. The education work done by Congress, by agencies like CISA and the FBI have really put out a lot of good information on the risk of using Chinese drones and the national security implications of that. We also have to recognize that local law enforcement, public safety agencies, they typically have very, very tight budgets and they've made, in some cases, very significant investments in their Chinese drone fleets. And it's not an easy switch for them to just turn those off and go back to not having drones because they are a life-saving tool. It's also not easy for them to go out into the market and find new dollars to buy replacement drones. Congress did have a rip and replace program, as we talked about, for the Cal Communication Network when there was a clear national security risk with ZTE and Huawei. We would very much like to see a similar rip and replace program for drones. There are a few grant programs out there now that are helping communities, DOJ grants, DHS grants, FEMA grants, acquire non-Chinese drone technology. as the Chinese drone technology is being faded out because of the FCC ruling. But it's not a lot of money right now, and that's certainly an opportunity for Congress to step in and help local public safety agencies make this transition faster."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_03",
+   "confidence": "low",
+   "start": 5467.333,
+   "end": 5476.176,
+   "text": "Well, thank you very much. My time has expired. I'll submit questions that I didn't have time to ask to the witnesses. Thank you very much, Mr. Chairman. I yield back."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5476.436,
+   "end": 5480.498,
+   "text": "Thank you. The Chair now recognizes the gentleman from California, Mr. Peters, for five minutes for your questions."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5481.051,
+   "end": 5572.778,
+   "text": "Thank you, Mr. Chairman. Thanks for calling this important hearing. We've discussed many times on this subcommittee just how critical broadband connectivity is in our increasingly online world. In an age of technology, it's more important than ever for my constituents in San Diego and Americans across the country to get connected as quickly as possible so they can access employment opportunities, education, telehealth care and more. In 2022, the Government Accounting Office, or GAO, released a broadband study on the quote national strategy needed to guide federal efforts to reduce the digital divide. In this study, GAO identified the over 130 federal programs to expand broadband access administered by 15 different federal agencies. The amount of investment shows that the The federal government surely understands the importance of connectivity. However, the study found that this vast number of programs spread across so many agencies has led to a fragmented, confusing, overlapping patchwork of funding. I am concerned that the communities with the most limited resources may be the most affected by this fragmentation. Following the publication of the GAO report, I introduced the Plan for Broadband Act with my colleague, Representative Wahlberg. Plan for Broadband Act directly mirrors GAO's recommendation in this study to synchronize federal efforts with the National Broadband Strategy. Mr. Van Andt, what is at stake with regards to this federal program fragmentation and which communities do you think are being harmed most?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5576.309,
+   "end": 5629.329,
+   "text": "Thank you for the question Representative Peters. So going forward right now there's you know all these programs are underway in terms of trying to build out their broadband projects. And so what's key now is sort of what areas might be missed after those projects are completed. Will we get all of the areas covered that we want to have covered? Will there be sufficient coverage? Are there going to be those some carriers who drop out of these programs or default on their requirements or what they have promised to do over in these programs? And then it's sort of, what do we do at that point? And that's kind of where we are at this point. So in terms of the 130 programs, it's really boiled down to about a dozen programs or so that are focused on broadband deployment currently. And they're all underway."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5632.028,
+   "end": 5637.252,
+   "text": "So you're not particularly concerned about the fragmentation or is there something you recommend we do about that?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5637.632,
+   "end": 5653.583,
+   "text": "I'm still concerned about the fragmentation of course and what we've recommended to agencies is the importance of interagency collaboration on knowing what each agency is doing, where they're deploying broadband, whether they're trying to leverage those resources to basically bring communities up to speed."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5654.701,
+   "end": 5711.974,
+   "text": "I'm happy to see the plan for Broadbent Act included in today's hearing after it was reported out of the Senate Commerce Committee last spring and hope this bipartisan proposal we can see it through the committee to the floor soon. Today we're also discussing legislation to crack down on robocalls. There's been a lot of discussion about that. I consistently hear from my constituents about the harm robocalls cause and just recently heard from a senior citizen who resorted to changing his phone number to stop the approximately 20 scam calls he receives every single day. For many people, phone calls are the only way to stay in touch with loved ones or to receive important medical information. But thanks to the constant flood of scam robocalls, answering the phone can feel like taking a gamble, as if the scammers have taken over the whole system. So Mr. Ruppy, can you talk about how AI is changing the landscape for robocall scammers and how we can, as Congress, can best protect our constituents from the scams that are becoming increasingly convincing?"
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 5713.136,
+   "end": 5776.859,
+   "text": "Thank you, Congressman. And yes, it is an evolving landscape, and AI is certainly a tool that the scammers are using to make their fraud schemes seem more authentic, make them more convincing. And at the same time, those same tools are being used by industry to counteract those. There are challenges at times with, you know, in the example you gave, you know, certain networks, IP networks versus TDM networks may be more capable of handling some of these tools. But at the end of the day, you know, industry is doing everything they can to, you know, deploy these tools, deploy AI to counteract these. But it's an ongoing process and I do believe that, you know, a criminal enforcement element is needed."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5777.459,
+   "end": 5785.863,
+   "text": "You mentioned that. That's something obviously we could add here. Thank you all for your testimony. I'm glad to see the committee responding to these threats. And Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5786.421,
+   "end": 5791.002,
+   "text": "Thank you. The Chair now recognizes the gentleman from Virginia, Mr. Griffith, for five minutes for your question. Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_10",
+   "confidence": "medium",
+   "start": 5791.582,
+   "end": 5835.725,
+   "text": "I appreciate, and Mr. Ruby, I appreciate your testimony, and I have gotten one. I'm not as popular as the Chairman. I've only gotten one spam call while we've been sitting here, and I am curious, though, because my constituents get these all the time, too, but a lot of them in my district, and the complaints I get are people calling up on Medicare, Medicare Advantage-type programs. But like the chairman, I don't get those. Now, he's too young to get them, but I don't get those. I get the ones that want to lend me money. So what algorithm are they using to decide to call based on lending money or Medicare Advantage?"
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 5836.903,
+   "end": 5867.894,
+   "text": "Oftentimes, and thank you for that question, Congressman, oftentimes these scams, they obviously vary, they come in different flavors. But oftentimes the scammers will gain access to what are called lead lists, where, you know, because of something, whether it's a cyber hack where that information was obtained, where they can find identifiable information about that particular consumer, you know, they're on Medicare, they're on Medicaid."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_10",
+   "confidence": "medium",
+   "start": 5867.974,
+   "end": 5869.415,
+   "text": "They need to borrow money."
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 5869.535,
+   "end": 5898.312,
+   "text": "They need to borrow money. You know, that gets sold on the internet. as a full package lead list and they'll start making those calls. And it can fluctuate. I used to get a lot of robocalls and even though I answer them, fewer now it seems to me. But to your point, it's a very dynamic space and there is access to information that enables them to target individuals."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_10",
+   "confidence": "medium",
+   "start": 5899.77,
+   "end": 5914.054,
+   "text": "And then I love the ones, and I don't know whether anybody else has gotten these, but I love the ones where it says I'm calling myself. I get a call from me. It's my phone number that's calling me to tell me about whatever it is they want to sell me."
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 5914.694,
+   "end": 5918.495,
+   "text": "Right, and they're spoofing your caller ID, exactly."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_10",
+   "confidence": "medium",
+   "start": 5918.795,
+   "end": 5949.897,
+   "text": "And I know that it's happened to constituents because they've told me that. So we're hearing all these complaints, And I'm glad we're holding the hearing today to talk about HR 6152, which I am a co-sponsor of. But it seems to me that you got these organized scam rings that are operating overseas to do this. And isn't that what the FCC's robo-call mitigation database is supposed to block? And how come it didn't work in and how is it supposed to work?"
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 5952.244,
+   "end": 6020.14,
+   "text": "I will say this, I think the FCC's robo-call mitigation database plays a very important role. And, you know, at a very high level, the way it functions, if you're not in the database, no provider can accept your traffic, right? So if a provider tries to go to, say, Verizon or AT&T, and Verizon and AT&T sees they're not in the database, they can't send or originate calls. I think the biggest challenge with the FCC's RMD is the quality of many of the entries. There are just fraudulent organizations, VoIP providers, that are registered in the database. And the FCC, to its credit, has done a lot to throw these providers out. They removed about 1,400 providers last year from the RMD. But I think, you know, the big issue is we need to catch them on the front end before they get in the database. Because once they're in the database, they can make phone calls."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_10",
+   "confidence": "medium",
+   "start": 6021.961,
+   "end": 6026.203,
+   "text": "And does the Foreign Robocall Elimination Act incentivize tracking down the bad actors?"
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6027.505,
+   "end": 6086.517,
+   "text": "I believe it does, Congressman, and you know, I think there's a lot of good things in the bill. Among other things, the task force that is formed, I'm a big believer that, you know, good data informs good policy, and the task force strives to do that. On the traceback front, I think it is a great idea that we are moving that renewal process from one year to three, because all that is is a paperwork exercise for FCC Enforcement Bureau staff and the Traceback Consortium. reduce the paperwork so they can focus on enforcement and trace back. And I do acknowledge that, you know, the RMD has a lot of issues and, you know, that's something that just today the FCC adopted a rulemaking on. They've initiated a rulemaking proceeding to see how best to tighten up the RMD."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_10",
+   "confidence": "medium",
+   "start": 6087.268,
+   "end": 6090.429,
+   "text": "All right, I appreciate it. I yield back, Mr. Chairman. Probably have questions for the record."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6090.449,
+   "end": 6095.791,
+   "text": "Thank you. Thank you. The Chair now recognizes Representative from Illinois, Representative Kelly, for five minutes for your question."
+  },
+  {
+   "speaker": "REP. KELLY",
+   "cluster": "SPEAKER_01",
+   "confidence": "medium",
+   "start": 6096.672,
+   "end": 6180.995,
+   "text": "Thank you, Mr. Chairman and ranking member for holding today's hearing and thank you to our witnesses for being here. Reliable broadband is essential infrastructure. It connects families to health care, students to educational opportunities and small businesses to customers around the world. It is critical to the success of American farmers and rural communities who increasingly rely on precision agriculture and other connected technologies to remain competitive. As a proud Democratic co-lead of the bipartisan Data Bridge Act, I believe one of the most important steps we can take to ensure that we are making decisions based on accurate, complete data. If our maps fail to identify agricultural areas, we risk overlooking. Farmers who depend on reliable connectivity to support food production and drive innovation. This legislation simply gives policymakers better information by incorporating USDA cultivated land maps into broadband maps so that broadband investments can be targeted where they're needed most. Improvements to the national broadband map will lead to better decisions, better stewardship of taxpayer dollars, and ultimately better outcomes for rural America. Mr. Vanar, can you explain why incorporating agricultural land into FCC's broadband maps would improve federal broadband planning and deployment decisions?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 6182.427,
+   "end": 6207.481,
+   "text": "Absolutely. Thank you for the question, Representative Kelly. Our work over the last several years has continuously shown that the better, more accurate data we have in maps, the better we can target our investments. That's been true going back to when FCC used census blocks to sort of identify where broadband was or wasn't. The more refined and more accurate data that we can get, the better we can target those investments."
+  },
+  {
+   "speaker": "REP. KELLY",
+   "cluster": "SPEAKER_01",
+   "confidence": "medium",
+   "start": 6207.922,
+   "end": 6223.97,
+   "text": "Thank you. And as farms increasingly rely on precision agriculture-connected equipment and real-time data, what are the potential consequences to federal broadband funding if these agricultural areas continue to be underrepresented in our mapping efforts?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 6224.53,
+   "end": 6229.832,
+   "text": "I think the answer is fairly simple, that they may not get the investment necessary to support those kinds of activities."
+  },
+  {
+   "speaker": "REP. KELLY",
+   "cluster": "SPEAKER_01",
+   "confidence": "medium",
+   "start": 6231.289,
+   "end": 6253.653,
+   "text": "affects our farmers and economic development. Our district is urban, suburban, and rural, and I have 4,500 farms in my district, so they are definitely very interested in this. Well, thank you, and we must ensure greater access to broadband for all Americans, and that includes our farmers and rural communities who feel left out far too often. Thank you, and I yield back."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6255.04,
+   "end": 6259.881,
+   "text": "Thank you. The chair now recognizes the representative from Texas, Representative Fluger, for five minutes for your questions."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 6259.901,
+   "end": 6341.912,
+   "text": "Thank you, Chairman. Thanks for holding this hearing and to our witnesses. We appreciate your testimony as we look through these issues. Every phone call, every text and transaction that Americans make travel across networks that are under a growing attack. I think we can all mention that today, but recent reporting showed millions of attacks launched against U.S. telecom providers in a single year. And that obviously has a cost that's associated with it. Billions of dollars, in fact. And AI has given our adversaries a powerful new tool to launch these attacks at a scale that we have not seen, maybe ever. And it should also be one of our best tools to stop them. AI should be that tool that we can help leverage and stop, and I think that's important. That's why Congressman Menendez and I introduced the bipartisan AI for Secure Networks Act, which directs the Department of Commerce to examine how AI can be responsibly used to strengthen the security and resilience of telecommunications networks. So, Ms. Gorman, I'll start with you. You've said that AI risk tipping the offense defense balance and the attackers favor even as it shows real promise for automated threat detection. Can you maybe expand a little bit on where is AI based network defense mature enough to deploy right now? And then on the other side of that coin, where does it still need to grow?"
+  },
+  {
+   "speaker": "MS. GORMAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6343.588,
+   "end": 6425.155,
+   "text": "Thank you, Congressman, for the question. I think the offense-defense battle balance is evolving. These technologies are evolving so rapidly that every week there is a new development. But I agree, and I agree with the premise of the AI for Secure Networks Act, that we need to be leveraging these technologies for defense. Where I think these technologies are increasingly mature is in finding vulnerabilities that we might not be able to find with other means. That's incredibly powerful for both attackers and, of course, also for defenders. where I think there's still work to be done is exactly in this question of what kinds of models and what cybersecurity standards of the models of themselves are we going to allow into our networks to monitor the traffic on networks, to find vulnerabilities, to monitor for suspicious behavior. Right now, we don't have any requirements. on cybersecurity standards of the models themselves. They're subject to data poisoning. They're subject to prompt injection attacks. They could be using adversarial models. So I think that's really the biggest barrier to fully integrating these AI models into network defense."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 6425.528,
+   "end": 6443.433,
+   "text": "Thank you. Mr. Robbins, you've made the case that the connected sensor-rich devices pose a risk, whether they're robots or a network or equipment or otherwise, and I agree with that. Does the same logic apply to how we think about deploying AI-enabled monitoring tools across telecom networks?"
+  },
+  {
+   "speaker": "MR. ROBBINS",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6444.414,
+   "end": 6455.217,
+   "text": "Yes, thank you for that question, Congressman. We see robots as the physical manifestation of AI. It is embodied AI. So yes, that logic absolutely is sound."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 6456.775,
+   "end": 6513.603,
+   "text": "I want to talk robocalls, and I know that this has been discussed, but it's obviously one of the top complaints that we hear, and assuming that most of my colleagues are also getting the same, but according to the FCC, illegal and spoof robocalls remain its top consumer protection priority, and a large share of that traffic is originating in foreign locations with foreign-based robocallers. It's a huge problem and a challenge. The TRACED Act signed into law in 2019 directed the FCC to designate a single consortium to run private-led traceback efforts, and they've re-designated industry traceback group every year since 2020. Mr. Ruppy, you helped build the ITG from scratch, and how would extending that consortium's designation from one year to three years, say, affect its ability to actually go after robocallers and have a higher effective rate?"
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6515.505,
+   "end": 6561.516,
+   "text": "Thank you, Congressman. I think that extension makes great sense. And, you know, the main reasons are, I think it's prudent that the TRACED Act established a review period for the designated traceback consortium, but it's sort of a Goldilocks scenario, right? Like one year is a little too short. three years is an ideal period because each and every year, the FCC has to go through an administrative process. If a competing application is filed, the traceback consortium has to respond. So in my mind, it's a more efficient process that enables both the Enforcement Bureau and the traceback consortium to do what they do best, which is find bad guys and target them."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 6562.131,
+   "end": 6566.032,
+   "text": "Thank you. Five minutes is hard to get everything solved, but I appreciate that. Yield back, Chairman."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6566.312,
+   "end": 6571.553,
+   "text": "Thank you. The Chair now recognizes Representative from California, Representative Berrigan, for five minutes for her question."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6571.573,
+   "end": 6597.207,
+   "text": "Thank you, Mr. Chairman. Last year, seniors lost $7.7 billion to scammers, up to 59% from the year before. And part of that came from what the FBI calls distress scams, where the AI voice cloning tools mimic a grandchild's voice to fake an emergency. Mr. Ruppy, these scams are already happening today. In addition to the Quiet Act, what else can Congress do to stop that call before it ever reaches someone?"
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6598.647,
+   "end": 6652.628,
+   "text": "Thank you, Congresswoman. And, you know, I don't want to sound like a broken record, but I do believe that, you know, in my mind, we can find the individuals originating these calls. We can find them, we can locate them, and we can find the organizations that are managing that process. And that is a heartbreaking scam. It's terrible. My own 90-year-old mother received a call like that. But that is why I really think we need to start focusing on criminal enforcement. I think too often people think about robocalls as a nuisance, a bother. It's no longer that. This is, you know, as I noted in my opening testimony, it's not only a major consumer harm issue, it's national security."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6653.828,
+   "end": 6657.43,
+   "text": "Is there anything in the current law now that would stop the call before it connects?"
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6659.59,
+   "end": 6682.085,
+   "text": "I think the closest thing that would stop a call before it connects is removal from the FCC's robocall mitigation database. In other words, whoever that provider is that is originating those calls, once they are taken out of the database, they can't do that anymore. And the FCC has done that. They've removed 1,400 last year from the RMD."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6685.771,
+   "end": 6706.244,
+   "text": "Thank you. One more on this is a lot of my constituents speak Spanish or another language at home first, and scam operations already run calls in multiple languages. Does a disclosure rule like the Quiet Act protect someone if the scam isn't happening in English, or are non-English speakers more exposed and less protected than everyone else?"
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6706.964,
+   "end": 6742.102,
+   "text": "Thank you, Congresswoman. In my opinion, I don't think that imposing compliance mandates will lower the prevalence of those calls or reduce those calls because, at the end of the day, the bad actors behind those calls, they don't care about compliance. They don't observe do-not-call mandates. They do not disclose their actual identities. And, you know, it's not gonna have the downward pressure on illegal robocalls that we all want, in my opinion."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6742.511,
+   "end": 6749.513,
+   "text": "Is there any kind of tracking of whether these scams are disproportionately targeting non-English speakers or is that data we don't have?"
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6750.633,
+   "end": 6770.679,
+   "text": "There are certainly vendors out there and potentially some carriers that have that information. They can see where these scams are occurring geographically. So companies like YouMail, Nomorobo, and others, they can see that data."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6771.817,
+   "end": 6810.3,
+   "text": "Great, thanks. Mr. Von Awe, a 2023 report that you authored found that nearly a third of families without broadband said the reason was cost, and a quarter of families who already had it struggled to afford it. Now, those same families are paying up to $30 a month more, which is almost $350 a year, since the Affordable Connectivity Program ended. Does GAO still consider the single biggest barrier between families? Does GAO still consider cost the single biggest barrier between families and affordable broadband?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 6812.161,
+   "end": 6817.103,
+   "text": "It's certainly one of the key issues, if not the most critical one, yes."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6817.56,
+   "end": 6819.801,
+   "text": "It's not the most critical, cost is not the most critical?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 6820.061,
+   "end": 6822.341,
+   "text": "No, it certainly is one of the most critical, yes."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6822.541,
+   "end": 6847.027,
+   "text": "Oh, it is one of the most critical. Because I saw a report that GEO had and it mentioned a number of programs that were important and that the Affordable Connectivity Program was one of them. Right. Do you think that helped people afford access to broadband?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 6848.64,
+   "end": 6877.42,
+   "text": "While that program was going on, there were some 23 million subscribers to that program that benefited from that particular program. After it ran out of money, I think there were sort of estimates that some 5 million or so subscribers discontinued their service, and some 8 million more perhaps would either downgraded their service or went to try to find some lower-cost options."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6877.52,
+   "end": 6881.842,
+   "text": "So millions of people lost access to broadband when that program went away."
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 6881.962,
+   "end": 6891.668,
+   "text": "Some did lose access to broadband and then what we understand more recently is that they're trying to find ways to get broadband back. So they're trying to find, you know, cheaper lower-cost options."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6891.768,
+   "end": 6894.369,
+   "text": "Well, they need Democrats back in power to do that. I yield back."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6897.491,
+   "end": 6901.953,
+   "text": "The chair recognizes the gentleman from Louisiana, Mr. Carter, for five minutes for your question."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_16",
+   "confidence": "medium",
+   "start": 6902.328,
+   "end": 7002.568,
+   "text": "Thank you, Mr. Chairman, and thank the witnesses for being here. We appreciate your time and expertise. Broadband is the critical infrastructure that connects our communities and enables people to fully participate in the modern economy. It powers nearly every sector of our society, and as artificial intelligence continues to evolve, reliable high-speed connectivity will not only become more essential, but will be more needed in areas than ever before. If the United States wants to remain a global leader in innovation and compete with other nations, we cannot afford to leave people behind because of the lack of reliable connectivity. That's why the Broadband Equity Access and Deployment, or BEAD, program is so important. This historic investment was intended to fully, to finally connect rural and underserved communities to high-speed internet. Unnecessary deployment delays only widen the digital divide and postpone economic opportunity. We know that broadband is the backbone of telehealth, allows patients, especially in rural areas, to access quality healthcare without traveling long distances. But without reliable infrastructure, broadband infrastructure, telehealth simply is not an option for those who need it most. And our technology continues to evolve We must continue investing in communication, technology, and networks to connect everyone regardless of their zip code. Mr. Gorman, why is resilient broadband infrastructure an essential component for consumers to fully leverage artificial intelligence?"
+  },
+  {
+   "speaker": "MS. GORMAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 7004.644,
+   "end": 7086.381,
+   "text": "Thanks for the question. I think a few reasons. First, that we're in a global competition to develop AI, to deploy AI, and we need the best and brightest from this country to be part of that race and that contest. And right now, if students around the country are unable to access artificial intelligence, are unable to build their own tools because of a lack of access to broadband, we may not get the best and the brightest as part of this geopolitical competition. Additionally, you mentioned the rural and underserved communities, telehealth. I actually think some of the most innovative applications of artificial intelligence are exactly in these fields. Taking a global example, in India, AI helped farmers massively increase yields, productivity, decrease the amount of pests in crops. I think we can do the same thing in many, many farming communities across the United States. And similarly, telehealth is an area where throughout the country, I think we've all had the experience of being plagued by wait times, high costs, And there's real room for AI disruption and innovation. And I agree that that's only possible with connectivity and broadband throughout."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_16",
+   "confidence": "medium",
+   "start": 7087.081,
+   "end": 7096.19,
+   "text": "Thank you. Mr. Bannon, how can communities be harmed when high-speed, reliable internet isn't available, especially when it comes to health care outcomes?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 7097.841,
+   "end": 7110.728,
+   "text": "Thank you for the question, Representative Carter. I mean, in general, they would forego the benefits of being able to participate in the internet economy, right, which could mean things like job opportunities or business opportunities."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_16",
+   "confidence": "medium",
+   "start": 7111.369,
+   "end": 7125.637,
+   "text": "When health care clinics are closing down because of drastic cuts to Medicaid, and we're seeing clinics and critical care units going away, and in some cases, rural hospitals, the only access they have will be through telehealth."
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 7126.589,
+   "end": 7135.875,
+   "text": "Right, and so they would also forego the benefits of opportunities or information available in the healthcare setting."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_16",
+   "confidence": "medium",
+   "start": 7135.915,
+   "end": 7183.9,
+   "text": "Mr. Ruppy, you indicated that we know where the bad actors are, those who are perpetuating these erroneous phone calls that are scamming, telling the chairman that he's got $45,000 waiting to just pick up, or calling to say we'd like to buy a property that you own, or calling to say that I'm stuck in on some foreign island and I lost my credentials and I need $1,000 just to get home. These happen all the time. Our aged communities are finding themselves more and more vulnerable to these bad actors who call with what appears to be legitimate phone calls with people with distress. You indicated that we can find them. How successful are we in actually finding them and bringing them to justice?"
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7184.619,
+   "end": 7224.571,
+   "text": "Well, I think we're very successful at identifying these parties. I mean, the way traceback works, the traceback goes from the point of termination to who made the call. I think the challenge we have here is the will to go to that next step to pursue meaningful enforcement actions. The FCC and the FTC and state AGs have undertaken a number of civil enforcement actions, but again, I think in that instance you're talking about, I believe that we need criminal enforcement action."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_16",
+   "confidence": "medium",
+   "start": 7224.992,
+   "end": 7229.075,
+   "text": "Got a ton of more questions. My time is exhausted, so Mr. Chairman, I yield."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 7230.583,
+   "end": 7242.375,
+   "text": "Thank you, gentlemen. The chair now recognizes the representative from Indiana, Representative Houchin."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7243.756,
+   "end": 7379.904,
+   "text": "Sorry, Mr. Menendez. Thank you, Mr. Chairman, Ranking Member Matsui, for holding this hearing, and thank you to the witnesses. Two things on today's agenda matter a great deal to the people back home in Indiana, getting reliable internet service to the places that still don't have it, and stopping a flood of scam calls from hitting their phones. On scam calls, this is one of the biggest issues I hear about from constituents. They're getting them every day, sometimes all day every day, and the people running these are increasingly organized criminal operations overseas. I appreciate the work that my colleagues have done on the Foreign Robo-Call Elimination Act as well as the Quiet Act, and I look forward to seeing more activity on this topic. Lord knows we could all use quieter phones, less scam texts, and less scam calls. But on broadband, I'm pleased to see that HR4950 The Data Bridge Act is included in today's hearing. I want to thank my colleague Ms. Kelly for co-leading the bill with me and Mr. Soto and Mr. Landsman for their support as co-sponsors. The FCC keeps a national broadband map that shows where internet service is available and the federal government uses it to decide where to send broadband funding. But the map is built around homes and businesses. It does not show farmland. That's a problem because farming today runs on connectivity out in the field, on guidance systems, sensors, monitors, and equipment that has to talk to a network. A farm can be counted as covered on the traditional broadband map at the farmhouse, while the acres where the actual work happens have no service. The Data Bridge Act aims to solve that problem by directing the FCC to place data that the USDA already collects on the broadband map, onto the broadband map. Right now the FCC has a map showing where service is available. There's a separate federal map showing where agencies are funding deployment. Mr. Von Ah, is it fair to say that improving the broadband maps is one of the highest return, lowest cost things Congress can do to address broadband deployment?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 7381.695,
+   "end": 7389.243,
+   "text": "Thank you for the question. It's certainly improving the accuracy of the maps goes a long way to better targeting federal investment."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7390.084,
+   "end": 7420.826,
+   "text": "And it helps prevent us from overbuilding. It might also help us in these dead zones according to the map it looks like they are covered but they're actually dead zones might help us spur some federal investment to finally get those what we consider the final miles covered with access. Is that correct? That's correct. Are the USDA, the NTIA and Treasury sitting on their own data or are they submitting that data to the FCC for maps?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 7422.127,
+   "end": 7444.013,
+   "text": "So the agencies have some agreements in place on the data they share about their deployments and We have made some recommendations about them agreeing to the timeframes and the kinds of data that they send to those maps because we see certainly a lag in those maps when a deployment has been made and whether it shows up on the map or when it shows up on a map."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7444.393,
+   "end": 7452.239,
+   "text": "So should the FCC's broadband map be the unified source of truth for federal broadband decisions on these dollars?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 7453.586,
+   "end": 7463.355,
+   "text": "At this point it's our best option although there are and I think the agencies do refer to other sources when they're coordinating to avoid duplicative effort."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7463.676,
+   "end": 7479.07,
+   "text": "Thank you. A principle that runs through the GAO's work is that agencies should use the data that the government has already collected before devising anything new is putting an existing federal data set onto an existing federal map exactly that principle in practice."
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 7479.797,
+   "end": 7494.325,
+   "text": "Yeah, our work would suggest that we want to make sure that the data that we add would be accurate, right? So we did notice in the legislation this notion that it would be developed in concert with agriculture data, existing data, and so that certainly is an important piece of it."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7494.545,
+   "end": 7502.87,
+   "text": "We don't have to reinvent the wheel. Do you see other opportunities where the data the federal government already holds could be useful in making the map more accurate?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 7504.502,
+   "end": 7515.963,
+   "text": "We have recommendations again for the agencies to sort of continue to feed data to the map and to do it in a more uniform and timely manner and so that's what we would like to see."
+  },
+  {
+   "speaker": "REP. HOUCHIN",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7516.527,
+   "end": 7547.032,
+   "text": "Well, whether it's stopping scam calls or closing this digital divide, the through line today with this hearing is clear. The federal government works best when it's coordinated and working from good information. The Data Bridge Act delivers on that by providing a more complete broadband map built from the data the government already collects at no new cost. I urge my colleagues to support H.R. 4950 as it moves through the committee process. I thank the witnesses. Thank you, Mr. Vana, and I yield back."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 7548.554,
+   "end": 7552.661,
+   "text": "Thank you. The Chair now recognizes the gentleman from New Jersey, Mr. Menendez, for your questions."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7553.985,
+   "end": 7658.521,
+   "text": "Thank you, Mr. Chairman. Our district sits at the heart of America's critical infrastructure. The corridor between Newark Airport and the Port of Elizabeth has been called the most dangerous two miles in America because of the particular risk to our transportation, energy, communications, and commercial infrastructure. A disruption here wouldn't just affect New Jersey, it would have cascading consequences for communities and businesses across the country. For our communities, secure and reliable communications networks are essential. They link families to emergency services, banks, hospitals, and schools, and ensure a quick, effective response in the event of an attack against our infrastructure. As cyber threats grow more sophisticated, we need the strongest tools available to defend these networks. AI can help providers protect our communities from disrupted communications networks. Used responsibly, AI can help identify vulnerabilities and respond to threats more quickly. But used maliciously, it can make cyber attacks more damaging and harder to stop. Congress has a responsibility to address both realities. That is why Congressman Pfluger and I introduced the bipartisan AI for Secure Networks Act, Our bill would promote the responsible use of AI to strengthen the cybersecurity of America's communications networks while confronting the risks posed by its misuse. We cannot afford to stand by as threats to the networks American families rely on every day continue to grow in scale, sophistication, and severity. As cyber attacks become more frequent and sophisticated, Congress must act to protect these systems and the communities they serve. Ms. Gorman, just briefly, given the concentration of critical infrastructure in and around New Jersey, would you agree that a cyber attack on our networks could have far-reaching consequences for both our communities and the nation?"
+  },
+  {
+   "speaker": "MS. GORMAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 7659.362,
+   "end": 7661.104,
+   "text": "They could be among the most disruptive attacks."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7661.981,
+   "end": 7675.701,
+   "text": "I agree. Mr. Ruby, just briefly, how does AI-powered threat detection and response help prevent these attacks and protect the families, hospitals, first responders, and airports that depend on reliable communications networks?"
+  },
+  {
+   "speaker": "MR. RUPY",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7677.825,
+   "end": 7696.098,
+   "text": "That was for you, Mr. Ruby. Thank you, Congressman. I think communications companies are leveraging AI to protect the networks because, as you noted, adversaries are likewise deploying it. So it's a bit of an arms race."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7696.421,
+   "end": 7725.303,
+   "text": "Yeah, it's on both the offensive and defensive capabilities, and so being prepared for both. While AI offers opportunities for innovation and security, we also know that bad actors are also using this technology to exploit our vulnerabilities and improve cyber attack capabilities. Ms. Gorman, as bad actors increasingly use AI to launch more advanced attacks, how could the AI for Secure Networks Act help network providers and federal agencies better understand and keep pace with these evolving risks?"
+  },
+  {
+   "speaker": "MS. GORMAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 7726.624,
+   "end": 7797.713,
+   "text": "Thank you Congressman for the question. Generally when such a breach happens, one of three things has occurred. Either a known vulnerability that was unpatched gets exploited, an unknown vulnerability gets exploited, or there was some kind of a human error. Someone clicked on a phishing link, someone had an insecure password. AI can be helpful with all three of these tools and all three of these types of exploits, finding vulnerabilities that we don't know about, automatically patching vulnerabilities that we should know about, and also flagging potential phishing attacks for the humans so we don't make those errors. That's why I think the AI for Secure Networks bill can be so vital to figure out which are the threats that are actually coming from AI into our networks, which are causing us the most harm, And what can we actually be deploying to combat that? And this technology is moving so quickly that this needs to be more than just a one-time thing. We need continuously updating our understanding, and I think this act is a great start to provide this information across the federal government."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7798.105,
+   "end": 7819.583,
+   "text": "I appreciate that. Because American families should not have to worry that a cyber attack could cut them off from emergency services or the people they love. Our networks are too important and the stakes are simply too high for Congress not to act. I am proud that this committee is advancing bipartisan solutions to strengthen these systems, protect families, and keep communities across the country connected. Thank you, Chairman, and I yield back."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7820.984,
+   "end": 7825.407,
+   "text": "The gentleman yields. Now I'll call on Representative McClellan for your five minutes."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 7827.367,
+   "end": 7913.508,
+   "text": "Thank you, Mr. Chairman. U.S. households have on average 21 devices connected to the Internet. I expect this is only going to grow as AI, robotics, and other smart Internet of Things devices become more integrated into our daily lives. This makes reliable and secure communication networks more important than ever. And at the same time, we have seen what happens when we do not act fast enough to address the growing cyber and national security threats early. We must learn from the past to inform the future. The stakes are too high to do otherwise. And that's why I am proud to work with Chairman Molinar on the Bipartisan Guard Act. which takes a proactive approach to evaluating the national security risk posed by connected robotics before those technologies become deeply embedded in our economy and critical infrastructure. And with that, I want to start with you, Mr. Robbins. I think we can all agree that we should not repeat the mistakes that left the United States scrambling to remove Hui and ZTE equipment only after it had already become embedded in our communications networks and posed a significant national security risk. In your view, what makes the covered list an effective national security tool, and are there other tools or authorities that Congress should consider to ensure that the U.S. maintains pace with China's rapid deployment of robotics?"
+  },
+  {
+   "speaker": "MR. ROBBINS",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7914.052,
+   "end": 7986.4,
+   "text": "Thank you for that question, Congresswoman, and thank you for your leadership on the Guard Act. It is very much sincerely appreciated. So first of all, the covered list is a good source of action with the Guard Act directs the FCC to take action because the FCC has the authority to take care of this proactively. They can, as they've done with drones and internet routers, restricted the import of future models, which doesn't necessarily impact the models that are already here. That ensures that there's a cutoff point. It gives investors certainty that the market's not going to continue to be flooded with subsidized Chinese robots or drones in further injecting national security risk into the United States. The FCC also has a lot of agility in their ability to act. So when a company takes an action, like sets up a fake subsidiary, a white label company to then continue to try and do operations in the United States, the FCC has the agility to quickly take action and ban that subsidiary. And in fact, they just did so this week with nine or 10 fake companies that were operating as white label subsidiaries of a Chinese drone company, DGI."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 7987.104,
+   "end": 7997.092,
+   "text": "And what is the worst case scenario if we wait too long to confront the potential threats posed by Chinese-made communications equipment technology and services and advanced robotics?"
+  },
+  {
+   "speaker": "MR. ROBBINS",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7997.353,
+   "end": 8036.144,
+   "text": "Yeah, the risk is that they become embedded in society, like Chinese drones did. And then the cost of rolling that back is significantly greater to the American people, while we're also exporting the data that the robots are collecting right back to China, powering their innovation, powering their research. Research labs, universities that are doing research today, primarily on artificial intelligence, with Chinese robots, all that data is going right back to China. We're handing this a gift to them. So their flooding the U.S. market with subsidized robots is strategic."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 8036.965,
+   "end": 8046.853,
+   "text": "And what's the stake for American startups and our robotics research and development ecosystem if Chinese-made robotic and communication technologies continue to undercut U.S. innovation?"
+  },
+  {
+   "speaker": "MR. ROBBINS",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8047.383,
+   "end": 8071.289,
+   "text": "It's going to be very challenging for companies to be able to compete. I think US innovation will continue to lead the world, but it's very challenging for companies to scale manufacturing. It's very hard for them to raise the money to hire the workforce and build out the floor plan. When investors see what's happened in other industries where China has come in, flooded the market, and drove companies either out of business or kept their market share small because they have artificially low prices."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 8071.89,
+   "end": 8082.256,
+   "text": "And so you'd agree it's important that Congress act now to ensure that American companies compete on a level playing field and that the United States remains a global leader in these critical technologies?"
+  },
+  {
+   "speaker": "MR. ROBBINS",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 8082.596,
+   "end": 8083.797,
+   "text": "Absolutely. Congress should act now."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 8084.195,
+   "end": 8125.769,
+   "text": "Okay, and I may not have time to get an answer to this, so I'll ask you all to respond on the record. But you know, Ms. Gorman, you've seen, and I'm sure we've talked about already, the news that during the testing phase of OpenAI's GPT 5.6 and more powerful unreleased models, their ability to, you know, break out and go rogue. This is an unprecedented event in which AI acts outside of its directives and could become more commonplace. So what safeguards should we be looking at so that the very technology that we're using to protect our critical infrastructure works for us and not against us?"
+  },
+  {
+   "speaker": "MS. GORMAN",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 8127.711,
+   "end": 8139.148,
+   "text": "Happy to answer more fully, but essentially, this is the question of model alignment. and making sure that we assess models for alignment before deploying them in critical infrastructure is vital. Thank you."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 8139.188,
+   "end": 8139.729,
+   "text": "I yield back."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8142.151,
+   "end": 8146.555,
+   "text": "The gentlelady yields, and now I'll call on Dr. Joyce for your five minutes of questioning."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 8147.136,
+   "end": 8253.22,
+   "text": "Thank you, Mr. Chairman, for allowing me to join in this important hearing. Bridging the digital divide and improving connectivity is a top priority for my constituents. Representing rural South Central and Southwestern Pennsylvania, I am keenly aware of the unique challenges that rural agricultural communities face when it comes to getting connected. Rural communities consistently fall behind the rest of the country, seeing technology continue to advance. While many state and federal programs exist to help bridge this gap, that divide is still very wide. These communities are strong, They're hard working. They contribute to our nation. And without them, we wouldn't have food on our tables tonight for dinner. They deserve our unwavering support. The subcommittee has done extensive work in examining the unique roles and needs of our rural communities and diligently working to solve these problems. But there's still work to be done and there's still broadband to deploy. Having reliable data to drive that deployment is necessary as we seek to ensure universal broadband availability for each and every American. Accurate broadband mapping is critical to the efficient use of taxpayer dollars for the administration of federal broadband programs that aim to deliver necessary telecommunications infrastructure to rural communities. Mr. Von Ah, current data can sometimes be unreliable. I think we can agree on that. Can you speak about your recommendations for improving the FCC's mapping strategy and how this can be achieved in a way that improves specifically broadband deployment in the underserved rural areas?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 8254.825,
+   "end": 8283.695,
+   "text": "Thank you for that question, Representative Joyce. Our recommendations have been around getting federal agencies to be more uniform in their reporting of their deployment data to the to the maps so that we understand where there are federal obligations for a build-out and where there still is service lacking. So we have those open recommendations. We're working with the agencies to close them and to get sort of agreement amongst them all. But that's where our recommendations are."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 8284.335,
+   "end": 8320.602,
+   "text": "Led by Congresswoman Houchin, who just spoke to H.R. 4950, the Data Bridge Act seeks to improve the FCC's existing national broadband map to include a layer specifically for agricultural areas. Representing rural Pennsylvania, I am grateful to Congresswoman Houcham for leading this legislative effort and I'm proud to join in and co-sponsor that legislation. Mr. Von Au, in your opinion, how would this mapping addition create the opportunity for more federal grant dollars to reach these areas that the coverage is needed in so desperately?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 8321.623,
+   "end": 8330.686,
+   "text": "I think our work has shown again more specific and more accurate data in the maps will help spur investment into those areas to those areas that are of greatest need."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 8330.982,
+   "end": 8339.108,
+   "text": "Do you have, Mr. Vanall, do you have any other suggestions for this subcommittee as we continue to work towards closing that digital divide completely?"
+  },
+  {
+   "speaker": "MR. VON AH",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 8340.289,
+   "end": 8359.784,
+   "text": "I think what's important going forward is once these programs that are all actively deploying broadband infrastructure sort of get to an end point, how are those networks going to be sustained over time and maintained over time? And I think that's sort of the question going forward for what a national broadband strategy would look like in the future."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 8360.3,
+   "end": 8420.939,
+   "text": "And those next steps need to be addressed right now. So thank you for bringing that into the discussion. We recognize that critical resources for rural communities, such as precision agriculture, telemedicine, and even the ability to call 911 require dependable and reliable connectivity. hardworking families in rural America built this nation. Their way of life must be preserved and supported by the modern technology that is available to so many Americans. And as we continue to seek ways to provide this infrastructure to every corner of our great country, I'm proud to support Congresswoman Hauchen's Data Bridge Act. It makes a strong step forward on the path to finally bridging the digital divide and ensuring the universal broadband availability reaches each and every corner of America. Thank you, Mr. Chairman, for allowing me to participate in this, and I yield back the remainder of my time. The gentleman yields."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8422.439,
+   "end": 8535.695,
+   "text": "I believe we have one more member on the way. We just got a notification. Bear with us a moment. OK. All right. Well, I'm sorry. Mr. O'Donohoe is not going to be able to each. He helps me a lot with all these kinds of things. He's really good with this. But seeing there are no former members wishing to be recognized, I'd like to thank our witnesses for being here today. You've pointed out a lot of things we gotta get done, we gotta get to work on. And I thank you for sharing that with us and in helping us to deal with these many issues that we have with technology and communications and everything else. I ask unanimous consent to insert in the record the documents included on the staff hearing documents list. Without objection, so ordered. I remind members they have 10 business days to submit questions for the record and I ask the witnesses to respond to those questions promptly. Members should submit their questions by the close of business on August 5th, 2026. And without objection, the subcommittee is adjourned. Thank you."
+  }
+ ]
+}

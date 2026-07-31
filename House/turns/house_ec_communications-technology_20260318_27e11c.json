@@ -1,0 +1,2143 @@
+{
+ "key": "house_ec_communications-technology_20260318_27e11c",
+ "title": "C&T Subcommittee: Securing U.S. Leadership of Communications Technology",
+ "chamber": "house",
+ "committee": "energycommerce/communications-technology",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 25,
+ "n_turns": 222,
+ "n_speakers": 24,
+ "unknown_word_share": 0.0,
+ "roster": {
+  "people": [
+   {
+    "name": "Richard Hudson",
+    "label": "REP. HUDSON",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Communications and Technology",
+    "affiliation": "North Carolina, Republican",
+    "evidence": "Thank you, Chairman Hudson. I appreciate you holding this important bipartisan hearing ... 'In my home state of North Carolina, when Hurricane Helene devastated terrestrial-based infrastructure'"
+   },
+   {
+    "name": "Doris Matsui",
+    "label": "REP. MATSUI",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Communications and Technology",
+    "affiliation": "California, Democrat",
+    "evidence": "I now recognize the ranking member, the gentlelady from California ... 'I can't go without my good friend, the ranking member, Ms. Matsui'"
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "REP. GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "Kentucky, Republican",
+    "evidence": "I now recognize the chairman of the full committee, the gentleman from Kentucky ... 'Chairman Guthrie and I sent a letter last week to the President'"
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "New Jersey, Democrat",
+    "evidence": "I now recognize the gentleman from New Jersey, Mr. Plome, for five minutes for your questions."
+   },
+   {
+    "name": "Rick Allen",
+    "label": "REP. ALLEN",
+    "role": "member",
+    "title": "Vice Chair, Subcommittee on Communications and Technology",
+    "affiliation": "Georgia, Republican",
+    "evidence": "The Chair now recognizes the Vice Chair of the Subcommittee, Mr. Allen, for five minutes for your questions."
+   },
+   {
+    "name": "Darren Soto",
+    "label": "REP. SOTO",
+    "role": "member",
+    "title": "",
+    "affiliation": "Florida, Democrat",
+    "evidence": "The Chair and I will recognize the gentleman from Florida, Mr. Prosoto, for five minutes to ask your questions."
+   },
+   {
+    "name": "Bob Latta",
+    "label": "REP. LATTA",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio, Republican",
+    "evidence": "I'll now recognize the gentleman from Ohio, Mr. Latta."
+   },
+   {
+    "name": "Yvette Clarke",
+    "label": "REP. CLARKE",
+    "role": "member",
+    "title": "",
+    "affiliation": "New York, Democrat",
+    "evidence": "The Chair now recognizes the Representative from New York, Ms. Clark, for five minutes to ask your questions."
+   },
+   {
+    "name": "Russ Fulcher",
+    "label": "REP. FULCHER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Idaho, Republican",
+    "evidence": "The Chair now recognizes the gentleman from Idaho, Mr. Fulcher, for five minutes to ask your question."
+   },
+   {
+    "name": "Rob Menendez",
+    "label": "REP. MENENDEZ",
+    "role": "member",
+    "title": "",
+    "affiliation": "New Jersey, Democrat",
+    "evidence": "Okay, Mr. Menendez, you're recognized for five minutes for your questioning."
+   },
+   {
+    "name": "August Pfluger",
+    "label": "REP. PFLUGER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas, Republican",
+    "evidence": "Now I recognize Mr. Fluger for your five minutes of questioning. ... 'In September, I sent a letter to the administration regarding China's hosting of the 2027 World Radio Communication Conference'"
+   },
+   {
+    "name": "Rose",
+    "label": "REP. ROSE",
+    "role": "member",
+    "title": "",
+    "affiliation": "",
+    "evidence": "The gentleman yields and now I recognize Representative Rose for his five minutes of questioning. ... 'I'm a physician, so I bring up the hospital example.'"
+   },
+   {
+    "name": "Craig Goldman",
+    "label": "REP. GOLDMAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas, Republican",
+    "evidence": "The gentleman yields and Mr. Goldman from Texas."
+   },
+   {
+    "name": "Greg Landsman",
+    "label": "REP. LANDSMAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio, Democrat",
+    "evidence": "Representative Lanceman, you're recognized for five minutes of your questions."
+   },
+   {
+    "name": "Julie Fedorchak",
+    "label": "REP. FEDORCHAK",
+    "role": "member",
+    "title": "",
+    "affiliation": "North Dakota, Republican",
+    "evidence": "Ms. Fedorchek, you are recognized for five minutes of your questions."
+   },
+   {
+    "name": "Nanette Barragan",
+    "label": "REP. BARRAGAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "California, Democrat",
+    "evidence": "Representative Bergen, you are recognized five minutes for questioning. ... 'The Port of Los Angeles is in my district'"
+   },
+   {
+    "name": "Scott Peters",
+    "label": "REP. PETERS",
+    "role": "member",
+    "title": "",
+    "affiliation": "California, Democrat",
+    "evidence": "Now I recognize Representative Peters for your five minutes of questioning. ... 'I'm proud to represent San Diego'"
+   },
+   {
+    "name": "Carter",
+    "label": "REP. CARTER",
+    "role": "member",
+    "title": "",
+    "affiliation": "",
+    "evidence": "Now I recognize Representative Carter for your five minutes of questioning. ... 'As the co-chair of the Wi-Fi caucus'"
+   },
+   {
+    "name": "Jennifer McClellan",
+    "label": "REP. MCCLELLAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Virginia, Democrat",
+    "evidence": "The gentleman yields and I recognize Rep. McClellan for your five minutes of questioning."
+   },
+   {
+    "name": "John Joyce",
+    "label": "REP. JOYCE",
+    "role": "member",
+    "title": "",
+    "affiliation": "Pennsylvania, Republican",
+    "evidence": "General Leahy yields now recognize Representative Joyce for your five minutes of questioning. ... 'Pennsylvania stands at the forefront of the AI revolution'"
+   },
+   {
+    "name": "Steve Lang",
+    "label": "AMB. LANG",
+    "role": "witness",
+    "title": "Ambassador (ret.), Senior Advisor",
+    "affiliation": "Crest Hill Advisors",
+    "evidence": "Ambassador Steve Lang, Senior Advisor at Crest Hill Advisors ... 'I had the honor of leading our delegation to the 2023 World Radio Communication Conference'"
+   },
+   {
+    "name": "Fiona Alexander",
+    "label": "MS. ALEXANDER",
+    "role": "witness",
+    "title": "Distinguished Policy Strategist in Residence, School of International Service",
+    "affiliation": "American University",
+    "evidence": "Fiona Alexander, Distinguished Policy Strategist in Residence in the School of International Service at American University"
+   },
+   {
+    "name": "George John",
+    "label": "MR. JOHN",
+    "role": "witness",
+    "title": "Partner, Global Regulatory practice",
+    "affiliation": "Hogan Lovells",
+    "evidence": "My name is George John. As mentioned earlier, I'm a partner at a law firm called Hogan Levels"
+   },
+   {
+    "name": "Dave Cavossa",
+    "label": "MR. CAVOSSA",
+    "role": "witness",
+    "title": "President",
+    "affiliation": "Commercial Space Federation",
+    "evidence": "Dave Cavossa, President of the Commercial Space Federation"
+   }
+  ],
+  "presiding": "REP. HUDSON",
+  "notes": "Rep. Hudson gavels in and presides for most of the hearing; Vice Chair Allen takes the gavel partway through and adjourns. The member recognized as 'Representative Rose' identifies himself as a physician and the presiding member appears to stumble on the name ('I'll get it right eventually'), so the surname spelling is uncertain. 'Representative Carter' (Wi-Fi Caucus co-chair) is named only by surname. A short diarization cluster during Rep. Matsui's questioning is her continuing to speak, not a separate person."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "REP. HUDSON",
+    "confidence": "high",
+    "evidence": "Gavels in: 'The subcommittee will come to order. The chair recognizes himself for an opening statement'; introduces the witness panel; 'We'll now begin questioning and I'll recognize myself for five minutes.'"
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "REP. MATSUI",
+    "confidence": "medium",
+    "evidence": "Second speaker of the hearing (24:40), immediately after the chair's opening: 'Thank you very much, Mr. Chairman. I'm glad we're holding this hearing today on a deeply bipartisan priority' \u2014 the ranking member's opening statement, followed by a five-minute question round on WRC/China."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. GUTHRIE",
+    "confidence": "medium",
+    "evidence": "Speaks third (28:21): 'Thank you, Chairman Hudson. I appreciate you holding this important bipartisan hearing...' \u2014 full-committee chair's opening slot, then a question round on ITU leadership elections (Bogdan-Martin)."
+   },
+   {
+    "cluster": "SPEAKER_22",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "'last week, Chairman Guthrie and I sent a letter to the president regarding the administration's prep' \u2014 the full committee's ranking member; opens fourth and asks about NTIA/FCC spectrum coordination."
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "AMB. LANG",
+    "confidence": "high",
+    "evidence": "'I had the honor of leading our delegation to the 2023 World Radio Communication Conference and recently retired from the State Department after a 30-year career' \u2014 long witness turns answering State Department questions."
+   },
+   {
+    "cluster": "SPEAKER_20",
+    "speaker": "MS. ALEXANDER",
+    "confidence": "high",
+    "evidence": "'While I'm currently affiliated with American University, I previously spent nearly 20 years at NTIA where I worked extensively on ITU matters' \u2014 witness answers directed to Ms. Alexander."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "MR. JOHN",
+    "confidence": "high",
+    "evidence": "'My name is George John... I'm a partner at a law firm called Hogan Levels... appointed as the chair of the Federal Advisory Committee over at the FCC that handles WRC matters.'"
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "MR. CAVOSSA",
+    "confidence": "high",
+    "evidence": "'Thank you for inviting me here today to speak on behalf of the commercial space industry and the Commercial Space Federation'; answers on satellites/launch spectrum."
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "REP. MATSUI",
+    "confidence": "low",
+    "evidence": "Single 30-second turn during the early question rounds (62:51) on the U.S. needing to 'speak with one voice on spectrum policy' and interagency choke points \u2014 the signature theme and question-round position of the ranking member; likely a split-off fragment of SPEAKER_18."
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "REP. ALLEN",
+    "confidence": "medium",
+    "evidence": "Asks a member's five-minute round at 75:34 ('Thank you, Chairman Hudson, for holding this hearing... Ambassador Lane, can you talk us through the Department of State's role') and thereafter performs presiding functions (recognizing Representative Rose, unanimous consent for the record, adjournment) \u2014 consistent with the Vice Chair taking the gavel."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. SOTO",
+    "confidence": "high",
+    "evidence": "'In Central Florida, we're proud to host the busiest spaceport in the world... I was proud to sponsor the Launch Communications Act.'"
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "REP. LATTA",
+    "confidence": "medium",
+    "evidence": "Long-tenured member's framing: 'I remember sitting here several years ago talking about some of these issues'; 'The great thing about serving on this committee, we always should be looking over the horizon' \u2014 Ohio senior member's turn in the Republican rotation."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. CLARKE",
+    "confidence": "low",
+    "evidence": "Democratic member's opening/questioning slot after Latta: 'thank you Chairman Hudson and Ranking Member Matsui for holding this important hearing'; 'we have got to see ourselves as one team... from the White House to the Congress, we lose.' No district reference, inferred from order."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "REP. FULCHER",
+    "confidence": "medium",
+    "evidence": "Republican round at 96:53 pressing on the $14 million U.S. ITU contribution, China's contribution, and 'Mr. Lang, in your testimony, you note the ITU's bureaucracy has grown bloated' \u2014 matches the Idaho member's slot in the rotation."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. MENENDEZ",
+    "confidence": "high",
+    "evidence": "'thousands of fans from around the world travel to New Jersey for the FIFA World Cup Finals this summer' and 'the communities I represent' \u2014 New Jersey member."
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. PFLUGER",
+    "confidence": "high",
+    "evidence": "'In September, I sent a letter to the administration regarding China's hosting of the 2027 World Radio Communication Conference' \u2014 matches roster evidence exactly."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. ROSE",
+    "confidence": "low",
+    "evidence": "Republican five-minute round at 111:30 on upper 6 GHz, 6G and Huawei risks, positioned between Pfluger and Goldman in the recognition order; identity inferred from order only."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "REP. GOLDMAN",
+    "confidence": "high",
+    "evidence": "Short round asking witnesses what the Senate hearing covered ('Since we don't pay, we're not watching the Senate') and about un-updated ITU satellite rules; the next member (SPEAKER_07) refers back to 'Mr. Goldman's question.'"
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. LANDSMAN",
+    "confidence": "medium",
+    "evidence": "Speaks immediately after Goldman: 'Similar to Mr. Goldman's question, what haven't we talked about' \u2014 matches the roster's recognition of Representative Landsman following Goldman."
+   },
+   {
+    "cluster": "SPEAKER_21",
+    "speaker": "REP. FEDORCHAK",
+    "confidence": "medium",
+    "evidence": "Round at 125:23 ('A lot of my questions have been asked') on CITEL regional alignment and China in Latin America, occupying the Republican slot just before Barragan, matching the roster order."
+   },
+   {
+    "cluster": "SPEAKER_19",
+    "speaker": "REP. BARRAGAN",
+    "confidence": "high",
+    "evidence": "'K2 Space builds satellites' in her district, 'The Port of Los Angeles is in my district', and the 2028 Los Angeles Olympics."
+   },
+   {
+    "cluster": "SPEAKER_24",
+    "speaker": "REP. PETERS",
+    "confidence": "high",
+    "evidence": "'I'm proud to represent San Diego... home to innovators like Qualcomm' and follow-up to Mr. John on the FCC advisory committee process."
+   },
+   {
+    "cluster": "SPEAKER_23",
+    "speaker": "REP. CARTER",
+    "confidence": "high",
+    "evidence": "'As the co-chair of the Wi-Fi caucus, it's priority for me...' and questions on protecting the 6 GHz band."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. MCCLELLAN",
+    "confidence": "medium",
+    "evidence": "'The beauty of being one of the last members in seniority is your questions get all asked' \u2014 junior Democrat recognized late, matching McClellan's place in the roster order after Carter."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. JOYCE",
+    "confidence": "high",
+    "evidence": "Final questioner focused on AI leadership vs. China ('how can the US use these upcoming conversations to cement our status in the AI race'), matching the roster's Pennsylvania/AI evidence for Joyce."
+   }
+  ],
+  "notes": "SPEAKER_12 is most likely a split fragment of SPEAKER_18 (Rep. Matsui) \u2014 a single mid-round question on speaking with 'one voice' on spectrum; it could alternatively belong to another early questioner, so confidence is low. SPEAKER_17 appears to contain both a member's own question round and presiding-chair business (recognizing subsequent members, unanimous consent, adjournment); one turn merges 'Mr. Chairman, I yield back' with 'The gentleman yields and now I recognize Representative Rose,' so this cluster likely blends the Vice Chair (dominant, named here) with brief chair transitions. Several later members' turns also absorb the presider's short 'The gentleman yields' lines (e.g., SPEAKER_03). SPEAKER_00, SPEAKER_10, and SPEAKER_21 are assigned chiefly from recognition order, not self-identification."
+ },
+ "turns": [
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 1182.357,
+   "end": 1479.174,
+   "text": "The subcommittee will come to order. The chair recognizes himself for an opening statement. I first want to apologize for being a couple minutes late. I had some fire chiefs show up that weren't on my schedule but they're from the district so I had to say hello and I apologize for starting four minutes late. Good afternoon and welcome to today's bipartisan subcommittee hearing examining strategies for the U.S. to lead the future of communications technology. This subcommittee has jurisdiction over the National Telecommunications and Information Administration, NTIA, and the Federal Communications Commission, FCC. Both are integral to our nation's spectrum management policies. The FCC also plays a critical role in overseeing the communications industry. In addition to these domestic agencies, there's also international treaties, meetings, and bodies that help establish global rules that govern these services. The International Telecommunication Union, ITU, is the United Nations agency responsible for international coordination of communication services. The ITU manages a global table of spectrum allocations reflecting international agreement on identified uses of spectrum frequencies across the world. The ITU also allocates satellite orbits. The ITU meets every four years to set a strategy for the next four and hold elections for the organization's five top officials, the 48-seat council membership, and 12 Radio Regulation Board members. The ITU also holds the World Radio Communications Conference every four years to review and update international treaties governing spectrum and satellite orbits. The WRC-27 is expected to cover a variety of topics, including discussions to identify additional spectrum bands for International Mobile Telecommunications, IMT, service. WRC-27 will also feature a number of important agenda items related to the satellite services. The satellite industry has been in a period of robust growth and innovation over the last decade, with the U.S. companies leading much of the world in these developments. Satellite technology plays an increasingly important role in our communications infrastructure, including broadband and other critical services. Satellite communications services have also been transformational for our first responders. In my home state of North Carolina, when Hurricane Helene devastated terrestrial-based infrastructure, satellite was able to bridge the gap and keep first responders connected. Demand for these services has resulted in the deployment of thousands of new satellites. Satellite-based services are a global enterprise, and these deployments require close coordination with the ITU and other countries. Our nation is the world's economic powerhouse, and we lead the world in innovation. The United States is home to the world's best technology companies. These companies have led in the creation of new devices and services that we rely on every day. On our committee, we are working and a bipartisan way to ensure we continue to lead in new technologies of tomorrow. China wants to surpass the US as the global technology leader. Under the rule of the Chinese Communist Party, China has subsidized and stolen technology across a wide range of industries, including communications technologies. CCP-affiliated companies like Huawei have exported communications equipment around the world, giving support to the CCP's espionage activities. The CCP also seeks to sideline the United States in international telecommunication and technology standard bodies. If successful, our allies and partners around the world may increasingly turn to CCP-linked entities for telecommunications and satellite solutions and digital services. This is bad for American business, bad for Americans who rely on these devices and services for their daily lives, and ultimately undermines our economic and national security. The CCP notched another win in this column last year when the ITU announced it would hold the 2027 World Radio Communications Conference, WRC 27, in Shanghai, China. As the host country, China will serve as chair of the conference. allowing the CCP to steer these critical discussions. Given this, the U.S. should be an active participant in all upcoming ITU engagements. As I mentioned, WRC 27 will consider a number of agenda items related to communication services, including spectrum allocations. Key decisions will be made at these meetings to establish technical rules for communications technologies. So I look forward to hearing from our witnesses today about what is at stake in these upcoming engagements and what success looks like for the United States. I now recognize the ranking member, the gentlelady from California, for her opening statement."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 1480.294,
+   "end": 1694.961,
+   "text": "Thank you very much, Mr. Chairman. I'm glad we're holding this hearing today on a deeply bipartisan priority, ensuring the United States is ready to lead at the next World Radio Communication Conference. For many people, the WRC may sound far removed from everyday life, but the decisions made there have some very real consequences for America's economy, national security, innovation ecosystem, and ability to shape the rules for communications technology on the world stage. The WRC is where countries come together to update the global rules that govern spectrum and satellite orbits. Those rules help determine how nations coordinate, how a variety of advanced technologies from Wi-Fi to 6G to satellites grow and compete worldwide, and whether open, democratic countries like ours will continue to lead. Quite simply, if the United States isn't helping write those rules, someone else will. And we all know China is eager to fill that vacuum. That's why this process matters so much. When the United States comes to the table prepared, aligned, and working closely with our allies, we can be incredibly effective. We can rally support around a shared vision rooted in openness, transparency, innovation, and the rule of law. And getting this right matters even more as AI becomes increasingly embedded in the technologies people rely on every single day. AI is being integrated into our devices, our networks, and the communication systems that power our economy. That means the infrastructure decisions we make today will shape how securely and effectively those technologies develop for years to come. If the United States wants to lead in AI, we also have to lead in the communications foundations that support it. That's why we can't afford to wait until the last minute to build consensus. We need serious interagency coordination, early engagement with allies, and a clear sense of our priorities well before WRC 2027 begins. As a co-chair of the Spectrum Caucus, I long believe that Spectrum policy is about more than any single piece of technology. It's about whether America has a durable, forward-looking strategy to stay competitive in a rapidly changing world. The importance of WRC discussions go beyond communications here on the ground. Satellite issues will make up 80 percent of the conference agenda, and America's leadership in space is one of our great strategic advantages. Our satellite companies are driving innovation, expanding connectivity, and helping define the future of global communications. We should be making sure international rules support U.S. leadership, not undermine it. To put a finer point on it, WRC 2027 will be held in Shanghai. That alone should focus our attention. The United States can't be scrambling to catch up when China works to shape the field around us. So today, I hope we can focus on what it will take for the United States to succeed. Early preparation, strong diplomacy, coordinated agenda setting, and a commitment to entering WRC 2027 with one voice. I want to thank our witnesses for being here today, and I look forward to the discussion. With that, I yield back."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 1695.662,
+   "end": 1700.985,
+   "text": "Thank you. I now recognize the chairman of the full committee, the gentleman from Kentucky, for five minutes for his opening statement."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 1701.318,
+   "end": 1804.779,
+   "text": "Thank you, Chairman Hudson. I appreciate you holding this important bipartisan hearing on strategies to ensure the USA leadership and communication technologies. In recent months, we've heard from previous participants and industry stakeholders about the need for strong U.S. participation in the International Telecommunications Union meetings and elections this year, as well as the 2027 World Radio Communication Conference. And this is a bipartisan hearing we're working on together. Ranking Member Plone and I both sent together a letter to President Trump highlighting the strategic importance of U.S. participation in these forums and requesting an update on administration strategy for these engagements. And I can't go without my good friend, the ranking member, Ms. Matsui, we've worked together on spectrum for quite a bit, making sure we have that spectrum to win the battle for communications in the future. But the CCP controlled, the Communist Party controlled Chinese government has put significant effort into building its influence in international institutions, including the ITU. Coupled with the ITU's decision to hold the World Radio Conference 27 in Shanghai, the PRC is going into these meetings with an advantage and specific intention of boxing out American interests. Governments and industry are understandably concerned about the risk of attending the RWC. Nevertheless, US participation is essential to maintain American global leadership. So I look forward to hearing from the witnesses today about what the U.S. needs to do to be successful at these upcoming international engagements and ultimately how we maintain our competitive edge against adversaries like the Chinese. Mr. Chairman, I will yield back."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 1806.2,
+   "end": 1811.303,
+   "text": "Thank you. I now recognize the gentleman from New Jersey, the ranking member, for five minutes for his opening statement."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 1811.94,
+   "end": 2079.962,
+   "text": "Thank you. innovative technologies, including artificial intelligence. These global policies are decided through a United Nations agency called the International Telecommunications Union, or ITU. This agency has done tremendous work in its 160-year-old history to ensure seamless connectivity across the world and to help connect those who are unconnected. Our ability to easily call friends and family living abroad, to use the same phone when we travel, across borders or to rely on satellite broadband in even the most remote locations is all thanks to the work of the ITU. Given the ITU's role in shaping global communications policy, it is critical that the United States, as one of the 194 member states, must continue to actively engage with this body. The ITU's current Secretary General Doreen Bogdan Martin is a very qualified American with a distinguished career at the ITU. She is also from my home county of Monmouth in New Jersey, so I'm prejudiced. She is up for re-election later this year and we must strongly support her candidacy. Also, the ITU will hold the World Radio Communications Conference, WRC 27, next year. During this conference, the ITU Member States will make several decisions impacting both the wireless and satellite industries. Given this, both the elections and the WRC 27 are clearly important. as they collectively will establish the ITU's leadership for the next four years and set policies that will either help or hamper America's standing in the global communications marketplace. Unfortunately, in recent years, we have seen our foreign adversaries try to use bodies like the ITU to sideline the United States and our allies by shaping global communication policy decisions to benefit their countries and their companies. I suspect we will see similar behavior during the ITU's elections this year and at the WRC 27 next year. That's why Chairman Guthrie and I sent a letter last week to the President asking for a briefing on the Administration's efforts to prepare for these upcoming engagements. The U.S. must have an agenda heading into these forums that is unified and aligned with our priorities so that we can secure our country's dominance in information and communications technology for years to come. Among other things, this agenda must support the re-election of the Secretary General, as well as all the other Americans running for ITU leadership positions, and it matters who is in charge. As history has shown us, early adopters and developers of technology define the marketplace, drive innovation, and reap economic benefits. So, we have to continue to lead. But for the United States to be successful, we have to maintain strong ties with our allies, and that is something I am very concerned about right now, especially with the President's war in Iran. These ties are important because each country at the ITU retains one vote, will not be able to enact our agenda unless we work with other countries and gain their support. Therefore, the head of our delegation must exhibit strong diplomatic skills and identify our top objectives while also understanding where we can compromise. We know our country will not be immune at the ITU from its larger foreign policy decisions, so we will need to be strategic to successfully achieve our policy priorities. Finally, I appreciate how challenging it will be for government and industry representatives to attend the WRC 27 given the Conference's location in Shanghai. Sadly, this is another indication of just how much our adversaries want to control the agenda in this global arena. and therefore it will be imperative for the U.S. to negotiate strong protections for itself and our allies through the host country agreement with China. Among other things, we have to ensure that there are strong safety protections in place so that we can have robust participation from government officials and private sector delegates. So the decisions, as we said, made at WRC 27 will help shape the next decade or more of technology policy. So we have to take our seat at the table and make sure we have a lot of people behind us. So I look forward to today's hearing and I yield back the balance of my time, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 2080.562,
+   "end": 2131.79,
+   "text": "Thank you. We've now concluded with member opening statements. The Chair reminds members that pursuant to Committee rules, all members' opening statements will be made part of the record. I'd like to thank our witnesses for being here today to testify before the subcommittee. Our witnesses will have five minutes to provide an opening statement, which will be followed by a round of questions from members. The witnesses here before us today are Ambassador Steve Lang, Senior Advisor at Crest Hill Advisors, Fiona Alexander, Distinguished Policy Strategist in Residence in the School of International Service at American University, George John, a partner at Global Regulatory at Hogan Levels, and Dave Cavossa, President of the Commercial Space Federation. Thank you all for being here. Ambassador Lang, you are recognized for five minutes for your opening statement."
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2133.169,
+   "end": 2419.338,
+   "text": "Thank you very much Chairman Hudson, Ranking Member Matsui, and members of the subcommittee. Thank you for holding this hearing and for giving me the opportunity to share my perspectives on this important topic. I had the honor of leading our delegation to the 2023 World Radio Communication Conference and recently retired from the State Department after a 30-year career serving under five presidents. I'm honored to testify today on my own behalf based on those experiences and not on behalf of the clients of Crest Hill Advisors. The World Radio Communication Conference may be the most consequential international negotiation that most people have never heard of. At the WRC, ITU members negotiate updates to the international radio regulations, a treaty-level instrument that allocates and harmonizes radio frequency spectrum to enable new services, prevent interference, and promote interoperability. As you know, spectrum is a finite resource. And with the rapid advancement of ever more data intensive technologies and the accelerating growth of mobile and wireless devices, it is increasingly precious to an ever growing number of industries, government agencies, scientists, and consumers. Radio frequency spectrum harmonization through the WRC has allowed industries ranging from mobile phones to Wi-Fi to achieve global economies of scale, driving billions in investment. It ensures our military that its radar and communication systems can operate reliably and without interference. And increasingly, the WRC is critical to unlocking the space economy from new satellite technologies to a human presence on the moon. Like other multilateral bodies, the ITU and WRC are flawed. But there's no other mechanism that can realistically open global markets to wireless services. Private companies can join the ITU as sector members and participate in the WRC, an unusual feature for a UN organization that has worked to our advantage. The stakes are high. China is aggressively promoting its approach to digital technology around the world, an approach that uses technology to restrict speech and repress dissent. It has targeted the ITU as a venue for expanding its global technology reach. That's why it was a significant blow to U.S. interests when the ITU Council voted to accept China's offer to host WRC 27 in Shanghai. A Chinese official will now be the presumptive chair for the conference and information security will be a serious concern. But these potential obstacles must not deter us. They should drive the United States to recommit to winning at the WRC. China's offer to host in the first place was motivated in part by the successful US effort in 2022 to replace the Chinese Secretary General of the ITU with Doreen Bogdan Martin, a uniquely qualified American citizen and former Department of Commerce official. China's offer to host the WRC was aimed at reasserting its influence. With advanced preparation and planning, effective leadership, and a high-level commitment to success, the United States can achieve all of its objectives at WRC 27. I believe there are four critical steps that the US government must take to win. First, keep the pressure on China. China won the vote to host by a narrow margin of only 25 votes of the 48 ITU Council members, and its legitimacy as host is already in question. We must continue to hold China accountable and press like-minded partners to do the same, while urging the ITU to do so in its negotiation of the host country agreement. Second, accelerate U.S. preparations. The U.S. delegation in the past has too often been disadvantaged by delays in developing U.S. positions. Senior leadership of U.S. agencies including the FCC, Departments of Commerce, Defense, and State need to commit with White House support to developing U.S. positions as quickly as possible. Third, build coalitions early. We cannot win this contest without friends and allies who share our priorities and are committed to standing up to opposition. The earlier we start building those coalitions through persistent, high-level diplomatic engagement, the more successful we'll be. And finally, identify leadership now and build the right team. I understand that the administration has been working to identify the head of delegation for WRC 27, and I hope we'll see an announcement soon. The sooner that happens, the better. It will also be essential to make sure that he or she has the right team in place and is fully resourced to engage diplomatically on a global scale. The ITU is far from perfect, and the WRC is frustrating and often difficult. However, with a high-level commitment to action now, the United States can emerge from WRC 27 stronger and more competitive in the global tech race. Thank you, and I look forward to your questions."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 2419.958,
+   "end": 2424.222,
+   "text": "Thank you. Ms. Alexander, you are recognized for five minutes for your opening statement."
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 2426.564,
+   "end": 2717.697,
+   "text": "Good afternoon, Chairman Hudson, Ranking Member Matsui, and members of the Committee. Thank you for the opportunity to testify today on securing U.S. leadership of communications technology. While I'm currently affiliated with American University, I previously spent nearly 20 years at NTIA where I worked extensively on ITU matters. Imagine your typical congressional session week. You use the in-flight Wi-Fi to stay connected. Your staff sends you updates on your schedules and votes. Constituents contact your office for assistance. You do a live nationwide TV interview. and you get in your car and rely on the navigation system to get you safely to your evening's events. None of this happens without the work done at the ITU, making the ITU the most important organization most people have never heard of and an institution critical to the national and economic security of the United States. While many are focused on the 2027 World Radio Conference, given its importance to spectrum and space issues, it's equally important not to lose sight of this year's ITU Plenty Potentially meeting in November. Work at the ITU is continuous. What happens at one meeting impacts the next. And one of the biggest risks to U.S. success at WRC next year is an unsuccessful plenipotentiary this year. Success at the ITU is years in the making. It requires long-term planning, endless preparation, and sustained engagement with allies. With that in mind, I offer four specific actions for consideration. First, assemble our team. The key to success at both meetings is strong committed political leadership willing to take an all-hands-on-deck approach. It's encouraging that the Trump administration has nominated NTIA Deputy Assistant Secretary Adam Cassidy to be the ambassador-at-large for cyberspace and digital policy. His swift Senate confirmation is needed so clear policy goals can be articulated and understood by all. Additionally, appropriate resources across relevant U.S. government agencies must be secured All agencies have lost key personnel through retirements and downsizing. Compounding this, the US has constrained itself by limiting delegation size and the participation of contractors and lobbyists, something no other country does. These restrictions should be revisited if the US is to truly adopt the all-hands-on-deck mentality needed to succeed. Second, have a plan. The plan needs goals that serve as North Stars and policy positions against which the US can negotiate. A robust interagency process with meaningful input from U.S. industry and stakeholders must be established early so that disputes can be elevated to senior levels and thoughtful decisions made in a timely manner. When the delegation arrives on the ground, parochial agency and industry concerns must be set aside. It has to be one team, Team USA. Third, know your audience. Just as legislation requires negotiating committee processes and building cosponsors, The ITU requires similar coalition building across regions. For the United States, this means working through CTEL, the Regional Group for the Americas. Sustained effort must go into securing regional positions and working with allies and partners. Beyond CTEL, issue-specific allies can often be found in surprising places if genuine engagement is made. Finally, play a complete game. Just as in the congressional process, If you want to be able to influence the outcome, you must have a seat at the table. In Congress, those are conference committee assignments. In the ITU, it's by submitting proposals. There's always a package deal to be made. The same as legislating, nothing is final until everything is final, and you want to be in the game until the end. Reflexively rejecting certain phrases or concepts could take us out of the conversation entirely. Successful ITU campaigns also require every country at every opportunity for support, engaging not just telecom agencies and foreign affairs departments, but defense agencies and presidential offices, and national capitals worldwide, and at embassies here in Washington. This is exactly what made our campaign for Doreen Bogdan-Martin to become the director of the ITU's Development Bureau's success. And on a personal note, Doreen's election is one of my proudest moments as a U.S. government employee. Political leadership in the first Trump administration, David Rettl, Ajit Pai, and Rob Strayer set aside agency differences, aligned on a common goal, divided up the world, and went to work together. That's what it'll take to secure her second term as Secretary General and for the U.S. to be successful at WRC. Thank you again for the opportunity to testify. Congressional engagement tells the world there's a strong, unified support from all quarters of the U.S. government for wins across the ITU. And I'm happy to answer any questions."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 2718.239,
+   "end": 2721.722,
+   "text": "Thank you. Mr. John, you're recognized for five minutes for your opening statement."
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2723.703,
+   "end": 2984.093,
+   "text": "Thank you very much. Good afternoon Chairman Hudson, Ranking Member Matsui, and distinguished members of the subcommittee. My name is George John. As mentioned earlier, I'm a partner at a law firm called Hogan Levels and their communications internet and media practice group. In addition to that, I was recently appointed as the chair of the Federal Advisory Committee over at the FCC that handles WRC matters. All that said, I am testifying in my own personal capacity today, and these are my own views. So with that context, it's important to remember what's at stake here. Every time a satellite takes a picture of the Earth, a phone or computer connects to wireless broadband, or a plane navigates safely, they all depend on the rules established at the ITU. When that framework stays clear, technically grounded and timely innovation scales and deployment accelerates. When it becomes outdated and fragmented, interference risks increase, equipment and manufacturing costs rise, investment slows, and strategic leverage can shift to our rivals. So that's why we have the ITU Planet Potentially, as mentioned, and the World Radio Communication Conference to ensure that these frameworks best suit American interests now and going forward. So the Plenipotentiary is very important. It's the ITU's governance conference. It's where we're going to be selecting top leadership. We're going to be setting budgets and strategy that make very, very important outcomes for how the next cycle of the ITU will work. And my personal belief will be a good counterbalance to what China and others are trying to do internationally. The twin pillar to that is the WRC, and the WRC is the Treaty Level Rulemaking Conference. That's where we're going to actually go ahead and refresh the radio regulations that allow us to operate internationally. It's where we're going to establish a share in compatibility conditions and the various procedures that manufacturers, operators, and regulators will be abiding by going forward. So the reality is that international outcomes are largely set through years of preparation, not only during final conference sessions in 2026, plenipotentiary, or 2027 at the WRC. And so I will gift you all with some recommendations as we go through our testimony today, but I want to make a few observations based off of recent ITU cycles, and three specifically. The first is the plenipotentiary and the WRC really have to be active multi-year campaigns. And much of the decisive work really needs to be completed today, not at the end of this year or not next year. The second thing is we need to prioritize outcomes that really do modernize the ITU radio regulations. And we are accommodating these evolving and emerging technologies, but we're ensuring that the incumbents are properly protected. While we're doing this, I think it's very important going forward to start actually looking at the underlying technical study assumptions that we're using in a timely manner and making sure that those are grounded in actual sound engineering principles and evaluating them against any of the existing interference protection criteria. And we should actually consider potentially incorporating them into our studies for this upcoming cycle to make sure that we are actually making the most efficient use of spectrum as mandated by Congress for both the FCC and NTIA as well as our mandate at the ITU. And so if we were to use any type of new study assumptions, they would have to be grounded in technical justification as well as consensus. And the last observation is We do need sustained congressional involvement here, and I appreciate the letters that have gone out in the fall of this year. last year, excuse me, and as well as two or three weeks ago. And in addition to that, some of this oversight would preferably be non-public. It could be in terms of roundtables or other interactions that staff might have with industry. It also would be check-ins with the relevant agencies to make sure that we are hitting milestones, and those milestones are not next year, they are this year. And so I thank you for the opportunity to provide this statement, and I really do appreciate the subcommittee's commitment to securing America's technological future, and I look forward to your questions."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 2985.754,
+   "end": 2989.597,
+   "text": "Thank you. Mr. Cavosa, you're recognized for five minutes for your opening statement."
+  },
+  {
+   "speaker": "MR. CAVOSSA",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 2991.074,
+   "end": 3292.788,
+   "text": "Thank you Chairman Hudson, Ranking Member Matsui, Ranking Member Pallone, members of the committee. Thank you for inviting me here today to speak on behalf of the commercial space industry and the Commercial Space Federation. While I feel like a novice or a rookie sitting at this table when it comes to the ITU, the WRC, Plenty Pot, C-Tel, I think I'm probably one of the experts when it comes to the impact those organizations and those deliberations are going to have on the commercial space and satellite industry that I represent at CSF. CSF is the trade association representing the U.S. commercial space and satellite industry. Our members represent every sector of the space economy including launch and re-entry, remote sensing, spaceports, satellite communications, in-space research and manufacturing, commercial space stations, data centers in space, space solar power, and space situational awareness. Space companies are already providing direct-to-cell connectivity and internet service to locations difficult to reach with wired technologies throughout the world today. And soon, space solar power providers will be beaming down energy to the Earth to supplement our grid, and data centers will be moving into space to help relieve some of the energy and natural resource consumption issues we're seeing here on Earth today. Commercial space is essential for establishing a lunar base and manufacturing materials in space and will improve life on Earth. The only limit to U.S. space commercial space innovation are physics, red tape, and access to spectrum. Space services all require a pipeline of low, mid, and high band spectrum, and each band plays a unique role in satellite connectivity. In the U.S., the FCC and NTIA must manage spectrum access to promote efficient communications and continued innovation. Both are actively modernizing outdated rules and delivering spectrum abundance for satellites and, as Chairman Carr recently called it, weird space stuff. The FCC's groundbreaking deregulatory and space modernization efforts are designed to root out and replace outdated and overly restrictive rules with bold action to adopt modern, efficient spectrum sharing rules that promote U.S. companies first and foremost. CSF applauds these actions, as well as those included in the Senate's Satch Streamlining Act that supports growth in the American commercial space industry. To win in the global space race, however, regulatory innovation cannot end at the U.S. coastline. As the Committee is aware, the deliberations for the WRC are critical to the future of the U.S. commercial space industry, and over 80 percent of this upcoming WRC agenda is focused on satellite and space issues. While many agenda items seek to modernize outdated and overprotective rules, incumbents and foreign adversaries are seeking to block reforms and impose new harmful restrictions. It is essential that America has a strong, unified voice for the WRC, and this is supported by a recent Trump administration executive order on space superiority that includes a priority to, quote, demonstrate spectrum leadership across space applications to promote United States technology competitiveness, spectrum management efficiency, and global market access. Congress has repeatedly directed U.S. agencies to promote American innovation and efficient communication both domestically and abroad. And to fulfill their mandates, the FCC and NTIA must take a first principles approach to WRC. CSF urges the entire U.S. delegation to adopt positions that reflect the following key principles. Number one, requiring WRC 27 preparatory studies to reflect modern capabilities, real world assumptions, and sound engineering. Number two, modernizing or removing outdated, inefficient, and overprotective interference protection criteria. And number three, enabling us to provide innovative, to rapidly innovate, deploy, and compete by promoting global harmonization of innovative US spectrum sharing frameworks. I have included CSF specific consensus recommendations in our written testimony. I want to conclude by summarizing the stakes involved. A strong pro-innovation US strategy at the ITU is necessary as our international competitors, particularly China, are working to advance their own space capabilities to compete with the United States. As CSF illustrated in our recent Redshift report, China has decided that space and AI are two of the areas that they want to be global leaders on and unseat the United States in those roles. And WRC is one step in the direction that they're going to take to do that. Thank you all for inviting me again here today and I look forward to your questions."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 3294.109,
+   "end": 3315.808,
+   "text": "Thank you very much. We'll now begin questioning and I'll recognize myself for five minutes. Mr. Covosa, I appreciate your testimony, enjoyed reading your written testimony. Can you talk a little bit more though about what happens to American satellite companies in the U.S. if we opt to not actually participate in these upcoming engagements?"
+  },
+  {
+   "speaker": "MR. CAVOSSA",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3317.142,
+   "end": 3403.672,
+   "text": "Sure, thank you for the question. When it comes to space and satellite communications providers, we are inherently global players, right? We're not just serving one country. The business case in space and satellite closes most effectively when we can serve dozens or hundreds of countries. And the ITU tends to be the leader that most other countries use to set their domestic regulations and policy around spectrum. So it's very important that the U.S. push forward our positions that are pro-satellite, pro-space at the ITU and the WRC because it impacts so many other countries and how they set up their standards going forward. So how does this impact consumers here in the United States? I mean, the easiest way to think about it, as it was noted I think in several of the opening remarks, is that space and satellite are integral to your everyday life right now. And the Chinese are standing up and other countries are standing up competitors to US satellite and space companies. And there's very much a coordinated strategy and investment to push those companies forward to beat the likes of SpaceX and Starlink and Blue Origin, Rocket Lab and other US companies. So it's imperative that the US consumer, I'm sorry, it's imperative for the US consumer that those US companies maintain a leadership role, otherwise Chinese companies could take that on. I'm not sure that's where we want to be communicating through."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 3404.693,
+   "end": 3441.557,
+   "text": "I agree with you. I don't think U.S. consumers want to have the only option being Chinese satellite companies, so I agree with you on that. This week I sent a letter to Secretary Rubio along with my colleague Mark Vesey and a group of bipartisan members highlighting the role the US government, including our diplomats, can play in getting our partners and allies to take seriously threats to their communications infrastructure posed by untrusted equipment. Mr. John, can you talk about why letting China lead, you mentioned this, but expound upon why letting China lead at ITU and WRC can further entrench CCP-affiliated network equipment?"
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3443.536,
+   "end": 3482.854,
+   "text": "Sure, I appreciate your efforts on this front. So if China is leading in these global communication standards development efforts, companies are going to be the ones that benefit. And they're the ones that are going to be developing the standards and the equipment and everything else that goes through with it. And so that creates this type of long-term lock-in that reduces competition and increases reliance on these Chinese vendors. And that's not good. Analogy I was thinking of is if one country drives the plug shape and the voltage assumptions, right? All the manufacturers are gonna build to that standard first and everyone else ends up buying adapters or rebuilding later. It's inherently inefficient."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 3483.395,
+   "end": 3498.681,
+   "text": "So the world buys products made somewhere other than the US. Exactly. Ambassador Lang, is there anything you would like to add about the work the department plays in these conversations? I guess from a State Department point of view,"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3501.178,
+   "end": 3523.184,
+   "text": "Yes, the State Department actually leads and coordinates the effort for all of our engagement with the ITU. We have sort of a two-prong process when it comes to preparations for the WRC specifically. We have the FCC coordinating industry stakeholders and NTIA coordinating views of federal users and then State Department oversees that process as it comes together and then leads our diplomatic engagement."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 3524.938,
+   "end": 3553.005,
+   "text": "That's very helpful. Mr. John, going back to you, in your testimony, you talked about why the ITU and WRC 27 are important to our industry. Can you drill down, talk about how this impacts Americans in their daily lives? I think we've all kind of touched on this in your testimony, but if you're an American sitting home watching this hearing, what's the bottom line for you if we don't participate, if we allow CCP to write policy and dominate these conferences?"
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3554.584,
+   "end": 3561.91,
+   "text": "What we'll see is less innovation, less competition, higher prices for consumers, and all that is a no-go."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 3562.891,
+   "end": 3571.699,
+   "text": "It all sounds bad to me. Thank you very much. I will now recognize our ranking member on the subcommittee, Ms. Matsui, for five minutes for your questions."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 3572.159,
+   "end": 3598.374,
+   "text": "Thank you very much, Mr. Chairman. Shanghai hosting WRC 27 creates real challenges. We all know China is not just another host country. It's a strategic competitor. whose influence as host raises serious concerns about information security and broader strategy in efforts to shape the field to its advantage. Ambassador Lang, how could the United States most effectively hold China accountable in its management of the conference?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3600.589,
+   "end": 3661.822,
+   "text": "Thank you very much for that question. I think it's a very important one. The United States, first of all, we need to work with the ITU as it negotiates the host country agreement and make sure that that agreement includes every kind of guarantee that we can possibly think of that we might need. As we go into the conference, the delegation will need to be aggressive and persistent in making sure that it's in every conversation, every consequential conversation that's taking place in the conference and that it's not shut out of any negotiating sessions. I think that we will want to make sure that we're using the steering committee for the conference. There is a steering committee that works with the chairman to oversee that. Traditionally, the United States has been a member of that steering committee. We want to make sure that we're on it again and that we work closely with our allies and partners throughout this process to make sure they're delivering the same message about their concerns. We need to make sure we're keeping a close eye on China. We need to have our legal advisor there on the ground, and keep in touch with the ITU and its legal advisor, and basically just be on top of China the whole time."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 3661.842,
+   "end": 3684.365,
+   "text": "So it's a lot of preparation and management, right? OK. For the United States to succeed at WRC, we need trusted partners, we need regional support, and we need to build those relationships long before the conference begins. Ms. Alexander, from your experience, what does effective coalition building actually look like? And where should the U.S. be investing its diplomatic energy right now?"
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 3691.279,
+   "end": 3771.478,
+   "text": "Thank you very much for the question and the opportunity to answer. From my experience in doing this, it's all the hard work that we've been talking about. It's showing up. It's making your decisions on priorities. It's engaging with your friends and allies. It's finding partnerships where you can find them. I'll tell you for my team and my staff, not just for ITU treaty conferences, but for every international organization that we participate in, every meeting, small or big, my staff had a call sheet and they had to call people ahead of the meeting and understand where are you, what's important for you this meeting. And a lot of times issues that mattered to friends and allies weren't top of mind for us. We could find ways to work with them. So it's important that the staff and the teams do that now and do that quickly. In the context of where is it important to prioritize, obviously for the ITU, CTEL is critical because we do submit proposals through that regional group. But we're also running for election at Plenty Pot, and we're running Doreen for ITU Secretary General, we're running Jennifer Warren for Radio Regulations Board, and we're running for a seat on the ITU Council. So that means the United States has to engage everyone, everywhere, because the voting in the ITU is through a paper ballot, through a box that comes from Geneva, and you deliver your paper ballot in a clear box. You get called up country by country in French alphabetical order. So you have to put in the work to get these election results. So you have to talk to everyone and you need to do it now."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_12",
+   "confidence": "low",
+   "start": 3771.498,
+   "end": 3802.011,
+   "text": "Okay. There's a lot of personal engagements. Okay. I've long believed the United States government needs to speak with one voice on spectrum policy. If we fail to do that, going to WRC 27, we risk undercutting our own advocacy, weakening our ability to build coalitions, and giving China more room to shape the outcome. Ambassador Lang, where do you see the biggest choke points in the United States interagency process today? And what would you recommend to ensure we're developing positions early enough to be effective abroad?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3802.975,
+   "end": 3831.893,
+   "text": "Thank you very much for the question. I think that our system actually has a lot of strengths. It has robust stakeholder input, which I think is to our advantage. The problem is that it can be slow, and that especially when we get to tough issues, it can take more time to resolve them. So I think what's important is to identify what are those tough issues that are going to be difficult to reconcile, make sure they get elevated to higher levels quickly and that they get senior level attention at our agencies, and that they prioritize sorting them out as quickly as possible."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 3832.359,
+   "end": 3860.724,
+   "text": "Okay. Quickly, Mr. Cavosa, I know I don't have much time here, but your testimony linked satellite modernization to next-generation wireless, including direct-to-device communications to reach people in emergencies. How should the United States approach WRC in a way that supports both our ground-based wireless technologies and our commercial space leadership? rather than forcing these priorities into separate silos? And I think, 14 seconds."
+  },
+  {
+   "speaker": "MR. CAVOSSA",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3860.824,
+   "end": 3863.986,
+   "text": "In 12 seconds. You have time to answer. Okay."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 3864.066,
+   "end": 3865.367,
+   "text": "Okay."
+  },
+  {
+   "speaker": "MR. CAVOSSA",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 3865.467,
+   "end": 3875.773,
+   "text": "Positions that are focused on administration policy, sound engineering, reflect modern technologies that have been introduced, and real world assumptions."
+  },
+  {
+   "speaker": "REP. MATSUI",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 3876.854,
+   "end": 3879.215,
+   "text": "Okay, okay. Well, thank you very much, and you're back."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 3879.516,
+   "end": 3883.238,
+   "text": "Thank you. Now I recognize Mr. Guthrie for five minutes to ask your question."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 3883.323,
+   "end": 3902.93,
+   "text": "Thank you. I appreciate that, Mr. Chairman. And this is first for Ms. Alexander and then Ambassador Langwood. So, Doreen Bogdan-Martin is running for reelection of Secretary General of the ITU. There are also other Americans running for positions. Why is it important to have Americans in these roles in these leadership positions? And if you and Ambassador Langwood answer that, why is it important to have Americans in these roles?"
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 3904.274,
+   "end": 3932.917,
+   "text": "Sure, I'm happy to go first. Thank you very much for the question. And I will just say that leadership starts at the top in every institution, whether it's here in Congress or in the administration, and the ITU is no different. So it's important to have someone in these positions that shares our values and that shares our agenda and what we're working for in terms of innovation and economic growth. Doreen in her first term as Secretary General has made a lot of progress in trying to make the ITU more accountable, provide some auditing, and provide some oversight. And it's important that we have that and we have that continue."
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3935.528,
+   "end": 3952.86,
+   "text": "I really don't have too much to add. I would just underscore the importance of sound management of the organization. Doreen has taken some important steps to strengthen that management and to make it more transparent. Transparency is something that we very much lacked when a Chinese citizen was head of the organization."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 3953.261,
+   "end": 3982.226,
+   "text": "Okay, thank you. This is also, Ms. Alexander, if you'll go first. So the next question, and Mr. John, if you'll have anything to add. So several of you have mentioned the importance of relationships and working with partners and allies in advance. of ITU meetings this year and the WRC 27. At the same time, work is ongoing with US government to develop our official positions. And Ms. Alexander, can you talk about how, about why US participation is still essential at this stage and how these engagements can be productive? And Mr. John, if you'd comment too."
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 3983.486,
+   "end": 4009.527,
+   "text": "Sure. So again, the ITU and all the components of it are always meeting. There's always a conference and our region is CTEL. There are other regions and we can go to those conferences and those meetings as well. So it's important to show up. It's important to understand what other countries are trying to pursue. It's important to understand how what they're trying to pursue might impact what you're trying to pursue. You need all this intelligence and you need all this information to develop your strategy once you decide what your clear positions are."
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4013.095,
+   "end": 4092.613,
+   "text": "Yeah, if we were to consider this like a trial, you just don't show up to the closing argument. You got to develop the record beforehand. And so we have a dual track process that occurs in the three to four year cycle before WRC and also the plenty pot. And so if we focus on just the WRC, the working party process, I'd mentioned my opening or my written statement, that's where the technical studies are actually conducted. And that's where we try to drive results that lead to conclusions that allow us to develop the regulatory text. potential node change or the potential changes to the actual radio regulations. And so in parallel with that, there's the second track, which we reference as the CTEL track. And that's where the FCC has its WAC process and the NTIA has its RCS process. and that is where we take those technical study results and try to actually concoct the regional, or excuse me, the regulatory text, right, and we'll have a US proposal, and that US proposal has to then, we have to build a coalition around it, and that's why we go to CTELL and try to get other North, Central, South American administrations, specifically at least five of them, to actually join our particular US proposal, and that gets sent to the ITU. And so something I thought that was helpful yesterday, one of our industry colleagues said at the Senate hearing is, yes, America first, but it cannot be America alone. And that's very important to highlight."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4093.373,
+   "end": 4122.187,
+   "text": "All right, thank you. And I'll ask this for you again, Mr. John, and for the panel, if you'd like to comment. As you know, work remains to reach consensus among industry and our federal stakeholders. Can you talk about how China views these international engagements and forums and why it's important that the US and our partners One is important for our U.S. in part to offer alternatives to adversary-led positions. And what's at stake? Kind of what's at stake in this? If you'll start in the other two, we run out of time. Oh, Mr. John?"
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4124.29,
+   "end": 4168.082,
+   "text": "Sure. So China is very involved, not only at the ITU, but 3GPP and the various standard setting bodies. And in addition to that, it builds wide coalitions, whether it be its peers in Asia or other countries through BRICS or through Central America, for example. And that is how it's been able to apply this pressure. And I think the hearing memo covered that very well. And what's at stake here is for industry, the predictability, the scale, the market access that all of us yearn for, that's at stake. And so US leadership really needs to be focused on being early, being technically credible, and being focused on those coalitions that I was alluding to before."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4169.683,
+   "end": 4176.458,
+   "text": "They also like to come and watch the state. I got 15 seconds on one. Can we comment on what's at stake? Anybody got it? All right, thank you, and I will yield back."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 4177.198,
+   "end": 4181.12,
+   "text": "Thank you. And now I recognize the gentleman from New Jersey, Mr. Plome, for five minutes for your questions."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 4181.62,
+   "end": 4233.632,
+   "text": "Thank you, Mr. Chairman. I think that some of what I wanted to ask has been covered, but maybe not other parts of it. So let me just mention that last week, Chairman Guthrie and I sent a letter to the president regarding the administration's prep both the upcoming elections at the ITU and the WRC 27. In the letter, we stressed that the U.S. must be focused on these upcoming ITU engagements to ensure that our country remains a tech leader on the global stage and to help achieve that. Ambassador Lang, you mentioned that we have to keep the pressure on China at ITU. Obviously, I agree with you. So have so many others who've already asked you questions. I think you've explained how American consumers and our country's telecommunications companies will suffer if we fail to meet this objective. But I don't know, did you want to add anything to that?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4234.778,
+   "end": 4274.482,
+   "text": "Well, I guess I thank you for the question. I would like to add something. I do think that thinking broadly about the second and third order effects of these events and the impact they have on our strategic competition with China overall. I think that technology now is the foundation for our strategic competitiveness and What's at stake is more than the competitiveness of our industries. It's more than our economic prosperity. It's our national security. And if China is successful in promulgating its approach to digital technologies around the world, I think our democratic values are at stake as well."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 4275.038,
+   "end": 4306.062,
+   "text": "All right, thank you. Let me go to spectrum. The subcommittee has worked on a bipartisan basis in the last few years to ensure that the FCC and the NTIA are routinely coordinating on spectrum, and I think that's important given next year's World Radio Conference. So let me ask Ms. Alexander What additional actions do you recommend the subcommittee take to ensure that NTIA and the FCC are coordinating on spectrum policy so that our country can speak with one voice at WRC 27, if you would?"
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4307.003,
+   "end": 4358.269,
+   "text": "Thank you very much for the question. I would say hearings like this are a great start. I would say the letters that you guys have been sending are helpful and it puts the pressure and it raises the profile and the priority on the issues and it's important. And I would say one of the biggest challenges that I see on the spectrum side is this bifurcated process between the NTIA and the FCC and the need to have a deconfliction process early. I think often those processes will go and go and go, and then there's a conflict and we deconflict very late in the process. For the rest of the ITU, we do not have a bifurcated process. We have a single process and a single interagency to get ready for everything. So I think if you're going to continue to have a bifurcated process, I would just encourage a senior level assessment of having a deconfliction process much earlier, so when people like Ambassador Lang have to leave the delegation, they're prepared early on with the positions that they need to advocate for."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 4358.289,
+   "end": 4364.711,
+   "text": "Well, thank you. Mr. John, did you want to add anything on the spectrum policy that I mentioned?"
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4364.942,
+   "end": 4525.456,
+   "text": "Yes, please. And so Ms. Alexander actually highlighted the levers that you all can pull. And I think some of the substance of like what you would do in those hearings or letters or other outreach is important to highlight here. The first is we all kind of hit on it. Moving early is very important, but what does that actually mean? Planet Potentially is in November of this year. We should have most of our, if not all the final positions developed and concluded by the middle, or if not the beginning of the summer. For the WRC 27, we have our second CTEL meeting in December. Again, we should be having our positions finalized as soon as possible this year so we have time to go and build those coalitions. And so driving some type of milestone-based schedule and making sure the agencies are sticking to it is very important. Another thing is staffing and expertise. These folks at the agencies, they're very good, but they're overwhelmed with the amount of work, and so we want to make sure that they are properly staffed and they have the wherewithal to be able to participate in all these different processes that are ongoing simultaneously. Another thing that you had highlighted was the bifurcation of the FCC and NTIA in some of these processes, and one thing that I've observed and talked to some of the folks that have been doing this for a while is, The RCS process with the NTIA, it happens in a closed room and FCC is an observer to it. And each of the members are allowed to bring an observer or two, as long as they're disclosed at the beginning of the meeting. And so perhaps the simple change is the FCC is allowed to bring a couple of its constituents to the meeting and they observe so they can actually hear what's happening and they can try to actually address these issues in the other form. And in the FCC WAC process, the NTIA folks and stakeholders are actually able to be observers in our process. And what we need to do is obviously develop these positions where we have non-reconcilable or non-consensus positions. We need to identify those issues very early, as I think Mr. Lang was saying. And so we need to identify those. We need to escalate them early. And if there are trade-offs that need to be made, we need to take a step back. It doesn't need to be a zero-sum game all the time. Why don't we look at, for example, the FCC spectrum management principles that established a couple years ago? There's always going to be a little bit of interference. There are responsibilities that both the transmitter and the receiver have to take. And all of these studies need to be grounded in some type of sound engineering. And so those are the different things that we need to be keeping in mind when we talk about substance"
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 4526.59,
+   "end": 4528.011,
+   "text": "Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 4528.211,
+   "end": 4533.155,
+   "text": "Thank you. The Chair now recognizes the Vice Chair of the Subcommittee, Mr. Allen, for five minutes for your questions."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 4534.356,
+   "end": 4564.376,
+   "text": "Thank you, Chairman Hudson, for holding this hearing on the importance of U.S. preparation and participation in the World Radio Communication Conference. I thank all the witnesses for being here and testifying. Ambassador Lane, can you talk us through the Department of State's role in leading the delegation, how they work with other federal agencies, including NTIA and the FCC, to ensure that the U.S. is adequately prepared for WRC? And then what role should Congress play in that process?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4567.07,
+   "end": 4672.905,
+   "text": "Thank you very much for the question. It's an important one. The State Department oversees the process overall. It is a continuing process. Immediately after the preceding WRC, the process begins to prepare studies and inputs for the next WRC. So there are a series of global ITU meetings in preparation, and we have an internal process that continues throughout the four-year cycle. The State Department, as I mentioned, oversees bringing the two tracks together led by FCC and NTIA. I think we have great teams in all those agencies who have worked together very closely for quite some time. And the State Department, the head of delegation for the WRC is the final decider on a lot of those issues. And I think Congress has an important role to play. Your raising attention to this important topic I think is very helpful. But I think this year we need to be mindful of resources as well. The teams need to be resourced both in terms of personnel and Ms. Alexander highlighted some of those needs. But they'll also need resources to be able to engage effectively diplomatically. There is a lot of travel that needs to take place in the months and years preceding the conference that is costly. And then we should also be creative about other types of diplomatic engagement. There's been some discussion of the potential for a spectrum summit hosted in the United States that could bring parties together and look for areas of common ground and build coalitions. We should consider things like providing training to regulators who will be participating in the conference. So there are a number of different resource implications that Congress should be aware of."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 4672.925,
+   "end": 4685.672,
+   "text": "Ms. Alexander, if the U.S. were to reduce its engagement at the conference, what countries are most likely going to fill that vacuum and what are the national security implications associated with their increased influence?"
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4686.793,
+   "end": 4710.63,
+   "text": "Thank you very much for the question. And I'll just observe in my 20 years of doing ITU work, what I've seen is a marked engagement of Asian countries, in particular China. So in some cases when the US or US companies don't come, China comes and China comes even more. And I think that will happen in this case as well. If we were not there and we don't show up, they will and they'll show up in big numbers and that will be bad for national security in the long run for us."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 4711.231,
+   "end": 4753.602,
+   "text": "Thank you. Mr. John, do you have anything to add to that question? Could you repeat that? Yes, I'll repeat. If the U.S. were to reduce its engagement at the conference, what countries are most likely going to fill the vacuum and what are the national security implications associated with that increased influence? I don't have anything. Okay. On a similar note, the next WRC will be held in Shanghai, China. Several of you mentioned in your testimony that The location of the conference raises broader geopolitical insecurity considerations. Mr. John, how is industry thinking about its participation in Shanghai? Are companies still planning to participate?"
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4757.181,
+   "end": 4809.935,
+   "text": "Great question. So security, access, operational feasibility are the things that they're considering. So think about use of VPNs. Or what kind of currency am I going to be using? Am I going to be surveilled? Will I have easy entry and exit opportunities? So these are things that the host country agreement do need to establish. And in the end, I do believe most of US industry will participate. It's a global level treaty making conference, and they have huge stakes at play. And just from my experience, WRC 19 is relevant here. It was held in Sharm el-Sheikh, Egypt. To get into my hotel room, I had to go through two sets of security. I could only take certain buses to the conference venue and back, and we weren't allowed to leave at all. And so it's not quite the same level of security issues, but there have been these types of situations in the past, and State Department and others have been able to overcome."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 4810.535,
+   "end": 4820.312,
+   "text": "All right, so precautions are taken. Ms. Alexander, what is the most likely outcome if the U.S. arrives divided on high priority agenda items. And I got 16 seconds."
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4821.072,
+   "end": 4840.35,
+   "text": "Thank you very much for the question. I would say, you know, consistency matters. And if the United States shows up and different people in the US are saying different things, then people don't take the US seriously. And that has happened when other countries have taken the microphone and one person says something and someone says something else from that same country. So we don't want that to be us."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 4840.712,
+   "end": 4847.518,
+   "text": "Okay, thank you. Mr. Chairman, I yield back. Thank you. The Chair and I will recognize the gentleman from Florida, Mr. Prosoto, for five minutes to ask your questions."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4848.138,
+   "end": 4999.938,
+   "text": "Thank you, Chairman. Every day, the world gets a little smaller thanks to getting more interconnected because of technology, especially telecommunications. In Central Florida, we're proud to host the busiest spaceport in the world. Ninety percent of all spaceflight is happening there. With SpaceX, Blue Origin, ULA, we see Starlink growing by the day, Kuiper built, starting to move along as well, which is why I was proud to sponsor the Launch Communications Act with Dr. Dunn, where we're able to streamline the FCC permits for each of these launches. We had over 100 last year. So satellite spectrum, obviously a huge part of the agenda going into the world. Radio Communications Conference. It's so critical for the free world led by the United States to be able to take these issues to Shanghai, China. You know, obviously the venue can be ominous when we're talking about that. But I do question how free things are back home right now. We saw Chairman Carr has turned the FCC into the Federal Censorship Commission. He's attacked the free press for asking critical questions about the Iran war, quote, broadcasters that are running hoaxes and news distortions, also known as the fake news, have a chance now to correct their course before their license renewals come up. He's threatening major broadcasters for protected speech under the First Amendment, for news activity that is critical for the American people to remain informed. You add in the censorship of bad press to President Trump trying to fire Jimmy Kimmel and other late-night talk show and comedy hosts, and then a $16 million extortion payment that went to Trump personally. How could we lead the free world abroad are struggling and seeing an administration attacking it at home. And this Congress continues to do nothing. Ambassador Lang, how important is it for us to defend freedoms at home? If we're going to go abroad and tell folks like China and Russia that we stand for freedom, we stand for making sure that we could have interconnectivity rule law, how critical is it for us to make sure we're protecting these values at home as we're negotiating abroad?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5003.027,
+   "end": 5048.098,
+   "text": "Well, thank you for the question. I guess I would just say that political issues can have an impact on our engagements internationally in the ITU, but in general, these are very technical conversations, especially for the WRC. What's important is that we engage frequently with our partners and allies and also cast the net broadly to work with countries that may not have made, in the middle ground, that may have not made decisions yet on how they stand on some of the issues that we're working on. But that diplomatic engagement is absolutely critical throughout the process to make sure that we can promote the positions that we have decided are priorities for the conference."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5048.438,
+   "end": 5083.115,
+   "text": "Sure, these are technical goals, but this is a diplomatic forum. Relationships matter. We have to win elections, which was talked about already. Changing the subject, Mr. Cavassa, thanks for being here. Appreciate the work you're doing to help out central Florida industries and commercial space. You talked a little bit about low-band and high-band spectrum. Can you go a little bit more into our priorities for this to make sure we could continue American space and telecommunications dominance?"
+  },
+  {
+   "speaker": "MR. CAVOSSA",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5083.861,
+   "end": 5150.925,
+   "text": "Sure, thank you for the question, and thank you for your support of the Launch Communications Act. As you noted, Central Florida, key location for the commercial space industry. There were over 200 launches last year in the United States, and Florida, the vast majority of those, and that will continue to grow, I think, sir, within the next five years. We're anticipating getting to multiple hundreds of launches a year, maybe a thousand launches per year from the United States in the near future. your work on the Launch Communications Act is very helpful. Also, you know, you're referring to commercial space and the Artemis mission is a great example. You know, we are going back to the moon here in the next year or two and the Artemis missions are very commercial focused. And hopefully a launch in April too. We're off to keep our fingers crossed. Hopefully April 1st or soon after. The commercial industry is a huge piece of the Artemis and NASA's mission going forward, and the spectrum on the lunar surface, spectrum in cislunar space, very important to the commercial space industry that it be protected. And those fights will happen at this WRC coming up."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5151.405,
+   "end": 5159.327,
+   "text": "We may have to establish moon time too, although I don't know if we'll be able to do it at this conference. I was curious, how do you beam solar power down to the Earth? You had mentioned that in"
+  },
+  {
+   "speaker": "MR. CAVOSSA",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5161.235,
+   "end": 5174.91,
+   "text": "There are three different companies right now working on capturing solar energy, and then either beaming it to satellites in low Earth orbit, or beaming it back to the Earth. Way too complicated for me to get into in this meeting, but it's very cool stuff."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5174.93,
+   "end": 5179.855,
+   "text": "I just wanted to clarify that that is actually a thing that we're working on. It is actually a thing. Thanks, and I yield back."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5180.237,
+   "end": 5188.264,
+   "text": "Thank you. Sounds like a pretty cool thing. Thank you for your questions. I'll now recognize the gentleman from Ohio, Mr. Latta."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_16",
+   "confidence": "medium",
+   "start": 5188.744,
+   "end": 5233.83,
+   "text": "Thank you very much, Mr. Chairman. Thanks for our witnesses for being with us today. You know, it's kind of unsettling. I remember sitting here several years ago talking about some of these issues that are before us today. And if I could start with you, Ambassador. In your testimony, you said, and it's kind of interesting, You, like other multilateral bodies, the ITU and the WRC are flawed. Their bureaucracy has grown bloated over the year. Politics occasionally bleeds into technical conversation. Adversaries like Iran and Cuba have equal seats at the table. If I'm mistaken, have there been about 10 WRCs that have taken place?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5236.359,
+   "end": 5240.322,
+   "text": "I don't have the counter firm. That sounds about right. I think the first one was in 1985."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_16",
+   "confidence": "medium",
+   "start": 5240.362,
+   "end": 5250.189,
+   "text": "My question is, because what we're hearing today is a lot of the conversations of what we've been doing wrong. Have we been doing this wrong for over 10 of the WRCs, or what's happened?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5251.47,
+   "end": 5300.776,
+   "text": "Well, thank you for the question. I do think that the organizations are flawed, but I don't think that there is a better way to globally harmonize spectrum at this time. I think we do have to have wide representation internationally to make sure that we can deal with interference questions wherever they come up. I think we do need to have a government-led process that can include our representation from our national security agencies and our transportation agencies that have critical interests in this space. And we also need to make sure that we have binding commitments that only governments can agree to. So, although I guess maybe it's not a perfect system, but I think it's the best one that we have at this time."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_16",
+   "confidence": "medium",
+   "start": 5300.816,
+   "end": 5338.545,
+   "text": "Well, you know, again, in reading your testimony, I found it interesting because again, you know, you said that we have to recommit to win. Which is, I'm never sure we should have ever said that we have to recommit. We should have always been in a position that we think about we wanted to win to begin with. But you also said, I found this is interesting too, what you said. And your number one paragraph on the critical steps. You said that, in talking about China narrowly winning with 25 out of the 48 votes, and its legitimacy as a host is already in question. Could you explain that?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5339.625,
+   "end": 5368.235,
+   "text": "Well, I think my point is mainly that, in general, the offer to host has been accepted essentially unanimously by the council without any kind of a vote whatsoever. Votes are quite rare in the ITU, and general means that there has been a problem in the process. So I think to have China win that vote so narrowly does call into question its position as the host."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_16",
+   "confidence": "medium",
+   "start": 5369.115,
+   "end": 5425.01,
+   "text": "Thank you. Thank you, Chair, and to you, Mr. Cavosa. Again, I find your testimony interesting, too, because we all know that everything's changing out there at breakneck speed. We can't look at things that happened yesterday. The great thing about serving on this committee, we always should be looking over the horizon, five to ten years, because that's where the innovators and the entrepreneurs are out there. And, you know, I think that if you could talk about U.S. positions in the past, because you say a strong pro-innovation U.S. strategy at the ITU is especially necessary as our international competitors, particularly the CCP, I'm going to read it down, advance their own space capabilities. Are we doing enough? And maybe what should Congress be doing to help you and to help as we go there?"
+  },
+  {
+   "speaker": "MR. CAVOSSA",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5426.376,
+   "end": 5457.129,
+   "text": "Well, we're not doing enough, but hearings like this are a step in the right direction. Obviously, there was a hearing on the Senate side yesterday as well on this topic, but what we see, sir, is that at the end of the day, the administration has come out very aggressively in support of a national policy and support around satellite communications and space and driving this country forward, we want to see that reflect in the U.S. delegation's approach to the ITU. And this committee talking about that issue and bringing it up and sending letters is a great step in the right direction, sir."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_16",
+   "confidence": "medium",
+   "start": 5458.19,
+   "end": 5466.156,
+   "text": "Thank you. And Ms. Alexander, in my last 29 seconds, as you're looking at what's happening right now, are we prepared"
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5467.689,
+   "end": 5504.226,
+   "text": "Thank you for the question. I think we're never fully prepared because we're always preparing. You have to always do the work, you have to show up, we're always doing something. And I think one of the things that I've observed over the years and your question that you asked Ambassador Lang, I think we have succeeded in the United States or in the I2 over the last 20 years. Doreen's election, both to the development sector and as the first woman to ever run this institution is a testament. to the work that we've done to make this happen. But we have to keep at it. Nothing is given. You have to show up, you have to do the work, you have to keep fighting. Just because you win once doesn't mean you win the next time. You always have to do everything and you always have to put in the hard work."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_16",
+   "confidence": "medium",
+   "start": 5504.706,
+   "end": 5508.108,
+   "text": "Oh, thank you. My time has expired and I yield back, Mr. Chairman. Thank you."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5508.128,
+   "end": 5512.47,
+   "text": "The Chair now recognizes the Representative from New York, Ms. Clark, for five minutes to ask your questions."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "low",
+   "start": 5512.691,
+   "end": 5733.532,
+   "text": "Good afternoon and thank you Chairman Hudson and Ranking Member Matsui for holding this important hearing. And thank you to our panel of witnesses joining us today. The work of the International Telecommunication Union, ITU, may not always make headlines, but the decisions made by this body help power our daily lives and technologies we use, including wireless networks and satellite systems. Simply put, what happens at the ITU, including their upcoming World Radio Communication Conference, the WRC 27, will help determine who writes the rules for the next generation of global communications technologies. At first glance, discussions about spectrum allocation and satellite coordination at the end of the WRC 27 may seem highly technical. But the reality is that these decisions have direct daily consequences for the American people that can affect the cost of your wireless bill, the speed and reliability of your internet connection, whether you have in-flight Wi-Fi and it works, whether first responders can communicate during crises, and whether underserved communities, both here at home and globally, can access the digital economy. As we approach WRC 27, we must be clear about what it will take to succeed under a one country one vote system, diplomacy coalition building, technical credibility, and sustained engagement. The U.S. delegation must show up unified across agencies prepared with clear priorities and ready to lead. That leadership starts at the top. It is critically important that we support the reelection of Secretary General Doreen Bogdan Martin. Her continued leadership is essential to furthering our interests, and we at a moment when having a leader who understands both the technical and diplomatic dimensions, as Secretary General Bogdan Martin does, is more important than ever. At a time when other nations are actively working to shape the rules of the road in ways that may not align with our interests or values, we cannot afford to retreat. We must strengthen alliances, engage developing nations, and ensure global frameworks remain open, interoperable, and innovation-driven. To do this, we must ensure that here at home, we are resolving interagency differences. fully resourcing our delegation and engaging industry and technical experts. If we can move on one accord and prepare correctly, we can lower costs for consumers, expand access to connectivity, strengthen U.S. innovation, and ensure that the global communications ecosystem reflects our values. If, however, we get it wrong, we seek ceding that leadership and the consequences will be felt directly by American households and businesses alike. I think that sums up what I've heard from you all today. So my question, Ambassador Lang, given your experience in this space, is what does effective coalition building actually look like on the ground? Are we doing enough today to build those relationships? And what do you see as the biggest gap in our current diplomatic engagement?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5735.138,
+   "end": 5776.189,
+   "text": "Well thank you very much for the question and I think that we are doing a lot right now but we need to keep doing more to be successful and that need that pace needs to increase as we get closer and closer to the conference and a lot of it is is retail diplomacy going out and meeting our counterparts in the various preparatory meetings that are taking place around the world. We need to make sure that senior level U.S. officials are brought into the process as well and able to engage with their counterparts. And another important part of this, as Ms. Alexander mentioned earlier, is we need to listen to our counterparts and hear from them on what their priorities are and look for places where there are common ground and that we can work together."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "low",
+   "start": 5777.15,
+   "end": 5807.502,
+   "text": "Very well. I hope that that is happening. Yeah, I really, really do. I don't want to be cynical, but I think that, you know, we have got to see ourselves as one team to make this really, really happen. And anything short of that, we lose. We have to make that clear to everyone. Anything short of that, from the White House to the Congress, we lose. With that, Mr. Chairman, I yield back the balance of my time."
+  },
+  {
+   "speaker": "REP. HUDSON",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5807.643,
+   "end": 5813.147,
+   "text": "Thank you very much. The Chair now recognizes the gentleman from Idaho, Mr. Fulcher, for five minutes to ask your question."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 5813.167,
+   "end": 5843.527,
+   "text": "Thank you, Mr. Chairman, to the panel for being here and for your input. I appreciate you so much. I, too, have some concerns that I'd just like to flesh out a little bit with you. Ms. Alexander, in your testimony, you mentioned that the U.S. is ITU's largest contributor. I think it was in the neighborhood of about 14 million. Do you have any idea how much China sources would contribute and perhaps maybe who rounds out the top five if you know that information?"
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5844.473,
+   "end": 5896.89,
+   "text": "Thank you for the question. I don't know that I have the specifics offhand anymore. Ambassador Lange may remember more specifically than me. The 14 million that we pay to the ITU a year is a self-assessed contribution. We decide how much to give the ITU, just like every country decides how much they give. We're the largest contributor at 14 million a year with the current currency conversion, and that's about 7% of the ITU's budget. I think the traditional other large donors historically had been Canada, France, Japan, Germany, but over the years, those countries have slowly reduced their contributions. I think it's just the US at 35 units. The Chinese government was never a large donor. They've always been a smaller donor. You can also give money to the ITU through what are called voluntary contributions, which are directed contributions for specific activities. And I believe some countries have gone that route versus contributing to the general budget."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 5897.091,
+   "end": 5903.638,
+   "text": "Does the amount that a country contributes have an impact on its influence with the ITU?"
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5905.319,
+   "end": 5922.155,
+   "text": "Not under the rules of procedure, but obviously, sure. It definitely matters if you're the person that gives a lot of money to the institution and you have a sway. What matters, though, is showing up, showing up informed, showing up educated, and showing up knowing the rules of procedure to know how to make the institution work for you."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 5922.215,
+   "end": 5923.636,
+   "text": "Sounds like a good E&C committee member."
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5924.853,
+   "end": 5930.397,
+   "text": "I was always reminded over the years that my job at NTIA was very similar to your job over here."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 5930.617,
+   "end": 5935.781,
+   "text": "I don't know. Mr. Lang, do you have any comments on that subject matter?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5939.043,
+   "end": 5944.266,
+   "text": "I think Ms. Alexander has summed things up very well."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 5944.907,
+   "end": 5963.632,
+   "text": "Mr. Lang, in your testimony, you note the ITU's bureaucracy has grown bloated. Politics, occasional media to technical conversations, adversaries like Iran and Cuba have seats at the table. Do you foresee at the WRC 27, do you think Iran and Cuba are gonna have seats at the table?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5965.193,
+   "end": 5969.534,
+   "text": "Yes, in all likelihood, they will be there and will be in the negotiations."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 5970.494,
+   "end": 5998.977,
+   "text": "You list four critical steps for the US government to win. Topping a list is keeping the pressure on China, which, I think most of us agree on that. Take a minute if you would, and with holding China accountable is kind of the pretext of this question. Can you describe like a worst case, best case? Best case if we hold them accountable, worst case if we don't. What happens? Best case, worst case."
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6000.646,
+   "end": 6032.784,
+   "text": "Well, I think the worst case we need to prepare for is that China would structure the informal conversations that take place on the side of the conference in such a way that the U.S. would not have a seat at the table and that at some point the U.S. would be presented with something that other parties were looking at as a an agreed consensus, and that we would be pressured to accept. So I think what's important is for us to make sure that we have a seat at the table in every single conversation that takes place."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 6033.024,
+   "end": 6034.525,
+   "text": "That's a worst case. What's the best case?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6035.046,
+   "end": 6051.157,
+   "text": "Best case is that they actually conducted in a transparent and fair manner. I think that they will be under a lot of pressure. They will want this conference to be viewed as a success widely. So I think there is reason to think that they will want to have a successful conference that is viewed favorably."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 6052.165,
+   "end": 6063.715,
+   "text": "Got another minute. If anyone else on the panel wants to weigh in on that, I'm open to it. If not, I'll yield. Anyone else? Okay, Mr. Chairman, with that, I yield."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6067.158,
+   "end": 6079.829,
+   "text": "The gentleman yields. Okay, Mr. Menendez, you're recognized for five minutes for your questioning."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6080.657,
+   "end": 6153.584,
+   "text": "Thank you, Chairman. Every four years, the International Telecommunication Union convenes the World Radio Communication Conference so that stakeholders from around the world can harmonize spectrum for wireless and satellite uses. While the WRC is an event only a selected group of policy experts are involved in, its work has a direct daily impact on how Americans communicate. Our district has a high concentration of critical infrastructure and is home to a diverse population, including many residents born outside the United States. This makes the WRC's work to support trusted suppliers, expand access to connectivity, and enable seamless international wireless communication vital to the communities I have the privilege of representing. We've heard today about the importance of the United States entering the WRC with a strong, unified message to support America's edge over China and promote our national, economic, and security interests. Doing so will benefit all American families. Ambassador Lang, just yes or no, is collaboration with our global partners at the WRC to support trusted suppliers important for protecting Americans living in areas with extensive critical infrastructure. Can you elaborate on that?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6154.004,
+   "end": 6196.604,
+   "text": "Yes, I think that on the topic of trusted supply, which I think is very critical, what we want to make sure is that China does not gain an advantage for its suppliers through the process. If China is successful in promoting its approach to radio frequency spectrum through the WRC, then their domestic champions like Huawei and ZTE will have greater economies of scale by being able to produce the same equipment internationally that they produce for their own domestic market. And if that gives them an advantage in third country markets around the world, then that is a problem for us and for critical infrastructure in those countries."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6196.884,
+   "end": 6203.291,
+   "text": "And what are some specific ways that you think that we can better the balance, achieve that when we go into these conversations?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6205.554,
+   "end": 6212.502,
+   "text": "I do think it's pretty much the same recommendations that we've been talking about to make sure that we have our positions lined up as early as possible and that we're engaging aggressively."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6213.023,
+   "end": 6245.822,
+   "text": "I appreciate that. Another critical priority is expanding access to reliable connectivity and innovative digital technologies. Mr. John, just yes or no, will the WRC's work to make more spectrum available for wireless and satellite uses help close the digital divide by ensuring that all people have access to connectivity and digital technologies? Yes. Thank you. Mr. John, in a few words, how can the United States advance policies at next year's WRC that ensures all American families have equitable access to connectivity and digital technologies?"
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6247.702,
+   "end": 6284.493,
+   "text": "Connectivity comes in all forms and colors. We have different agenda items that are highlighting mobile broadband as well as the converged mobile and satellite types of connectivity. And so as we've discussed a couple of times here, we can get the international economies of scale that we see to lower the costs for consumers and increase the speed and how we can deploy these facilities. And all of this is couched in us doing studies early, getting those positions done this year as opposed to next year, and making sure that we build these coalitions early and fortify them so they can withstand China and others."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6285.378,
+   "end": 6321.852,
+   "text": "Appreciate that. Seamless and reliable international communication is critical for the communities I represent. This will be on full display when thousands of fans from around the world travel to New Jersey for the FIFA World Cup Finals this summer. Ensuring that these fans can stay connected to family and friends will be essential, not only for convenience but also for accessing critical services, including public safety. Ms. Alexander, in a few words, as fans from around the world travel to the US for the FIFA World Cup this summer, how do international spectrum decisions made through the WRC process support reliable connectivity and interoperability for international visitors to the US?"
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 6322.713,
+   "end": 6349.344,
+   "text": "Thank you very much for the question. And we've come a long way since my first international trip for work where I was given a government device, which I'm pretty sure was a BlackBerry, that did not work when we were in Japan. So we're way beyond that because the decisions that are made at the ITU ensure interference-free, efficient, and equitable use of wireless services worldwide. So when those international spectators come, they'll be able to rely entirely on the global coordination to seamlessly connect their devices to local networks and access essential services when they are here."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6349.925,
+   "end": 6370.514,
+   "text": "Great. I appreciate that. And I appreciate today's bipartisan collaboration to examine how best to advance U.S. interests at the WRC is essential if the U.S. delegation speaks with a unified voice that strengthens American competitiveness while prioritizing secure, reliable, and equitable connectivity for American consumers. Thank you, and I yield back. The gentleman yields."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6370.594,
+   "end": 6374.816,
+   "text": "Now I recognize Mr. Fluger for your five minutes of questioning."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6375.196,
+   "end": 6467.44,
+   "text": "Thank you, Mr. Chairman. I thank the witnesses. In September, I sent a letter to the administration regarding China's hosting of the 2027 World Radio Communication Conference in China and the related national security and economic competitive risk associated with that. And as noted, this event allows China to influence agenda setting and policy decisions, raising concerns about potential espionage. and I request that the letter and the U.S. Economic and Security Review Commission report China's Management of Electromagnetic Spectrum Resources be entered into the record, Mr. Chairman, both the letter and the report. Yes, no objection. The report highlights that one of China's four main spectrum objectives is to promote the adoption of Chinese standards for electromagnetic spectrum management at international organizations and I've been working on legislation to promote the U.S. participation in priority international standard-setting bodies and to grant the Secretary of State authority to withhold funds from organizations led by adversaries. While this bill focuses heavily on government-led participation, it is important to recognize that private industry-led bodies such as 3GPP and IEEE are equally considered for US technological competitiveness. And furthermore, we know that China subsidizes its industry's participation in those bodies through state backed companies like Huawei and ZTE. Mr. Lang, I'll start with you. Does the current US approach adequately address that gap? And is there a role for Congress in leveling that playing field?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6468.944,
+   "end": 6506.719,
+   "text": "Well, thank you for the question. I think this is a very important topic. And I do think that when I left government in the State Department, we had increased the level of attention that we were paying to those standards bodies, such as 3GPP and IEEE. I do think that there's more work that can be done there, that the United States can be more effective in encouraging industry participation and in facilitating communication and coordination among our participants. It is, I think we don't want to replicate China's model, but I think we can learn from what they have done in some of the standard bodies."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6507.84,
+   "end": 6528.209,
+   "text": "Well, I appreciate that. You kind of alluded a little bit to it, but do you think that the legislation actually reaches into private standards well enough? Are there revisions, things that you would do? I mean, what's your assessment of the provision? How would you address it in that aspect? or governmental versus non-governmental, if I will."
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6529.65,
+   "end": 6548.982,
+   "text": "Well, thank you. I guess I would just say that I do think that there is room for the US government to be more proactive in terms of working with industry to make sure that US strategic interests are protected in industry-led standards bodies such as 3GPP and IEEE. Okay, thank you."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6550.303,
+   "end": 6601.618,
+   "text": "The United States obviously is the largest financial contributor to the UN. and yet adversaries have systematically secured leadership positions in these organizations that are funded by American taxpayers. In addition, the legislation that I'm discussing authorizes the Secretary of State to withhold contributions from any standards body chaired by a national, by someone of a foreign adversary or state sponsor of terrorism. And this provision is intended as a leverage tool, not a withdrawal strategy, but China contributes far less to these bodies than the U.S. does, yet gains disproportionate influence through coordinated delegations, leadership appointments, and block voting. Ms. Alexander, I'll point to you in this. In your experience engaging with the ITU, do you believe that a credible and legally available threat of withholding U.S. contributions would meaningfully strengthen the hand of U.S. diplomats in leadership elections?"
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 6602.879,
+   "end": 6642.799,
+   "text": "Thank you very much for the question. I think it's hard to answer that specifically because each institution is very different, right? The ITU is an intergovernmental institution that allows private sector members, 3GPP, IETF, other institutions work differently. I don't think withholding funds necessarily gives leverage to better outcomes for the United States. What I think wins the United States is being prepared. And when it comes to standards development processes, our historical support for bottom-up industry-led standards has worked and worked well for us. What could be enhanced is what Ambassador Lang has referenced, is coordination and making sure that the U.S. government is working with and working in lockstep with industry to achieve our objectives."
+  },
+  {
+   "speaker": "REP. PFLUGER",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6643.448,
+   "end": 6653.018,
+   "text": "Well, talking about the WRC that's upcoming in the coordination that you think needs to happen, I mean, how behind are we and what needs to happen in order to be to catch up?"
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 6653.058,
+   "end": 6678.509,
+   "text": "For WRC, you know, again, I'm not as intimately as involved as some of the folks on the panel in the WRC preparations and the committees, but my observation historically is that These processes can be slow and they can be cumbersome because spectrum is hard, right? You guys know that better than I do. And it's hard to sometimes de-conflict and resolve these competing priorities, but that needs to happen and needs to happen faster for us to be effective in these environments."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6678.93,
+   "end": 6689.033,
+   "text": "Thank you. Mr. Chairman, I yield back. The gentleman yields and now I recognize Representative Rose for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. ROSE",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 6690.583,
+   "end": 6692.544,
+   "text": "Thank you, Mr. Chairman. Yes, sir."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6693.704,
+   "end": 6694.765,
+   "text": "I'll get it right eventually."
+  },
+  {
+   "speaker": "REP. ROSE",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 6695.085,
+   "end": 6826.99,
+   "text": "As the world continues rolling out 5G networks and begins planning for 6G, the U.S. is at an important moment. The decisions we make today about spectrum, the airwaves that carry wireless signals will shape our economy, our infrastructure, and our ability to compete globally for decades to come. These issues will also be front and center at the upcoming World Radio Communications Conference 2027, the WRC 27, where countries from around the world will meet to discuss how different positions of spectrum should be used. And put simply, spectrum is what allows our phones to connect to the internet, our first responders to communicate, and our wireless networks to function. When countries align around the same spectrum bands for similar technologies, it allows equipment to be built at scale, reduces interference, and ultimately lowers costs for consumers. The United States has already taken several important steps. We have identified spectrum for 5G and 6G deployment, including portions of the C-band, and we opened the 6 GHz band for unlicensed use, supporting faster Wi-Fi and new wireless technologies. Unlicensed spectrum plays a critical role in everyday life. Hospitals, for example, rely heavily on Wi-Fi operating in unlicensed spectrum to connect medical devices, patients' monitors, and internal communication systems. I'm a physician, so I bring up the hospital example. This reliable wireless connectivity can be essential for delivering timely care and ensuring hospital operations run smoothly. At the same time, spectrum policy often requires balancing several competing uses, commercial wireless services, government systems, satellite operations, and unlicensed uses like Wi-Fi that altogether support hospital schools and businesses. Mr. John, as our country starts to develop proposals for the various WRC 27 agenda items, how should U.S. policymakers approach these trade-offs to ensure that global spectrum policy supports innovation while also maintaining sufficient spectrum for all of these critical use cases?"
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6829.124,
+   "end": 6883.027,
+   "text": "Thank you very much for that question. And you highlighted the very robust situation we have here in the United States with so many different spectrum users. And in the past, it's been, as I mentioned before, a zero sum game. One party has to win. Another party has to lose. And so we need to go back to the fundamentals. A, let's put aside the rhetoric that we hear in a lot of the different processes and actually get down to the technical engineering. And so if you look at those spectrum management principles, there's considerations of interference on both sides of the link, the transmitter as well as the receiver. And so that plus us grounding our studies in realistic assumptions as opposed to always having the worst case type of scenario that was envisioned 1960s or 1970s, we need to move past that. And when we're able to actually combine these two things, we don't really have to pick winners or losers, let the science, let the math actually define it."
+  },
+  {
+   "speaker": "REP. ROSE",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 6884.068,
+   "end": 6909.117,
+   "text": "Thank you. At the same time, other countries are moving quickly. China has allocated a large portion of the upper 6 GHz band for mobile services, and Europe has also begun identifying parts of that band for mobile use. Ambassador Lane, given your experience working on international telecommunications policy, how important is it for the U.S. to lead global discussions on spectrum as we approach the next World Radio Communications Conference?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6910.431,
+   "end": 6920.117,
+   "text": "Well, thank you for the question. I think it's absolutely critical that the United States lead these conversations. If we don't, then somebody else will, and China will be first in line."
+  },
+  {
+   "speaker": "REP. ROSE",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 6920.377,
+   "end": 6937.787,
+   "text": "So what are the risks if China are able to use WRC 27 to advantage their homegrown companies like Huawei, who would dominate the global market for mobile infrastructure networking services? What are those risks?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6938.257,
+   "end": 6951.284,
+   "text": "Right. I think we already see that Huawei and other Chinese champions like ZTE are very competitive in markets around the world. And we need to continue to push back."
+  },
+  {
+   "speaker": "REP. ROSE",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 6951.425,
+   "end": 6952.905,
+   "text": "Is that a national security risk?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6953.206,
+   "end": 6973.685,
+   "text": "It is definitely a national security risk. Well, it means that it gives the Chinese government access to data traveling over their networks and increases the access that China has to intelligence and also increases risks to critical infrastructure in those countries that use equipment in their networks."
+  },
+  {
+   "speaker": "REP. ROSE",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 6973.705,
+   "end": 6975.926,
+   "text": "Ambassador Ling, will you be there at the WRC 27?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6976.446,
+   "end": 6978.967,
+   "text": "I don't have plans to be there right now. Oh, OK. Bummer."
+  },
+  {
+   "speaker": "REP. ROSE",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 6979.408,
+   "end": 6984.47,
+   "text": "All right. Well, I hope the people that are there understand the assignment. Thank you."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6986.146,
+   "end": 6990.927,
+   "text": "All right, the gentleman yields and Mr. Goldman from Texas."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 6990.947,
+   "end": 7008.305,
+   "text": "Thank you, Mr. Chairman, appreciate it. I'll be brief. Mr. Kofosa, you talked about that the Senate had a hearing, was it yesterday, on this very subject? After hearing all this, what did the Senate talk about that we haven't brought up that we need to know? Since we don't pay, we're not watching the Senate."
+  },
+  {
+   "speaker": "MR. CAVOSSA",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7009.245,
+   "end": 7013.407,
+   "text": "I have to plead ignorance myself in that I wasn't watching the hearing, but I assume it was much of the same, sir."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7013.707,
+   "end": 7022.81,
+   "text": "Okay. Was anyone on the panel watching the hearing yesterday in the Senate? Yes, sir. Ambassador. What do we need to know that you maybe learned yesterday that we haven't talked about today?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7023.829,
+   "end": 7029.851,
+   "text": "I think this conversation has been quite comprehensive and no major gaps are coming to mind."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7030.312,
+   "end": 7030.492,
+   "text": "Okay."
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7030.752,
+   "end": 7031.772,
+   "text": "All right. Thank you, Ambassador."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7032.653,
+   "end": 7044.057,
+   "text": "Mr. John, given the rapid growth of the satellite industry in low Earth orbit constellations, why have key international telecommunication union regulations for satellites not been updated in over 20 years?"
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7046.574,
+   "end": 7072.808,
+   "text": "So the ITU radio regulations, four volumes deep, thousands of pages long, hundreds of footnotes, and it's very hard, right, to get through a four-year process and try to update all of it simultaneously. And so that's why this particular WRC agenda is very important. There's a substantial effort here to modernize a lot of those outdated or irrelevant rules that we see."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7074.152,
+   "end": 7078.202,
+   "text": "And how does this lag affect innovation, competition, and space safety?"
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7079.284,
+   "end": 7141.486,
+   "text": "So, on the first two points about competition and innovation, we're hindering our own companies from providing maximum capacity for broadband connectivity, for example. And in terms of innovation, there are plenty of companies that have not been actually able to take off. My colleague here had highlighted a number of new weird space companies, and they just don't have access to spectrum because there aren't allocations or there aren't rules written for the way they want to actually operate, even though they have very innovative opportunities here. On the topic of space safety, it's actually very interesting. Because right now, it's not within the ITU's mandate. And it's something that Brazil has been coming to the forefront at the plane potentiary and at the actual ITU to try to get it more involved. And so historically, I think, and for the past couple of years, the US position has been the ITU is not the appropriate forum. UNOSA, or the United Nations Office for Outer Space Affairs, is the appropriate forum. And so, TBD on how the U.S. progresses in that front for space safety."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7141.506,
+   "end": 7146.59,
+   "text": "Well, that's what I was going to ask. So, what steps does the U.S. need to take to modernize the rules?"
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7148.472,
+   "end": 7153.796,
+   "text": "For space safety or for just satellites or regulations in general?"
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7153.916,
+   "end": 7154.497,
+   "text": "All of the above."
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7158.615,
+   "end": 7194.707,
+   "text": "I have to be careful here, because we're still developing the positions through the FCC WAC process. But the general principle is we need to take a first principles approach here. And we want to ensure that we're looking at actual sound assumptions. We're not using assumptions in the 60s or 70s. We want to make sure that the actual conversations we're having are data-driven rather than rhetoric. And if you're able to do that, you can push aside one party having to win all the time. You could actually have multiple people coexisting and all thriving in the same environment."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7195.848,
+   "end": 7200.191,
+   "text": "Thank you very much. Thank you, Mr. Chairman. I yield back the balance of my time to all my questions."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 7201.272,
+   "end": 7209.278,
+   "text": "The gentleman yields and Mr. Lanceman. Representative Lanceman, you're recognized for five minutes of your questions."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 7209.952,
+   "end": 7298.253,
+   "text": "Thank you, Mr. Chair, and thanks to the ranking member and all of you for being here to the conference. you know, we've talked about, you know, preparing and what needs to be true, really from a security and competitiveness standpoint. So, because you've talked about almost everything, I don't wanna be, I don't wanna just, you know, go over things you've already covered. So, question is around what's missing. Similar to Mr. Goldman's question, what haven't we talked about, but the one piece that stands out to me, and maybe this isn't an issue, is that you've got all these big companies that participate, or are in a position to participate. But mid-sized companies, and certainly small businesses, cannot. And, or, They don't, or maybe they do, I don't know. So I'm curious what that means. Is it bad that they're not in the room? Are they in the room? How do we make sure if they need to be in the room, they're in the room? What should we be thinking about or advocating for as it relates to these mid-sized companies that don't have the same capacity to get over there? And I'll start with you, Mr. Ambassador."
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7299.707,
+   "end": 7343.59,
+   "text": "No, thank you for the question. I think that is an important one and I think it is a matter of resources that small and medium-sized companies just don't have the capacity to match what the big companies can do in this process. I think that's where it becomes all the more important for the United States government and its representatives in the process. to be thinking about the impact that this has on smaller companies and the innovation environment more generally. I don't know of a silver bullet to enable them to be a part of the process. So I do think there is an additional need for our US government officials could be very cognizant of that issue."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 7343.71,
+   "end": 7359.613,
+   "text": "And maybe that's just as we're advocating or checking in that we're asking, pushing on this question about how additional companies beyond the big folks, how they're involved and their input is being pursued."
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 7361.494,
+   "end": 7434.751,
+   "text": "Thank you for the question. And I think it's important to understand for these major conferences and treaty negotiations the US can have a very large delegation. Not everyone has to be on the ground. You can have a home team, which we always have as well. The State Department runs a very fulsome process. Trade associations are also part of this conversation, not just companies themselves. And the way these conferences work is you have a plenary, you have multiple working groups, you have working parties, you have drafting groups, you have ad hocs. You can have 10 or 15 conversations happening at the same time. So you need everyone there. You need a US spokesperson for every issue. You need a spokesperson surrounded by some government industry experts. You need everyone there. And you can also sort of role play and game these conversations out. When I first started doing ITU work, there was no phone bridge. You had to show up in person. It was two hours every Tuesday and Thursday with industry working through the papers, writing the positions, and then a government meeting on top of that after that. The US delegation also will meet every morning at 8 a.m. and coordinate what's gonna happen for the day. So you need to be properly resourced, right, whether you're a government agency or whether you're a company. So I think that's something that we really need to make sure we're doing and that we have taken care of that we haven't covered today."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 7434.771,
+   "end": 7442.557,
+   "text": "Yeah, I hadn't considered the trade associations and certainly didn't know about the home base and the alternative ways to participate, so very helpful."
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7444.322,
+   "end": 7501.095,
+   "text": "Actually, on the trade associations, you have one right here. But more importantly, there's an organization called the USITUA. And it has, I think, a very nominal fee to join or no fee to participate and make sure you're at least staying educated on these matters. And you don't have to actually go to the WRC. Then you have at least the info flowing and can contribute through that avenue. There's another organization, Commercial Small Stat Spectrum Management Association, where they can have an observer status. You don't actually have to pay anything. You can participate. Separately from the trade associations, something that's very unique about the FCC WAC process is, yes, you have to apply to become a member, and there are plenty of companies that might not be paying attention, don't become members, but that's okay. Once the WAC establishes its recommendations, it submits them to the FCC. The FCC then places it on public notice, so it's published in the Federal Register, a lot of news outlets pick it up. It's a good way for companies that might not want to be always participating to contribute as needed."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 7501.696,
+   "end": 7502.657,
+   "text": "Last 10 seconds, sorry."
+  },
+  {
+   "speaker": "MR. CAVOSSA",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7503.514,
+   "end": 7512.562,
+   "text": "Just to hit on the trade association comment, we represent over 80 space companies and we're a consensus-based organization, so we actually do some of that work of building consensus before even going."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 7512.762,
+   "end": 7517.166,
+   "text": "I was just, the other trade associations too, I suspect, can participate. All right, thank you, and I yield back."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 7517.906,
+   "end": 7523.191,
+   "text": "The gentleman yields, and Ms. Fedorchek, you are recognized for five minutes of your questions."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_21",
+   "confidence": "medium",
+   "start": 7523.699,
+   "end": 7561.752,
+   "text": "Thank you all. Thank you for your participation today and taking time out of your busy schedules to join us and share your wisdom and experience. A lot of my questions have been asked, so I'm just going to stick with a couple that I feel haven't been addressed yet, at least when I have been here. So, Mr. John, you outline a pathway where the U.S. works through settle to build regional alignment ahead of the WRC 27. Given China's growing economic and infrastructure presence in Latin America, can we assume those countries will align with us? Or are we already competing for their support?"
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7564.03,
+   "end": 7594.612,
+   "text": "Thank you for the question. So we did see last WRC cycle that there were certain countries in the CTAHL region that did side with China on certain issues. And so we're again trying to build up new coalitions. We are having our next CTAHL meeting down in Dominica in about two or three weeks. And so we'll have a better idea of where things stand. But we know behind the scenes, surely China is going to be making these best efforts to try to build as big of a coalition, not only in the Sital region, but as many of these different IT regions."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_21",
+   "confidence": "medium",
+   "start": 7595.672,
+   "end": 7603.114,
+   "text": "And what are they using to successfully get people on their side? And how are their positions different from what we want?"
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7605.927,
+   "end": 7625.184,
+   "text": "So in terms of what they're doing, we've seen things like subsidies. We've seen other things in just support in negotiations. And so that's how they've been able to influence outside of their own relative region. I'm sorry, it looks like he has something to contribute."
+  },
+  {
+   "speaker": "MR. CAVOSSA",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7625.224,
+   "end": 7644.939,
+   "text": "If I can also add, I mean, the Chinese have something called the Belt and Road Initiative. And they have an equivalent of that in the space realm that they sort of call their Space Silk Road, where they are investing in the space programs of developed and developing nations and supporting them. And by no surprise, those nations tend to lean toward the Chinese when it comes to these deliberations."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_21",
+   "confidence": "medium",
+   "start": 7645.519,
+   "end": 7670.753,
+   "text": "OK. Sticking with you, Mr. Cavosa, the ITU rules globally, so in theory they should constrain all countries equally. Why do you believe that those rules disproportionately disadvantage US companies and how might competitors like China still gain an edge under a framework that is supposed to apply to everyone equally?"
+  },
+  {
+   "speaker": "MR. CAVOSSA",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7671.462,
+   "end": 7715.137,
+   "text": "I'll just say that we often tie our own hands behind our back in the United States when it comes to deliberations and positions with the ITU and the WRC. We go through a very thorough process here in the United States of debating and coming to consensus. Other countries don't go through that same process, and there's very much a top-down approach to here's the industries or the technologies we're going to support. In the United States, we have a much more thorough process that slows us down. As Ambassador Lang said, nothing's perfect, but it's the best we can come up with. But it just means the US satellite space companies have to fight quite a few battles at home before they can even start to fight those battles on the international stage and compete internationally."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_21",
+   "confidence": "medium",
+   "start": 7717.018,
+   "end": 7718.278,
+   "text": "And so what's the solution to that?"
+  },
+  {
+   "speaker": "MR. CAVOSSA",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7719.459,
+   "end": 7736.699,
+   "text": "I think that this administration in particular has been very vocal about supporting the space industry and US space policy. broadly defined, and I'd love, you know, for this delegation to take this administration's positions and move very aggressively forward in support of the space and satellite industry."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_21",
+   "confidence": "medium",
+   "start": 7738.32,
+   "end": 7741.18,
+   "text": "Thank you all for your participation. Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 7742.621,
+   "end": 7747.962,
+   "text": "The General Lady yields, and Representative Bergen, you are recognized five minutes for questioning."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7748.84,
+   "end": 7793.72,
+   "text": "Thank you. The upcoming World Radio Communication Conference will set up global rules for spectrum use and satellite services that directly shape how Americans connect and companies compete. This is especially true in my district, where K2 Space builds satellites that supports American defense missions and broadband networks. So we need to ensure that the U.S. is driving the conversation at WRC, not reacting to it. But I have to say, when I first got the information for this hearing, I said, what's WRC? And what exactly do they do? So I want to start with you, Ambassador. Why should my constituents care about the WRC?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7796.303,
+   "end": 7853.764,
+   "text": "Thank you for the question and I think we've. We cited some of the examples, but there are so many. It's important to companies that are trying to put out new products like wearable devices or self-driving cars. It's important to consumers who, as we've mentioned, want to get off a plane in a foreign country and being able to connect to the network right away. It's critical to our military and our national defense that their radars and communication systems be able to operate without interference. Our transportation safety, both Maritime and aviation depend on communications and navigation systems that use radio frequency spectrum. Weather satellites use spectrum as well so that we can have accurate weather forecasts. So there are so many. And then there's the commercial side of it is that if the United States can be successful in promoting our approach to spectrum allocation around the world, then our companies have an advantage."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7854.624,
+   "end": 7878.825,
+   "text": "Great, thank you. My next question is for Mr. Cavazza. The Port of Los Angeles is in my district and it uses satellite services from everything from vessel navigation and cargo release to environmental monitoring and port security. Could WRC satellite decisions also impact the port's operations?"
+  },
+  {
+   "speaker": "MR. CAVOSSA",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7880.906,
+   "end": 7900.352,
+   "text": "I mean the simple answer is yes. I mean if those companies that are providing those services today don't get the outcome that we need out of this WRC, then their health of those businesses will be challenged and therefore providing services to the port would be challenged. And it could turn into a foreign company that provides that in the future."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7901.332,
+   "end": 7910.7,
+   "text": "And how do the decisions at the WRC impact the competitiveness of American satellite manufacturers and in particular, you know, companies that are in my district like K2?"
+  },
+  {
+   "speaker": "MR. CAVOSSA",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7912.342,
+   "end": 7944.353,
+   "text": "K2 is a great example of a new player that's building potentially hundreds or thousands of satellites for US customers, US military, US government going forward. Again, I want to reiterate that the space and the satellite marketplace is very much a global marketplace. We want to be able to sell services and satellites to not just US customers, but customers across the globe. We need a very stable regulatory environment that favors satellite communications and favors the use of satellite communications in order for this to be a success going forward."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7944.373,
+   "end": 7961.186,
+   "text": "Great, thank you. Ambassador, the 2028 Summer Olympics will take place in my district and throughout the Los Angeles area. How might WRC outcomes impact the Olympics and the experience of international visitors traveling to my district for the events?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7963.227,
+   "end": 7990.98,
+   "text": "I think that's super exciting. And it will be important in facilitating the travel and people being able to connect, people being able to fly airplanes that can use their navigation and communication systems. And I understand that there will also likely be a 6G demonstration during the Olympics. And I think that will be a great opportunity to see what these new technologies can do and why we need spectrum for them."
+  },
+  {
+   "speaker": "REP. BARRAGAN",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7991.693,
+   "end": 8001.34,
+   "text": "Great, and my last question for anybody who wants to chime in is what can we do as lawmakers to make sure that WRC is successful? Anything that we could really do?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8006.144,
+   "end": 8016.832,
+   "text": "I think the most important thing is to make sure that our team is well resourced when it goes to Shanghai and has a fully funded diplomatic strategy in the months ahead of it as well."
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 8017.493,
+   "end": 8053.527,
+   "text": "Great, yes. And I think it's, you know, we need to not lose sight of the fact that we have a treaty conference this year as well. It's not just WRC next year. And the U.S. needs to succeed this year in November to succeed next year at WRC. And that means getting the positions we want. That means getting the election results that we want. And that means getting our candidates elected. You all go out and you travel the world, you meet with foreign officials, they come and meet with you. So to the extent you can also advocate for the U.S. candidates for Doreen, for the ITU to Council, for Jennifer to the R.B., those are great things that you can do that can help the team. Great. Thank you all so much. I yield back."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 8055.508,
+   "end": 8061.789,
+   "text": "Gentlelady, yields and now I recognize Representative Peters for your five minutes of questioning."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 8062.889,
+   "end": 8153.004,
+   "text": "Thank you, Mr. Chairman and thanks to the witnesses for coming out. help us think through this important conference coming ahead. It's critical for us to understand the decisions that are made at the WRC will shape global wireless networks, satellite services, and emerging technologies for decades. I'm proud to represent San Diego, which is widely recognized as one of the world's leading centers for wireless telecommunications research and development. Our region is home to innovators like Qualcomm and has played a central role in the development of 3G, 4G, LTE, 5G, and now 6G technologies. When the U.S. sends its delegation to the World Radio Conference, We know decisions made abroad will affect our American companies. These spectrum decisions determine the extent to which US technology or technology promoted by our adversaries can scale globally. And we've heard that during the 2023 World Radio Conference, the US was underprepared with limited concrete policy positions for which to advocate letting countries we previously relied on to warm up to policy positions of our adversaries like China. Ambassador Lang, Briefly, can you recap for us the importance of front-end preparations and negotiations with our allies? And what are the two or three steps you think we should be taking right now to make sure a year and a half out from the conference that we're ready to work with like-minded countries to protect ourselves?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8154.639,
+   "end": 8208.436,
+   "text": "Thank you for the question. Broadly speaking, I think we need to make sure that our process to develop our positions is working quickly and identifying those tough issues that need to be elevated quickly so that we can finalize our positions as early as possible and then On the other hand, we need a strong diplomatic campaign that is global, that engages broadly with both our traditional partners and allies, our military allies that want to make sure that we have interoperable systems, countries in our region that want to make sure that we don't have interference problems on our borders, countries that are eager to develop new technologies and want to and share our interests in an innovative ecosystem. So that diplomatic campaign is important and is taking place right now but needs to continuously ramp up as we get closer to the conference."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 8209.296,
+   "end": 8243.011,
+   "text": "I want to talk to Mr. John a little bit about the development of the content of our policy positions. Leadership at the WRC ensures global spectrum rules, support economic competitiveness, national security, American innovation. We need to integrate feedback from experts on the ground who turn these policies into action. Mr. John, how does the FCC's advisory committee integrate industry feedback into its policy recommendations? What do you do when industry actors disagree among themselves? How do you resolve that in coming up with a national strategy for us?"
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8244.582,
+   "end": 8335.736,
+   "text": "Thank you for the question. I also have to say Qualcomm has been super involved in the various prep processes, and so we're thankful to them as well. And in terms of the FCC, we have a federal advisory committee called the WAC, WRC Advisory Committee, and that is where members of that committee can actually develop the different positions for the United States and the specific regulatory changes that we want to see made. As you've alluded to, it's not a straightforward process. There are going to be contentious agenda items. And we have one currently. We had three different views established. And that is how we start trying to dissect, hey, we have consensus on all these topics, but there's still one or two, three things that we need to actually address. And so those three views are then put forth from the WAC to the FCC, which then publishes it for public notice. And at that point, anybody in the public can actually comment and side with one of the views or think of a compilation of all the views. And one interesting aspect is if the NTIA is able to advance its RCS process and get its own proposals over, they're typically submitted to the WAC process. And we would like to have the opportunity to actually review them in conjunction with all the commercial interests. And so in the end, we put together all the views. We present them. They go for public notice and comment. And then it goes up to the higher levels at the State Department, NTIA, and FCC."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_24",
+   "confidence": "high",
+   "start": 8335.996,
+   "end": 8371.171,
+   "text": "So you feel there's a way to smooth that out. I would just say this highlights one of the challenges we have as a country, where we don't have the government involved directly in this. We rely on, in many cases, private companies like Qualcomm to do our 5G, 6G research. And we have a lot of people giving views in a public way. I just hope you're conscious that to the extent we can hone our position as acutely as possible ahead of time, the better off we'll be. Thank you all for being here. Thanks for your good work and wish you the best. I yield back."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 8371.191,
+   "end": 8377.092,
+   "text": "The gentleman yields and now I recognize Representative Carter for your five minutes of questioning."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 8378.792,
+   "end": 8463.023,
+   "text": "Thank you, Mr. Chairman, and thank you for our witnesses today. As the co-chair of the Wi-Fi caucus, it's priority for me that the United States remains at the forefront of the Wi-Fi technology battle that every American relies on every single day. Now more than ever, we know that Wi-Fi is not a luxury. It's a necessity. The upcoming world Radio Communications Conference, or WRC 27, will have significant implications for the future of the entire 6 GHz band for Wi-Fi and other unlicensed uses that drive technological innovation and boost our economy. We also know that China and other countries are actively working to build coalitions at the ITU to advance their priorities, undermining this critical technology. The United States must have a strategy in place to defend Wi-Fi on the global stage and remain competitive. Doing so strengthens our position to lead internationally and to shape the future of telecommunications. We need to be ready. Mr. John, we're just 18 months away from the WRC. Is now the right time for the US to set its priorities and develop a plan for how we achieve them."
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8465.724,
+   "end": 8487.208,
+   "text": "I'd say the best time was actually yesterday. And it's important because we've been very focused on China here. But actually, one of the regions that gets ahead of everybody is Europe. Are we behind the nefarious actors? Right now, I think we're about equal. No one has really come out with proposals for each of the agenda items. But you will see in the next one."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 8487.228,
+   "end": 8508.602,
+   "text": "Equal's not good. We need to be ahead, right? Agreed. Message received. Mr. Lang, can you please discuss what steps NTIA and FCC and the State Department must start taking now that we can have a unified approach to advance United States' position at WRC 27, including protecting the 6 GHz ban?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8510.974,
+   "end": 8540.853,
+   "text": "Thank you for the question. I think the critical step that needs to take place as soon as possible is to identify where those thorny, challenging issues are that don't have a clear path forward, elevate them in our internal inter-agency process to make sure that we can reconcile differences and reach final positions in a timely way that enables us to engage early with our partners and build consensus around our priorities. Optimal word, timely way. I'm sorry?"
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 8541.196,
+   "end": 8565.207,
+   "text": "optimal word you used in a timely way. Are we in Congress, Republicans and Democrats alike, this committee and beyond, are we acting timely enough? Are there things that you would direct and ask us to do now that you have a listening ear of knowing and understanding the importance of this? Give us direction. That's what we're here for. Not just to talk to or at you, but to listen to you."
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8566.668,
+   "end": 8592.044,
+   "text": "I think the important thing for Congress right now is to continue to pay attention to these issues and make sure that the administration is aware of your interest and support for U.S. success at this conference to make sure that our team is fully resourced. And I think Fiona, Ms. Alexander had a great point as well for you to help us with engagement, especially for elections coming up at the end of this year."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 8592.312,
+   "end": 8597.496,
+   "text": "Are you concerned about elections and the integrity of them?"
+  },
+  {
+   "speaker": "AMB. LANG",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8598.057,
+   "end": 8605.242,
+   "text": "I think we need to make sure that we continue to engage. We can't rest, but I think we have strong candidates."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 8605.923,
+   "end": 8614.289,
+   "text": "Ms. Alexander, what should the United States be doing immediately to ensure that international spectrum policies continue to advance U.S. interests?"
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 8615.49,
+   "end": 8644.883,
+   "text": "Thank you very much for the question. And as some of the things we've covered before, We need to decide what we want, and we need to make those choices, and we need to make them quickly. We need to actually identify who's going to be leading our delegations. There's a lot of good career staff across the interagency that have been working hard on this, but it's important that those teams build their relationships, and they understand who their leader in the process is. And I think if we can identify our leadership, and if we can identify what our positions are, then we naturally go to build our coalitions, and that gets us out in front."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 8645.243,
+   "end": 8648.585,
+   "text": "So how does this benefit the American consumer and our economy?"
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 8649.977,
+   "end": 8662.165,
+   "text": "Choices made at the ITU impact everything you do related to communications, and you want those choices to reflect democratic values and American innovation. You don't want them to reflect the choices and values of adversaries to the United States."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 8662.465,
+   "end": 8663.346,
+   "text": "Are we missing anything?"
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 8665.107,
+   "end": 8681.332,
+   "text": "We could always be doing more, and I think it would behoove everybody to do more, and it would be great for folks to actually just work back. We know when the meeting's happening. We know when positions should be submitted. We know when it makes sense to put deadlines in place. We should develop that schedule and we should hold people accountable to that schedule."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 8681.653,
+   "end": 8683.675,
+   "text": "My time has expired. Mr. Chairman, I yield. Thank you."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 8684.096,
+   "end": 8689.603,
+   "text": "The gentleman yields and I recognize Rep. McClellan for your five minutes of questioning."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_01",
+   "confidence": "medium",
+   "start": 8691.661,
+   "end": 8793.369,
+   "text": "Thank you, Mr. Chairman, and Ranking Member Matsui for holding this hearing. The beauty of being one of the last members in seniority is your questions get all asked. I do have one. But before I get there, I just want to say that as the United States enters the World Radio Communications Conference, in 2027, we must enter it with a unified voice, a clear, forward-looking policy agenda that modernizes global spectrum frameworks, ensures safe, interoperable, and resilient communications networks, and continues to drive innovation and economic growth both here and around the world. And we have to acknowledge that the United States is not starting from a position of strength, unfortunately. As many of my colleagues and our witnesses have noted today, and it is not lost on me, that the next conference will be held in Shanghai. This context matters. Our strategic competitors are not only investing heavily in next-generation communications technology, but are also actively shaping international standards and governance models in a way that may not reflect our values of openness, transparency, and the free flow of information, as Ms. Alexander alluded to. Mr. John, given the enormous economic value that unlicensed 6 GHz spectrum generates for the United States, how should policymakers think about the growing global competition between the U.S. model of unlicensed Wi-Fi in 6 GHz and China's model of licensed-only cellular use?"
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8795.436,
+   "end": 8857.934,
+   "text": "Thank you for the question. And one helpful thing this cycle is there is no 6 gigahertz agenda item. So we're able to continue protecting what we had established the past four years. But you do highlight a very valid point. You see this dichotomy of countries that continue to do mobile IMT and 6 gigahertz, and then the others that are doing Wi-Fi malicious uses. And I think the key difference nowadays is When we were advocating for WRC 23, we said, yes, 6 gigahertz unlicensed, but we didn't have alternative spectrum to point toward. I think the narrative has changed quite a bit in this administration. Thanks to you all, the spectrum auction authority being restored and renewed focus on additional bands that could be available. for IMT. And so as we go forward, we now have multiple options at our behest. So it's possible that 6 gigahertz does get greater traction across the world, and we can move and have IMT and non-6 gigahertz bands."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_01",
+   "confidence": "medium",
+   "start": 8859.355,
+   "end": 8864.717,
+   "text": "And what's at stake for the American technology leadership if more countries follow China's approach?"
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8864.737,
+   "end": 8871.06,
+   "text": "I think we've highlighted global scale, device costs, market access. These are all at stake."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_01",
+   "confidence": "medium",
+   "start": 8871.964,
+   "end": 8886.758,
+   "text": "Thank you. And for any of the witnesses in my last couple of minutes, is there anything we have not asked you that you think we should have asked you as we prepare for the conference? Yes, Miss Alexander."
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 8887.333,
+   "end": 8948.424,
+   "text": "So we spent a lot of time talking about WRC because of the importance of spectrum in space, and we've talked about the Plenty Potentially Conference and the importance of elections and U.S. leadership. But there are other decisions that are going to be made at the Plenty Potentially that have the potential to impact America and Americans, and one of those is whether or not to convene the third treaty conference of the ITU that we have not discussed, which is the World Conference on International Telecommunications. And that updates the international telecom regulations. That doesn't happen on a routine basis. It has to be decision of the plenty pot to convene that treaty conference. That conference has not been the most pleasant for us. In 2012, we actually walked out of that conference with 50 allies and did not sign that treaty. because there were provisions that would have regulated the internet in ways that we don't like. And we can expect the Plenipotentiary to have that conversation again. And in addition to bad proposals on internet or cyber, we have to be concerned that there might be a treaty conference to regulate AI. So again, this is why I keep saying Plenipod is important, not just the WRC. So it's important that we look at this cycle of meetings."
+  },
+  {
+   "speaker": "REP. MCCLELLAN",
+   "cluster": "SPEAKER_01",
+   "confidence": "medium",
+   "start": 8949.324,
+   "end": 8951.045,
+   "text": "Thank you for that, and I yield back."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 8953.892,
+   "end": 8960.059,
+   "text": "General Leahy yields now recognize Representative Joyce for your five minutes of questioning."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 8960.47,
+   "end": 9088.551,
+   "text": "Thank you, Mr. Chairman and Ranking Member Matsui, for allowing me to join this important hearing. Securing U.S. leadership of communications technology is critical as we continue to engage in what you have all outlined this afternoon as a significant competition with China and global leaders. China has invested significant resources in the development of advanced technology throughout the communication field, specifically to the point of our conversation in AI innovation. the United States cannot and must not lose the AI race. We must reduce barriers to innovation and invest in the development of these technologies that are leading to important advancements in manufacturing, advancements in healthcare, and in economic growth right here on American soil. Pennsylvania stands at the forefront of the AI revolution in the United States. With the historic $92 billion investment announced by President Trump in the Commonwealth last year, Pennsylvania is set to attract more jobs, more domestic companies, and more energy production. Investments like this are critical as we work to innovate our technology beyond the capabilities of China. As the U.S. approaches the ITU Conference in Qatar and the World Radio Communication Conference in China, we must have a unified vision that places innovation at the forefront. We must have the ability to be prepared. That leadership that you talked about has to be in place long in advance before these meetings. In the midst of the technologic revolution, I appreciate the focus coming out of the White House and President Trump's executive orders ensuring US leadership on AI and the ongoing work within the US government to ensure that America remains the global tech leader. Mr. John, can you describe the stakes of the U.S. not being successful? Is this a doomsday scenario if we don't step up right now and have the capabilities to develop the team to be in place at these conferences?"
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 9091.693,
+   "end": 9127.369,
+   "text": "Yeah, if you are using your example for AI, for example, that is something that's going to be heavily dependent on having access to a lot of bandwidth. So if we're not able to secure that bandwidth and make sure that bandwidth is globally harmonized, it's going to be these companies from your state that are going to be the ones suffering because they will have to design different chipsets, they'll have to design different base stations, they'll have to design, they'll have to go through different equipment bodies to get certifications. This all increased costs, delays, deployment timelines, and in the end the American consumer is the one that's going to be suffering."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 9128.015,
+   "end": 9140.672,
+   "text": "So Mr. John, how can the US use these upcoming conversations to cement our status in the AI race against China? Is this that opportunity right now? Is that what we're looking down the scope at?"
+  },
+  {
+   "speaker": "MR. JOHN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 9142.73,
+   "end": 9170.858,
+   "text": "So with respect to AI, it's not currently, at least to my knowledge, within the mandate of the ITU. And I'm sure it might come up at plant potentiary. And so something in the United States will have to gather its thoughts and have a position on. But I can tell you, the underlying, the bloodline to what's going to help a lot of these AI applications and features is spectrum. And so there, there will be direct implications. And we need to be ahead of the game."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 9171.903,
+   "end": 9183.268,
+   "text": "Ms. Alexander, you talked about forming a cohesive group, developing that leadership right now. How important is that for these conferences to be successful for the United States?"
+  },
+  {
+   "speaker": "MS. ALEXANDER",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 9184.448,
+   "end": 9212.713,
+   "text": "Thank you for the question, and I think it's critical because the other thing that's important to keep in mind is that these ITU meetings are constant. You're always seeing the same people over and over, and you have to develop your relationships with them and your personal working relationships with them. And while we have a lot of career staff across the agencies, Everyone wants to see your ambassador and your head of delegation. So getting that person in place, getting that person on a plane, getting that person in front of people to meet them and develop those relationships and that rapport is fundamental to us winning."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 9214.209,
+   "end": 9258.478,
+   "text": "I thank all of you for your participation in this discussion here today. And as the United States approaches important international engagements at the ITU Conference and the World Radio Communication Conference, I think it's important that we place our focus on encouraging innovation to secure and maintain our leadership among global communities in technology. We must utilize this, and this is an opportunity to continue to advance our development of AI technology so once again that the United States can maintain that leadership position and dominance in the age of AI. Thank you all for your participation. Mr. Chairman, I thank you for allowing me to participate here, and I yield back the remainder of my time."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 9260.158,
+   "end": 9313.591,
+   "text": "All right, the gentleman yields and now I ask unanimous consent to insert in the record the documents included on the staff hearing documents list. Without objection, so ordered. Seeing there are no further members wishing to be recognized, I would like to thank our witnesses for being here today and your expertise in sharing with us on this important matter. I remind members that they have 10 business days to submit questions for the record, and I ask the witnesses to respond to those questions promptly. Members should submit their questions by the close of business on April 1st, April Fool's Day, 2026. So maybe you'll get some April Fool's questions. And with that, without objection, this subcommittee is adjourned."
+  }
+ ]
+}

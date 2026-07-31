@@ -1,0 +1,91 @@
+{
+ "key": "house_ec_full-committee_20250715_6fb4eb",
+ "title": "Full Committee: Business Meeting",
+ "chamber": "house",
+ "committee": "energycommerce/full-committee",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 3,
+ "n_turns": 4,
+ "n_speakers": 2,
+ "unknown_word_share": 0.0,
+ "roster": {
+  "people": [
+   {
+    "name": "Chairman of the Committee on Energy and Commerce (name not stated in transcript)",
+    "label": "CHAIRMAN",
+    "role": "chair",
+    "title": "Chairman, House Committee on Energy and Commerce",
+    "affiliation": "Republican",
+    "evidence": "Energy and Commerce will come to order. ... And with that, I'm announcing changes to the Republican subcommittee chairs and vice-chairs and rosters"
+   },
+   {
+    "name": "Ranking Member (name not stated in transcript)",
+    "label": "RANKING MEMBER",
+    "role": "ranking_member",
+    "title": "Ranking Member, House Committee on Energy and Commerce",
+    "affiliation": "Democrat",
+    "evidence": "[Chair:] Would you have any statement you would like to? \u2014 I have no comments. I wish everybody luck."
+   }
+  ],
+  "presiding": "CHAIRMAN",
+  "notes": "This was a very brief business meeting with only two speakers, neither of whom is named in the audio. SPEAKER_01 and SPEAKER_02 are the same presiding chair (SPEAKER_01 has only the single gavel-in line, 'Energy and Commerce will come to order'). The second voice (SPEAKER_00) responds to the chair's invitation for a statement and is almost certainly the minority ranking member, but no surname is spoken. Members named in the proceedings but not heard speaking \u2014 Rep. Buddy Carter (absent, at a funeral), Rep. August Pfluger (Fluger), Rep. Griffith, Rep. Palmer, Rep. Joyce, Rep. Dunn, and Rep. Harshbarger \u2014 are excluded because they do not speak."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "CHAIRMAN",
+    "confidence": "high",
+    "evidence": "Opens with the gavel line 'Energy and Commerce will come to order.' \u2014 the presiding chair; likely split from SPEAKER_02 due to short audio segment."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "CHAIRMAN",
+    "confidence": "high",
+    "evidence": "Runs the meeting: calls for a moment of silence, announces committee positions per committee rules, and adjourns the committee."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "RANKING MEMBER",
+    "confidence": "high",
+    "evidence": "Says 'I have no comments. I wish everybody luck.' \u2014 the roster's cited evidence for the Ranking Member responding to the chair's invitation to make a statement."
+   }
+  ],
+  "notes": "SPEAKER_01 and SPEAKER_02 are almost certainly the same person (the Chairman); the very short opening gavel line was split off from the main chair cluster."
+ },
+ "turns": [
+  {
+   "speaker": "CHAIRMAN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1046.875,
+   "end": 1048.416,
+   "text": "Energy and Commerce will come to order."
+  },
+  {
+   "speaker": "CHAIRMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1051.318,
+   "end": 1232.13,
+   "text": "And before we get started, I just wanna bring before the committee a moment of silence. Some of you know, and some of you may not have heard, but thank God that she's safe, but our friend August, our committee member August Fluger's daughter was account mystic, and so sorry for the loss of her friends, and what you're going through with that, and Buddy Carter's grandchildren. were there, and they are safe. But their cousin, not Buddy's grandchild, but their cousin on the other side, Buddy's at her funeral to the nine-year-old Janie Hunt. So you have a group this big, you have people going through a lot of things, and God bless you all, and can we just do a moment of silence for our friends in Texas? So take a moment of silence. Okay the committee will come to order. God bless you August. Well that's your dear daughter. So Buddy's not with us today because I guess I should say Mr. Carter is not with us today because he is at Janie Hunt's funeral, the nine-year-old, his cousins, his granddaughter's cousin. But as we're in order today, the committee is formally going to announce a change of subcommittee chairman, vice chairman, and a change of roster on our side of the aisle. Because earlier this month, Representative Buddy Carter announced that he was going to step down from chair of the health subcommittee while he pursues other great opportunities for himself. And the vacancy has created the need for subcommittee roster changes. And I want to thank Chairman Carter for his leadership over the past several months. I'm just so sad that he's not with us today, particularly for the reason he's not with us today. But I want to recognize his role on Energy and Commerce Committee and his continuing role as a member of the Energy and Commerce Committee through this Congress as he pursues opportunities to go to the other side of the building. The committee has a very active and successful start to the 109th Congress. and Chairman Carter has been absolutely important for the last six months as his chairmanship. And with that, I'm announcing changes to the Republican subcommittee chairs and vice-chairs and rosters for under 9th Congress, which were first announced on July 2nd. Members will find the updated Republican subcommittee rosters at their seats, but I want to briefly highlight the changes. Representative Griffith, will be the new chairman of the health subcommittee, Mr. Griffith. Representative Palmer will become chairman of the environment subcommittee. Congratulations to Mr. Palmer. Representative Joyce will be the chairman of the oversight investigation subcommittee. And Representative Dunn will be vice chairman of the full committee, the committee as a whole. And lastly, Representative Harshberger will be the vice chair of the health subcommittee. I look forward to working with all of you in your new committee roles. We have a robust agenda ahead of us, and I know we will be well positioned to deliver on this agenda. Would you have any statement you would like to?"
+  },
+  {
+   "speaker": "RANKING MEMBER",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 1233.27,
+   "end": 1235.191,
+   "text": "I have no comments. I wish everybody luck."
+  },
+  {
+   "speaker": "CHAIRMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1236.071,
+   "end": 1264.816,
+   "text": "Thank you. According to the committee rules, we have to formally adopt these new positions. We have to announce these positions, so thank you for everybody for coming to this very brief business meeting, but that is the business of the full committee. So without any other business before us, the committee stands adjourned. Thank you everybody for your coming on such short notice to this brief meeting."
+  }
+ ]
+}

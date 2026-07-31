@@ -1,0 +1,2007 @@
+{
+ "key": "house_ec_environment_20260224_26fd83",
+ "title": "Environment Subcommittee: From Source to Tap: A Hearing to Examine Challenges and Opportunities for Safe, Reliable, and Affordable Drinking Water",
+ "chamber": "house",
+ "committee": "energycommerce/environment",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 21,
+ "n_turns": 213,
+ "n_speakers": 19,
+ "unknown_word_share": 0.03,
+ "roster": {
+  "people": [
+   {
+    "name": "Gary Palmer",
+    "label": "REP. PALMER",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Environment",
+    "affiliation": "Alabama (R)",
+    "evidence": "\"The Subcommittee on Environment will come to order... The Chair recognizes himself\"; witness: \"Chairman Palmer, I am honored to testify before a fellow Alabamian\""
+   },
+   {
+    "name": "Paul Tonko",
+    "label": "REP. TONKO",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Environment",
+    "affiliation": "New York (D)",
+    "evidence": "\"The chair now recognizes the ranking member of the subcommittee, the gentleman from New York, for five minutes\"; witnesses address \"Ranking Member Tonko\""
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "REP. GUTHRIE",
+    "role": "chair",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "Kentucky (R)",
+    "evidence": "\"The Chair now recognizes the Chairman of the full Committee, the gentleman from Kentucky, Mr. Guthrie\""
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "New Jersey (D)",
+    "evidence": "\"The chair now recognizes the gentleman from New Jersey, Mr. Pallone, for five minutes for his questions\" \u2014 speaker: \"legacy lead service lines in my home state of New Jersey\""
+   },
+   {
+    "name": "Nicole Murley",
+    "label": "MS. MURLEY",
+    "role": "witness",
+    "title": "Deputy Inspector General performing the duties of the Inspector General",
+    "affiliation": "U.S. Environmental Protection Agency",
+    "evidence": "\"I'm Nicole Murley, the Deputy Inspector General performing the duties of the Inspector General of the Environmental Protection Agency\""
+   },
+   {
+    "name": "Eric Olson",
+    "label": "MR. OLSON",
+    "role": "witness",
+    "title": "Senior Strategic Director for Health",
+    "affiliation": "Natural Resources Defense Council",
+    "evidence": "\"I'm Eric Olson. I'm Senior Strategic Director for Health at the Natural Resources Defense Council.\""
+   },
+   {
+    "name": "Eric Hill",
+    "label": "MR. HILL",
+    "role": "witness",
+    "title": "General Manager",
+    "affiliation": "Russellville, Alabama Water and Sewer Board / National Rural Water Association",
+    "evidence": "\"My name is Eric Hill. I am the General Manager of the Russellville Water and Sewer Board in Russellville, Alabama.\""
+   },
+   {
+    "name": "Lindsay Rechtin",
+    "label": "MS. RECHTIN",
+    "role": "witness",
+    "title": "President and Chief Executive Officer",
+    "affiliation": "Northern Kentucky Water District / AMWA",
+    "evidence": "\"My name is Lindsay Reckton and I am the President and Chief Executive Officer of the Northern Kentucky Water District.\""
+   },
+   {
+    "name": "Scott Peters",
+    "label": "REP. PETERS",
+    "role": "member",
+    "title": "",
+    "affiliation": "California (D)",
+    "evidence": "\"The chair now recognizes the gentleman from California, Mr. Peters, for five minutes of questioning.\""
+   },
+   {
+    "name": "Bob Latta",
+    "label": "REP. LATTA",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio (R)",
+    "evidence": "\"The chair now recognizes the gentleman from Ohio, Representative Latta, for five minutes of questioning.\""
+   },
+   {
+    "name": "Raul Ruiz",
+    "label": "REP. RUIZ",
+    "role": "member",
+    "title": "",
+    "affiliation": "California (D)",
+    "evidence": "\"The Chair now recognizes the gentleman from California, Dr. Ruiz, for five minutes of questioning.\""
+   },
+   {
+    "name": "Morgan Griffith",
+    "label": "REP. GRIFFITH",
+    "role": "member",
+    "title": "",
+    "affiliation": "Virginia (R)",
+    "evidence": "\"The chair now recognizes the gentleman from Virginia, Representative Griffin, for five minutes\" \u2014 speaker: \"the 9th congressional district, which I represent\""
+   },
+   {
+    "name": "John Joyce",
+    "label": "REP. JOYCE",
+    "role": "member",
+    "title": "Chairman, Oversight Subcommittee",
+    "affiliation": "Pennsylvania (R)",
+    "evidence": "\"The chair now recognizes the gentleman from Pennsylvania, Dr. Joyce, for five minutes for his questions.\""
+   },
+   {
+    "name": "Darren Soto",
+    "label": "REP. SOTO",
+    "role": "member",
+    "title": "",
+    "affiliation": "Florida (D)",
+    "evidence": "\"The chair now recognizes the gentleman from Florida, Mr. Soto, for five minutes for his question.\""
+   },
+   {
+    "name": "Troy Carter",
+    "label": "REP. T. CARTER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Louisiana (D)",
+    "evidence": "\"The chair now recognizes the gentleman from Louisiana, Mr. Carter\" \u2014 speaker: \"I represent Southeast Louisiana\""
+   },
+   {
+    "name": "Julie Fedorchak",
+    "label": "REP. FEDORCHAK",
+    "role": "member",
+    "title": "",
+    "affiliation": "North Dakota (R)",
+    "evidence": "\"The Chair now recognizes the gentlelady from North Dakota, Ms. Fedorchak, for five minutes for her questions.\""
+   },
+   {
+    "name": "Rob Menendez",
+    "label": "REP. MENENDEZ",
+    "role": "member",
+    "title": "",
+    "affiliation": "New Jersey (D)",
+    "evidence": "\"The chair now recognizes the gentleman from New Jersey, Mr. Menendez, for five minutes for his questions.\""
+   },
+   {
+    "name": "Buddy Carter",
+    "label": "REP. B. CARTER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Georgia (R)",
+    "evidence": "\"The Chair now recognizes the gentleman from Georgia, Mr. Carter, for five minutes\" \u2014 speaker: \"I'm a former mayor... when I was in pharmacy school\""
+   },
+   {
+    "name": "Greg Landsman",
+    "label": "REP. LANDSMAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio (D)",
+    "evidence": "\"The Chair recognizes the gentleman from Ohio, Mr. Landsman\" \u2014 speaker: \"I'm from Cincinnati\""
+   }
+  ],
+  "presiding": "REP. PALMER",
+  "notes": "Chairman Palmer (SPEAKER_08) presides for most of the hearing; Rep. Buddy Carter of Georgia (SPEAKER_04) chairs for a stretch of the middle rounds. One additional member (SPEAKER_07) presides at the very end, recognizes Rep. Landsman, questions the witnesses about his 'district in West Texas,' and adjourns the subcommittee, but is never named in the transcript, so he is not included in the roster. The transcript's introduction of the full-committee ranking member as 'the gentleman from New Jersey, Mr. Tonko' is a transcription error; that speaker is Rep. Pallone of New Jersey, while Rep. Tonko of New York is the subcommittee ranking member. Witness surnames are rendered inconsistently by the transcription ('Reckton/Reckin/Rechtin/Ratchen' for Rechtin; 'Oldson/Olson'; 'Murley/Markley/Murky')."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "UNASSIGNED",
+    "speaker": "UNKNOWN",
+    "confidence": "high",
+    "evidence": "Single 0.0-minute fragment ('You You') before the gavel \u2014 room noise, no identifying content."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. PALMER",
+    "confidence": "high",
+    "evidence": "Opens the hearing: 'The Subcommittee on Environment will come to order. The Chair recognizes himself for five minutes'; recognizes Tonko; references growing up in Hackleburg/Hodges, Alabama, and welcomes Mr. Hill from Russellville."
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "REP. TONKO",
+    "confidence": "high",
+    "evidence": "Speaks immediately after the chair's opening in the ranking-member slot; 'Thank you, Mr. Chair... one of my favorite things this subcommittee does', pushes IIJA funding cliff and SRF reauthorization, mentions 'my county days in government'."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. GUTHRIE",
+    "confidence": "high",
+    "evidence": "Kentucky full-committee chair voice: 'thank you Chairman Palmer for this important hearing', 'I have Bowling Green', asks Northern Kentucky Water District about operating in Kentucky and dealing with Frankfort."
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "Full-committee ranking member opening ('Today, we will examine...' ASCE C-minus grade), 'this is the reason that I fought hard for the investments in the bipartisan infrastructure law', lead/PFAS focus; witness Olson later says 'Mr. Pallone recently spoke about the lead service line money.'"
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "MS. MURLEY",
+    "confidence": "high",
+    "evidence": "'I'm Nicole Murley, the Deputy Inspector General performing the duties of the Inspector General of the Environmental Protection Agency'; long OIG answers on SRF oversight, cyber report, grants workforce audit."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "MR. OLSON",
+    "confidence": "high",
+    "evidence": "'I'm Eric Olson. I'm Senior Strategic Director for Health at the Natural Resources Defense Council'; advocates low-income household water assistance program, Newark lead line model."
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "MR. HILL",
+    "confidence": "high",
+    "evidence": "'My name is Eric Hill. I am the General Manager of the Russellville Water and Sewer Board... on behalf of the National Rural Water Association'; answers on Davis-Bacon, BABA, small-system PFAS costs."
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "MS. RECHTIN",
+    "confidence": "high",
+    "evidence": "'My name is Lindsay Reckton and I am the President and Chief Executive Officer of the Northern Kentucky Water District'; 17 SRF loans totaling $110 million, Ohio and Licking Rivers."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. B. CARTER",
+    "confidence": "medium",
+    "evidence": "Contains the Georgia member's question block: 'I'm a former mayor... when I was in pharmacy school', then cybersecurity questions to Ms. Murley and Ms. Rechtin. Also contains two brief presiding recognitions (Guthrie, Griffith), consistent with him briefly chairing."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "REP. PETERS",
+    "confidence": "medium",
+    "evidence": "First questioner after the full-committee leaders, matching the roster order (Peters first); five-minute block on modernizing water infrastructure and raising the federal share cap, ends 'I yield back'."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. LATTA",
+    "confidence": "high",
+    "evidence": "'years ago I was a county commissioner in Ohio and one of our many portfolios... was water and sewer'; asks about workforce, contractors, supply chain; speaks in the Latta slot after Peters."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. RUIZ",
+    "confidence": "high",
+    "evidence": "Discusses California water company rate increases and 'Valley Sanitation District that treats water... for the city of Indio' \u2014 Coachella Valley district."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. GRIFFITH",
+    "confidence": "high",
+    "evidence": "'the reservoir is located in the 9th congressional district, which I represent', Western Virginia Water Authority / Spring Hollow, Roanoke County PFAS."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. JOYCE",
+    "confidence": "high",
+    "evidence": "'In my role as the Chairman of the Oversight Subcommittee, I joined Environment Subcommittee Chairman Palmer as well as Chairman Guthrie in sending a letter'."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. SOTO",
+    "confidence": "high",
+    "evidence": "'climate change... It's literally endangering clean water in Florida'; presses the Inspector General on the endangerment finding and asks for an EPA witness."
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "REP. T. CARTER",
+    "confidence": "high",
+    "evidence": "'I represent Southeast Louisiana, where we know firsthand how water infrastructure is a literal lifeline'; presses Murley on her IG duty to root out waste, fraud, abuse."
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. FEDORCHAK",
+    "confidence": "high",
+    "evidence": "'particularly for small communities like those I represent in North Dakota'; asks about WIFIA structure and BABA/Davis-Bacon reforms."
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "REP. MENENDEZ",
+    "confidence": "high",
+    "evidence": "'In New Jersey alone, at least 115,000 lead pipes'; cites New Jersey's $123 million lead pipe replacement award; questions Acting IG Murley about her predecessor being fired."
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "UNKNOWN",
+    "confidence": "medium",
+    "evidence": "Presides late in the hearing (recognizes Mr. Landsman, closes and adjourns) and questions as 'a district in West Texas where water is both scarce' \u2014 no West Texas member appears on the roster."
+   },
+   {
+    "cluster": "SPEAKER_19",
+    "speaker": "REP. LANDSMAN",
+    "confidence": "high",
+    "evidence": "'I'm from Cincinnati. We have a big EPA office... Office of Research and Development'; repeated short follow-ups to Murley about protecting ORD jobs."
+   }
+  ],
+  "notes": "SPEAKER_04 appears to mix two roles: two brief presiding recognitions (of Guthrie and Griffith, ~66-85 min) and a full five-minute member question block by the Georgia former-mayor/pharmacist (Buddy Carter). Named for the dominant, longer content (B. Carter); if a different member was in the chair at ~66-85 min, those short turns belong to that person, not to Carter. SPEAKER_07 likewise both presides and questions as a West Texas member (most plausibly Rep. Pfluger, who is not on the supplied roster), so it is left UNKNOWN. Two Ohio members are separated correctly: SPEAKER_01 (former county commissioner = Latta) vs SPEAKER_19 (Cincinnati = Landsman); two New Jersey Democrats likewise: SPEAKER_13 (full-committee ranking member = Pallone) vs SPEAKER_18 (Menendez)."
+ },
+ "turns": [
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "high",
+   "start": 990.57,
+   "end": 991.531,
+   "text": "You You"
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1023.093,
+   "end": 1224.917,
+   "text": "The Subcommittee on Environment will come to order. The Chair recognizes himself for five minutes for an opening statement. Good morning. Welcome to Ranking Members Pallone and Tonko, my colleagues, and to our witnesses for this hearing of the Subcommittee on Environment. Today's hearing provides a timely and important opportunity to examine the safety, reliability, and affordability of our nation's drinking water system. For those of you who have been following the news in recent weeks, a sewer line in suburban Maryland ruptured in January and released more than 200 million gallons of untreated sewage in the Potomac River, which separates Maryland and the District of Columbia from Virginia and is the main source of drinking water for millions of Americans and visitors to our national capital region. The D.C. government just last week declared a state of emergency, and as a result of the sewage spill, And President Trump has directed the U.S. Environmental Protection Agency and the Federal Emergency Management Agency to take a lead role in coordinating the cleanup in response to this unfortunate incident. Given the significance of the spill and its potential impact on public health, interstate commerce, and drinking water, and the environment in the nation's capital region, this committee has begun an investigation of what was known about the risk of this rupture and if it could have been avoided. Local authorities say the drinking water supply has not been affected and that the intakes at Great Falls are located up the river from the sewage spill and that the intakes at Little Falls have been closed. DC Water was contacted but declined to testify at today's hearing. Congress first enacted the Safe Drinking Water Act more than 50 years ago and amended it several times since. One of the goals of this hearing is to hear how the law is working and what, if anything, needs to be modernized to address current challenges. Many Americans receive their drinking water from publicly owned water utilities who have to navigate the law's complicated regulatory requirements, manage both aging infrastructure and an aging workforce, and provide safe and affordable water to their customers. We will hear from two of these utilities today, Eric Hill, General Manager of the Roosevelt Alabama Water and Sewer Board, and Lindsey Recton, President and CEO of Northern Kentucky Water District. In recent years, Congress has appropriated EPA more than a billion dollars annually for the Drinking Water State Revolving Loan Fund, an important source of infrastructure funding for states and local utilities. However, as part of the Infrastructure Investment Jobs Act, EPA received a supplemental appropriation of more than $50 billion for water infrastructure. I look forward to hearing from EPA's Deputy Inspector General about how EPA has been using that money and whether taxpayers have gotten what they paid for, or if these precious taxpayer dollars are at risk. We will hear from a witness from the National Resources Defense Council with a background on water issues. I appreciate the focus on modernization. I think that's a very important part of this hearing. I thank the witnesses for their input and look forward to working with my colleagues on the committee to identify common sense solutions to protecting and modernizing our drinking water system. The chair now recognizes the ranking member of the subcommittee, the gentleman from New York, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 1225.97,
+   "end": 1519.097,
+   "text": "Thank you, Mr. Chair. Working on drinking water issues is one of my favorite things this subcommittee does. I know many members on both sides of the aisle have backgrounds in local government and are incredibly familiar with the responsibilities and challenges that water systems are facing. At the end of the day, the buck stops with local governments to make certain that the infrastructure and people are in place to deliver safe, reliable, and affordable drinking water. It is a public health and economic necessity, and we at the federal level have a responsibility to be good partners to our local and state counterparts in their efforts. In December 2024, we celebrated the 50th anniversary of the enactment of the Safe Drinking Water Act. Without a doubt, CIDWA has been an incredible public health success story. But we must recognize just how much more work is left to do, as well as the changing nature of our drinking water challenges. 50 years ago, no one was worried about cyber threats. Lead pipes, fittings, and solder were still used. And our ability to detect and treat emerging contaminants like PFAS at health protective levels was virtually impossible. These challenges, on top of a major backlog of infrastructure maintenance projects, put financial stress on local governments and water authorities, which translates to rate increases for water users. According to EPA's most recent needs assessment, drinking water systems are expected to require some $625 billion in investment over the next 20 years to maintain operations. estimate which has grown considerably over the years. That is why in 2021 Congress made a serious effort to begin to tackle these issues with the enactment of the Infrastructure Investment and Jobs Act. I'm so proud of this subcommittee's role in developing and passing the drinking water provisions of the IIJA. It provided more than $50 billion for water systems, including $11.7 billion to supplement the Drinking Water State Revolving Fund's annual appropriations, $15 billion for the replacement of lead service lines, and $4 billion to address emerging contaminants such as PFAS. It is hard to believe, but the programs authorized in the IIJA, including the supplemental funding, will expire at the end of this fiscal year. Now is a perfect opportunity for us to consider how we should reform SIDWA for the next 50 years. First, we need to continue a strong federal financial commitment to our water systems. Those additional IIJA resources enabled many projects that simply would not have occurred otherwise. We should be continuing these higher funding levels and reject proposals like that of one included in President Trump's last budget request to Congress. that would decimate the SRF. If the federal government pulls back from its commitments, that means more projects will need to be paid for entirely by local governments, resulting in an impossible choice of increasing water bills or more deferred maintenance, which ultimately results in higher costs anyway due to emergency repairs. So I understand that the SRF isn't perfect. and that there could be accusations of a relatively small number of issues with EPA's ability to conduct proper oversight of these dollars. Let's keep in mind that reduced staffing levels at EPA are not helping the situation. Fewer people are now responsible for overseeing more financial awards. So we should be coming together to reverse the downsizing of EPA, which has heightened the risk that waste, fraud, and abuse will go undetected. Because ultimately with so much investment needed, we should all want every available federal dollar to find its way to projects that will improve systems and enable better compliance with the law. Second, we should establish a clear set of criteria for EPA to use when determining whether or not to set a national drinking water standard. Specifically, does a contaminant pose a public health threat and is it affecting a significant number of people? Our current regulatory system just isn't working. I believe everyone here wants to protect people from unsafe water, but without giving EPA the ability to set timely health protective standards, we know some Americans will simply not have access to safe drinking water. Finally, we all recognize that many households are struggling with affordability issues. Nearly 20 million Americans lack access to affordable water. I have long supported utility assistance for low-income households for energy bills through LIHEAP. It is past time for us to authorize a similar permanent program for water bills. Mr. Chair, I want to thank you again for holding this hearing. I hope we're able to work together to build upon the IIJA and support safe, reliable, and affordable drinking water for all Americans. And with that, I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1519.957,
+   "end": 1525.798,
+   "text": "The Chair now recognizes the Chairman of the full Committee, the gentleman from Kentucky, Mr. Guthrie, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 1526.395,
+   "end": 1728.815,
+   "text": "Thank you very much. Thanks for everybody being here. Thanks for our witnesses for being here. And thank you Chairman Palmer for this important hearing. And Mr. Hill, thanks for being here. My wife's grandmother's maiden name was Hill and she's from Phil Campbell. So you're probably related. Phil Campbell's just right outside of Russellville in Franklin County. So I was actually born in Florence. So thanks for, we'll chat after this and see where we're connected. So the Safe Drinking Water Act was first created in 1974. and Congress has amended it multiple times to modernize the federal framework for ensuring the tap water that reaches our homes is safe. Under this framework, the U.S. Environmental Protection Agency has several roles, including helping finance improvements to local water infrastructure, establishing standards to limit contaminants in drinking water, and protecting sources of drinking water from threats. But EPA is not the only one involved in this process. States, local governments, drinking water utilities, and communities also play very important roles. There's no question that much of our water infrastructure is old. It needs to be updated, as we just saw up close with the blowout of the Potomac Interceptor Sewage Tunnel, which leaked millions of gallons of untreated wastewater into the Potomac River. the primary source of drinking water for the communities and around our nation's capital. However, the best way to respond to these challenges is up for debate. The Infrastructure Investment and Jobs Act provided EPA $50 billion for water infrastructure programs, an unprecedented level of funding, and more than five times what Congress appropriates to the entire EPA in an average year. These Infrastructure and Jobs Act authorities expire at the end of the fiscal year, which provides Congress this opportunity to consider what drinking water policies have been working and what may need to be changed. Federal taxpayer money is not and cannot be the only solution to the infrastructure challenges our country faces. We need better policies and practices at the federal, state, and local levels so new infrastructure can be built and maintained, which also creates jobs and helps our communities thrive. We have an excellent panel of witnesses today, including a fellow Kentuckian, Lindsay Reckton, glad to have you here, who is President and CEO of Northern Kentucky Water District, the third largest water district in our Commonwealth. We say Northern Kentucky, it's suburban Cincinnati, and a very major, if you hit a ball out of the Great American Ballpark, it lands in Kentucky, doesn't it? People don't realize that. And so we have Nicole Murley, the EPA Inspector General, who has been conducting a lot of important oversight of how billions in taxpayer dollars are actually being used. I look forward to hearing from all of our witnesses and engaging in a productive dialogue on these issues, impacting the safety, reliability, and affordability of our nation's drinking water systems. I know you mentioned Phil Campbell, I guess you're from Russellville. So Golden Tiger, you were a Golden Tiger? I was to Bradshaw, I was a Bruin. So thanks for, we had many, many contests, believe it or not, I was a football player, so at many contests. So thanks for being here. And I know Phil Campbell, where my wife's family was generationally from way back, not my wife, had the tornadoes a few years ago, so I know you guys all responded and done well. So thanks for everybody. Thanks for Kentuckians, for Alabamians, all of you being here today. Thanks. I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1729.476,
+   "end": 1737.16,
+   "text": "Gentlemen, the chair now recognizes the ranking member of the full committee, the gentleman from New Jersey, Mr. Tonko, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 1739.091,
+   "end": 2004.536,
+   "text": "Thank you. Today, we will examine the state of our nation's drinking water infrastructure and the federal role in ensuring communities have safe, reliable, and affordable drinking water. For far too long, our aging water infrastructure has been underfunded. In 2025, the American Society of Civil Engineers report card gave the U.S. Water Infrastructure System a C grade. Actually, it was a C minus. While the bipartisan infrastructure law provided historic investments to address our infrastructure challenges, that funding was just a down payment on the $625 billion needed over the next 20 years. And this number will continue to rise if investments fail to keep pace with our infrastructure needs. Communities across the nation live with the consequences of this underinvestment from legacy lead service lines in my home state of New Jersey to the sewage pipe break right here in Washington, DC. Every sector depends on the delivery of safe and reliable water, but unfortunately the pipes underground are often forgotten. until something bad happens. It's essentially out of sight, out of mind. But without water, life comes to a halt. We can't afford to continue this piecemeal approach to addressing problems with our water infrastructure. That's why reauthorizing and increasing funding levels for the Drinking Water State Revolving Fund, or SRF, is critical. The SRF is our main federal funding source for drinking water projects and helps water systems pay for capital improvements. It is an investment in public health and the economy. Much of our infrastructure is from a bygone era. If we are serious about ensuring safe and reliable water for Americans, we must rebuild it to meet the 21st century challenges. We need water systems that are prepared for and can adapt to our changing climate and increasing cyber threats, we need to consider ways to promote energy efficiency and conserve water, a significant amount of which we're losing to broken pipes and water mains. We must remove all lead service lines once and for all. And without adequate resources, the water sector will be unable to reliably deliver safe, affordable drinking water, leaving communities vulnerable to contaminants and disruptions in water service altogether. While the SRF is a cornerstone of the Safe Drinking Water Act, the Committee should also examine ways to modernize the law to meet the challenges of today. The EPA has struggled to set and update drinking water standards that reflect the best available science. We saw some progress under the Biden Administration with the historic PFAS standards and the improved lead and copper rule, But regrettably, the chemical industry and water utilities have filed lawsuits challenging these health protective standards, citing the cost of compliance. This puts these important protections in jeopardy. I agree that the affordability of water is a real pressing issue that affects millions of Americans. However, I do not believe we need to choose between affordable water and safe water. We can have and must have both. And that's why I haven't advocated for a permanent water Assistance Program in EPA, in addition to funding technical assistance and strong health protective drinking water standards. A permanent program will ensure that all Americans have access to safe, reliable water and help utilities maintain access to water services. Water should be a basic right and essential to the health and prosperity of our country. Unfortunately, this is not a reality for too many communities. So I hope that we can find ways on a bipartisan basis to support the water sector and invest in the future of Americans. You have to seize the opportunity to deliver for the American people and their health and safety depend on it. So just wanted to mention in the minute I have left, Mr. Chairman, you know we have the community projects and the appropriations bills every year and every year my towns, because so many of them have these lead pipes that they can't afford to fix or remove, we use a lot of those community funding projects and the appropriations bill to provide money to towns for lead pipe removal and water projects. And I'm glad we still have that as an option, but we really need to have a more permanent way to provide money to the towns because they really need help providing safe drinking water. So with that, Mr. Chairman, I'll yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2005.136,
+   "end": 2063.252,
+   "text": "We now conclude with the member opening statements, including that of the distinguished gentleman from New Jersey, Mr. Polone. The chair would like to remind members that pursuant to the committee rules, all members of the opening statements will be made part of the record. We want to thank our witnesses for being here today and taking the time to testify before the subcommittee. The witnesses will have the opportunity to give an opening statement followed by a round of questions from the members. Our witnesses for today are Nicole Murley, Acting Inspector General, Environmental Protection Agency, Eric D. Oldson, Senior Strategic Director for Health and Food and Natural Resources Defense Council, Eric Hill, General Manager, Russellville, Alabama Water and Sewer Board, and Lindsay Reckton, President and CEO, Northern Kentucky Water District. We appreciate you being here today. I now recognize Ms. Murley for five minutes to give an opening statement."
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 2065.834,
+   "end": 2110.295,
+   "text": "Good morning, Chairman Guthrie, Chairman Palmer, Ranking Members Pallone and Clark, and members of the subcommittee. I'm Nicole Murley, the Deputy Inspector General performing the duties of the Inspector General of the Environmental Protection Agency and the Chemical Safety and Hazard Investigation Board. Thank you for the opportunity to testify today. My testimony will draw from our extensive body of oversight work that collectively examines how the EPA is ensuring safe drinking water and managing an unprecedented influx of water infrastructure funding in recent years. as well as what our oversight has shown about progress made and the work still to be done. America's drinking water infrastructure delivers one of our most basic necessities. And when those trusted systems falter, the consequences can be- Ms. Murley, is your microphone on? Yes."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2110.776,
+   "end": 2112.277,
+   "text": "Can you pull it a little closer?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 2112.517,
+   "end": 2361.307,
+   "text": "Yes, thank you. Thank you. System failures in Jackson, Mississippi and lead contamination in Flint and Benton Harper, Michigan are a few examples that serve as stark reminders that federal oversight is essential. Under the Safe Drinking Water Act, the EPA is ultimately responsible for ensuring that public drinking water systems provide safe water. The agency sets national drinking standards, oversees state programs, and takes enforcement if systems fall out of compliance. The EPA also administers and oversees federal drinking water funding, primarily through the state revolving fund programs. States use SRFs to provide loans and additional assistance, such as principal forgiveness and grants for disadvantaged communities for eligible projects, with repayments replenishing the funds in perpetuity and states retaining flexibility under EPA oversight. The Infrastructure Investment and Jobs Act included over $30 billion for the Drinking Water SRF program. As we have previously testified before this Committee, the IIJA's historic investment in water infrastructure created both opportunity and risk, providing critical resources to address longstanding challenges while simultaneously heightening risks and the need for vigilant oversight from both the OIG and the EPA to ensure proper program implementation mitigate risks, and safeguard taxpayer dollars. The EPA has implemented OIG recommendations for improvements and taken additional steps to enhance its implementation of safe drinking water programs. For example, using IIJA funds, the EPA expanded technical assistance programs to help communities, especially those with limited capacity, to identify drinking water challenges, develop well-scoped projects, and apply for SRF or other infrastructure funding. The EPA has also strengthened guidance for compliance with Build America, Buy America domestic preference requirements. After we alerted the agency to key cybersecurity vulnerabilities at large drinking water facilities, the agency has published new and updating planning tools that water systems can use to help prevent and respond to cybersecurity incidents and announced grant funding for water systems to make improvements. Additionally, after we highlighted a concern that grantees and sub-recipients may not be fully aware of key fraud prevention and enforcement measures, the agency strengthened its grants' terms and conditions for grants. The stronger grant terms have already led to actionable referrals of serious allegations to our Office of Investigations. But even with these steps forward, continued attention remains necessary to sustain and build on these improvements. The OIG has long provided targeted oversight of the EPA's SRFs, not only because they are the agency's largest funding vehicle, but also because they carry elevated risks. Throughout the years of oversight, the Office of Inspector General work has highlighted conditions that increase the risk for fraud and mismanagement, weak internal controls, incomplete documentation, and adequate financial reporting, and the absence of clear whistleblower and fraud reporting requirements, instructions, and training at state and local levels reduce transparency and make it harder for the EPA and the OIG to identify red flags early. The OIG warned that such gaps are missing, audit financial statements, insufficient tracking of improper or unknown payments, and poor data quality and program reporting can obscure accurate assessments of the health of drinking water programs or even potential fraud schemes. Ultimately, the OIG has found that EPA's ability to deliver drinking water infrastructure outcomes hinges on consistent oversight, reliable data, and clear guidance. My written testimony expands on the challenges we have identified in each of these three key important areas. In closing, the OIG strives to provide targeted, effective oversight that helps the agency safeguard both the nation's drinking water and the taxpayer investments in improving water infrastructure. By identifying risks, driving corrective actions, and strengthening agency performance, we aim to help ensure that historic investments through the SRFs and the IIJA deliver real results for the American public. Thank you very much, and I look forward to answering your questions today."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2362.753,
+   "end": 2366.614,
+   "text": "The chair now recognizes Mr. Olson for five minutes for his testimony."
+  },
+  {
+   "speaker": "MR. OLSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2367.674,
+   "end": 2653.073,
+   "text": "Thank you very much, Chairman Palmer. Thank you, Ranking Member Tonko. We appreciate the opportunity to testify. I'm Eric Olson. I'm Senior Strategic Director for Health at the Natural Resources Defense Council. And I wanted to highlight that the bipartisan infrastructure law, which has been mentioned a few times already, was drafted as it is called as a bipartisan measure. Members of this committee on both sides of the aisle were active participants in the investment of over 30 billion dollars in water infrastructure for drinking water. And that was a badly needed investment. But I will say that We have just an enormous buildup of needs right now. It's been mentioned EPA estimates $625 billion in drinking water needs. The industry is estimating between $1 trillion and $1.6 trillion for drinking water infrastructure as needed. So we clearly need major investments in this area. We know that the Since President Ford signed the Safe Drinking Water Act back in 1974, we've made significant progress, but we still have major challenges. Lead remains a significant issue. The forever toxic chemicals called PFAS remain a significant issue. Perchlorate and many other contaminants are widespread and need to be addressed. So what we need to move towards, we believe, is not these one by one chemical controls, but a broad spectrum approach, moving towards technologies that will remove a wider array of chemicals rather than what I sometimes call the contaminant of the month club, where we have a different contaminant every year, few years. Why not approach this as a broad spectrum solution? That's the direction we think we should go in. And I will say there have been some progress also. The administration, this administration announced that they are supporting the lead and copper rule that was adopted by the Biden administration. That's progress. We are, however, concerned that the administration has asked to repeal four of the forever toxic chemical standards that were adopted by the previous administration and also did a delay to others. We think that's an unscientific and unlawful action by the administration. But I will say that these bipartisan investments are important. However, they represent less than 5% of the total investments that are being made nationally. Federal investments less than 5% of the total investments that are being made and less than 1% of the needs. So we're talking about a need for very significant increases in investments in this area. And the public is really concerned about this. It's consistently, according to Gallup tracking polls every year, the number one public concern. In fact, 80% of the public is concerned about their drinking water. And we're starting to see that illustrated by a switch to this, to bottled water. In fact, over $50 billion are spent by the public every year on bottled water. That money could be better spent, we believe, on fixing our water infrastructure rather than on purchasing bottled water. We also think that there's a real risk here of moving towards a two-tiered drinking water system where large systems have higher quality water and small systems that are struggling have lower quality water. One of the issues that several members have already spoken to is the affordability issue. It's important that we move towards a water affordability or a low-income household assistance program. and also move towards better rate structures that help low-income people, we don't need to be trading off bad quality water and providing substandard water in order to make water more affordable. Let's assist systems and assist low-income households. In our testimony, we have many recommendations for legislation, including reauthorizing, of course, the State Revolving Fund. We're recommending an increase to about 1% of the total needs, $10 billion a year. Lead service line replacement funding is important. The PFAS funding is important. Money for lead in schools and daycare centers. Addressing the low-income household affordability program is crucial, as is the polluter pays program, where the polluters would pay to clean up water supplies rather than customers. We have more recommendations in our written testimony and I'm happy to answer any questions. Thank you very much."
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2662.754,
+   "end": 2962.21,
+   "text": "Thank you, Mr. Chairman. Good morning, Chairman Guthrie, Chairman Palmer, Ranking Member Tonko, and members of the subcommittee. Thank you for the opportunity to testify today. My name is Eric Hill. I am the General Manager of the Russellville Water and Sewer Board in Russellville, Alabama. I am here on behalf of the National Rural Water Association and the Alabama Rural Water Association. I want to start by telling you who I am because it is the best way to explain why I'm here. In 1993, I started as a water and wastewater operator for a small rural system serving just over 2,000 customers. I learned on the job, earned my certifications, and worked my way to the position that I hold today. I'm not a policy analyst. I test the water, I manage the treatment, and I sign the compliance reports. Today, I manage a drinking water plant, a well source, a wastewater treatment facility, and everything that connects them with 26 employees. These employees handle treatment, distribution, collection, maintenance, compliance, billing, customer service, and emergency response. There's no in-house engineer, no compliance officer, and no attorney on staff. When a water main breaks at 2 a.m., the same people who read your meter that morning, they are the ones responding. Chairman Palmer, I am honored to testify before a fellow Alabamian who understands the communities I serve. I want to tell this committee what federal infrastructure investments look like when it reaches a small town, because this is a story that I am living right now. 91% of the nation's roughly 50,000 community water systems serve populations of 10,000 or fewer. These systems face the same federal mandates as the largest utilities in the country with a fraction of the staff budget and technical capacity. Let me tell you what federal investments look like on the ground. The state revolving fund is one of the most effective tools Congress has created for public water infrastructure. Right now, I'm managing approximately 2 million dollars in SRF projects through Alabama's Department of Environmental Management. One of them being in drinking water SRF, and one of them being in clean water SRF. With those funds, we replaced a 25-year-old telemetry system with a modern SCADA system. including firewalls, VPN access, and multi-factor authentication. We repaired a water main that is separated in a creek bed. We cleaned two filter waste ponds essential to our treatment capacity. Next month, we will open bids on a booster station pump upgrade that currently pumps 50% of the water we sell, an upgrade that will also allow us to meet a new state regulation requiring a five-year tank washout. This is what $1 million in SRL funding buys for a small community. A comprehensive program of repairs and upgrades that improves public health, reliability, cybersecurity, and compliance all at once. Without those favorable loan terms, most of those projects would still be sitting on a wish list. But I have to be honest with this committee, the process of accessing those funds is harder than it should be. Application complexity, Davis-Bacon, and BABA compliance costs, and scoring systems favoring scale create real barriers for a system like ours. I urge the committee to adopt flexible principal forgiveness, extend project timeframes, simplify reporting, and provide targeted waivers for small projects. My own career path illustrates another challenge. Up to half the water workforce will leave the industry within the next 10 years. I was fortunate to learn on the job, earn my certifications, and build a career without leaving home. NRWA's registered apprenticeship program is now replicating that pathway in 35 states with over 1,200 apprentices enrolled or graduated so far. That program needs continued federal support. and the on-site technical assistance that NRWA and ARWA provide is the most cost-effective investments for small system operation and compliance. Last year, the town of Hodges, Alabama, population roughly 2,400, suddenly lost its certified operator when he was seriously injured in a car accident. Overnight, no one knew how to run the water system. Within one hour of being contacted, an ARWA specialist was on-site. We coordinated with the state and connected the system with a temporary operative record and assisted the system until permanent coverage was arranged. The community never lost service and never violated its permit. That only happened because a trusted local provider was already in place. Two more things briefly on PFAS. Water systems are passive receivers. passive receivers of contamination, not polluters. The entire water sector supports HR 1267, and I urge this committee to pass it. On the regulatory landscape, I support the Safe Drinking Water Act and every public health protection it requires. I simply ask that when new rules are implemented, the one-size-fits-all approach is neither affordable nor feasible. The tools this committee has created are working in rural American communities just like mine. I am here to tell you where they can work better and ask for your continued partnership. Thank you and I look forward to answering any questions that you may have."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 2965.47,
+   "end": 2969.331,
+   "text": "The Chair now recognizes Ms. Reckton for five minutes for her testimony."
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 2971.052,
+   "end": 3281.316,
+   "text": "Chairman Palmer, Ranking Member Tonko, and members of the subcommittee, thank you for the opportunity to testify today. My name is Lindsay Reckton and I am the President and Chief Executive Officer of the Northern Kentucky Water District. NKWD serves nearly 300,000 people across five northern Kentucky counties. We operate three water treatment plants, drawing from the Ohio and Licking Rivers, and maintain over 1,300 miles of water main. I am here today on behalf of the Association of Metropolitan Water Agencies, or AMWA, where I serve on the Board of Directors. AMWA is an organization that represents large, publicly-owned drinking water utilities across the country. The importance and vulnerability of our nation's water infrastructure is on full display just a few miles from this hearing room at the site of the Potomac Interceptor collapse along the Potomac River. It demonstrates the real-world impact on the environment, public health, and the economy when a critical piece of water infrastructure unexpectedly fails. This infrastructure failure illustrates the ongoing criticality of strong and sustained investments in our water and wastewater infrastructure which are often combined systems. At NKWD, our distribution system requires continuous investment to replace aging mains and extend service to communities lacking public water access. Federal assistance programs like the drinking water SRF have been essential tools for financing these projects while keeping water rates affordable. As this subcommittee examines the state of the nation's drinking water systems, I want to highlight three key points that I hope you will take away from my testimony. First, federal investments in water infrastructure generate meaningful returns throughout the economy. Second, Congress must act this year to reauthorize several critical financing programs that help communities update and replace infrastructure before it fails while keeping water rates affordable for their customers. And third, Congress has opportunities to strengthen the nation's water systems by taking action to hold polluters accountable for the damage they cause by helping communities become more cyber-secure, and by ensuring EPA remains committed to sound, science-based regulatory development. On my first point, my testimony highlights well-documented data showing that more than $625 billion of investment is needed over the coming decades just to maintain drinking water systems at their current levels of service. While this is a massive expense, we must also recognize that federal investments in water infrastructure generate positive ripple effects that are felt throughout the economy. According to a landmark report produced last year by the Value of Water Campaign, every $1 million invested in water infrastructure generates $2.5 million in economic output and $1.4 million worth of GDP growth. Alternatively, failing water infrastructure not only threatens public health, but it also interrupts economic activity and leads to severe losses for America's businesses. Nationwide, a single day without water service across the country would cost the US economy nearly $120 billion, 527,000 jobs, and $69 billion in GDP. And these economic interruptions happen at a smaller scale across the country on a daily basis. whether through routine water main breaks or more dramatic incidents like the Potomac Interceptor collapse. To stay ahead of these challenges, Congress must reauthorize EPA's core water and wastewater infrastructure financing assistance programs before they expire at the end of the current fiscal year. The benefits of these programs are real. Over the past two decades, NKWD has utilized 17 drinking water SRF loans totaling over $110 million to finance infrastructure improvements across our system. Federal funding has allowed us to moderate our necessary rate increases so we can avoid rate shock for our community while ensuring we continue to invest in our system. Finally, my testimony includes several other policy recommendations to pursue in the interest of helping our nation's water systems confront the challenges they face. These include First, holding PFAS polluters accountable for cleaning up the damage they cause to the environment and protecting passive receivers like water and wastewater systems from footing the bill for remediating waste sites. Second, expanding water affordability assistance. When federal mandates impose new compliance costs, ratepayers bear them. A permanent low-income water assistance program would help ensure vulnerable households maintain access to essential service. And third, supporting existing sector resources like the Water Ice Act. the Water Information Sharing and Analysis Center to help local water systems identify and close physical and cybersecurity gaps, implement best practices to withstand hostile threats, and generally maintain strong situational awareness of the threat landscape. These and other policy recommendations are described in more detail in my written statement. Thank you for the opportunity and the honor to testify today and for convening this important hearing highlighting the nation's drinking water. I'll be happy to answer any questions."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3282.593,
+   "end": 3330.274,
+   "text": "Thank you all for your testimony. We will now move into the question and answer portion of the hearing. I will begin the questioning and recognize myself for five minutes. Mr. Hill, I appreciate you coming here from Russellville. As you know, I grew up in Hackleburg. My father and my family grew up in Hodges. I'm well aware of the challenges. You pointed out that the small rural systems make up roughly 91% of the community drinking water systems in Alabama. From your experience, and please be as brief as you can, what specific aspects of the state revolving fund application reporting process create the greatest challenges? And how important is it to have technical assistance to help in terms of supporting rural water systems?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3331.575,
+   "end": 3380.162,
+   "text": "Thank you, Mr. Chairman. The biggest problem is when systems like us, we applied in 2022, and we're just now getting some of those funds. Our primacy agency did the best job they could do, but they were overwhelmed with the amount of applications. It was a rating scale. It depended on how many people you represented, and if you're a disadvantaged community, you could be raised to a higher priority on the list. And by the time those funds got out, there were engineering shortages, there were contractor shortages. And now we'll have a bid opening. We used to have eight or 10 contractors there. You're lucky to get one or two contractors. So the prices have been driven up substantially due to that delay in getting those funds out. But we were blessed to get those funds. The biggest drawback is this timely manner that, hey, they have got them delivered to the communities in need."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3381.453,
+   "end": 3439.302,
+   "text": "That would be particularly important if you discovered some issues with your wastewater treatment system, if you needed funding to immediately address those issues. One of the other things that concerns me about rural water is vulnerability to cyber attacks. And I'm concerned about this in terms of how we're going to address that because, again, most of the attention is given to the larger water systems. On the issue of cybersecurity risk, do you think the Build America, Buy America requirements are an appropriate mechanism to ensure the critical components are sourced from American companies? not from adversaries like China. That's part of my concern is them embedding the ability to interfere with their water systems. Is that a concern for the rural systems?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3439.803,
+   "end": 3483.376,
+   "text": "It was a big concern for us. We had a telemetry system which could be intercepted and it was a proprietary system. So we reached out with our TA providers from Alabama Rural Water Association and we got on the same page with them. and we bid a project out with SRL funds, and we switched over with those SRL funds and installed a skater with a redundant sailor. It has the VPN, it is encrypted, it is BIBA compliant, and that was our biggest concerns with something like that, but there are material concerns for projects with fittings and those things that don't concern us as much as the I guess the cybersecurity side was the most concerning part."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3483.396,
+   "end": 3508.285,
+   "text": "There's also data issues related to oversight, Ms. Murley. And does the EPA data systems interface with state data systems? And reading your testimony, and you commented on it in your testimony about the problems with antiquated data systems, I guess that's the best way to put it for oversight of the funds."
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 3509.78,
+   "end": 3528.269,
+   "text": "Yes, thank you for the question, Chairman. My testimony in our work highlights problems with data across. It's not an isolated data. I think there's issues with the way the agency stores and maintains data and also getting data from the states, the cities, and the sub-recipients."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3528.309,
+   "end": 3544.372,
+   "text": "But if you're requiring the states to conduct the oversight and maintain the records, there has to be some ability between the federal government and the states in order to exercise adequate oversight. Otherwise, we're going to have another Minnesota situation."
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 3545.323,
+   "end": 3577.226,
+   "text": "Yes, that's correct, and we can get the data. It's just not as, a lot of the data is held in not easily readable formats. If you look to our management implication report that talked about the different ways the states store the electronic data, it varies across states. There's no systematic way that they carry it. We found that six states get construction bids in paper format. I'm not sure if that's been fixed in the two years since we've done that report, but that makes it harder for us to conduct oversight and to obtain those records."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3577.286,
+   "end": 3605.645,
+   "text": "There's a couple of things that I think we need to address. One, the EPA memorandum contradicting federal law and unclear guidance from the EPA. I think that's something we need to address, but also the workforce issues related to the water systems that half of them are going to leave in 10 years. So that's an issue I think we need to take a look at. Chair now recognizes ranking member Mr. Tonko for five minutes for his question."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3605.786,
+   "end": 3641.304,
+   "text": "Thank you, Mr. Chair, and thank you to our witnesses for being here. Again, I truly believe we all have similar goals and that is to support the delivery of safe, affordable water. I'm very worried about this impending funding cliff at the end of this year with the expiration of the IIJA supplemental funding. We're at serious risk of going back to a time when fewer water systems are able to access funding to carry out long overdue projects. So Mr. Hill, can you talk about the importance of these higher funding levels and what it has meant for your system in rural communities like yours?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3643.46,
+   "end": 3672.503,
+   "text": "it has made a substantial impact for us. As you're aware, the IIJA, those funds have to be expended by December 2026, and that is a burden, especially when those funds are just now getting rolled out, and you have some situations where the contractors have not been paid for jobs, they're completed. It's been great funds, we just need to work on it, and maybe if we get some more funding in the future, we'll learn a lot from the way those funds were applied and distributed throughout each state."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3673.05,
+   "end": 3688.315,
+   "text": "That's why I think the human infrastructure is incredibly important to get those dollars out the door. Ms. Reckton, similarly, from your community and AMWA's perspective, what have those higher funding levels allowed you to do that may not have happened otherwise?"
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3688.895,
+   "end": 3726.845,
+   "text": "Thank you for your question. Yes, they've been extremely critical for our utility. As I mentioned in my testimony, the Northern Kentucky Water District has been able to benefit from 17 different loans over the past 20 years totaling $110 million in investment and otherwise we would have either deferred those projects or had to have built those into our rate base. So they're very important to provide stability and predictability, especially when we're coordinating with our cities about projects that we may need to coordinate, understanding that those funds are available are very important."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3727.185,
+   "end": 3743.722,
+   "text": "Thank you. Mr. Olson, at the end of the day, the Safe Drinking Water Act is a public health law. Can you tell us why those extra infrastructure dollars are so important for protecting people from unsafe water, including exposure to PFAS, lead, and many other dangerous contaminants?"
+  },
+  {
+   "speaker": "MR. OLSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3745.747,
+   "end": 3796.284,
+   "text": "Yes, thank you for the question. It's certainly true that what we've seen repeatedly is that the federal funding is absolutely critical, funneled through the states, through the state revolving fund generally, to addressing problems. Mr. Pallone recently spoke about the lead service line money. There's also just an ongoing need to really address forever chemicals, not far from your district in Husic Falls, for example. There are many locations across the country, we've actually published a map and it's cited in our testimony, showing basically virtually every congressional district has both serious lead contamination issues and most of them also have PFAS contamination issues. This is a problem of public health that affects virtually the entire country and there's an urgent need to continue these major investments."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3797.263,
+   "end": 3818.014,
+   "text": "Thank you. And Mr. Olson, again, if we're going to consider reauthorizing the drinking water SRF and other water infrastructure programs, what are the risks would we be taking in terms of subjecting Americans to potentially unsafe or unaffordable water if Congress does not renew its commitment to these previously enacted historic investment levels?"
+  },
+  {
+   "speaker": "MR. OLSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3819.083,
+   "end": 3862.533,
+   "text": "Well, it's very important and I will say the funding cliff that you mentioned is a very real risk. What we are worried about is, for example, between the PFAS and the lead rules alone, there are literally thousands of lives at stake according to EPA's analyses. that if you don't have those rules in place, if you don't have the funding to actually make those rules alive and working, you could lose thousands of lives, some of them very young children, some of them adults from cardiovascular disease, from lead, for example. So these are very real risks that we need to address. And as we saw in Flint, as we've seen in many other locations, if you don't address these problems now, they get worse and worse."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3863.228,
+   "end": 3888.641,
+   "text": "Thank you. And Inspector General Murky, I mentioned in my opening statement that no one with SFF dollars, that the dollars for SRF, no one wants them to be wasted. But do you agree that EPA's staffing reductions could make it more difficult to properly manage and conduct oversight of these awards?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 3890.145,
+   "end": 3946.493,
+   "text": "So we don't have, we haven't done work on the staffing levels. Currently, I will say that staffing levels, grants management, and workforce planning have continually been an area that we address in our work. We just recently issued a grants workforce planning audit, and we can share that with you, that recommends that the agency plan for workforce and the grants oversight. And in that report, we talk about that they need to address the changes and the staffing changes and the organization changes at the agency. Human capital and workforce planning is something that we look at in every project that we do. It's part of an ongoing oversight area for us. And I'll note that in this year's top management challenges, we note that a challenge for the agency is to be managing the change at the agency with the workforce and the changes in the organization. So that is something that we will be looking at."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3946.867,
+   "end": 3961.803,
+   "text": "Yeah well I think it's important it stands to reason that the infrastructure, the human infrastructure is essential if we're going to get these dollars out the door and knowing from my county days in government commitment from the benefits dropped dramatically and with that I yield back."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 3962.024,
+   "end": 3968.247,
+   "text": "Gentlemen yields the chair now recognizes the chair of the full committee representative Guthrie from Kentucky for five minutes of questioning."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 3968.267,
+   "end": 3974.67,
+   "text": "Thank you Mr. Carter thanks for the recognition and so Ms. Reckin you have all three your districts at all three counties in northern Kentucky?"
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 3974.71,
+   "end": 3988.045,
+   "text": "We actually serve to just Kenton and Campbell County we do an emergency supply agreement with our neighboring Boone County. So you have municipals within that that are carved out? Correct, yes, and then we wholesale. Typical Northern Kentucky, right?"
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 3988.365,
+   "end": 4009.682,
+   "text": "But you have a major system. You have a major system. Yes. Yeah, but you serve a lot of people. So from your experience in operating in Kentucky, where do you see opportunities to reduce duplicative or conflicting demands under the Safe Drinking Water Act? And also based on your experience, how well do federal drinking water investments support long-term system reliability rather than just short-term compliance?"
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4010.33,
+   "end": 4052.129,
+   "text": "Absolutely. Thank you for your question. I would say just over the past two decades, having been able to benefit from 17 loans totaling $110 million, as my testimony mentions, you can show that that has had systemic benefits across our system. And looking forward, we do an asset management plan along with our strategic plan, and we can understand what's happening, as you know, in northern Kentucky, multiple counties, multiple cities, they have all of their own projects that they'd like to do, so coordinating paving projects with them or any other city work helps us to be more efficient, so we're not digging this advice."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4052.169,
+   "end": 4059.45,
+   "text": "What kind of duplicative that you get from us that you would, I know you have to deal with Frankfurter, but also what's duplicative here that you think is a problem?"
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4059.93,
+   "end": 4068.512,
+   "text": "I am unaware of any duplicative, you know. Requirements or anything that stands in the way? Yes, I haven't run into any issues like that."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4068.632,
+   "end": 4075.895,
+   "text": "Okay. Well, thanks. And so, Mr. Hill, is Russellville still what, about 10 or 15,000 people?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4076.676,
+   "end": 4080.437,
+   "text": "Yes, I am a field camel bobcat graduate, and my children graduated from Russellville."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4080.597,
+   "end": 4081.957,
+   "text": "Okay, so you're not a..."
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4082.577,
+   "end": 4083.577,
+   "text": "I do live in Russellville."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4083.597,
+   "end": 4086.538,
+   "text": "That's what it says. So that's what, about 10 or 15,000 people?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4086.578,
+   "end": 4087.338,
+   "text": "That's correct, yes."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4087.358,
+   "end": 4133.883,
+   "text": "So you have a smaller municipal. So as EPA implements new PFAS, monitoring and treatment requirements under Safe Drinking Water Act, How prepared are small and rural systems to manage these requirements and absorb the associated costs for testing, treatment, upgrades, and ongoing compliance? And the reason I say this, I have Bowling Green, which would be similar to the District District, and you operate, and then I've got smaller systems, which we sell. I know Russellville, we have a Russellville as well, but I know you're Russellville, so I know that too. And I'm hearing from a lot of my smaller ones just the requirements for PFAS, although we want clean drinking water. We all absolutely want it to be safe. But sometimes the standard goes so far, it makes it too expensive to meet people. You gotta pay for these changes. And so, how is PFAS an experience in your area?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4134.503,
+   "end": 4173.02,
+   "text": "So we have to test for PFAS, just like everyone else. We're treated the same as a large utility. We do wanna comply with the Safe Drinking Water Act. We want PFAS removed, but the financial burden that it will pass along to these systems is detrimental. And taking it out of the water is only half of the problem. Once you get it out, the problem is, getting rid of that source. There's hopefully some destruction techniques that will come out soon that will benefit that, but these small systems cannot afford to remove PFAS, like the large systems. It's expensive for the large systems as well, but it's a financial burden that we pass along to the customers."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4173.04,
+   "end": 4193.247,
+   "text": "You gotta spread it out for your number of clients. The bigger you are, the more you can absorb the overhead. That's correct, yes. So Mr. Wreck, in your testimony, you state that this drinking water state revolving loan fund helps water utilities plan for long-term investments and maintain affordability. Can you explain more about how the affordability challenges faces your ratepayers face?"
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4193.847,
+   "end": 4194.128,
+   "text": "Absolutely."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4194.148,
+   "end": 4195.309,
+   "text": "The affordability of the system."
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4195.709,
+   "end": 4224.629,
+   "text": "Yes. So as I mentioned, we do plan projects, you know, 20 years in advance. And so part of that planning is to understand the implications to our rates. So we see the needed projects, but we also see, you know, the revenues that are coming in. And so we, understand the rate tolerance of the community, and when we have access to drinking water SRFs and we can build that into our planning process, we're able to do more projects because we have access to those funds. Thanks."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4224.869,
+   "end": 4238.895,
+   "text": "I just have a few seconds, but Ms. Murley, we talked about the level of funding from the Jobs Infrastructure Act, Jobs Funds, unprecedented. Has OIG considered the drinking water state revolving loan fund as a low risk of fraud or a high risk of fraud? Have you looked at that?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 4242.482,
+   "end": 4275.033,
+   "text": "Thank you for the question. We have, our work in recent years has highlighted, I think, what is a growing risk in that area and the need for more oversight. I point you to our recent report on unknown and improper payments in the SRFs and the annual reviews of those funds. And we're currently in the process of having those conversations on the corrective actions to be had with the agency and one of our recommendations is for the agency to consider the risk level that the agency applies to those programs."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4275.373,
+   "end": 4277.915,
+   "text": "Okay, thank you. I see my time's expired and I'll yield back."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4278.221,
+   "end": 4283.824,
+   "text": "The gentleman yields. The chair now recognizes the gentleman from California, Mr. Peters, for five minutes of questioning."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 4284.005,
+   "end": 4376.479,
+   "text": "Thanks very much, Mr. Chairman. Thanks for our witnesses for being with us today. It is critical that we modernize this country's water infrastructure. Our water systems are old and decaying, as you've explained. Many of them still struggle with replacing old service lines that contain toxic metals like lead and copper. Deteriorating infrastructure contributes to leaks that result in wasted drinking water, or worse, the infiltration of toxic chemicals and sewage into the water system. These issues hit close to home for me and for my district in San Diego and in most of the West. We've grappled with how to provide the water our communities need while dealing with frequent droughts and outdated infrastructure. This week, I will reintroduce my Drought Act, which would help water utilities upgrade their infrastructure under the Water Infrastructure Finance and Innovation Act, or WIFIA, for projects located in drought-afflicted areas regionally and nationally significant projects and projects located in low-income communities. To be eligible for WIFIA loans, the total federal assistance for a project today cannot exceed more than 80 percent of a project's eligible costs. This federal share cap makes it more difficult for state and local governments, especially small or more rural ones, to finance and complete water infrastructure projects. Raising the share cap for eligible projects is a common sense approach that would provide flexibility and more financing options for critical water infrastructure modernization projects. Mr. Reckton, how can the federal share cap for projects financed under WIFIA make it more difficult for water utilities to finance and complete the infrastructure upgrades they need these days right now?"
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4376.849,
+   "end": 4390.899,
+   "text": "Thank you for your question. Northern Kentucky Water District has not had the opportunity to apply for any WIFIA program, so I can't speak to that, but I can absolutely take that question and provide a response to you after."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 4391.5,
+   "end": 4396.824,
+   "text": "Okay. Does anyone else want to respond to that from the perspective of the water systems, Mr. Olson?"
+  },
+  {
+   "speaker": "MR. OLSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4399.167,
+   "end": 4424.417,
+   "text": "Yes, thank you for the question. We certainly support expanding WIFIA and putting more money into WIFIA. We think it's certainly had a major success. I'm happy to take a look at your legislation and get you a reaction. Certainly there's an urgent need for all hands on deck to address our water infrastructure crisis and WIFIA I think will play an important role in that."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 4425.692,
+   "end": 4433.535,
+   "text": "Mr. Hill, would the National Rural Water Association's members benefit from an elevated fish, federal share cap?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4434.855,
+   "end": 4439.297,
+   "text": "I'll support anything that benefits our members. I can promise you that. I come from a small community, but yes."
+  },
+  {
+   "speaker": "REP. PETERS",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 4440.057,
+   "end": 4455.163,
+   "text": "I'd love to work with you on this. I think this would help modernize the country's aging infrastructure, provide some support for locals from the federal government, and make our systems more efficient, resilient, cleaner, and safer. And thanks again for being here. I yield back."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4457.697,
+   "end": 4463.706,
+   "text": "The gentleman yields. The chair now recognizes the gentleman from Ohio, Representative Latta, for five minutes of questioning."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4463.746,
+   "end": 4515.364,
+   "text": "Well thank you very much and thanks for our witnesses for being with us today and I got a lot of questions and so we could keep the answers shorter. My background, years ago I was a county commissioner in Ohio and one of our many portfolios that we had was water and sewer. So I was intimately aware of what goes on out there and what you all do. And so if I could start, Mr. Hove, I go around my district all the time. I'm in a lot of my water treatment plants. The number one issue we're hearing out there today is what happens when our operators are retiring and we don't have that certification? And I know you said you had a situation where you had somebody to be able to step in, but a lot of places, they're getting concerned because they don't have these people. And so the question really comes down to, does Washington understand what you all go through and that if you don't have the people, how do you operate a system?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4516.826,
+   "end": 4571.691,
+   "text": "That's a great question. We're working day in, day out with the Department of Labor. We have some apprenticeship programs National does that We're trying to get some more support from, but we have technical assistance and training in all 50 states. EPA has that technical assistance, and these systems in Alabama, they trust the Alabama Rural Water Association technical assistance provider. That guy's an export. He provides free training to those operators, and we provide board member training, and we try to have it within one hour of every system, because some towns have one operator. They cannot leave, and we try to have it at those systems that actually can't leave if they have availability for us to have something there. They're required 24 hours for a single certificate and 15 for each of their dual every three years. That's a lot of continuing education hours, but I think we can do better, but there's technical assistance now in place, but I would love to see more funding for the states."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4571.711,
+   "end": 4605.555,
+   "text": "It also comes down to, we can't force people to do a job. We have to make sure we get these people out there and trained, because as a retire, we can't just say, you know, these people are gonna do this. What about, you know, the question about contractors? You know, the question is about how much work has to be done, and then the other part is on the supply chain. Do we have enough for the supply chain out there that once you find the contracts to do the work, can they even have the material out there to meet the standards we have to have? And nobody's against any of the clean water and making sure that it's there, but the problem is providing it."
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4606.274,
+   "end": 4637.02,
+   "text": "I'll give you one example of contractors. The EPA, we had that situation hostage in Hodges. We had an operator there within an hour. I looked back and went to the EPA technical assistance site, and you fill out a form about this long, you send an email, and they'll respond to you within three days. and they try to pair you with a technical assistance provider and wear boots on the ground with these associations. I don't think anybody spends those funds better than these state associations to assist and have a personal relationship with each one of these systems."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4638.001,
+   "end": 4687.804,
+   "text": "Thank you. Ms. Reckner, let me ask if I may turn to you. You know, we're talking about issues out there that are gonna affect people, but you know, especially when you're talking, you started talking about the sound science-based regulatory development based on sound science and will present opportunities for public health improvements. Otherwise, establishing drinking water standards without regard to the cost will cause water systems to divert scarce resources and will lead to higher water rates for customers across the country. I'm gonna ask you the same question. Does Washington understand what you do and what the impact that you have on people out there? Because if all of a sudden you increase costs out there, how do people, number one, pay for it in an area that are living there? But how do you get new development to come in if all of a sudden they say, we can't afford the rates?"
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4688.685,
+   "end": 4716.599,
+   "text": "Thank you for your question. Yes, so as a water district, we don't have any investors or anyone. We just have the rate base. any additional costs are borne by the community members. So we do have to absolutely remain mindful of spending their money like our own to understand what projects are critical, how do we prioritize these projects to make sure that we're being as efficient as possible."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4717.712,
+   "end": 4734.663,
+   "text": "Okay, just real briefly, because when you talk about prioritizing those projects out there, and those that are critical, but if you're always dealing with quote-unquote safe drinking water, and making sure you're meeting those federal standards, isn't that kind of tough to do, when you have to prioritize those?"
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4734.983,
+   "end": 4775.447,
+   "text": "That's a great question. So, we went through a strategic planning process to address just that, where we recognized not only just our aging infrastructure, our water mains, our treatment plants, workforce personnel, But then we saw the regulatory compliance side. And so during that strategic planning process, as we were fleshing out how to prioritize projects, we looked at regulatory compliance as top of mind. And so things like the lead and copper role improvements, PFAS treatment, we wanted to make sure and allocate the right amount of dollars, advocate for the right amount of dollars, and apply for those so that we can remain compliant but also not lose sight of all of the other work that we have to complete."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 4775.467,
+   "end": 4778.529,
+   "text": "Well, thank you very much, Mr. Chair. My time has expired and I yield back."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 4778.749,
+   "end": 4784.313,
+   "text": "The gentleman yields. The Chair now recognizes the gentleman from California, Dr. Ruiz, for five minutes of questioning."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4785.053,
+   "end": 4892.771,
+   "text": "Thank you, Mr. Chairman. The drinking water costs are rising and it's adding to the American affordability crisis. Since January 2025, local water agencies in the region have continued approving or proposing rate increases to cover rising operational cost and much needed and deferred maintenance. There's a lot of reports that a lot of the infrastructure needs upgrades for more efficient water storage and use for their capacity. Water affordability is increasingly a concern for many consumers. In its 2024 report to Congress, the EPA estimated that between 12.1 million and 19.2 million households nationwide lack affordable access to water services with annual assistant needs ranging from 5.1 billion to $8.8 billion. These increases reflect the rising costs of treatment and infrastructure that communities are bearing, underscoring the urgent need for strong federal investment to help utility Utility companies comply with strong protective standards. We need clean and safe and affordable drinking water for every American in our nation. Water is a common good, and one can describe it as also a right to have access to water, just like the air that we breathe, and we want it to be clean and safe. Mr. Olson, what measures can the federal government implement to ensure these systems can maintain affordable rates while still meeting safe drinking water standards?"
+  },
+  {
+   "speaker": "MR. OLSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4894.04,
+   "end": 4967.867,
+   "text": "Well thank you for that important question. There are basically three things that we recommend. One is certainly expanding and continuing the federal investment in water infrastructure. That relieves some of the cost as you've heard from some of the other witnesses today. The second thing is a low-income household water affordability program and that would be investments really to help lower-income people much like LIHEAP is for energy, this would be for water. Congress did adopt one temporarily during the COVID crisis, but we need a permanent low-income household water affordability program. And the third thing we recommend is technical assistance to water utilities to help them with their water rate structures and other affordability programs. So some cities, for example, Philadelphia, have adopted programs where they have basically an income-based water rate for low-income people. And if you structure your water rate right, you actually, we have tools that have been identified that the utility can actually save money by doing this because they're not having to ding people constantly and ask people to pay for water they can't afford."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4968.932,
+   "end": 5069.38,
+   "text": "Thank you. You know, the rate increase is already taking effect for California water company customers in January 2026, making clear that water bills will continue to rise. This reality is reflected in multiple scenarios in my district. I mean, for one, I just left my office with Valley Sanitation District that treats water and manages water for the city of Indio. in other areas and so they're coming up to 100 years in existence and they have to upgrade some of their infrastructure. And they also want to develop a biosolid to fertilizer process to help our local ag industry as well, which is a good source of revenue to add to an innovative way to increase the funding for their infrastructure development. We have the Banning Flume, who is a community near the Banning area in my district that had some damage to their water systems because of natural disasters. and fires, and the flooding that recently occurred. And so their water system, the lack of water devastated their orchards, their livelihoods, and many people have left out. It seems like a ghost town right now. So how, this question is for you, Ms. Rexion, what do water systems need to better conserve water and protect critical infrastructure from environmental threats like wildfires and tropical storms?"
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5070.061,
+   "end": 5107.764,
+   "text": "Thank you for your question. So specifically, Northern Kentucky Water District, we are very fortunate to be in a very water-rich location. So we have access to the Ohio River and the Licking River. So water shortage issues don't specifically affect my system. But certainly polluters impact the Ohio River. So I would say we need to hold polluters accountable. make sure that we have access to funds for any regulations that do come down the pipeline to treat for those chemicals. So just making sure we have funding necessary to moderate this."
+  },
+  {
+   "speaker": "REP. RUIZ",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 5108.164,
+   "end": 5108.544,
+   "text": "Thank you."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 5112.345,
+   "end": 5119.648,
+   "text": "The gentleman yields. The chair now recognizes the gentleman from Virginia, Representative Griffin, for five minutes of questions."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5119.973,
+   "end": 5213.406,
+   "text": "Thank you very much, Mr. Chairman. I greatly appreciate it. Witnesses, I am going to reference a Ronan Times article from August 29th of 2022. In the article, it talks about the Western Virginia Water Authority Spring Hollow Reservoir. The reservoir is located in the 9th congressional district, which I represent, but it also serves sections of the 6th congressional district represented by Ben Cline as well. In the talk, it says, last year as a part, and this is remember 2022, so in 2021, last year as a part of a statewide study by the Virginia Department of Health, tests at Spring Hollow found hexafluoropropylene oxide dimmer acid at levels of 51 and 57 parts per trillion. In June, well after the Water Authority learned of the test, the environment, that would be at 2022. In June of 2022, well after the Water Authority learned of the test, the Environmental Protection Agency issued a new health advisory for levels of this GenX substance to anything above 10 parts per trillion. The amount of GenX in Spring Hollow was the highest concentration of a forever chemical found in 45 public water sources that were part of the statewide tests, according to a 2021 Department of Health report to the General Assembly. All right, so question number one to Mr. Hill and Ms. Reckton. Do you believe that a water system should be liable for cleanup when the source of the PFAS can be traced to a point of discharge?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5214.727,
+   "end": 5221.952,
+   "text": "We should share no liability. We think we are passive receivers and we should be exempt from CERCLA and we believe the polluters should pay."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5222.993,
+   "end": 5224.474,
+   "text": "Do you concur, Ms. Reckton?"
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5224.774,
+   "end": 5225.815,
+   "text": "I concur with Mr. Hill, yes."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5225.835,
+   "end": 5265.048,
+   "text": "All right, now I'm gonna switch to Ms. Murley. So here's what happened. They get the 51 and 57 parts per tree in a spring hollow reservoir in Roanoke County in 2021, but EPA comes out in 2022 and says you shouldn't have more than 10. Is the 10 a reasonable number or was EPA overreacting? Why didn't that number come out sooner if it's, I mean, they're at 51 and 57 and they don't notify the consumers because they don't have anything that indicates at that point in time in Roanoke County. and it serves some other counties too, but they don't have anything at that time that tells them that the 51 and 57 are a problem."
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5266.349,
+   "end": 5269.752,
+   "text": "Thank you for the question. I think that's a question better directed at the agency."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5270.012,
+   "end": 5270.372,
+   "text": "All right."
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5270.592,
+   "end": 5271.893,
+   "text": "But I'm happy to take it back."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5272.534,
+   "end": 5293.982,
+   "text": "If you would, I would appreciate it because I'm curious about it because it raises the question, Mr. Hill and Ms. Rechtin, is that should the Western Virginia Water Authority located in Roanoke County and Spring Hollow Should they have known that 51 and 57 were a problem and notified their consumers earlier? Mr. Hill, you want to start or you want Ms. Reckton to take that one first?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5295.043,
+   "end": 5301.606,
+   "text": "I think the minute they knew about it, they should have reached out publicly and got ahead of that."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5301.846,
+   "end": 5307.328,
+   "text": "Even if it wasn't at the time considered a hazard or by any advice from the EPA?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5307.9,
+   "end": 5318.746,
+   "text": "Well, I would, if it's not considered a hazard, that's a different situation. That's a tough position to be in. It is. I think you consult with numerous people with some advice and go from there. That's a tough question."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5319.427,
+   "end": 5344.063,
+   "text": "All right, so Ms. Wreckton, I'll give you the next tough question, because I want to know the answers. So, because of the delay, Does that put some liability back on the water system if they knew or should have known, and I'm not saying they should have known, that there was a health concern. Does that put some liability back on the water system in an attempt to protect their consumer?"
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5345.164,
+   "end": 5348.545,
+   "text": "I really would hate to speculate on anything."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5348.825,
+   "end": 5351.266,
+   "text": "I would too, I don't blame you."
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5351.826,
+   "end": 5367.75,
+   "text": "What I can say is that drinking water utilities did not manufacture any chemicals The utility is trying to protect the community by removing it from their drinking water supply. So as passive receivers, there should be no liability."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5368.41,
+   "end": 5431.389,
+   "text": "And ultimately, the Western Virginia Water Authority would reach a $1.9 million settlement with the companies and apparently what happened was was that a company was giving tanks to another company to be cleaned out upstream and didn't warn the secondary company that there was a PFAS inside the tanks or that might have been inside the tanks, so no precautions were taken. Since then, they've done all kinds of things. The limits have been lowered. I don't wanna scare the folks in the Western Virginia Water Authority region that there's a problem today, but they're still having to do measures to remove any residents or remnant amounts of the PFAS from the water there, and that's the concern that I have, along with, I mean, I have areas that don't have safe drinking water to begin with, much less a system that's been contaminated by PFAS. But I appreciate all of y'all being here. This is a very important subject. And if you could, from the EPA standpoint, give me an answer because I'm just curious. And curious minds want to know. Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5431.409,
+   "end": 5437.933,
+   "text": "The gentleman yields. The chair now recognizes the gentleman from New Jersey, Mr. Pallone, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5438.394,
+   "end": 5461.885,
+   "text": "Thank you, Mr. Chairman. My questions all relate to concern over lead service lines and the need to replace them and cleaning up PFAS contamination in water. Obviously, these things can be costly. So let me start with Ms. Reckton. What kind of industries rely on the water provided by your water utility?"
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5462.425,
+   "end": 5471.936,
+   "text": "We serve all types of industries. We have hospitals, schools, daycares, Northern Kentucky is a very, it's a suburban metropolitan area."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5472.936,
+   "end": 5487.94,
+   "text": "And again, I'm going back to these toxins and other things that might get into the system. Would you agree that sustained federal investment is critical to helping water systems like yours address public health challenges, such as PFAS and lead?"
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5488.42,
+   "end": 5503.775,
+   "text": "Yes, we do treat with granular activated carbon, so any funds that are available to help us with Not only those capital costs, we also have operating costs that are implicated, so any funding is, yes, very beneficial."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5504.336,
+   "end": 5542.855,
+   "text": "All right, and this is the reason that I fought hard for the investments in the bipartisan infrastructure law. the state revolving fund as well as targeting funding to address lead and PFAS contamination, because that's a way to protect communities from dangerous toxins and making sure that the water systems have the funding. But again, while funding is key, we need a regulatory framework, so it's also essential to have a good regulatory framework. So let me go to Mr. Olson. Why is it important to have strong enforceable drinking water standards, in your opinion?"
+  },
+  {
+   "speaker": "MR. OLSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 5543.636,
+   "end": 5583.29,
+   "text": "Well, what we've seen is that unless you have national standards in some locations, the water systems simply do not remove some of the contaminants that are real health concern. And we've seen this repeatedly. I mean, for PFAS, for example, and for lead, there's been you know, fighting over those. I've been part of those fights for in some cases 30, 40 years where the water systems in some cases have fought off replacing their lead pipes or addressing some of these problems. So I think having a baseline set of federal protective standards will protect public health across the country."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5584.115,
+   "end": 5627.147,
+   "text": "And I mean, right now, we see water utilities suing EPA over these Biden-era standards that protect communities from toxic lead and harmful PFAS. And of course, they say in these lawsuits that one justification is the cost, right? So let me just ask you again, based on your experience, can we have both protective drinking water standards and affordable water, in other words, kind of permanent water assistance program, which myself and And I believe that our ranking member, Mr. Tonko, has actually introduced it. Can we have a permanent water assistance program to ensure that we have both? safe and affordable water. Is that important in your opinion?"
+  },
+  {
+   "speaker": "MR. OLSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 5627.227,
+   "end": 5676.727,
+   "text": "It's absolutely crucial that we have both. Nobody wants to be drinking water that's threatening their health or their children's health. On the other hand, some low-income people definitely are having issues already with water affordability, so the two must go hand in hand. We need the federal funding to address some of the infrastructure issues and a low-income household water assistance program. We strongly support both of those, but we can't be trading off bad water in order to make our water affordable. It's just nobody wants that water. As I mentioned in my testimony, 80% of the public is already concerned about their tap water and Having the country switch over to bottled water is not the solution. We really have to have safe and affordable water coming out of people's taps."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5677.328,
+   "end": 5685.512,
+   "text": "Well, I agree with you and I don't really have anything to add to what you said because I totally agree with what you said. So thank you and I yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 5686.373,
+   "end": 5691.816,
+   "text": "The gentleman yields. The chair now recognizes the gentleman from Pennsylvania, Dr. Joyce, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5692.276,
+   "end": 5822.097,
+   "text": "Thank you, Chairman Palmer and Ranking Member Tonko for holding this important hearing. and to our panel for being here to testify. This hearing is especially timely as we continue to deal with the aftermath of the sewer line failure right here in Washington, D.C. that emptied millions of gallons of raw sewage into the Potomac River. In my role as the Chairman of the Oversight Subcommittee, I joined Environment Subcommittee Chairman Palmer as well as Chairman Guthrie in sending a letter to the DC Water investigating how this failure occurred and how it will be remediated. While I look forward to receiving answers to those questions, today I would like to focus on what a failure like this one that we are seeing here in Washington reveals about our water infrastructure. All over our country, aging sewer and drinking water systems need those critical repairs. They need those critical upgrades. If these projects are not completed efficiently, we will risk future public health and clean water disasters across our entire country. This risk is especially urgent in rural communities with smaller water systems. Often, rural communities rely on small teams with limited resources to run both the sewer and the clean water facilities. A disruption in either can put a strain on both systems and place extreme burdens on operators and the communities they serve. For these communities, federal support, like what is provided by the state revolving funds, represents a much-needed lifeline allowing rural Americans to receive uninterrupted drinking and wastewater services in under-resourced areas. Ms. Murley, in your testimony, you discussed confusing and sometimes conflicting guidance provided by EPA to states regarding how to use state revolving funds in a way that is consistent with relevant program requirements. How does this unclear guidance prevent states from efficiently and effectively dispersing funds to communities seeking to complete eligible projects?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5823.07,
+   "end": 5888.238,
+   "text": "Well, thank you for the question. I'll point you to one example we have would be the bottle report that we have which had guidance that we found we published an evaluation summarizing SRF program administrators perspectives on capacity to manage TWRS funding. They reported obstacles in understanding the guidance, and then we followed up with a report looking at the different guidance in that area. What we found is when states and localities are trying to implement new programs or requirements, if the guidance is not clear, it can hinder their ability to either apply for a program, complete the program, or be in compliance. I would also point you to an audit that we did on emerging contaminants and how to rank non-PFAS contaminants in water for funding. That led to confusion among not only the regions administrating it, but the people who were the cities and localities that needed to comply with those requirements."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5888.258,
+   "end": 5911.504,
+   "text": "And that confusion, it really affects compliance when it comes down to it, correct? It can. And with complicated regulations, especially as it relates to the cost of that compliance for communities that will ultimately receive and utilize these funds, how can they deal with that? How do they approach that when they don't know that they're clear-cut compliance from unclear obligations?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5912.416,
+   "end": 5924.177,
+   "text": "I think that points to why our oversight work is so important because when we have these findings and we present them to the EPA and they issue corrective actions that enhance their guidance, I think it allows for the programs to function better."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5924.462,
+   "end": 5947.019,
+   "text": "Thank you. Mr. Hill, you discuss in your testimony that most rural utilities who would benefit from this federal funding don't have the resources that are necessary to hire full-time compliance staff that many large operators afford. With that dynamic, can you explain how regulatory uncertainty affects the small system's ability to engage in long-term planning?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5947.83,
+   "end": 5981.906,
+   "text": "Thank you, Mr. Chairman. Yes, small systems. One guy is doing four or five multiple tasks. He doesn't have the manpower. They reach out to our state associations for compliance and for technical assistance, and they get involved and try to to structure the best plan and find them a way to navigate that. But infrastructure, as you know, is failing and those funds are critical and they're crucial, but we have people in place with these state associations that will do their best to help these small communities navigate that process."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5981.926,
+   "end": 6004.875,
+   "text": "Thank you. As those living around the Potomac River here in Washington are made very aware, these risks are not theoretical and they're not far off. They're right here in Washington, D.C. And it's critical that we act now to ensure the projects can be funded and completed efficiently. And I look forward to working with this committee to find that best path forward. Thank you, Mr. Chairman, and I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6005.375,
+   "end": 6009.837,
+   "text": "The gentleman yields. The chair now recognizes the gentleman from Florida, Mr. Soto, for five minutes for his question."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6010.552,
+   "end": 6183.794,
+   "text": "Thank you, Chairman. Clean water is fundamental for every American. It's a core government duty. This is why many of us came together to vote for $50 billion for the state revolving funds and for water infrastructure under the infrastructure law under President Biden. I appreciate the Interest in clean water, especially now that it's affecting a few Democratic areas, didn't seem to bother anybody when it was affecting Republican areas. It's kind of ironic in a way, but I appreciate the renewed attention today. You know, the investment in clean water protects families and it also helps stops or reduce the need to raise rates. In Florida we saw the most lead pipes of any state which shocks a lot of people because we have a lot of new growth and that's why my state was granted $275 million more than any other state to to help address this. We're the 20th largest metro area in Orlando now, fast growing, and so I appreciate both these funds and then I know Representative Peters mentioned the WIFIA funds, those loans that are absolutely critical from EPA. We saw help with Orlando's Iron Bridge Regional Water Reclamation Facility recently with these revolving funds and then St. Cloud. We had some issues with brown water there for a while. And recently we've gotten to work with EPA for over 300 million for Polk County for the water initiative there, 300 million for Toho Water in my home county of Osceola, or 200 million for Orange County. So it's not only just the state revolving fund, it's also these loans and then the Water Resource Development Act. All these are critical. And you know I've heard a lot from or water utilities today about the inability to fund it, and I am very empathetic to that, right? This is why the Congress needs to step up to get you all the money, especially in a lot of these smaller towns and areas. But we've seen the current EPA undermine a lot of these historic efforts, eliminating PFAS drinking water protections, eliminating pesticide protections, requesting 40% cuts, which we blocked here in the Congress, including $1 billion less for the state revolving fund, the subject of this committee. And Congress has pushed back also on a lot of these other cuts. And we also see climate change endangerment finding that's been pulled back by the EPA just over the last few months. Rising seas are one of the biggest issues that are threatening water systems and sewer systems in Florida, especially near the coasts. Saltwater intrusion, rising water tables that wreak havoc on the gravity systems throughout Florida. Mr. Olson, how much is rising seas costing water systems across America?"
+  },
+  {
+   "speaker": "MR. OLSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6184.954,
+   "end": 6219.025,
+   "text": "Thank you for the question. We see saltwater intrusion, obviously in Florida, Mr. Carter's district in New Orleans where there was a saltwater wedge going up the Mississippi contaminating a lot of water systems. As that saltwater gets into both groundwater and into surface waters, you start to see contamination and it can exacerbate things like lead. That saltwater, it doesn't take a lot to create toxic disinfection byproducts. These pipes weren't made for saltwater, right? They are not."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6219.605,
+   "end": 6225.448,
+   "text": "And then walk me through the gravity part of it. You know, if you have a rising water table, how does that wreak havoc on the system?"
+  },
+  {
+   "speaker": "MR. OLSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6225.765,
+   "end": 6239.909,
+   "text": "Yeah, it's a significant issue in a lot of coastal areas because as the water table rises and as you see more salt water, they're going to have to spend a lot of money to treat that water. It can actually require reverse osmosis in some cases."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6239.969,
+   "end": 6254.953,
+   "text": "Thank you. Deputy Inspector General Murley, how do you respond to these concerns about climate change? It's literally endangering clean water in Florida. What do you think the role should be for you as Inspector General as this endangerment finding has been removed?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6255.85,
+   "end": 6271.735,
+   "text": "So, thank you for the question. As an independent, nonpartisan office, we would not assess or opine on the merits of policy itself, but if we did work, it would focus on whether the agency complied with laws, regulations or procedures and internal controls in making and implementing that decision."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6271.875,
+   "end": 6279.717,
+   "text": "So, you wouldn't make a determination whether EPA is doing something contrary to their mission or something that potentially could be corrupt?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6280.621,
+   "end": 6291.764,
+   "text": "What we would look at is whether the agency had followed its own process and its internal procedures. And I'll point you, for example, when we reviewed the EPA's 2009\u2014 Well, thank you so much, Inspector General."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6291.784,
+   "end": 6308.269,
+   "text": "I would think at a water hearing we'd have an EPA person who actually could respond to this. I recognize your limitations, but you're still an Inspector General who's supposed to be reviewing a lot of these endangerment findings. And, you know, Mr. Chairman, I would hope we could get someone in here who could talk about this eventually, and I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6314.116,
+   "end": 6318.057,
+   "text": "The chair now recognizes the gentleman from Louisiana, Mr. Carter, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 6319.917,
+   "end": 6416.637,
+   "text": "Thank you, Mr. Chairman. Thank you to witnesses for being here. I represent Southeast Louisiana, where we know firsthand how water infrastructure is a literal lifeline to communities. We need robust federal investments in our water systems to meet the estimated $625 billion in water infrastructure improvements needed over the next 20 years to ensure the health and safety of Americans. Climate change is putting additional pressure on our drinking water systems through extreme weather events. The New Orleans area now regularly faces threats of saltwater intrusion into its drinking water supply due to sea-level high-rise Midwest drought, which reduce river flow and allow saltwater to move up the Mississippi near the water intake system. had saltwater reached their intake system, it would have been potentially cut off safe drinking water for hundreds of thousands of Louisiana residents, forcing expensive emergency measures and threatening public health, agriculture, ecosystems across the region. This is not hyperbole. This is real. We know this to be a fact. In a rapidly changing world, Congress needs to be proactive, a proactive partner with drinking water systems to build resilience. to 21st century threats. Mr. Olson, how are the impacts of climate change, drought, winter storms, hurricane heat waves impacting the operations of water utilities and how are these impacts increasing costs for utility and rate payers?"
+  },
+  {
+   "speaker": "MR. OLSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6418.049,
+   "end": 6485.921,
+   "text": "Thank you, it's a very important issue. As you mentioned, the saltwater wedge that was going up the Mississippi was a huge problem. Downstream of New Orleans, there was contamination in some of those smaller water systems that got contaminated by saltwater. It really created significant issues. And it's not just those kinds of issues we're seeing. Because of drought, a lot of Western utilities are having problems having adequate water. We're seeing wildfires that are spreading and that, most people don't think of this, but wildfires can pose a real risk to drinking water supplies, water supplies. What we've seen in the Camp Fire, for example, and several others, is plastic pipes got melted and then contaminated water got sucked into the distribution system with benzene and other contamination in some cases, contaminating entire water systems. So we see climate change definitely an increasing threat spreading across the country and frankly globally. So unless we have meaningful changes that ensure that we're addressing those extreme weather events."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 6486.201,
+   "end": 6514.52,
+   "text": "And the retreat from the denial that climate change is real. There's still those who are in very powerful places who suggest that climate change is a hoax. This thought and vitriol is dangerous to the American people. As you noted in your testimony, cyber threats also pose risk to our nation's infrastructure. What tools and resources should Congress provide EPA and water systems to handle these threats?"
+  },
+  {
+   "speaker": "MR. OLSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6515.772,
+   "end": 6564.957,
+   "text": "Cyber attacks is what you're asking about. It's a significant challenge because, as you've actually heard from Mr. Hill and others, we definitely have issues. A lot of small systems in particular don't have the resources to address this, and it's something EPA had actually issued a guidance document that would have required states to address cybersecurity as part of the, what they're called, sanitary surveys, and that was challenged by the industry. We think we need a national solution to the cybersecurity issue. We've seen repeated cyber attacks already on water utilities, some of them having to shut down their billing systems. And as I mentioned in my testimony, examples of remote attacks on those water systems to actually affect their status. Thank you."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 6565.077,
+   "end": 6577.381,
+   "text": "Ms. Markley, you were asked a moment ago questions about your role as Inspector General. Can you in just 10 seconds tell me what is your job as Inspector General?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6579.122,
+   "end": 6586.665,
+   "text": "My job is to oversee the agency's programs and operations to make sure they're operating efficiently and effectively and to prevent and detect waste, fraud, and abuse."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 6586.965,
+   "end": 6608.885,
+   "text": "Okay, so when you identify that, do you feel that you are empowered to call out this administration if in fact You identify waste, fraud, abuse, or some practices that are not correct? I do. You feel like you have that full power? I do. Yet when my colleague asked you questions, you seemed to waffle."
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6610.326,
+   "end": 6618.373,
+   "text": "I answered the question based on our role. In the Inspector General, the IG statute, we are not a policymaking body. We don't make decisions."
+  },
+  {
+   "speaker": "REP. T. CARTER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 6618.393,
+   "end": 6649.123,
+   "text": "I don't think his question was relative to a policy, it was relative to an action. So a part of a part of us in oversight in asking you questions, particularly given the title that you enjoy, is a title to ensure that you are rooting out waste, fraud, abuse, that you are not looking through the prism of a Republican or a Democrat, not answering to any particular president or even EPA administrator, but just to the facts. My time is far exposed. I will send more to you in writing. I yield. Thank you."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6650.306,
+   "end": 6655.61,
+   "text": "The Chair now recognizes the gentlelady from North Dakota, Ms. Fedorchik, for five minutes for her questions."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6655.93,
+   "end": 6727.012,
+   "text": "Thank you, Mr. Chairman, and thank you to all the witnesses for sharing your expertise and your passion for these issues with all of us today. Super important legislation we're talking about today and the regulatory structure for safe drinking water, something that every American cares about. Every elected leader, regardless of your party, cares a lot about safe drinking water and making sure we have the correct processes in place to protect and provide that to Americans. Mr. Hill, I wanted to start with you. You testified that 91% of community water systems serve 10,000 or fewer people, yet they face the same federal mandates as the largest utilities. I represent the entire state of North Dakota, lots of communities, most of our communities are under 10,000. So we can definitely relate to this. From your perspective as a small system operator, how should Congress adjust state revolving fund implementation or regulatory timelines to better account for limited staffing and administrative capacity without compromising public health?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6728.112,
+   "end": 6783.292,
+   "text": "I think the process needs to be expedited, and that starts with the application process. We've got to get that money in the hands of those utilities, because I've got a $1 million clean water and a $1 million drinking water project, and by the time it gets to me, those contractors are walking right by me going to a $10 or $20 million project. So I see it when I go to a bid opening and there's one to two people that 10 years ago we had 10 contractors, so that lag time has cost prices to increase. One of our neighboring systems just received 845,000. They had one contractor to bid, and that project was 1.4 million. That puts a burden on the system, actually, when, because it's taken four years to go from application to you receiving those funds, and that is, we've got to expedite that process and get that those out and whatever we can do to get those funds out those small utilities we need to address those concerns."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6783.892,
+   "end": 6807.367,
+   "text": "Great, thank you for that. And you outlined specific barriers that small systems face accessing the IIJA and SRF funds, particularly BABA, Davis-Bacon and application complexity. If Congress were to prioritize just one or two targeted reforms to ensure that rural communities can fully use these funds, what would it be?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 6811.56,
+   "end": 6854.01,
+   "text": "The Davis Bacon, it takes a lot of time to go on-site. You have to categorize those employees for the job they do. There's a lot of paperwork to that. And when you drag that process out even longer, instead of a week or two-week process, it takes two or three months. That's an issue. I support BABA. 100%, especially on cyber security, but sometimes you have pumps for motors and things you can't get. The way that plant was designed 30 years ago, you need to order something and drop it right back in place. Sometimes you have to go outside of that and get something that doesn't fall under BABA, but the cyber security, I agree, is 100% should be BABA compliant."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6854.601,
+   "end": 6876.945,
+   "text": "Okay, very good. Thank you for that. Ms. Murley, the Safe Drinking Water Act requires EPA to consider cost-benefit analysis when regulating contaminants based on your office's oversight work. How effectively is EPA balancing health protections with affordability, particularly for small communities like those I represent in North Dakota?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6877.285,
+   "end": 6890.875,
+   "text": "Thank you. We've not conducted work in this area, though we are aware of at times the prohibited costs to recalibrate systems to address different contaminants, and we'd be happy to meet with your staff and talk about concerns that you have and any work that we may do in that area."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6891.276,
+   "end": 6928.703,
+   "text": "Okay, is it something that you can do more of, or why have you not pursued that work in the past? I would have to take that back. Okay, thank you. I have one more minute. Ms. Rechtin, your testimony cites EPA's estimate of $625 billion in drinking water investments needs over 20 years. Some others have testified to it being almost a trillion dollars or more. In your view, is the current WIFIA structure sufficient to close that gap or does Congress need to rethink the federal financing model?"
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 6930.344,
+   "end": 6960.516,
+   "text": "Thank you for your question. I would say that the Northern Kentucky Water District has enjoyed several drinking water SRFs over the past 20 years. We've been able to benefit from 17 of those totaling $110 million. So our historical access to those funds have been instrumental in how we've been able to invest in our system. And I would say moving forward, it's equally critical for the stability and predictability of how we can plan our projects."
+  },
+  {
+   "speaker": "REP. FEDORCHAK",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 6960.977,
+   "end": 6963.0,
+   "text": "Okay. Thank you, ma'am. I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6964.201,
+   "end": 6969.648,
+   "text": "The gentlelady yields. The chair now recognizes the gentleman from New Jersey, Mr. Menendez, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 6970.172,
+   "end": 7036.137,
+   "text": "Thank you, Chairman. Here's something I know we all agree on. No American should be poisoned by the water they drink or pay for lead contamination. There is no safe level of lead exposure. In New Jersey alone, at least 115,000 lead pipes in millions across our country still need to be replaced to prevent developmental delays, brain damage, nerve disorders, and other potentially lifelong health consequences. Our state and nation have made meaningful progress toward eliminating lead pipes, but there is still significant work left to do. That is why lead pipe replacement must remain a priority as we consider updates to the Safe Drinking Water Act. The city of Newark, which I am proud to represent alongside my colleague, Congresswoman LaMonica McIver, has set a powerful example of efficient, comprehensive lead pipe replacement. After elevated levels of lead in drinking water affected an estimated 200,000 Newark residents, the city replaced its 23,000 lead service lines in under three years, protecting the health of the children and families who call Newark home. Mr. Olson, how has Newark's lead pipe replacement program served as a model for other communities in New Jersey and around the country?"
+  },
+  {
+   "speaker": "MR. OLSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7036.777,
+   "end": 7086.738,
+   "text": "Well, thank you for that question. Newark has turned out to be a real model. We've been deeply engaged in Newark, and the city has replaced, as you mentioned, over 20,000 lead service lines in about two and a half years. Among the other things that they did, they adopted a very important ordinance that we have recommended many other cities adopt that makes it easier for them to implement this. They've gone in and they've paid for 100% of the lead service lines replacement. What we've seen in other cities, including here in Washington D.C. for a while, when the water utility doesn't pay for 100% of the lead service lines, a lot of people, especially low-income people, say they can't afford it and therefore the lead service line doesn't get replaced. So 100% payment is also key. And they had very important,"
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7088.298,
+   "end": 7122.579,
+   "text": "I appreciate that and I believe their work demonstrates that every household at every income can and should have access to affordable, safe drinking water. But we must provide communities with the resources they need to make this principle a reality. In 2024, New Jersey received $123 million for lead pipe replacement under the Infrastructure Investment and Jobs Act. Part of the law is $15 billion total investment in reducing lead in drinking water. I'm going to start with you, Mr. Olson, then we're going to go down this way, just yes or no. Would you agree that communities and utilities still need additional federal resources to continue this important work, yes or no? Absolutely yes. Absolutely yes as well."
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 7122.859,
+   "end": 7123.56,
+   "text": "Absolutely yes."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7123.94,
+   "end": 7129.306,
+   "text": "And would you agree that we must maintain a dedicated funding source for lead service line replacement?"
+  },
+  {
+   "speaker": "MR. OLSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7129.586,
+   "end": 7129.846,
+   "text": "Yes."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7130.327,
+   "end": 7130.607,
+   "text": "Yes."
+  },
+  {
+   "speaker": "MR. OLSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7130.947,
+   "end": 7131.148,
+   "text": "Yes."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7131.748,
+   "end": 7153.922,
+   "text": "Thank you, and as we consider where and how these resources are directed, we must remember that children are often exposed to lead while at school or child care. While the EPA has made important progress in protecting students, lead contamination remains a challenge in many districts and a concern for many parents. Mr. Olson, briefly, how can Congress continue to support schools and child care centers seeking to protect students and reduce lead exposure?"
+  },
+  {
+   "speaker": "MR. OLSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7154.753,
+   "end": 7166.624,
+   "text": "We would strongly support some tweaks in the current program to address schools and child care centers for lead to install filters that will address the problem."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7167.004,
+   "end": 7197.39,
+   "text": "I appreciate that. And to fully protect the health of children and families and effectively direct federal resources, we also need to know how many lead pipes need replacement and achieve an accurate national lead pipe inventory. Last year, the Trump administration's EPA revised its estimate of the number of lead pipes nationwide, lowering it from 9 million to 4 million, a reduction with significant implications for the appropriation and allocation of funds to address lead in drinking water. Mr. Olson, do you have concerns that the Trump administration underestimated the number of lead service lines in our country, yes or no?"
+  },
+  {
+   "speaker": "MR. OLSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7197.87,
+   "end": 7200.072,
+   "text": "Yes, we've published an analysis that"
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7200.612,
+   "end": 7205.506,
+   "text": "And just briefly, what are the potential public health consequences of undercounting that figure?"
+  },
+  {
+   "speaker": "MR. OLSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7206.405,
+   "end": 7214.072,
+   "text": "Well, we're concerned that less funding will be made available to locations that really need it as a result of the reduced estimate. Thank you so much."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7214.092,
+   "end": 7248.407,
+   "text": "And just quickly, Acting Inspector General Murley, responding to questions for the record from the last hearing he appeared at before Trump illegally fired him, your predecessor said that long-standing budget and staffing shortfalls, quote, significantly constrained our independence and equated to less oversight of EPA. Yes or no, do you share your predecessor's view that staff losses such as those OIG experienced last year erode your office's independence and its ability to conduct oversight of the EPA? That's just a yes or no question."
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 7250.449,
+   "end": 7252.592,
+   "text": "No, but we're excited to be hiring."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7253.787,
+   "end": 7262.493,
+   "text": "But if you need to hire, then you need to increase your capacity, which means that you currently have an issue and you're not able to do the full job the way it was anticipated and envisioned."
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 7262.953,
+   "end": 7264.274,
+   "text": "We can always do more oversight."
+  },
+  {
+   "speaker": "REP. MENENDEZ",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7265.354,
+   "end": 7267.636,
+   "text": "I would agree with that. Well, thank you all so much for being here. I yield back."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 7268.712,
+   "end": 7273.413,
+   "text": "The Chair now recognizes the gentleman from Georgia, Mr. Carter, for five minutes for his question."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 7273.734,
+   "end": 7387.799,
+   "text": "Thank you, Mr. Chairman, and thank all of you for being here. This is a fascinating hearing to me. I'm a former mayor. I was a mayor in another life, and I tell people all the time when I was in pharmacy school, I never imagined I'd know as much about water and sewer as I know after having been a mayor, but you have to know. And I will tell you, most people, they go to the restroom and they turn on the water and it flows, and they flush it and it goes away, and that's all they know. When you're mayor and you're on city council, you got to know where it's coming from and where it's going and how it's being treated. So, I appreciate what you do, all of you. We all know that a big concern is cybersecurity. We all know that a big concern is making sure that we don't have anything go wrong with our water systems and it will be used as a tool in future conflicts. We all know that. In 2002, Congress mandated that community water systems conduct vulnerability assessments and prepare response plans for their facilities to guard against terrorist attacks or other intentional acts. Congress authorized technical assistance and grants to assist community water systems in 2018. These actions are essential. They're essential for national security. We all understand that. Ms. Retchen has said in her testimony from April 2024 through March of 2025, roughly 14% of water utilities reported experiencing at least one cybersecurity incident. That's an increase, an increase of about 11.5% during the same period the year before. So we know that this is gonna be a concern. Mr. Hill, I wanna ask you, utilities are increasingly asked to strengthen cybersecurity while also managing aging infrastructure. workforce shortages and rising compliance costs. How are small systems prioritizing cyber investments relative to physical infrastructure needs and what are some of the trade-offs if there are? Was to address cyber security."
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7389.359,
+   "end": 7399.343,
+   "text": "We implemented the SCADA system and that was probably the best thing we did at the time since some things that have evolved since then, but that was top priority for us."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 7400.785,
+   "end": 7404.987,
+   "text": "Did you, how are you dealing with aging infrastructure as a result of that?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7405.468,
+   "end": 7424.478,
+   "text": "So, aging infrastructure is a huge issue. We're chasing SRF loans, trying to get as much money as we can to replace that infrastructure, but the SCADA and the cybersecurity does protect that infrastructure, but we are pursuing and trying to get all the money possible for our rural community."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 7424.95,
+   "end": 7432.954,
+   "text": "Ms. Ratchen, tell me more about the security risks that you're seeing with water utilities and how Congress can help utilities improve cyber resilience."
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 7433.354,
+   "end": 7460.592,
+   "text": "Thank you for your question. So I would agree with you that cyber threats are real. They're growing. As water systems increasingly rely on internet-connected operational technologies, it brings us efficiencies but also new vulnerabilities. And I would say Congress can just continue to support programs that improve information sharing, provide funding for cybersecurity upgrades, and help utilities adopt best practices that are scalable and also tailored to the size of their system."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 7460.972,
+   "end": 7487.555,
+   "text": "Okay, thank you. I want to just touch briefly on EPA's involvement in water cybersecurity because they do have an involvement here. They also have an extremely important job to ensure that our drinking water is safe. Ms. Murley, from an oversight perspective, where do you see gaps in EPA's current approach to drinking water cybersecurity and what limitations affect the agency's abilities to identify or mitigate cyber risk across water systems?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 7490.546,
+   "end": 7554.894,
+   "text": "Thank you for the question. I think the EPA is the sector specific agency charged with ensuring that water sector is prepared for any hazard including cyber risk. But the agency does not set mandatory federal cybersecurity requirements. It does provide technical assistance, guidance, outreach, and education to water systems. And I turn you to our 2024 management implication report on cyber concerns where we identified vulnerabilities across systems serving millions of Americans. We're encouraged by the steps the agency has taken to elevate this issue, including the creation of a new office and the announcement of grants. From an oversight perspective, we just announced a project to look at the IAJ funds for drinking water SRF projects designed to strengthen the water sector systems against physical and cyber threats and hazards. One difficulty we encountered during this work, during this project is that you cannot identify unless the state has included the relevant information in its intended use plan. So I would say that is an area for improvement."
+  },
+  {
+   "speaker": "REP. B. CARTER",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 7555.777,
+   "end": 7566.705,
+   "text": "Okay, just out of curiosity real quick, have any of you experienced any cyber security threats and any of your systems or heard of any? Ms. Ratchen?"
+  },
+  {
+   "speaker": "MS. RECHTIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 7567.165,
+   "end": 7576.732,
+   "text": "I would say we experience threats daily, but I can't speak to any other systems, so yes we have a very strong cyber defense."
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7577.653,
+   "end": 7597.496,
+   "text": "Okay, anyone else? I know We're involved with CESA and then you have Water ISEC and that's a community that they share a lot of that information back and forth and that is a tool that a lot of water systems are using now across America to share that information and get ahead and make everyone knowledgeable what's going on."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 7597.897,
+   "end": 7604.083,
+   "text": "Okay, I'm out of time and I yield back. Thank y'all. The gentleman's time has expired. The Chair recognizes the gentleman from Ohio, Mr. Landsman."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7604.991,
+   "end": 7691.627,
+   "text": "Thank you, Mr. Chair. Thank you all for being here and the work that you all do in general, but in particular around keeping water safe. I want to talk first about the EPA's Office of Research and Development. I'm from Cincinnati. We have a big you know, EPA office, we have a big office of research and development and this is key for safe drinking water in the sense that people, municipalities from all over the country send information our way, our folks test it, determine, you know, what's in the water, how to get there, what are the interventions, so on and so forth and it makes a huge difference in helping municipalities, folks all over the country clean up their water if there is an issue. And so there has been some issues with the Office of Research and Development, some attacks on those jobs, maybe moving them into the Secretary's office so that they would be more political. All kinds of things are spinning around and I just would like to know first Mr. Olson so that you know those who aren't familiar with the Office of Research and Development, can you talk a little bit about their role in keeping water safe?"
+  },
+  {
+   "speaker": "MR. OLSON",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7692.351,
+   "end": 7731.292,
+   "text": "Well, Office of Research and Development has been critical to studying some of the health effects of some of these contaminants, including PFAS. The Cincinnati lab has been crucial to studying, for example, how lead corrodes pipes and how to address that problem. They've also developed a lot of the test methods that are used for PFAS for other contaminants. So they've been absolutely central to protecting our health and unfortunately, by eliminating the Office of Research and Development and shifting resources and putting some of those people out of work, we're very concerned about the impacts of some of the changes at ORT."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7731.812,
+   "end": 7764.959,
+   "text": "Yeah, I mean they're incredible professionals and you know, if we reduce the number or get rid of ORD, these municipalities aren't going to have this entity that helps them clean up water. So, Ms. Murley, do you wanna talk a little bit about the EPA's plan here or anything that you might be looking into to ensure the independent, the ongoing work of ORD and its independence?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 7766.495,
+   "end": 7833.543,
+   "text": "Thank you for the question. We as an office are always concerned about scientific integrity and have raised this issue for years. It's been in our past management challenges. We are currently staying updated on changes with the agency, not just within scientific integrity, but all changes with the agency. But we've not done work related to this specific change. And we have no concerns to share currently, but we, the OIG, we have a critical role in protecting the agency's adherence to scientific integrity. And as an independent office, We receive complaints of mismanagement, misconduct, and abuse, and censorship, including those related to scientific misconduct or research misconduct. I could point you to past work. We have reports of investigation regarding allegations of scientific interference in work. Last summer, we issued a report highlighting issues stemming from inadequate oversight in ORD. I can provide that. And this year, one of our top management challenges is for the agency, that we've identified for the agency as maintaining mission efficiency and effectiveness during organizational change and included in that would be changes to the scientific integrity process."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7834.524,
+   "end": 7858.319,
+   "text": "It sounds like you're, I'm sorry, maybe I misunderstood what you just said, but it sounds like you are less interested in protecting ORD and the research they do to protect clean water and suggesting that there's mismanagement and issues and thus sort of justifying or creating a context for firing people."
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 7858.842,
+   "end": 7870.572,
+   "text": "So the reports of investigation were actually protecting scientific integrity at the agency. That's where those complaints came from. So those reports involved potential interference."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7870.833,
+   "end": 7872.274,
+   "text": "Do you believe ORD is important?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 7872.934,
+   "end": 7873.155,
+   "text": "Yes."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7873.675,
+   "end": 7875.777,
+   "text": "Do you believe those jobs should be protected?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 7879.667,
+   "end": 7888.21,
+   "text": "I mean, we meet regularly with the agency scientific integrity program staff and we receive information from them on a monthly basis."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7888.23,
+   "end": 7889.631,
+   "text": "Do you believe those jobs are important?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 7891.472,
+   "end": 7893.573,
+   "text": "I believe in scientific integrity at the agency."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7893.853,
+   "end": 7898.375,
+   "text": "So do you believe that these jobs in ORD should remain independent?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 7899.975,
+   "end": 7904.397,
+   "text": "The staffing decisions at the agency is not a question for the Office of Inspector General."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7904.957,
+   "end": 7906.738,
+   "text": "Yeah, but the idea of independence is."
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 7907.877,
+   "end": 7909.298,
+   "text": "we take independence very seriously."
+  },
+  {
+   "speaker": "REP. LANDSMAN",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7909.318,
+   "end": 7911.259,
+   "text": "Good, thank you. I yield that one."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 7911.279,
+   "end": 7981.648,
+   "text": "The time has expired. The Chair now recognizes myself for questioning. This is such an important issue coming from a district in West Texas where water is both scarce and also hampered by over-regulated nature of bureaucracy at times and that's really what I want to talk about. Because access to safe drinking water is obviously non-negotiable and every community deserves that, but the way we regulate it, the way we fund it, the way we transmit it to our communities is critical as well. And I'd argue that most water systems in our country are small and they don't have the compliance departments or the in-house counsel that some of the big But when Washington adds new mandates, whether it's monitoring requirements, reporting layers, labor rules, or procurement standards, these requirements land on rural communities in an outsized and negative way. And that's my community that we're talking about here. And we've got to understand what this means for ratepayers, because in those small communities, it also impacts the price that people are paying for water. Mr. Hill, what do you think is the most important element of operating a safe public drinking water supply?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7983.409,
+   "end": 7987.751,
+   "text": "The water operator. That is 100%, the most important part."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 7987.831,
+   "end": 7997.176,
+   "text": "Can you kind of walk us through, I think you have 26 employees that are managing both water and wastewater. How do you prioritize when new requirements come online?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7999.248,
+   "end": 8017.675,
+   "text": "We look at the new requirements, and of course I chair the regulatory committee for national, so I get a little bit of insight there on, but it's hard to prepare. We do all we can preparing for these to meet the requirements for regulatory, but it's tough for a small system. The finances are not there for these new rules."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 8018.595,
+   "end": 8033.682,
+   "text": "So it sounds good, some of the ideas that are, that come out of Washington on paper, you know, it's like, oh great, we can support that, and that's gonna keep it, safer and cleaner, but is that really the case sometimes? What do we misunderstand up here?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8034.503,
+   "end": 8061.467,
+   "text": "You know, right now we're looking at perchlorate. UCMR1 was 2000-2005, and we tested for perchlorate. We had no D-tex, and will be coming this week for our They're looking at applying that rule, and that's not EPA, that's a court decision. But we've already done this round of testing 20 years ago, and here we are again, going down the same path. It is a burden put back on our water system, again, to do something we've already addressed once in the past."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 8062.928,
+   "end": 8074.115,
+   "text": "Ms. Murley, thank you for being here. Are small and rural water systems facing unique challenges in accessing federal infrastructure funds, and if so, can you kinda go into detail about that?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 8076.803,
+   "end": 8105.13,
+   "text": "Yes, I would point you to a series of works that we have done on state capacity to handle the influx of IAJA, both drinking water and clean water. We've looked at the state of New Mexico, we looked at South Carolina, and we looked at the U.S. Virgin Islands. I would say that each state has different demographics and different challenges, either human capacity, technical capacity, or organizational challenges to receive those funds. And we've done work and made recommendations to the agency for improving those areas."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 8105.871,
+   "end": 8125.294,
+   "text": "I have 10, 15, maybe even 20 communities that are searching for those funds right now. They're looking, you know, to see how they can help because of the issues we just described and Mr. Hill talked about. Where should I point them? Is it that report that you mentioned? Are there other areas that we can highlight to them?"
+  },
+  {
+   "speaker": "MS. MURLEY",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 8126.222,
+   "end": 8136.332,
+   "text": "I would point them to the agency. I think one of my colleagues testified today about an application for technical assistance, and I wouldn't give it up to the best area to go."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 8138.074,
+   "end": 8165.396,
+   "text": "Thank you for that. The scarcity issue in West Texas, a drought-prone area that does not receive a lot of rain, is a real issue. We rely heavily on groundwater and You know, the population growth is also tied to that scarcity issue as well. But Mr. Hill, in drought-prone areas like the one that I serve, what does the long-term water reliability planning look like for a small system?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8166.136,
+   "end": 8205.159,
+   "text": "So we had to have a water conservation plan with the Office of Water Resources in Alabama and a primacy agency. So we ran into droughts in the 90s. We laid a 10-inch HTP line on top of the ground. We put a pump station in to a larger source, and we got ahead of that problem, and we ended up putting a pump station on a reservoir which is larger than our primary reservoir. We ran six miles of 24-inch ductile iron pipe, and Russellville As of today, I'm here to proudly say we should not be in another drought condition because our board had the insight and understanding of how important that water was for industry and communities to thrive."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 8205.239,
+   "end": 8214.344,
+   "text": "Is it easy for you in those long-term planning sessions to also comply with federal regulations? Are more regulations better for you?"
+  },
+  {
+   "speaker": "MR. HILL",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8214.484,
+   "end": 8219.667,
+   "text": "It is very tough to comply with the regulations because when you get one behind you, there's another one coming."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 8220.69,
+   "end": 8250.023,
+   "text": "Thank you. My time has expired. I'd like to thank our witnesses for being here today. Members may have additional questions in writing for you, and I'll remind members that they have 10 days to submit those additional questions to the record, and I ask that the witnesses do your best to submit responses within 10 business days of receipt of those questions. I'd like to ask unanimous consent to insert in the record the documents included on the staff hearing documents list. Without objection, so ordered. And without objection, the subcommittee is adjourned."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+wheels/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environments
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+._*
+.localized
+
+# Editors
+.idea/
+.vscode/
+
+# Chunk / index artifacts — regenerate with chunk_captions.py (100M+)
+chunks.jsonl
+chunks.csv
+chunks*.jsonl
+chunks*.csv
+*.faiss
+ragatouille/
+.ragatouille/
+indexes/
+
+# Media and captions pulled from the ISVP streams
+*.mp3
+*.mp4
+*.m4a
+*.m3u8
+*.ts
+*.wav
+*.aac
+*.webm
+*.mkv
+*.mov
+*.vtt
+*.srt
+
+# Logs
+*.log
+scrape.log
+
+# Credentials
+*api*key*.txt
+*.pem
+service-account*.json
+
+# Note: hearings/ is intentionally tracked (meetings.json/csv, index.csv,
+# and the caption JSON the chunker reads).

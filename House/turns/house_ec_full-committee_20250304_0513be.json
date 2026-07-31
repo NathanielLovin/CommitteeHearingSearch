@@ -1,0 +1,867 @@
+{
+ "key": "house_ec_full-committee_20250304_0513be",
+ "title": "Full Committee: Markup",
+ "chamber": "house",
+ "committee": "energycommerce/full-committee",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 19,
+ "n_turns": 78,
+ "n_speakers": 13,
+ "unknown_word_share": 0.191,
+ "roster": {
+  "people": [
+   {
+    "name": "Brett Guthrie",
+    "label": "CHAIRMAN GUTHRIE",
+    "role": "chair",
+    "title": "Chairman, House Committee on Energy and Commerce",
+    "affiliation": "R-KY",
+    "evidence": "Thank you, Chairman Guthrie. I am so proud to support and lead HR 1709"
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "ranking_member",
+    "title": "Ranking Member, House Committee on Energy and Commerce",
+    "affiliation": "D-NJ",
+    "evidence": "I now recognize the gentleman from New Jersey, Representative Pallone, for five minutes for an opening statement."
+   },
+   {
+    "name": "Committee Clerk",
+    "label": "CLERK",
+    "role": "staff",
+    "title": "Clerk",
+    "affiliation": "House Energy and Commerce Committee",
+    "evidence": "H.R. 1618, a bill to require the Federal Communications Commission to review certain rules of the Commission"
+   },
+   {
+    "name": "Bob Latta",
+    "label": "REP. LATTA",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "R-OH",
+    "evidence": "Like many of my colleagues serving on this committee, Rep. Latta and I see eye-to-eye on this issue. And that is why we reintroduced the Precision Agricultural Satellite Connectivity Act."
+   },
+   {
+    "name": "Robin Kelly",
+    "label": "REP. KELLY",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "D-IL",
+    "evidence": "Amendment in the nature of a substitute to H.R. 1618, offered by Ms. Kelly."
+   },
+   {
+    "name": "Jay Obernolte",
+    "label": "REP. OBERNOLTE",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "R-CA",
+    "evidence": "I want to commend my colleague, Mr. Obernolte, for his leadership on this critical issue"
+   },
+   {
+    "name": "Thomas Kean Jr.",
+    "label": "REP. KEAN",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "R-NJ",
+    "evidence": "I am proud to have reintroduced the bipartisan Promoting United States Wireless Leadership Act with my colleague, Congressman Tom King [Kean]"
+   },
+   {
+    "name": "Debbie Dingell",
+    "label": "REP. DINGELL",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "D-MI",
+    "evidence": "the Promoting United States Wireless Leadership Act, with my colleagues, Mrs. Dingell, Mr. Wahlberg, and Ms. Clark"
+   },
+   {
+    "name": "Gabe Evans",
+    "label": "REP. EVANS",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "R-CO",
+    "evidence": "This is why I'm pleased to co-lead HR 1679 with Rep. Evans, the Global Investment in America Jobs Act"
+   },
+   {
+    "name": "Mariannette Miller-Meeks",
+    "label": "REP. MILLER-MEEKS",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "R-IA",
+    "evidence": "I would just like to echo my colleague, Representative Miller-Meeks comments that I'm proud to lead this legislation with her"
+   },
+   {
+    "name": "Kim Schrier",
+    "label": "REP. SCHRIER",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "D-WA",
+    "evidence": "This bipartisan legislation I co-led with Representative Shrier directs the Secretary of Commerce"
+   },
+   {
+    "name": "Troy Balderson",
+    "label": "REP. BALDERSON",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "R-OH",
+    "evidence": "And I want to thank Representative Balderson. Since the last Congress, he and I have led the Awning Safety Act."
+   },
+   {
+    "name": "Kathy Castor",
+    "label": "REP. CASTOR",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "D-FL",
+    "evidence": "I would like to thank my co-sponsor, Ms. Castor, and also Ranking Member Pallone"
+   }
+  ],
+  "presiding": "CHAIRMAN GUTHRIE",
+  "notes": "Several speakers were recognized only by state and could not be attached to a surname, so they are omitted: a gentleman from Georgia who sponsored H.R. 1455 (ITS Codification Act); a congresswoman who spoke in support of Mr. Obernolte's H.R. 1766; a gentleman from Idaho who sponsored H.R. 1737 (he thanks Del. Stacey Plaskett, who does not speak); a gentlelady from Florida who led H.R. 1709 (distinct from Rep. Castor); a second gentleman from Ohio who co-led H.R. 1709; and a gentleman from Florida who spoke on H.R. 1770. Former Rep. Dennis Ross was noted in the audience with Southeastern University students but did not speak."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "CHAIRMAN GUTHRIE",
+    "confidence": "high",
+    "evidence": "Presides throughout: 39 short turns, 'The chair calls up H.R. ...', 'The ayes have it and the bill is agreed to', 'our first legislative markup for the 119th Congress'"
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "Second speaker after chair's opening, single five-minute opening statement supporting all 12 bills and highlighting the Awning Safety Act \u2014 later referenced by the awning bill sponsor as 'Ranking Member Pallone for speaking out at the very beginning of this hearing on the bill'"
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "CLERK",
+    "confidence": "high",
+    "evidence": "Many very short turns reading bill titles and amendment designations: 'H.R. 1618, a bill to require the Federal Communications Commission...', 'Amendment in the nature of a substitute to H.R. 1618, offered by Ms. Kelly.'"
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. LATTA",
+    "confidence": "medium",
+    "evidence": "Speaks as author/leader of the Precision Agriculture Satellite Connectivity Act (H.R. 1618), recounting its 118th Congress history; roster identifies Latta as co-lead of that bill"
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. KELLY",
+    "confidence": "high",
+    "evidence": "Offers the amendment at the desk to H.R. 1618 (clerk reads 'amendment in the nature of a substitute ... offered by Ms. Kelly'; chair recognized 'my good friend from Illinois'), and later speaks on global competitiveness/supply chains, the bill she co-leads with Rep. Evans"
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Sponsor of H.R. 1455, the ITS Codification Act, on spectrum reallocation testing; no roster member is tied to this bill"
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. OBERNOLTE",
+    "confidence": "high",
+    "evidence": "Speaks in support of 'my bill, H.R. 1766, the NTIA Policy and Cybersecurity Coordination Act'; the next speaker commends 'my colleague, Mr. Obernolte, for his leadership on this critical issue'"
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Commends Mr. Obernolte and supports the NTIA bill, so is a different member; nothing in the excerpts matches a specific roster name"
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. KEAN",
+    "confidence": "high",
+    "evidence": "'I am pleased to lead the introduction of H.R. 1765, the Promoting United States Wireless Leadership Act, with my colleagues, Mrs. Dingell, Mr. Wahlberg, and Ms. Clark' \u2014 matches Kean as lead sponsor"
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "REP. DINGELL",
+    "confidence": "high",
+    "evidence": "'I am proud to have reintroduced the bipartisan Promoting United States Wireless Leadership Act with my colleague, Congressman Tom King [Kean]' \u2014 the co-lead named in the roster is Dingell"
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Sponsor of H.R. 1737 undersea cable bill thanking Delegate Stacey Plaskett; no roster member matches"
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "'Thank you, Chairman Guthrie. I am so proud to support and lead HR 1709, the Understanding Cybersecurity Mobile Networks Act' \u2014 speaker is addressing the chair, not on the roster"
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Co-lead of the H.R. 1709 cybersecurity bill ('as my colleague mentioned'); not identifiable from roster"
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "REP. EVANS",
+    "confidence": "high",
+    "evidence": "'My bill, the Global Investment in American Jobs Act of 2025 ... my own home state of Colorado', thanking 'the gentlelady from Illinois, Ms. Kelly' \u2014 matches Evans (R-CO)"
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Sponsor of the CPSC artificial-intelligence pilot program bill (H.R. 1770); no roster member is linked to it"
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "REP. MILLER-MEEKS",
+    "confidence": "high",
+    "evidence": "'H.R. 1721, the Critical Infrastructure Manufacturing Feasibility Act ... I co-led with Representative Shrier'; the following speaker echoes 'Representative Miller-Meeks comments'"
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. SCHRIER",
+    "confidence": "high",
+    "evidence": "'I would just like to echo my colleague, Representative Miller-Meeks comments that I'm proud to lead this legislation with her' \u2014 the co-lead is Schrier"
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "REP. BALDERSON",
+    "confidence": "high",
+    "evidence": "Sponsor of the Awning Safety Act thanking 'my co-sponsor, Ms. Castor, and also Ranking Member Pallone'; roster ties Balderson to that bill"
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "REP. CASTOR",
+    "confidence": "high",
+    "evidence": "'I want to thank Representative Balderson. Since the last Congress, he and I have led the Awning Safety Act', and welcomes former Rep. Dennis Ross and Southeastern University students (Florida)"
+   }
+  ],
+  "notes": "SPEAKER_04, SPEAKER_06, SPEAKER_08 and SPEAKER_18 excerpts each contain a brief chair interjection ('The gentleman is recognized') captured inside the member's turn \u2014 minor diarization bleed from SPEAKER_10 (Guthrie), not separate speakers. SPEAKER_00, SPEAKER_04, SPEAKER_06, SPEAKER_09, SPEAKER_11 and SPEAKER_17 are members who sponsor or support specific bills but are never named in the available excerpts and correspond to no roster entry, so they are left UNKNOWN."
+ },
+ "turns": [
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 513.896,
+   "end": 667.816,
+   "text": "Thank you for being here for our first legislative markup for the 119th Congress. This committee has a rich bipartisan history which will continue in that spirit. with the bills we've worked together on today. And each of these bipartisan pieces of legislation, each of these pieces of legislation was passed by the House last Congress. And I'm proud that we'll be moving these forward. And I think specifically, unless you're a freshman member, you either voted for these in committee, as they are, with maybe technical changes, or on the floor, except for the freshmen. We must make sure that government stands ready to partner with innovators to continue promoting technological advancement. One bill proposed today will help improve wireless service for farmers utilizing precision agriculture. Another will work to improve American cybersecurity and protect our networks from bad actors. Together, these bills can help to prepare our infrastructure to withstand cyber threats, while also ensuring our wireless infrastructure is calibrated to the needs of the 21st century. I thank the sponsors for their leadership and continue work getting the bills across the finish line. We'll also be continuing our work to show up America's supply chains and secure our critical infrastructure. Our adversaries are constantly launching threats to our supply chains, especially in critical industries, emphasizing the need for greater resiliency. Legislation like the Global Investment in American Jobs Act will help attract more investment in the United States, supporting our American workers. Bolstering American manufacturing and reducing our reliance on China should be priorities for us all, and I look forward to advancing legislation to do that. Next, we will consider legislation to protect Americans from potentially dangerous products and technologies. The Awning Safety Act of 2025 will instruct the CPSC to create a safety standard for fixed, freestanding awnings in memory of Dr. Michael Natt, who tragically lost his life in an awning accident. I again want to thank all the sponsors and advocates who helped us make this legislation the best it can be. I always say the work we do here in the House affects people in their homes, and I think that is on display with the legislation we are considering today. We have a lot more work to do this Congress, but I'm proud that we are able to start with this bipartisan legislation that unites this committee in securing American leadership and eliminating unnecessary risks to people's safety. I thank you all for the work, and I thank everybody for working together, and I look forward to advancing these bills to the full House. And I will yield back my time, and I now recognize the gentleman from New Jersey, Representative Pallone, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 668.942,
+   "end": 728.583,
+   "text": "Thank you, Mr. Chairman. Today the Committee, as you said, is marking up 12 bills that passed out this Committee in the full House last Congress with strong bipartisan support. And I support all these bills and hope that we can get them to the House floor soon. But I wanted to particularly discuss one bill, the Awning Safety Act, which would require the Consumer Product Safety Commission to create a mandatory safety standard for fixed and freestanding retractable awnings. Today, there is no standard, voluntary or mandatory, for these awnings, and injuries continue to mount. Two years ago, Dr. Michael Knatt, the father of five, including a former Energy and Commerce Committee staff member, tragically died as a result of an incident involving a retractable awning. And we have to ensure that other American families do not suffer the same fate because of the problems with retractable awnings. So I just wanted to mention that. Thank you again, Mr. Chairman. I yield back the balance of my time."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 734.166,
+   "end": 758.245,
+   "text": "The gentleman yields back. The chair reminds members that pursuant to the committee rules, all members opening statements were made part of the record. Are there further opening statements? Are there further opening statements? Seeing none, I now recognize, I'm sorry, the Chair calls up H.R. 1618 and asks the Clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 758.265,
+   "end": 768.618,
+   "text": "H.R. 1618, a bill to require the Federal Communications Commission to review certain rules of the Commission and develop recommendations for rule changes to promote precision agriculture."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 768.638,
+   "end": 782.123,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any time so ordered. Does anyone seek to be recognized on the bill? Mr. Chairman? Yes. The gentleman is recognized."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 783.183,
+   "end": 921.384,
+   "text": "Thank you, Mr. Chairman. The Precision Agriculture Satellite Connectivity Act is a very important piece of legislation that we worked on in the last Congress. This legislation went through regular order during the 118th Congress and passed the House on April the 26th of 2023 by a vote of 409 to 11. This legislation required the FCC to look at its current satellite rules to determine if rule changes should be made to promote precision agriculture. Despite the billions of dollars that have been made available for broadband deployment over the last few years, it is clear from traveling my district in the state of Ohio that too many Americans, especially agricultural producers, still lack access to the internet. Farmers in rural Ohio and across the country know that reliable broadband connections are essential to their operations. After all, it helps deploy technologies that increases their productivity, produces higher yields, and minimizes operating costs. Gathering, processing, and sharing data in real time will help farmers and ranchers make better decisions. While many farms and ranches have made progress getting access to terrestrial fixed and wireless networks over time, we have heard at our hearings in the Communications and Technology Subcommittee that satellite technology can also play a role. In some cases, satellite technology will connect directly to equipment or sensors in the field. In other cases, satellite technology can provide backhaul to wireless towers nearby. It's not just advanced satellite broadband capabilities that provide improved precision agriculture. Earth imaging satellites also provide important information that can help farmers and ranchers identify visual trends that may require immediate attention. And I'm committed to ensuring our farmers and ranchers have the tools needed at their disposal to help increase productivity while minimizing costs. This legislation is a great step forward in that mission. And I support the technical corrections made by the AINs and support the underlying bill and urge my colleagues to support it. And I'd be happy to yield to the Chairman."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 924.21,
+   "end": 956.552,
+   "text": "Thank you, as I said, we're going to straight full committee with these bills. These are bills that have passed the last Congress pretty much in the form that they were here. So we're gonna, I'm gonna recognize my good friend from Illinois and there's gonna be an amendment to watch the amendment and names is the bill last. Congress established a task force that sunsets. So it sunsets before this bill because it was designed for last Congress. So we're just correcting that. We're correcting that. So I will yield back to my friend from Ohio who yields back and the chair recognizes the gentlelady from Illinois."
+  },
+  {
+   "speaker": "REP. KELLY",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 957.813,
+   "end": 963.658,
+   "text": "Thank you, Mr. Chairman. I have an amendment at the desk titled Ames underscore zero one underscore XML."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 964.098,
+   "end": 965.279,
+   "text": "The clerk will report the amendment."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 966.674,
+   "end": 971.095,
+   "text": "Amendment in the nature of a substitute to H.R. 1618, offered by Ms. Kelly."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 971.115,
+   "end": 976.376,
+   "text": "Without objection, the reading of the amendment is dispensed with and the gentlelady from Illinois is recognized for five minutes in support of the amendment."
+  },
+  {
+   "speaker": "REP. KELLY",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 976.577,
+   "end": 1066.342,
+   "text": "Thank you, Mr. Chairman. My amendment seeks to simply make some technical clarifications to the underlying legislation to ensure it accurately reflects the current status of the FCC's advisory committees. As many of my colleagues have heard me discuss in this very hearing room, I care deeply for and work hard to ensure the farmers and producers in my district have the resources they need to continue to nourish our families, fuel our cars, and raise our livestock. To that end, I'm committed to working with my colleagues on both sides of the aisle to ensure that we in Congress are considering innovative solutions that take advantage of next generation satellite-based technologies. Like many of my colleagues serving on this committee, Rep. Latta and I see eye-to-eye on this issue. And that is why we reintroduced the Precision Agricultural Satellite Connectivity Act. This Congress, this bill would require the FCC to review the agency's rules for fixed satellite service, mobile satellite service, and earth exploration satellite service to determine if there are rule changes that the FCC could implement under existing authority to promote precision agriculture to develop recommendations on implementing any changes and report its findings to Congress. You're not the chairman anymore, but Rep. Latta for his partnership and look forward to passing the Precision Agriculture Satellite Connectivity Act out of this committee and seeing it considered on the House floor. For all these reasons, I urge all of my colleagues on both sides of the aisle to support this amendment and the underlying legislation. Thank you, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1066.742,
+   "end": 1108.278,
+   "text": "The gentlelady yields back. Is there any discussion on the amendment? Seeing none, if there's no further discussion, the vote occurs on the amendment. All those in favor, self signify by saying aye. Aye. All those nay. The ayes have it and the amendment is agreed to. Is there any second recognition? Seeing none, the question now occurs on adopting H.R. 1618 as amended. All those in favor say aye. Aye. All those opposed, no. The ayes have it and the bill is agreed to. The chair calls up H.R. 1455 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1108.438,
+   "end": 1108.898,
+   "text": "H.R."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1108.918,
+   "end": 1118.829,
+   "text": "1455, a bill to codify the institute for- Without objection, the first reading of the bill is dispensed with and the bill will be helpful for amendment at any point so ordered. Does anyone seek to be recognized on the bill?"
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_04",
+   "confidence": "low",
+   "start": 1119.409,
+   "end": 1119.75,
+   "text": "Mr. Chair."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1120.77,
+   "end": 1122.771,
+   "text": "What purpose does the gentleman from Georgia seek recognition?"
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_04",
+   "confidence": "low",
+   "start": 1123.072,
+   "end": 1220.505,
+   "text": "I move to strike the last word. The gentleman is recognized. Mr. Chairman, I rise today in support of my bill, HR 1455, the ITS Codification Act. As demand for wireless technology continues to grow, we must continue to focus on identifying potential opportunities to make more spectrum available for commercial use, including reallocating and sharing spectrum from federal users. In order to protect federal missions, these reallocation decisions rely on complex technical testing and analysis that experts at the Federal Communications Commission and National Telecommunications and Information Administration evaluate. As policymakers consider reallocating federal spectrum for commercial use, the FCC and NTIA must have the information they need to make these decisions. The Institute for Telecommunications Sciences, or ITS, is essential in conducting the radio frequency tests that provide this technical information. The work ITS performs has led to innovative advances in the way we manage our airways. These airways power faster mobile connectivity for Americans, and making more spectrum available in the future is critical to feeding China and others in wireless and technological innovation. The ITS Codification Act will strengthen statutory authority for ITS and ensure that the work they do to advance United States wireless leadership remains a critical ingredient to our success. I thank Representative Peterson and I ask for all of my colleagues to support this bill. Thank you, Mr. Chairman, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1223.506,
+   "end": 1246.382,
+   "text": "Chairman yields back. Is there anyone seeking recognition on the bill? Seeing none. The question now occurs on adopting H.R. 1455. All those in favor, shall say aye. Aye. All those opposed, no. The ayes have it and the bill is agreed to. The chair calls up H.R. 1766 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1248.183,
+   "end": 1254.367,
+   "text": "H.R. 1766, a bill to amend the National Telecommunications and Information Administration Organization Act."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1254.407,
+   "end": 1268.692,
+   "text": "That objects in the first reading the bill is suspense with and the bill will be open or amendment at any point so ordered. Does anyone seek recognition on the bill? For what purposes, gentlemen from California seek recognition? I move to strike the last word. Gentlemen, you are recognized for five minutes."
+  },
+  {
+   "speaker": "REP. OBERNOLTE",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1269.415,
+   "end": 1377.385,
+   "text": "Mr. Chairman, thank you for the opportunity to speak today in support of my bill, H.R. 1766, the NTIA Policy and Cybersecurity Coordination Act. As we continue to witness rapid advancements in telecommunications and digital infrastructure, it's imperative that we strengthen our nation's cybersecurity posture to protect against emerging threats both domestic and foreign. This bill addresses a critical gap by formalizing the National Telecommunications and Information Administration's role in cybersecurity policy development. Specifically, it establishes an Office for Policy Development and Cybersecurity within NTIA to coordinate efforts that will safeguard our communication networks. The Office of Policy Development and Cybersecurity will work with stakeholders to develop and implement cybersecurity and privacy policies for the Internet and communications networks. It will promote collaboration between industry and security researchers to address vulnerabilities before they can be exploited. It will prevent and mitigate future software vulnerabilities that could compromise our telecommunications infrastructure. And it will provide technical assistance to small and rural communications service providers to ensure that they have the tools to defend against cybersecurity threats. This legislation builds on the good work already done in this committee. Last year, it was led by Representative John Curtis, now Senator John Curtis, and it passed both this committee and the House with broad bipartisan support. I am a firm believer in strengthening America's cybersecurity, and I urge my colleagues to join me in supporting this bill by enhancing NTIA's cybersecurity leadership, fostering public-private collaboration, and securing our communications network. We will ensure that the United States remain at the forefront of digital security in this era of rapidly evolving threats. So I respectfully ask for your support and I yield back."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_00",
+   "confidence": "low",
+   "start": 1383.342,
+   "end": 1385.243,
+   "text": "Thank you, Mr. Chairman. I move to strike the last word."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1385.263,
+   "end": 1386.383,
+   "text": "You are recognized for five minutes."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_00",
+   "confidence": "low",
+   "start": 1386.563,
+   "end": 1498.242,
+   "text": "Thank you, Mr. Chair. I want to commend my colleague, Mr. Obernolte, for his leadership on this critical issue and express my strong support for the NTIA Policy and Cybersecurity Coordination Act. This legislation strengthens the NTIA by codifying and enhancing its Office of Policy Development and Cybersecurity, which plays a crucial role in shaping market-driven policies that foster innovation, enhance competition, and expand broadband access for all Americans. Last year, the salt typhoon cyber attack caused the United States to experience one of the most sophisticated and nefarious assaults on our telecommunications network. The salt typhoon was a stark reminder of the evolving cyber threats we face, which impact not only our communication systems, but in our ever-connected, data-driven, internet-of-things dependent society, can affect everything from airplane safety to healthcare providers. As foreign adversaries and criminals continue to exploit vulnerabilities in our digital and telecommunications infrastructure, we must ensure that our nation's top telecommunications agencies are forward-thinking and equipped to address these ever-growing cybersecurity challenges. As the principal advisor to the President on telecommunications and information policy, NTIA has a unique and specialized role in safeguarding our nation's critical telecommunications infrastructure. Given the increased complexity of cyber threats, it is now more important than ever that NTIA is fully empowered to assess risks, coordinate responses, and proactively shape policies to protect American consumers and businesses. I look forward to working with my colleagues to advance this legislation and strengthen our nation's cybersecurity posture. Thank you, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1498.742,
+   "end": 1518.402,
+   "text": "The gentlelady yields back. Is there further discussion? Seeing none, the question now occurs on adopting H.R. 1766. All those in favor say aye. Aye. Those opposed, no. The ayes have it and the bill is agreed to. The chair calls up H.R. 1765 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1520.564,
+   "end": 1526.347,
+   "text": "H.R. 1765, a bill to direct the Assistant Secretary of Commerce for Communications and Information."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1526.367,
+   "end": 1538.561,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point So order. Does anyone seek recognition on the bill? What purpose does the gentleman from New Jersey seek recognition?"
+  },
+  {
+   "speaker": "REP. KEAN",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 1538.982,
+   "end": 1624.869,
+   "text": "Mr. Chairman, I move to strike the last word. The gentleman is recognized. Thank you, Mr. Chairman. I am pleased to lead the introduction of H.R. 1765, the Promoting United States Wireless Leadership Act, with my colleagues, Mrs. Dingell, Mr. Wahlberg, and Ms. Clark. This bipartisan legislation will ensure America leads in the global competition for wireless and 5G technologies, encouraging robust participation by American-led innovators in international standard-setting bodies that will shape the future of wireless communications. America must lead, not follow, in the race to maintain leadership in the global communications front. Make no mistake, our adversaries are aggressively working to exert their own influence. This legislation strengthens U.S. leadership in wireless innovation by ensuring that American companies, engineers, and policymakers have a seat at the table in international standard-setting bodies. By increasing U.S. engagement, we can promote fair competition, protect national security, and prevent foreign adversaries from shaping the future of global communications to their advantage. I am pleased to lead this important legislation, and I want to thank my colleagues for their partnership. I urge my colleagues to support this legislation, and I yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1625.349,
+   "end": 1628.472,
+   "text": "The gentleman yields back. What purpose does the lady from Michigan seek recognition?"
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 1629.012,
+   "end": 1631.154,
+   "text": "Thank you, Mr. Chair. I move to strike the last word."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1631.174,
+   "end": 1632.515,
+   "text": "The lady is recognized for five minutes."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 1633.636,
+   "end": 1757.798,
+   "text": "I am proud to have reintroduced the bipartisan Promoting United States Wireless Leadership Act with my colleague, Congressman Tom King. This legislation will ensure the United States remains at the forefront of innovation by playing a central role in setting international wireless standards in existing and emerging technologies, such as 5G, 6G, and what's to come next. The policy choices of today will have lasting effects on the global wireless technology development of tomorrow, especially as we continue to compete against China. We must take concrete, proactive steps to lower barriers to entry for U.S. companies and promote American competitiveness for each subsequent generation of these innovative technologies. Why? Because China is aggressively positioning itself as the global leader in this space. The Chinese government streamlines spectrum management, invests heavily in telecom infrastructure, and launches diplomatic efforts to shape international standards in its favor. So to maintain our technological edge, we must continue to counter China's influence, whether by continuing to invest in domestic manufacturing of telecom infrastructure or working to ensure that we shape the global standards that will define the future of telecommunications and other emerging technologies. This bill will help to do exactly that and will have a real impact on our global competitiveness, the development of 6G and national security. As co-chair of the 5G and beyond caucus, it's good to see that we have bipartisan agreement on this committee that the United States must be a leader in the development and deployment of cutting edge technologies. I'm hopeful we will get this bill over the finish line this Congress. I want to thank Representatives Kaine, Wahlberg, and Clark, who are all also members of the 5G and Beyond Caucus, for their work on this legislation. And I urge all of my colleagues to support this bill. Thank you, Mr. Chairman, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1757.838,
+   "end": 1779.482,
+   "text": "The gentlelady yields back. Is there further discussion? Seeing none, the question now occurs on adopting H.R. 1765. All those in favor say aye. Aye. Those opposed, no. The ayes have it, and the bill is agreed to. The chair calls up H.R. 1737 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1781.704,
+   "end": 1785.068,
+   "text": "H.R. 1737, a bill to direct the Secretary of Commerce."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1785.088,
+   "end": 1794.958,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any time so ordered. Does anyone seek recognition on the bill?"
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_09",
+   "confidence": "low",
+   "start": 1795.198,
+   "end": 1795.719,
+   "text": "Mr. Chairman."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1796.812,
+   "end": 1800.575,
+   "text": "Oh, gentlemen from Idaho, what purpose do you seek recognition?"
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_09",
+   "confidence": "low",
+   "start": 1800.795,
+   "end": 1802.736,
+   "text": "Permission to strike the last word and speak on the bill."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1802.756,
+   "end": 1803.837,
+   "text": "Gentlemen is recognized."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_09",
+   "confidence": "low",
+   "start": 1804.217,
+   "end": 1869.977,
+   "text": "The D.S. Boral Link Act, H.R. 1737, would require the NTIA to study the value, cost, and feasibility of running a transatlantic undersea fiber optic cable from the U.S. Virgin Islands to the Caribbean to the continent of Africa. I want to thank my colleague Stacey Plaskett for working with me on this legislation. Undersea cables carry more than 95% of international data for the United States. This is due to the availability, provide high capacity, cost-effective, reliable data to the military and civilian connections. Their protection is key to our security. While the bulk of these connect the U.S. and Europe, the military, specifically Africa Command and Special Forces Command, seek these communications between the U.S. and Africa. Counterterrorism is a primary driver, such as the U.S. Marines, but countering China in the region is also important. China has substantial telecommunications, critical minerals, and military investments in Africa. This bill would ensure the private sector has information from the NTIA study to evaluate whether to invest in such a project. Before undertaking projects to this scale, a study should be warranted. Mr. Chairman, I heard passage of this bill and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1870.958,
+   "end": 1895.26,
+   "text": "Chairman yields back. Is there anyone seeking recognition? Seeing none, the question now occurs, Excuse me, on adopting HR 1737. All those in favor, self signify by saying aye. All those opposed, no. The ayes have it and the bill is agreed to. The chair calls up HR 1709 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 1897.161,
+   "end": 1901.384,
+   "text": "HR 1709, a bill to direct the Assistant Secretary of Commerce."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1901.404,
+   "end": 1914.511,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point so ordered. Does anyone seek to be recognized on the bill? What purpose does the gentlelady from Florida seek recognition?"
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_11",
+   "confidence": "low",
+   "start": 1914.992,
+   "end": 1916.415,
+   "text": "I move to strike the last word."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1916.515,
+   "end": 1917.738,
+   "text": "The gentlelady is recognized."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_11",
+   "confidence": "low",
+   "start": 1918.148,
+   "end": 1993.925,
+   "text": "Thank you, Chairman Guthrie. I am so proud to support and lead HR 1709, the Understanding Cybersecurity Mobile Networks Act. In today's digital age, mobile networks serve as the backbone of our economy, national security, and everyday communications. However, these networks and the devices that rely on them face increasing threats from cyber attacks and surveillance conducted by foreign adversaries. Our ability to secure these networks is not just an IT issue. It is a matter of national security and economic stability. H.R. 1709 takes a proactive bipartisan approach by directing the National Telecommunications and Information Administration, NTIA, to assess and report on the cybersecurity of our mobile networks. This legislation will provide us with the data necessary to identify these vulnerabilities and develop stronger protections against cyber threats. With adversaries like China, Russia, and other malicious actors actively targeting our networks, we cannot afford to be reactive and sit on the sidelines. Understanding the risks to our mobile infrastructure will allow us to stay ahead of emerging threats, protect American consumers, and safeguard critical national security interests. I strongly urge my colleagues to support this bill to ensure that America's mobile networks remain resilient, secure, and free from foreign interference. Thank you. I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1994.136,
+   "end": 1999.981,
+   "text": "The gentleman from Ohio. Thank you, Mr. Speaker. Our bill, the Understanding Cybersecurity of Mobile Networks Act, is a simple bill."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 2000.521,
+   "end": 2052.455,
+   "text": "It's a simple bill that will have a huge impact on how we deal with cybersecurity threats. Foreign adversaries, as my colleague mentioned, including China and Russia, pursue our data from, among other things, our personal devices. One of their goals is to use that data to divide us. Our bill will have an interagency group give us a report and the data that tells us where our vulnerabilities are, how we are dealing with those vulnerabilities, how foreign adversaries are accessing our data, and how to further our abilities to stop our enemies from attacking our devices. This is an important step for us to improve our cybersecurity and protect all Americans. And I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2053.756,
+   "end": 2073.487,
+   "text": "The gentleman yields back. Is there further discussion? Seeing none, the question now occurs on adopting H.R. 1709. All those in favor say aye. Aye. Those opposed, no. The ayes have it and the bill is agreed to. The chair calls up H.R. 1679 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 2075.748,
+   "end": 2079.529,
+   "text": "H.R. 1679, a bill to direct the Secretary of Commerce."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2079.809,
+   "end": 2094.305,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point so ordered. Does anyone seek to be recognized on the bill? Gentleman from Colorado, what purpose do you seek recognition?"
+  },
+  {
+   "speaker": "REP. EVANS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2095.093,
+   "end": 2264.88,
+   "text": "Thank you, Mr. Chairman. My bill, the Global Investment in American Jobs Act of 2025, is a critical piece of legislation that will help bolster American competitiveness in the face of increasing economic aggression from the Chinese Communist Party, all while helping to create jobs and lower the cost of living not just in my own home state of Colorado but across the country. First and foremost, I'd like to extend my gratitude to the gentlelady from Illinois, Ms. Kelly, for helping me to introduce this bill with me, and I'm proud to work with her in a bipartisan fashion to advance this legislation. In Colorado alone, there are more than 126,000 workers that are the direct result of foreign investment. Of these workers, 31% work in manufacturing roles. These jobs, like other blue collar jobs in my district, provide stable and good paying employment to constituents to help them provide for their families. Oftentimes, these jobs are accessible to folks with a high school degree after a quick and affordable career technical education course. My bill tasks the Secretary of Commerce with conducting an interagency review to help create a more favorable environment for foreign direct investment that boosts our economy, benefits American workers, and helps to improve the cost of living. International companies are beginning to recognize what most of us have known for decades. American workers are among the most talented in the world. And whether it's energy, technology, or chemicals, Americans produce some of the highest quality products in the cleanest, most environmentally responsible way. And with the resurgence of Americans' manufacturing industry, global investors are clamoring over themselves to pump money into emerging industries in the United States. But Congress needs to ensure we as a nation are striking the right approach in courting international companies and facilitating their investments. This legislation doesn't just help with good-paying jobs and affordability. It helps to ensure that America remains competitive with the Chinese Communist Party by retaining its technological advantage in research and development. International employers in the US alone account for more than 80 billion in research and development. With this bill, Congress can take a major step in seeing this number increase exponentially over the coming years. And it's not just possible, it's necessary. In the face of increasingly unscrupulous tactics from the CCP, such as rampant intellectual property theft, corporate espionage, and exploiting slave labor, it is imperative for the United States to leverage every available policy tool to bolster American industry and this bill is one of those tools. I urge my colleagues to support me. Join me in supporting the Global Investment in American Jobs Act to maintain America's competitive edge, drive innovation, lower the cost of living, and usher in the next era of manufacturing dominance in the United States. Thank you, and yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2265.08,
+   "end": 2269.343,
+   "text": "Gentlemen, yield back. Is there further discussion? Gentlelady from Illinois, WAPR-GC recognition."
+  },
+  {
+   "speaker": "REP. KELLY",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 2271.884,
+   "end": 2272.544,
+   "text": "The strike at last."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2272.564,
+   "end": 2273.985,
+   "text": "Gentlelady is recognized for five minutes."
+  },
+  {
+   "speaker": "REP. KELLY",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 2274.77,
+   "end": 2340.755,
+   "text": "Since coming to Congress, I have been a longtime supporter of legislation that aims to boost American global competitiveness, stimulate innovation, and accelerate workforce development. To ensure that we achieve global competitiveness in addition to other things, we must promote policies that maintain and expand resilient supply chain and reduce the dependence of the U.S. on supply chains from China and other foreign adversaries. Our country needs strong domestic policies, promoting policies to ensure the U.S. remains a premier global destination to invest, hire, innovate, provide services, and manufacture products to maintain our global competitiveness. This is why I'm pleased to co-lead HR 1679 with Rep. Evans, the Global Investment in America Jobs Act, which would direct the Secretary of Commerce in coordination with the heads of other relevant federal departments and agencies to conduct an interagency review and report to Congress on ways to increase the global competitiveness of the United States in attracting foreign direct investment. For these reasons, I urge all of my colleagues on both sides of the aisle to support this bill. Thank you, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2341.155,
+   "end": 2359.019,
+   "text": "Thank you. The gentlelady yields back. Further discussion? Seeing none, the question now occurs on adopting H.R. 1679. All those in favor say aye. Aye. Those opposed, no. The ayes have it, and the bill is agreed to. The chair calls up H.R. 1770 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 2361.56,
+   "end": 2372.922,
+   "text": "H.R. 1770, a bill to direct the Consumer Product Safety Commission to establish a pilot program to explore the use of \u2013 Without objection, the first reading of the bill is suspenseful and the bill will be open for amendment at any point."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2373.442,
+   "end": 2378.363,
+   "text": "So ordered. Does anyone seek to be recognized on the bill? My personal gentleman from Florida, I seek recognition."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_06",
+   "confidence": "low",
+   "start": 2378.703,
+   "end": 2444.153,
+   "text": "Mr. Chairman, I move to strike the last word. The gentleman is recognized for five minutes. This bill is all about the future, the future of consumer safety technology. The bill already passed last term. in a bipartisan fashion unanimously. And the whole point is, look, the crooks already have artificial intelligence, so the cops on the beat need to have AI too. It establishes the AI pilot program for the Consumer Product Safety Commission. Think about how many vendors there are on the internet, how many folks are online, how many products are being sold there to help sort through it all. It helps to have artificial intelligence to help guide our regulators as we're looking to prevent dangerous products from getting on the market or staying on the market. It also advances blockchain technology by allowing the Federal Trade Commission to advance innovation and protect consumers, not only for tokens, but also a fixed ledger. A lot of data is stored on blockchain and it's a great way to make sure to have integrity of information going forward. For that and more, I urge my colleagues to support this bill."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2445.185,
+   "end": 2464.379,
+   "text": "The gentleman yields back. Is there further discussion? Seeing none, the question now occurs on adopting H.R. 1770. All those in favor say aye. Aye. All those opposed, no. The ayes have it and the bill is agreed to. The chair calls up H.R. 1721 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 2466.168,
+   "end": 2470.65,
+   "text": "HR 1721, a bill to direct the Secretary of Commerce to conduct the study."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2470.71,
+   "end": 2483.27,
+   "text": "Without objection, the first reading of the bill is dispensed with, and the bill will be open for amendment at any point. So ordered. Does anyone seek recognition on the bill? For the purpose of the gentlelady from Iowa, I seek recognition. I move to strike the last word. The gentlelady is recognized for five minutes."
+  },
+  {
+   "speaker": "REP. MILLER-MEEKS",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 2484.151,
+   "end": 2524.291,
+   "text": "I urge my colleagues to support H.R. 1721, the Critical Infrastructure Manufacturing Feasibility Act. This bipartisan legislation I co-led with Representative Shrier directs the Secretary of Commerce to conduct a comprehensive study examining the feasibility of manufacturing critical infrastructure products here in the United States. The challenges we face regarding our supply chain and manufacturing capabilities have been brought into sharp focus in recent years. We cannot allow foreign competitors, particularly China and the CCP, to control our supply chains and create economic vulnerabilities, especially in our energy infrastructure and emerging technologies. I urge my colleagues to support this bipartisan piece of legislation. I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2525.071,
+   "end": 2534.199,
+   "text": "The gentlelady yields back. Is anyone seeking purpose? Was purpose the gentlelady from Washington seeking recognition? Mr. Chairman, I move to strike the last word. You are recognized for five minutes."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 2534.739,
+   "end": 2590.824,
+   "text": "Well, I would just like to echo my colleague, Representative Miller-Meeks comments that I'm proud to lead this legislation with her, the Critical Infrastructure Manufacturing Feasibility Act. We've experienced what it's like to depend, for example, on China for masks, on other countries for transformers, for really critical infrastructure in this country. And it's really important to think about where the things that we purchase come from and how that might make us vulnerable. And so this is simply a bill to study what should be manufactured here, what should be near shored, what should be on shored, and what we simply cannot depend on other countries for. And so I'm really proud to introduce this bill together, a common sense bipartisan bill that will allow us to make evidence-based and thoughtful decisions about the role that domestic manufacturing will play in the years ahead, so I thank you. I encourage my colleagues to vote for this and yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2591.624,
+   "end": 2613.577,
+   "text": "Thank you. The gentlelady yields back. Is there any further discussion? Seeing none, the question now occurs on adopting H.R. 1721. All those in favor say aye. Aye. All those opposed, no. The ayes have it and the bill is agreed to. Final bill for the hearing. The markup, the chair calls up H.R. 1767 and asks the clerk to report."
+  },
+  {
+   "speaker": "CLERK",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 2615.107,
+   "end": 2619.253,
+   "text": "HR 1767, a bill to require the Consumer Product Safety Commission."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2619.533,
+   "end": 2629.806,
+   "text": "Without objection, the first reading of the bill is dispensed with and the bill will be open for amendment at any point so ordered. Does anyone seek recognition on the bill? What purpose does a gentleman from Ohio seek recognition?"
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 2630.387,
+   "end": 2691.825,
+   "text": "Mr. Chairman, I move to strike the last word. The bill is recognized. Thank you, Mr. Chairman. The Yawning Safety Act will add critical protections to these potential hazardous products. I would like to thank my co-sponsor, Ms. Castor, and also Ranking Member Pallone for speaking out at the very beginning of this hearing on the bill. The bill requires the Consumer Product Safety Commission, or the CPSC, to develop a safety standard related to fixed or freestanding yawnings commonly seen in homes. The safety standard will prevent unexpected injuries and deaths. In August of 2023, tragically, the state of Ohio and this committee, when Michael Knatt, father of then ENC staffer, Olivia Shields, lost his life while taking down the retractable yawning at his home. He was on a ladder when the spring-loaded arm of the yawning unexpectedly shot out, forcing his ladder to tip and for him to fall. By passing this important legislation, we can help the Nat family honor Michael's memory by making these seemingly harmless household products safer for all, hopefully preventing future tragedy. I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2692.913,
+   "end": 2696.474,
+   "text": "Thank you, the gentleman yields back. What purpose does the gentlelady from Florida seek recognition?"
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 2696.574,
+   "end": 2697.434,
+   "text": "To strike the last word."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2697.454,
+   "end": 2698.714,
+   "text": "The gentlelady is recognized for five minutes."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 2698.834,
+   "end": 2819.462,
+   "text": "Thank you, Mr. Chairman. Mr. Chairman, before we close out the markup today, I see in the audience former Congressman Dennis Ross, and he is here with students from Southeastern University. Former Representative Ross leads the American Center for Political Leadership, so all of the students, wave for us. Welcome to the Energy and Commerce Committee. I'm glad you're here. And I want to thank Representative Balderson. Since the last Congress, he and I have led the Awning Safety Act. It's an important consumer safety bill that would direct the Consumer Product Safety Commission to promulgate a safety standard for fixed and freestanding motorized retractable awnings. And no matter where you're from, but especially in Florida, finding shade and cover on a sunny day or on a rainy day is very important. And the last thing anyone needs is to be worried that you're going to suffer an injury from a faulty or dangerous awning. In 2019, a motorized awning was recalled after 14 accidents, including one fatal injury. At that time, the Consumer Product Safety Commission worked quickly with the manufacturer to recall the product and provide a remedy for consumers. But then it hit much closer to home, too, because in 2023, our former committee staffer, Olivia Shields, her father was killed in a tragic accident. Michael Knapp is remembered by his friends and family for his enduring faith in the Lord, a remarkably generous heart, and his humble service to others. So it's vital that we direct the CPSC to address this issue to save lives and limbs. That's why Rep. Balderson and I are working to improve product safety and increase oversight here. With that, I encourage everyone to vote in favor of the bill. Move it forward. It passed the Congress and this committee unanimously last year, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2819.542,
+   "end": 2848.959,
+   "text": "I just want to say this is Livia Shields, who was our previous chairman's communications director. Her father was Dr. Knatt, and so we're doing this in honor of her and her family, and you can Tragedies happen, and so many times we see opportunities to fix things for people in the future, and a lot of families come in and say, I know this is not gonna save my loved one, but I don't want anybody else to go through what I've gone through. So in honor of that family today, it's good to thank you for your comments. Thank you, and I yield back to you."
+  },
+  {
+   "speaker": "REP. CASTOR",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 2848.979,
+   "end": 2849.74,
+   "text": "I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2849.86,
+   "end": 2905.35,
+   "text": "General Eddy yields back. The question now occurs on adopting H.R. 1767. All those in favor say aye. Aye. Those opposed, no. The ayes have it and the bill has been agreed to. And I just want to say that we wouldn't have a markup that went this smoothly without the hard work of our staffs who've made sure that we had everything working on both sides of the aisle to make sure that we can accommodate as many bills in this markup that are ready to go to the floor. As I said, I know we're a little out of what we call regular order because these are bills that everybody other than people who were sworn in for the first time in this Congress have voted for in the past. So thank you for that work and thank you for willingness to work together and we really appreciate it. Without objection, staff is authorized to make technical and conforming changes to the legislation approved by the committee today so ordered. And without objection, the committee stands adjourned."
+  }
+ ]
+}

@@ -1,0 +1,1913 @@
+{
+ "key": "house_ec_commerce_20260113_5ad16c",
+ "title": "CMT Subcommittee: Examining Legislative Options to Strengthen Motor Vehicle Safety, Ensure Consumer Choice and Affordability, and Cement U.S. Automotive Leadership",
+ "chamber": "house",
+ "committee": "energycommerce/commerce",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 24,
+ "n_turns": 194,
+ "n_speakers": 24,
+ "unknown_word_share": 0.0,
+ "roster": {
+  "people": [
+   {
+    "name": "Gus Bilirakis",
+    "label": "REP. BILIRAKIS",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Commerce, Manufacturing, and Trade",
+    "affiliation": "Florida, Republican",
+    "evidence": "Good afternoon Chairman Bilirakis, Ranking Member Schakowsky and members of the subcommittee."
+   },
+   {
+    "name": "Jan Schakowsky",
+    "label": "REP. SCHAKOWSKY",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee",
+    "affiliation": "Illinois, Democrat",
+    "evidence": "Thank you, Ranking Member Schakowsky. Thank you, Mr. Chair, for convening this hearing."
+   },
+   {
+    "name": "Kevin Mullin",
+    "label": "REP. MULLIN",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "California, Democrat",
+    "evidence": "I want to yield now to Congressman Mueller ... in my district in San Francisco and along the San Francisco Peninsula, AVs are already here."
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "REP. GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Full Committee on Energy and Commerce",
+    "affiliation": "Kentucky, Republican",
+    "evidence": "Next is the chairman of the full committee, Mr. Guthrie. I recognize you for five minutes."
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "member",
+    "title": "Ranking Member, Full Committee on Energy and Commerce",
+    "affiliation": "New Jersey, Democrat",
+    "evidence": "Now I recognize the ranking member of the full committee, Mr. Pallone, for his five minutes."
+   },
+   {
+    "name": "Debbie Dingell",
+    "label": "REP. DINGELL",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "Michigan, Democrat",
+    "evidence": "I'd like to yield the balance of my time to the gentlewoman from Michigan, Ms. Dingell."
+   },
+   {
+    "name": "Russ Fulcher",
+    "label": "REP. FULCHER",
+    "role": "member",
+    "title": "Vice Chairman, Subcommittee",
+    "affiliation": "Idaho, Republican",
+    "evidence": "I will recognize the Vice Chairman of the subcommittee, Mr. Falcher, for his five minutes of questioning."
+   },
+   {
+    "name": "Darren Soto",
+    "label": "REP. SOTO",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "Florida, Democrat",
+    "evidence": "now we'll recognize Mr. Soto from the great state of Florida for his five minutes of questioning"
+   },
+   {
+    "name": "Craig Goldman",
+    "label": "REP. GOLDMAN",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "Texas, Republican",
+    "evidence": "let me go ahead and get to Mr. Goldman now. You're recognized for five minutes."
+   },
+   {
+    "name": "Lori Trahan",
+    "label": "REP. TRAHAN",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "Massachusetts, Democrat",
+    "evidence": "the Chair recognizes the gentlelady from Massachusetts, Ms. Trahan, for five minutes"
+   },
+   {
+    "name": "Jay Obernolte",
+    "label": "REP. OBERNOLTE",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "California, Republican",
+    "evidence": "Chairman recognizes the gentleman from California, Mr. Obernolte, for five minutes."
+   },
+   {
+    "name": "Thomas Kean Jr.",
+    "label": "REP. KEAN",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "New Jersey, Republican",
+    "evidence": "the chair and I recognize Mr. Kane for five minutes ... Ms. Kane, New Jersey is an innovation state."
+   },
+   {
+    "name": "Gabe Evans",
+    "label": "REP. EVANS",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "Colorado, Republican",
+    "evidence": "Chair and I recognize Mr. Evans for five minutes. ... I was a cop for ten years ... I come from Colorado."
+   },
+   {
+    "name": "Robin Kelly",
+    "label": "REP. KELLY",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "Illinois, Democrat",
+    "evidence": "I recognize the gentlelady from Illinois, Ms. Kelly, for five minutes."
+   },
+   {
+    "name": "Kim Schrier",
+    "label": "REP. SCHRIER",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "Washington, Democrat",
+    "evidence": "The Chair now recognizes Rip Schreier for five minutes ... my bill, the Know Before You Drive Act"
+   },
+   {
+    "name": "Marc Veasey",
+    "label": "REP. VEASEY",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "Texas, Democrat",
+    "evidence": "The Chair recognizes Mr. Veazey for five minutes."
+   },
+   {
+    "name": "Bob Latta",
+    "label": "REP. LATTA",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "Ohio, Republican",
+    "evidence": "The Chair recognizes Mr. Latta for five minutes. ... the preemption provision in our discussion draft, self-drive"
+   },
+   {
+    "name": "Jake Auchincloss",
+    "label": "REP. AUCHINCLOSS",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "Massachusetts, Democrat",
+    "evidence": "The Chair recognizes Mr. Ockengloss for five minutes."
+   },
+   {
+    "name": "Diana Harshbarger",
+    "label": "REP. HARSHBARGER",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "Tennessee, Republican",
+    "evidence": "The Chair now recognizes Ms. Harshbarger for five minutes."
+   },
+   {
+    "name": "Yvette Clarke",
+    "label": "REP. CLARKE",
+    "role": "member",
+    "title": "Representative",
+    "affiliation": "New York, Democrat",
+    "evidence": "Chair recognizes Ms. Clark for five minutes. ... I, with Congressman Joe Neguse, plan on introducing the Magnus White and Safe Streets for Everyone Act"
+   },
+   {
+    "name": "Hilary Cain",
+    "label": "MS. CAIN",
+    "role": "witness",
+    "title": "Senior Vice President of Policy",
+    "affiliation": "Alliance for Automotive Innovation",
+    "evidence": "I'm Hillary Kane, Senior Vice President of Policy at Alliance for Automotive Innovation."
+   },
+   {
+    "name": "Bill Hanvey",
+    "label": "MR. HANVEY",
+    "role": "witness",
+    "title": "President and CEO",
+    "affiliation": "Auto Care Association",
+    "evidence": "My name is Bill Hanvey and I am the President and CEO of the Auto Care Association"
+   },
+   {
+    "name": "Michael Brooks",
+    "label": "MR. BROOKS",
+    "role": "witness",
+    "title": "Executive Director",
+    "affiliation": "Center for Auto Safety",
+    "evidence": "My name is Michael Brooks and I am Executive Director of the Center for Auto Safety."
+   },
+   {
+    "name": "Finch Fulton",
+    "label": "MR. FULTON",
+    "role": "witness",
+    "title": "Government Affairs Advisor",
+    "affiliation": "K&L Gates",
+    "evidence": "My name is Finch Fulton. I am a government affairs advisor at K&L Gates"
+   }
+  ],
+  "presiding": "REP. BILIRAKIS",
+  "notes": "Rep. Bilirakis gavels in and presides for the opening; Vice Chairman Fulcher presides over the later half of member questioning and adjourns the hearing. Rep. Mullin's name is rendered variously as 'Mueller' and 'Mullen' by the transcription. Rep. Kean appears as 'Mr. Kane' and witness Hilary Cain as 'Kane/King' \u2014 they are distinct people. Dr. Dunn (Rep. Neal Dunn) is repeatedly referenced as sponsor of the Repair Act but never speaks."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_20",
+    "speaker": "REP. BILIRAKIS",
+    "confidence": "high",
+    "evidence": "Presiding chair: welcomes and introduces all four witnesses, recognizes the ranking member for questioning, references Tarpon Springs and Florida state legislator Meg Weinberger"
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "REP. SCHAKOWSKY",
+    "confidence": "high",
+    "evidence": "Second opening statement, 'Thank you, Mr. Chairman', supports right to repair and yields time; questioning block on consumer safety messaging follows the chair's recognition of the ranking member"
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. MULLIN",
+    "confidence": "high",
+    "evidence": "'Thank you, Ranking Member Schakowsky' (yielded to by her) and 'My bill, the AV Safety Data Act' plus HR 3360 \u2014 both attributed to Rep. Mullin by another member"
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. GUTHRIE",
+    "confidence": "high",
+    "evidence": "Full-committee-chair framing ('the agency responsible for that mission'), 'we're not competing with Europe to regulate, we're competing with China to innovate', speaks in the full committee chair slot"
+   },
+   {
+    "cluster": "SPEAKER_19",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "Full committee ranking member tone: NHTSA reauthorization, criticism of Trump administration, 'my bill, the Safety is Not for Sale Act'; next speaker thanks 'Ranking Member Pallone'"
+   },
+   {
+    "cluster": "SPEAKER_23",
+    "speaker": "REP. DINGELL",
+    "confidence": "high",
+    "evidence": "'Thank you Ranking Member Pallone... Everybody knows I'm a car girl. My home state put the world on wheels' (Michigan), sponsor of AV/Safe Vehicle and HALT Act bills"
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "MS. CAIN",
+    "confidence": "high",
+    "evidence": "Opening statement: 'I'm Hillary Kane, Senior Vice President of Policy at Alliance for Automotive Innovation'"
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "MR. HANVEY",
+    "confidence": "high",
+    "evidence": "'My name is Bill Hanvey and I am the President and CEO of the Auto Care Association'"
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "MR. BROOKS",
+    "confidence": "high",
+    "evidence": "'My name is Michael Brooks and I am Executive Director of the Center for Auto Safety'"
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "MR. FULTON",
+    "confidence": "high",
+    "evidence": "'My name is Finch Fulton. I am a government affairs advisor at K&L Gates'"
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "REP. FULCHER",
+    "confidence": "medium",
+    "evidence": "Speaks in the vice chairman's questioning slot immediately before Mr. Soto, and later gavels out the hearing ('I ask unanimous consent that the documents on the staff document list be submitted for the record'), consistent with the Vice Chairman presiding at the close"
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. SOTO",
+    "confidence": "high",
+    "evidence": "'And what a great state it is, Chairman' after being recognized from Florida; cites BEEP autonomous transit in Florida's 9th District at Lake Nona"
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. GOLDMAN",
+    "confidence": "medium",
+    "evidence": "Short block right after Soto, in the slot where the chair says 'let me go ahead and get to Mr. Goldman now'; mentions his district's urban and rural mix and declines to use all five minutes"
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. TRAHAN",
+    "confidence": "medium",
+    "evidence": "Speaks in the Trahan slot after Goldman; focuses on the Self-Drive Act and preemption, praises 'Representative Mullen's' AV Safety Data Act \u2014 a Democratic member's block"
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "REP. OBERNOLTE",
+    "confidence": "medium",
+    "evidence": "Occupies the slot after Trahan; technical questioning on ADAS calibration and NHTSA guidance versus mandates, and on state/local/federal AV law, consistent with the California Republican"
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. KEAN",
+    "confidence": "high",
+    "evidence": "'Ms. Kane, New Jersey is an innovation state. Once home to... Thomas Edison' \u2014 matches roster evidence for Mr. Kean"
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "REP. EVANS",
+    "confidence": "high",
+    "evidence": "'I was a cop for ten years and I got to do forensic accident reconstruction... I come from Colorado. We get snow.'"
+   },
+   {
+    "cluster": "SPEAKER_22",
+    "speaker": "REP. KELLY",
+    "confidence": "medium",
+    "evidence": "Speaks in the slot after Evans; 'my bill, the Safe Exit Act' on electric door latches, questioning Mr. Brooks and Ms. Kane \u2014 a Democratic member's single block"
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "REP. SCHRIER",
+    "confidence": "high",
+    "evidence": "'I'm really happy to see my bill, the Know Before You Drive Act, included in today's hearing' \u2014 matches roster evidence"
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. VEASEY",
+    "confidence": "medium",
+    "evidence": "Speaks in the Veasey slot; frames hearing as a global technology race with China and asks about underserved communities and NCAP; the next member builds 'off the comments from the gentleman from Texas'"
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. LATTA",
+    "confidence": "high",
+    "evidence": "'the preemption provision in our discussion draft, self-drive' and 'the General Lady from Michigan's 6th District and I are working to get this legislation completed' \u2014 matches roster evidence for Latta"
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. AUCHINCLOSS",
+    "confidence": "medium",
+    "evidence": "Speaks in the Auchincloss slot after Latta, building 'off the comments from the gentleman from Texas'; presses NCAP on pedestrian and cyclist safety and vehicle size"
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "REP. HARSHBARGER",
+    "confidence": "medium",
+    "evidence": "'This is what happens when you wave on, you get to be the last one... I'm an independent retailer at heart'; sponsor of the ADAS Functionality Integrity Act, addresses 'ladies' as one of them"
+   },
+   {
+    "cluster": "SPEAKER_21",
+    "speaker": "REP. CLARKE",
+    "confidence": "high",
+    "evidence": "'I'm going to be speaking about the Safe Streets for Everyone Act... thank Jill and Michael White... parents of Magnus White' \u2014 matches roster evidence for Ms. Clarke"
+   }
+  ],
+  "notes": "Chair duties appear split: SPEAKER_20 is Chairman Bilirakis for most of the hearing, while SPEAKER_15 (identified as Vice Chairman Fulcher) both takes a member questioning block and delivers the closing/unanimous-consent remarks, suggesting he presided at the end. Cluster order otherwise tracks the roster's recognition order closely, so mid-hearing single-block members (SPEAKER_07, 00, 16, 22, 10, 04) are assigned largely by slot position and are marked medium confidence."
+ },
+ "turns": [
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 1045.538,
+   "end": 1104.303,
+   "text": "between all the stakeholders in the form of a strategic partnership. This is a serious problem, ladies and gentlemen. I want to thank Florida State Representative Meg Weinberger, a good friend of mine, for her assistance in highlighting the issue and working with me as we continue the process. I'm confident that working together we can advance legislation that prioritizes safety, accessibility, and an American automotive leadership. I look forward to hearing from our witnesses on how we can achieve that dream together. And I will tell you that I love this committee because it impacts people directly and positively impacts people directly. So in any case, I'll yield back and recognize the ranking member of the subcommittee for her five minutes."
+  },
+  {
+   "speaker": "REP. SCHAKOWSKY",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 1105.964,
+   "end": 1207.498,
+   "text": "Thank you, Mr. Chairman. Car safety is so incredibly important, and yet we are seeing some 40,000 people who are dying on the road. And I think that's a number that we've been having for a long time and it's time that we do better. It's time that we are going to see that there's more safety in the on the road and that we are doing better than we have been. I want to just say that I do support the idea of the right to repair so that people can have the right to fix their cars. I also want to yield at this time to I want to yield now to Congressman Mueller to talk about this, someone who has a lot of work that he does when it comes to car safety, and I appreciate his efforts. So go ahead."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1208.52,
+   "end": 1351.572,
+   "text": "Thank you, Ranking Member Schakowsky. Thank you, Mr. Chair, for convening this hearing. The bills on the agenda today touch on important aspects of automotive safety. Nearly 40,000 people lose their lives on our roadways each year. That is a sobering statistic and it underscores why Congress has an obligation to act and get this right. Advances in vehicle technology from driver assistance features to increasingly automated systems hold enormous promise to reduce human error, avoid crashes and save lives. At the same time premature deployment, unclear standards or gaps in oversight can undermine safety and public trust. For some of my colleagues, AVs may seem like something we can worry about in the future, but in my district in San Francisco and along the San Francisco Peninsula, AVs are already here. My constituents are riding in them every day. I've been riding in them myself, and it's remarkable technology. It has the potential to make life safer and more convenient for everyone, including for seniors and those with disabilities who face mobility challenges. But it's also unchartered territory. We've seen the risks and outright hazards that they can cause, yet I'm excited to see them develop. It just needs to happen safely. As we consider these bills, I hope we focus on a few core principles. First, safety must remain paramount, particularly as vehicles become more complex and less intuitive for consumers to understand. Second, transparency matters. Drivers and passengers deserve to know what a vehicle can and cannot do, and regulators need access to accurate data to assess performance and risk. And third, there's a strong need for a framework that ensures that safety standards keep pace with innovation. We don't need to view innovation and safety as competing priorities. When done right, strong guardrails actually accelerate innovation by providing certainty to manufacturers, clarity to consumers, and confidence to regulators. Clear federal standards can help ensure that new technologies are tested rigorously, marketed honestly, and deployed responsibly across the country. I look forward to hearing from our witnesses and engaging in a robust discussion on these bills, and with that I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 1354.65,
+   "end": 1365.628,
+   "text": "General lady yields, is that correct? Yes. Okay. All right. Next is the chairman of the full committee, Mr. Guthrie. I recognize you for five minutes."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 1366.062,
+   "end": 1532.958,
+   "text": "Thank you. Thank you, Mr. Chairman. Good afternoon, everybody. Thanks to all of our witnesses for being here. Appreciate you being here today. And we're here to examine proposals to modernize the automotive marketplace and strengthen motor vehicle safety, as well as the agency responsible for that mission, the National Highway Traffic Administration. I want to start. by saying that we have to work together on this. These have to be bipartisan bills to move forward. And I enjoy working with my good friend from New Jersey, Mr. Pallone. I think we can work together on this. And we look forward to making this lasting in a durable way if it's bipartisan. And I hope we can bring the same bipartisan spirit as we've done on other things to today. So the stakes couldn't be higher. The automotive sector is America's largest manufacturing base, supporting over 10 million jobs and contributing to more than $1 trillion to our economy. And my own background before Congress was working in the automotive sector, globally our economic competitors like China are speeding ahead to expand vehicle production and accelerate innovation. As American manufacturers work hard not just to keep up, but to remain global leaders, you hear Jim Farley from Ford talk about how China has the capacity to do 50 million cars. They need about 30 million means they have a 20 million float. The American car industry is booming at about 17 to 18 million cars. That gives you perspective. Many of the proposals before us today will address challenges to improve safety, promoting affordability, and submitting American global automotive leadership. Among them are proposals to reform NHTSA by modernizing its research and regulatory mission in strengthening key motor vehicle programs as well as a discussion draft establishing a federal framework to enable the self-deployment of autonomous vehicles. My friend Mr. Mullen, I've been in San Francisco, and they don't have many of those in Kentucky, if any, but it's interesting to watch them drive by. So it's an interesting technology. And we will also need to carefully examine the full slate of proposals to prevent unintended consequences, such as worsening the affordability crisis or overburdening a resource-constrained NHTSA. Our goal must be a set of clear and predictable solutions that allow the automotive industry to build the safest, most advanced, and the most affordable cars in the world right here at home. And we do a lot of cars in Kentucky. Kentucky truck is right next to my district. I could throw a rock and hit it from my district. In fact, the road Old Henry, named after Henry Ford, is the border from my district, and all the Corvettes in the world are made in Bowling Green, Kentucky. So I look forward to working with my colleagues on both sides of the aisle to get this right. I thank you, and I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 1536.439,
+   "end": 1542.14,
+   "text": "The gentleman yields back. Now I recognize the ranking member of the full committee, Mr. Pallone, for his five minutes."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 1542.814,
+   "end": 1712.345,
+   "text": "Thank you, Chairman Bilirica. As we consider the reauthorization of core motor vehicle safety programs administered by our nation's auto safety agency, the National Highway Traffic Safety Administration, or NHTSA, we must keep in mind the undeniable reality that tens of thousands of lives are lost on our roads every year. NHTSA has an important mandate to save lives by establishing safety standards, investigating vehicle defects, and enforcing recalls And we must ensure NHTSA has the staff resources and authority it needs to protect Americans on the roadways. And this is particularly important as the Trump administration slams the brakes on safety progress. In 2025, the administration cut NHTSA's staff by 25 percent, finished zero new safety rules, and cut in half the number of safety defect investigations. As a result, safety standards that Congress mandated years ago are not yet complete or have been delayed. This includes rules to require new cars to deter drunk driving, avoid crashes, protect pedestrians, improve seat belt usage, and avert child deaths in hot cars. As we continue this reauthorization process, I look forward to working with Chair Guthrie to enhance safety, promote affordability, and ensure that NHTSA delivers on its safety promise. I am pleased to see that legislative proposals from Democratic members addressing many of the leading and emerging causes of vehicle crash fatalities and injuries are included in this hearing. We will consider proposals addressing driver distraction, drunk driving, vulnerable road users like pedestrians and bicyclists, and people getting trapped in cars when power is lost. We will also discuss bills tracking transparency. related to the safety of driverless cars and consumer awareness about driver assistance features. My bill, the Safety is Not for Sale Act, promotes affordability and consumer choice. It lets consumers buying a new car choose proven safety features to protect their families without having to pay for luxury finishes or convenience features like leather seats or a moonroof. And this bill puts consumers and their safety first. The committee is also considering a bipartisan discussion draft led by Representatives Dingell and Latta to regulate autonomous vehicles. And AVs are a transformative technology that has the potential to reduce deaths and injuries, increase mobility, drive growth, and bring environmental benefits. So it's critical that AV legislation prioritizes the safety of occupants and other road users like pedestrians, while also preserving access for first responders during emergencies, holding responsible parties accountable, and maintaining legal recourse for harmed consumers. So I look forward to working with my colleagues on these issues, and I'd like to yield the balance of my time to the gentlewoman from Michigan, Ms. Dingell."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 1714.315,
+   "end": 1863.898,
+   "text": "Thank you Ranking Member Pallone and thank you to all of my colleagues. Everybody knows I'm a car girl. My home state put the world on wheels and we've been the center of the American auto industry since Henry Ford first built those early cars. Our industry has been a ping pong ball for decades between conflicting political strategies and it's never been worse. What our industry needs is certainty and a clear path forward. Every day Every day that we delay, global competitors and foreign adversaries race ahead in areas like EVs and autonomous vehicle innovation and deployment. Last year, China overtook the United States as the world's leading seller of EVs, surpassing American automakers in the global EV sales for the first time. And let me be blunt, I never want to see that happen again. For decades, Congress has worked in a bipartisan way on these issues, and I believe we need to continue to do so. We need to be working with the regulatory agencies to prioritize safety, protect consumer privacy, support innovation, strengthen domestic manufacturing, and ensure that American workers are part of the future of this industry. Safety is not partisan. And I look forward to discussing ways to strengthen auto safety and ensure that we have a fully functioning regulator. We must support long-term investment, protect jobs, and stay competitive in a global marketplace, moving full speed towards electrification and advanced vehicle technologies. But as has been said by my colleagues, we need to protect consumers from emerging threats, make critical safety technologies accessible to all drivers, and address rising challenges such as the catalytic converter theft. And we must ensure safe repair access and protect survivors from misuse of connected vehicle technologies. Our industry has always been a global leader. This leadership isn't guaranteed, but our responsibility is to help keep them together. I look forward to today's discussion and working together with members of this committee and all stakeholders, industry, labor, the dealers, the trial attorneys, consumer safety groups, environmentalists, to keep America's auto industry strong. I yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 1865.039,
+   "end": 1911.375,
+   "text": "General, the lady yields back and I welcome our witnesses today. Ms. Hillary Senior Vice President of the Alliance for Automotive Innovation, welcome. Mr. Bill Hanvey, President and CEO of the Idle Care Association, thank you so much for being here. Mr. Michael Brooks, Executive Director of the Center for Auto Safety, thanks for being here. And then Mr. Finch Fulton, the Government Affairs Advisor for K and Al Gates. Thank you so much for being here. Now I'll recognize Ms. Kane. You're recognized for five minutes."
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 1912.636,
+   "end": 2210.399,
+   "text": "Good afternoon. I'm Hillary Kane, Senior Vice President of Policy at Alliance for Automotive Innovation. I'm grateful for the opportunity to share the auto industry's perspective on motor vehicle safety with you today. Let me say at the outset, safety is a top priority for the auto companies we represent. Vehicles on the road today are the safest that they've ever been because the auto industry has continued to invest in the testing, development, and integration of increasingly advanced crash avoidance systems and crash protection technologies. Systems and technologies that save lives and prevent injuries. And yet we still experienced nearly 40,000 deaths on our roadways last year. This is a shocking and tragic number that is not acceptable to anyone. The question is, how do we further improve roadway safety without sacrificing our other shared goals like consumer choice, affordability, and competitiveness? My written testimony outlines some specific policy recommendations for your consideration, including one, modernizing the National Highway Traffic Safety Administration. NHTSA's role in vehicle safety is essential. NHTSA also supports our global competitiveness by enabling the United States to lead the world in the deployment of cutting-edge and innovative automotive safety technologies. The auto industry wants, it needs, a regulator that is agile, transparent, and grounded in objective research and data. Fortunately, a reset appears to be underway at NHTSA. We've observed a commitment by the current administrator to retire outdated regulations that increase the cost of vehicles but don't meaningfully improve safety, and to revise existing regulations and implement new regulations to promote technological innovation and progress. These changes at NHTSA are welcome. Congress can support further agency reform by requiring NHTSA to develop and release a research and rulemaking roadmap, a roadmap to help ensure alignment between the regulator, the industry, and other stakeholders on where the agency is and where it is headed. Congress can also reimagine the new car assessment program to better incentivize the deployment of new vehicle safety technologies to empower car buyers with clear, comparable information about the safety of vehicles and to inform future safety regulation. Two, implementing a national autonomous vehicle framework. AVs represent the next great leap in personal mobility. We believe AVs will reduce crashes and congestion, provide transportation for seniors and people with disabilities, and transform how we live and work. Countries around the world are racing to shape the AV future and dominate this space. But America must lead. And the best way to do that is with national standards that support the safe and immediate deployment of AVs. That is why Representative Latta and Dingell's efforts on the Self-Drive Act are important and worthwhile. We urge Congress to get a federal AV bill across the finish line as fast as possible. Three. protecting consumer choice for safe and proper vehicle repairs. Automakers continue to support right to repair. Vehicle owners should be able to get their vehicles fixed anywhere they want. The good news is that automakers already provide independent repairs with all the information, instruction, tools and codes necessary to properly and safely fix a vehicle. We appreciate Dr. Dunn's tireless work on this issue and are committed to working with the committee to enact a comprehensive federal right to repair law. One that doesn't force automakers to provide aftermarket parts manufacturers or auto parts retailers with data that isn't necessary to diagnose or repair a vehicle. One that properly protects the intellectual property of automakers. And one that addresses some of the key challenges that remain in the vehicle repair space, including the power of insurance companies to dictate where and how a consumer's vehicle is repaired. The upcoming surface transportation reauthorization bill is an ideal opportunity to reform vehicle safety policy while strengthening consumer choice and affordability and ensuring the United States remains globally competitive. The greatest risk to our competitiveness is not a lack of innovation. Fragmented policy, outdated rules, regulatory delays, and uncertainty are slowing our ability to bring the safest, most affordable, and globally competitive technologies to the marketplace. Thank you. I'm looking forward to your questions."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 2211.7,
+   "end": 2217.503,
+   "text": "Thank you very much. Mr. Hanvey, you're recognized for five minutes. Thank you."
+  },
+  {
+   "speaker": "MR. HANVEY",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2218.418,
+   "end": 2523.629,
+   "text": "Good afternoon Chairman Bilirakis, Ranking Member Schakowsky and members of the subcommittee. My name is Bill Hanvey and I am the President and CEO of the Auto Care Association, representing the entire supply chain of the automotive aftermarket. I started in this business more than 40 years ago. working my way up from the ground floor and am now extremely proud to represent our $500 billion industry with more than 525,000 businesses who service more than 298 million vehicles on the road today. On behalf of the 4.9 million employees who call our industry home, I want to thank you for inviting me here today to testify. The Auto Care Association's top priority on behalf of its members and all vehicle owners is the inclusion of the Repair Act and the safety title of the Surface Transportation Reauthorization Act. The Repair Act represents the most complete and thoroughly reviewed bill that will immediately enhance safety for vehicle owners. I am grateful for the continued support of so many of you who have worked with Dr. Dunn and stakeholders to improve this legislation at each step of the process. Dr. Dunn has worked tirelessly with this subcommittee and all interested parties, resulting in the current Repair Act. which incorporates priorities of the members of this committee, automakers, the aftermarket, and consumer groups. Our industry performs more than 70% of the out of warranty repairs. But over the last 10 years, with the introduction of wirelessly transmitted vehicle data or telematics, owners have seen threats to their repair choices. Vehicle manufacturers are increasingly restricting access to repair and maintenance data, Forcing vehicle owners into franchise dealers, where costs are on average 36% higher and repair wait times are significantly longer. The need for the Repair Act is critical and real. Today's vehicles are essentially computers on wheels. Manufacturers use secure gateways to block aftermarket access to repair and maintenance data. And make no mistake about it, automakers unilaterally control the data, not the owner of the vehicle. It may be your car, but currently it's the manufacturer's data to do with it whatever they choose. A survey of independent repair shops concluded that they send on average one to five vehicles each month back to the dealership due to data restrictions. costing consumers millions in added repair expenses. This problem will only get exponentially worse if Congress does not act now. The Repair Act is also an economic issue. Imagine the plumber who has one truck and has to wait three days to get it fixed at the dealership because the local repair shop can't access the truck's data. That is three days of lost productivity and many disgruntled customers. The Repair Act has real consequences for working men and women across the country, which is why it has been supported by so many organizations like the National Federation of Independent Businesses, the National Independent Automotive Dealers Association, and the National Association of Truck Stop Owners. Equal access to repair and maintenance data is critical to a thriving aftermarket. Our members in your districts are the cornerstones in their communities. They provide jobs, pay taxes, and provide a reliable service for your constituents who need their vehicles to drive to their jobs and get their children to daycare. Without the Repair Act, vehicle owners will experience skyrocketing repair costs, increased wait times, and the elimination of consumer choice. The subcommittee is also considering several other pieces of legislation today that aim to enhance passenger, vehicle, and pedestrian safety. Chairman Guthrie's plan to empower NHTSA to be proactive in its rulemaking on safety standards is a welcome effort, and Representative Harshbarger's ADOS Functionality and Integrity Act is needed to ensure vehicle owners can make modifications without the fear of jeopardizing the safety of their vehicle. I commend all sponsors of the legislation on the docket. for finding ways to make our roads and vehicles safer and our association stands ready to work with them and the committee on this legislation as it moves to the legislative process. Thank you."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 2524.589,
+   "end": 2529.312,
+   "text": "Thank you Mr. Hanvey. Now I'll recognize Mr. Brooks for your five minutes."
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 2542.27,
+   "end": 2837.895,
+   "text": "Good afternoon and thank you Chairman Vilrakis, Ranking Member Schakowsky, and members of the subcommittee for holding this important hearing today. My name is Michael Brooks and I am Executive Director of the Center for Auto Safety. Since 1970, the Center has served as an independent voice for consumers dedicated to improving vehicle safety and quality for the benefit of everyone on American roads. During that time, the Center has continually pressed for the introduction of proven vehicle safety technology into the nation's fleet as soon as possible. Today's hearing focuses on a range of legislative proposals, the bulk of which are geared toward issues involving the safe development and deployment of new technologies by the automotive and autonomous vehicle industry. While a number of the legislative options presented for consideration in today's hearing would undoubtedly increase the safety of modern cars, other proposals are more accurately described as anti-consumer gifts to the auto and AV industry that would degrade current federal safety authorities and eliminate state and local consumer laws that have long served to protect road users in our communities. The United States is currently lagging far behind other developed countries in terms of fatality and injury rates on our roads, and loosening already weak federal protections is an unacceptable solution to this failure. To do so while simultaneously crippling the ability of state regulators to react and respond to safety and other threats posed by unproven technologies is unprecedented. And while the auto industry is abuzz with the introduction of features to increase human convenience and access to creature comfort features, as well as highly aspirational but unproven claims about the future of automated vehicle utility and safety, automakers continue to drag their collective feet when it comes to the introduction of proven safety technology that could dramatically decrease the carnage on our nation's roads in the immediate future. better automatic emergency braking that protects everyone on the road, active and effective speed prevention tech, impairment detection and prevention systems, and effective driver monitoring could be deployed broadly on new vehicles to address the contributing causes most often cited in the nearly 40,000 fatalities and 2.5 million injuries on US roads annually. Instead of actions that seek to prop up all automaker economics at the expense of established consumer safety protections, congressional efforts should be focused on supporting the mission of the National Highway Traffic Safety Administration. Effective safety research, data collection, defects investigation, and standard setting are challenging assignments that have become even more difficult due to the complexity of modern vehicles. This job won't get easier in the future, and rapidly evolving technology often overtakes the agency's ability to research and respond in a manner that is acceptable to both automakers and the safety community. Closing this gap is critical to reducing the toll of traffic crashes on our roads and ensuring that industry can work effectively with NHTSA. There must be federal involvement to create rules and oversight fostering an environment that can iteratively introduce innovative vehicle technology safely to the market, thus laying the groundwork for consumer confidence. Creating and enforcing safety standards as one of the most useful tools at the federal government's disposal to assist in achieving the Department of Transportation and NHTSA's core mission of saving lives, preventing injuries, and reducing economic costs due to road traffic crashes. By writing minimum performance standards for vehicles and components, NHTSA can provide a baseline on which both manufacturers and consumers know they can rely. Further, automotive history has repeatedly shown that absent regulation requiring the adoption of life-saving technology, safety is typically only available as an option or for an additional price, and that's a price that's frequently paid by everyone on the road. The promise of such technology, in combination with smarter infrastructure and a dedication to consumer rights, is a safer world for all, starting right now. The perils are our continued acceptance of more than 100 deaths a day each year and trying to explain to our grandchildren why we ignored a public health crisis for which solutions were readily available. Thank you."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 2842.516,
+   "end": 2852.041,
+   "text": "Gentlemen yields back. Thank you very much for your testimony. And now I'll ask Mr. Fulton to give his testimony. You're recognized for five minutes."
+  },
+  {
+   "speaker": "MR. FULTON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 2852.641,
+   "end": 3134.655,
+   "text": "Thank you, Chairman Bilirakis, Ranking Member Schakowsky, Chairman of the Full Committee Guthrie, and the Ranking Member of the Full Committee Pallone, and all members of this committee for holding this important hearing today. I am grateful and honored to come before you to testify. My name is Finch Fulton. I am a government affairs advisor at K&L Gates where I lead our transportation and infrastructure policy practice. However, I speak on behalf of myself today and do not necessarily represent the opinions of my firm or any of my clients. In addition to my time serving as a staffer in both the House of Representatives and the Senate, I previously served as the Deputy Assistant Secretary for Policy at the US Department of Transportation and was nominated by President Trump to be Assistant Secretary during the first Trump administration. There, I led the development of key automated vehicle policies for the department, including Automated Driving Systems 2.0, which focused on the safety of automated vehicles and continues to service the cornerstone for the efforts of the federal government in this area. AV 3.0 expanded the scope of this effort to all on-road vehicles, and clarified the role of the state, local, and tribal governments in regulating these technologies. AV4.0, which is an effort led through the White House by Michael Kratzios, now advisor to the President, ensured a whole-of-government approach to ensuring American leadership in automated vehicle technologies, and finally, the Automated Vehicle Comprehensive Plan, which brought together the research, the policies, the enforcement actions, and the efforts, including regulatory updates, to enable the full and safe integration of automated vehicles into our national transportation system. I also helped support the development of the Department's draft rulemaking for automated driving system safety, the framework, the first time the Department considered how to regulate the operations of the vehicle, not just the equipment on a vehicle. A key component to this rulemaking was the prioritization and consideration of requirements for a safety case to be completed for automated driving systems operations. Safety cases are structured arguments supported by evidence that help prove vehicle safety before public road operations. Innovators can and should be able to meet these high performance-based standards. I urge the Committee to continue supporting this work. After my time in government, I worked as the Vice President of Policy and Strategy at an autonomous vehicle startup called Locomation. There, I personally worked on developing and publishing our voluntary safety self-assessments, a key safety tool very similar to the safety assessment letters endorsed by this committee and included in the first Self-Drive Act and passed by the House back in 2017. I've served on the UL4600 and J3016 standard development committees, working to develop and standardize the approaches to safety cases for automated vehicles, as well as the naming conventions for these technologies. Lastly, I've served for years on the board of the Partners for Automated Vehicle Education, which focuses on educational efforts to inform the public on the capabilities and limitations of automated vehicles. I have long been a supporter of the benefits that advanced vehicle technologies like automated driving systems can bring to the safety, efficiency, and accessibility of our transportation system. As you are all aware and have voiced, One of the greatest calamities facing our nation is the number of crashes, injuries, and deaths occurring on our roadways every year. Approximately 40,000 roadway fatalities are occurring, and these are more than numbers. They are family members, friends, and loved ones whose deaths leaves homes shattered and hearts permanently broken. Speeding is still a critical factor in about a third of these fatalities, as is drunk driving, and statistics for distracted and drowsy driving are unreliable but also make up a significant portion. We've also seen that while unbelted passengers only make up about 8% of the driving population, they make up about 45% of the fatalities. There are overlap in these grim statistics as drunk drivers may also speed and neglect to wear their seatbelts, but we've seen that in 94 percent of crashes on roadway fatalities occurring on our roads, the final critical factor, but for these reasons, these crashes would not have occurred. We can debate what new issues may arise, but I have no doubt that responsible and thoughtful legislators, regulators, safety advocates, innovators, parents, families, and friends will find new ways to address new issues that could potentially arise with the introduction and integration of these technologies. There are many critical provisions being considered by this committee today, and I look forward to discussing them all, particularly the Self-Drive Act. We need Congress to act assertively to support the safe and full integration of these life-saving American technologies for the benefit of American people and people around the world. Thank you, and I look forward to your questions."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 3134.675,
+   "end": 3153.224,
+   "text": "Thank you, Mr. Fulton. I will begin the questioning and recognize myself for five minutes. Start off with Ms. Cain. Can you discuss how research into wheelchair securement systems can help improve safety of wheelchair users?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 3154.113,
+   "end": 3222.783,
+   "text": "Yes, thank you so much for this question and your interest in this issue. My mom was a wheelchair user, so I'm particularly sympathetic to what you're trying to accomplish here. So NHTSA's research has shown time and time again that the highest crash safety risk for wheelchair users is misuse of wheelchair securement systems. When wheelchair users are properly secured in their wheelchairs, the users can benefit from existing safety features like airbags and seat belts. So obviously those things will significantly reduce injury and risk of death. The thinking is if you have an automated securement system that you can address some of the misuse that happens when wheelchairs are manually secured. It also obviously increases the opportunity for wheelchair user independence when we're talking about autonomous vehicles, not having to have somebody travel with them. We're really supportive of all the work that's been going on on this at NHTSA and elsewhere. We support more research. We support all efforts to accelerate the development of this important technology and really appreciate your leadership on this topic."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 3224.824,
+   "end": 3250.758,
+   "text": "It's very important to my constituents. I have a lot of wheelchair users in my family as well. Ms. King, can you discuss how partnerships between OEMs, firefighters, and fire rescue can help address uncontrolled battery fires and ensure the safety of firefighters and the general public, please."
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 3251.619,
+   "end": 3313.307,
+   "text": "Yes, thank you also for your interest in this topic. There's obviously a lot of attention on it. So available data shows, just a level set, that EVs actually catch fire less often than gas-powered vehicles. However, the fires in EVs, they burn differently than fires in gas-powered vehicles. They burn hotter. They burn longer. And so as a result of that, it requires new training and new firefighting techniques. We are focused on helping to disseminate that information to as many first responders as it can be disseminated to. We have worked with the National Fire Protection Association, for example, on the development of sort of Best practices are on firefighting techniques, training protocols, that sort of thing. Also work directly with first responders to disseminate that training information, help get them trained. More needs to be done. There is no doubt that the solution to this issue is better training and more collaboration. And so we welcome any and all ideas that you or anybody else on the committee has about how to foster more collaboration."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 3313.733,
+   "end": 3351.329,
+   "text": "OK, let's stay on this. Again, I work with my state legislator, Meg Weinberger, and she does an outstanding job. But again, this is a federal issue, so we've got to stay on this, please. Mr. Fulton, AVs have a significant potential to provide independence to persons with disabilities and seniors. Can you discuss how the self-drive discussion draft will help increase mobility options for seniors and persons with disability?"
+  },
+  {
+   "speaker": "MR. FULTON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3352.45,
+   "end": 3439.735,
+   "text": "Thank you for the question, Mr. Chairman. Certainly we see this as a valuable tool to increasing accessibility, not only for others but for each and every one of us. The average American, the vast majority of Americans, will live through transportation limiting disabilities at some point in their life, whether because of something that happens to them, something that happens within them, or if we may be so lucky, just through the natural processes of aging. Studies have shown that autonomous vehicles can provide access to 4.4 million jobs for people with disabilities a year and 9.2 million jobs across the US. That would be a 4.1% increase in employment. When you combine all of the issues with bringing people off of roles and putting them into jobs, the total federal net improvement in revenue and savings is estimated to be over $120 billion a year. As we look at ways to make this technology and to think about accessibility, to build an accessibility in the front, we need to be thinking through the cognitive, the visual, the mobility impairments that we may come into play. And by building towards a goal of universal accessibilities, we can take all of the billions of dollars of investments being made today focus them on this and not wait for the future of a perfectly universally accessible vehicle to start incorporating these lessons learned today. We can use them to improve the accessibilities of our transportation systems today, not just in the future."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 3441.39,
+   "end": 3473.304,
+   "text": "Very good. Let's stay on that too. I have a lot of folks in my district that, particularly in the rural areas, they have difficulty with public transportation. It's just limited. This could really help them out a great deal. So I appreciate all of your answers to my questions. And I'll yield back, and I'll recognize the ranking member of the subcommittee, Ms. Schakowsky, for her five minutes of questioning."
+  },
+  {
+   "speaker": "REP. SCHAKOWSKY",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3480.846,
+   "end": 3528.605,
+   "text": "So Mr. Brooks, I know that your job is really to look how consumers can do the best that they can to make auto safety and the kinds of messages that we should be learning about. And I'm very excited about the work that you do and that you're focused most on. What I wanted to ask you What are the most important things that everyday people should know when they're driving their car, the things that they need to do to make sure that they're safe as possible?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3531.708,
+   "end": 3645.38,
+   "text": "Sorry. Well, I think if you look at the data, there are really great clues, primarily on what consumers should not be doing when they're driving a car. I mean, we know that speeding, that drunk driving and drug driving and that distracted driving contribute significantly to the fatality and injury tolls on our roads and you know ultimately that's something that consumers need to be aware of and avoid those behaviors and also you know What we've recognized over time is that there are some drivers who are not going to obey the lessons they could be learning. And that's where vehicle technology can step in and prevent speeding, prevent drunk driving, make sure that if someone's distracted, their vehicle is able to stop for a pedestrian or for another vehicle in front of it. And those are technologies that are available and could be installed on vehicles starting tomorrow. But they're not yet. And that's primarily because of a number of reasons. There's some resistance by the industry to putting those technologies into all vehicles on the road. The industry is often focused on selling some safety technologies as part of other packages. And additionally, the National Highway Traffic Safety Administration moves very slowly in putting rules into place and mandates into place that get this technology into vehicles. And that's probably something that most consumers should know about."
+  },
+  {
+   "speaker": "REP. SCHAKOWSKY",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3646.821,
+   "end": 3664.85,
+   "text": "So are we making progress in training drivers to do better? And what do we need to do? to make sure that we're having more safety in the cars and that people should be aware of?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3665.21,
+   "end": 3735.465,
+   "text": "Well, in terms of drivers, I think that we are lacking in state educational efforts from drivers and licensing and training of new drivers and monitoring drivers as they go through life and ensuring that they are able to continue operating vehicles safely. Beyond that and beyond the human element, we know that humans are going to fail and that they're made despite the amount of no matter how much education you give them, there are consumers that aren't going to be able to respond to it and operate vehicles safely. And in those circumstances, we think it's very important, maybe more important than, and definitely in our opinion, more important than getting autonomous vehicles on the road, is getting technology into the vehicles that Americans operate in bulk now as soon as possible so that the next 50 years as autonomous vehicles come onto our roads, we're still protecting the the great majority of folks that are driving our roads in cars that aren't autonomous."
+  },
+  {
+   "speaker": "REP. SCHAKOWSKY",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3736.025,
+   "end": 3748.83,
+   "text": "So what are the most important things, this is really what your job is too, is to inform consumers about some of the best things that they can do to make sure for the safety that they need."
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3751.513,
+   "end": 3775.574,
+   "text": "There are many things that consumers should do. I think most importantly would be focusing on following the rules of the road and the state traffic laws that are there to protect them. In addition to that, when they are buying cars or renting cars, make sure that they're looking at the safety information that's available about those vehicles to ensure that they're putting themselves in a safe vehicle."
+  },
+  {
+   "speaker": "REP. SCHAKOWSKY",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3777.27,
+   "end": 3787.453,
+   "text": "Since that's your job, what are the things that you emphasize when you are addressing consumers to make it safer?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 3788.613,
+   "end": 3817.59,
+   "text": "Mostly I would emphasize, and we talk to a lot of consumers about their purchase of a new vehicle, so we spend a lot of time pointing them in the direction of the National Highway Traffic Safety Administration's NCAP program results, the insurance for the Insurance Institute's ratings as well, mainly because we want folks to be able to empower themselves to purchase a vehicle that can keep them safe."
+  },
+  {
+   "speaker": "REP. SCHAKOWSKY",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3819.011,
+   "end": 3823.595,
+   "text": "Well, my time is up, but thank you so very much for the work that you do. Appreciate you."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 3825.717,
+   "end": 3832.382,
+   "text": "The gentlelady yields back. Now I recognize the chairman of the full committee, Mr. Guthrie, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3832.583,
+   "end": 3885.682,
+   "text": "Thank you, Mr. Chairman. Thanks everybody for being here today. This is important hearing. I was just thinking as we're talking about the cars I have now have backing cameras and I don't think I ever backed up ever without looking back and checking behind me until I got a backing camera. And I just wonder if sometimes there's a moral hazard sometimes all that somewhere on the song I'm glad I looked, I guess I do it by habit but sometimes I don't realize I do it is because we make it so we think it's so safe, but we still can't dismiss the human element that we have to have to do. And I know when you talk with executives in the car industry, there are big concerns about affordability. How do we make products that people can afford to buy? We want them safe. We want them affordable. So, Ms. Kane, how can excessive regulatory mandates on manufacturers and other in the automotive industry adversely affect automotive affordability, increase costs?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 3886.853,
+   "end": 3943.81,
+   "text": "Yeah, thank you. Thank you for the question and thank you for your interest in this topic. There's no doubt that there are a number, there are variety factors that go into the price of a vehicle and that impact affordability. I think there's also no doubt that antiquated, outdated, unnecessary, and duplicative regulations are one such contributor. When we look at safety regulation, I think what we would urge for you all and for policymakers in general is to seek a balanced approach. a balanced approach that promotes safety, but also strengthens consumer choice and affordability. And that's a very difficult balance to make. I'm not implying that it's easy. So one of the things that we're very excited about is some of the reforms that you are actually proposing as part of the Motor Vehicle Modernization Act. We think that these reforms will give NHTSA the tools and the flexibility and the... Did you talk about the vehicle cap and the..."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3945.402,
+   "end": 3947.284,
+   "text": "In the duration of the exemption, the shot clock?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 3947.724,
+   "end": 3948.885,
+   "text": "Yeah, so thank you for that."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3948.905,
+   "end": 3949.285,
+   "text": "Specifically?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 3949.605,
+   "end": 3973.585,
+   "text": "The exemption process is a critical program for getting new safety technologies into the market. The problem is the program isn't being used as much as it was used in the past because it's become opaque, unpredictable. And to your point, the caps on the number of vehicles and the length of those exemptions make it almost an unusable program for the industry right now. And we think it's a critical one for new innovative safety technologies."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3974.399,
+   "end": 3990.947,
+   "text": "And also to you, Mr. Fulton, if you want to go first and let Ms. King get your breath there. Autonomous vehicles are the center of technology competition with China and have the potential to save lives and reduce traffic fatalities. Can you discuss how the Self-Drive Act will help achieve these critical objectives?"
+  },
+  {
+   "speaker": "MR. FULTON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3993.488,
+   "end": 4097.232,
+   "text": "Certainly. The Self-Drive Act would provide one federal framework for automated vehicle companies to need to achieve before introducing automated vehicles onto the roadway. And I see this playing out very differently from how it plays out in China. If China has one superpower in this world, it's the ability to just direct where industry should go, and they go. No debate, no discussions, clear path forward. In the US, we have a much better system. And the way I've seen this play out over the last decade is, for example, the Energy and Commerce Committee spoke definitively about a decade ago, passing the Self-Drive Act, and the House of Representatives did the same. key areas were included in there, and the example I would use are the safety assessment letters. Now, the National Highway Traffic Safety Administration and DOT under the Trump administration incorporated that and then started promoting the voluntary safety self-assessments. Similar to the safety assessment letters, 12 key areas that manufacturers and innovators needed to hit as they tested and developed automated vehicles throughout the process. We saw that continue further in states like California and Pennsylvania, Arizona, Texas, Florida, as they consider different ways to do this. And so as I look at the Self-Drive Act today, I don't see preemption, I see agreement. I see the nation coming together on a clear path forward endorsing the safety case approach to proving the safety of an automated vehicle before it's introduced into the national roadways and introduced into commerce. We've done our job. We've worked in a federalist society to get an agreement on the right path forward, and this committee is leading the way once again. So if this committee can come together, pass this bill, which includes this approach to it that we've been working on as a nation for a decade, we will overcome China's superpower of simplicity and direction, and we will be able to continue to beat them in this technology."
+  },
+  {
+   "speaker": "REP. GUTHRIE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 4097.5,
+   "end": 4150.735,
+   "text": "I think as we compete with them in so many ways, AI, all the other things, and I consistently say we're not competing with Europe to regulate, we're competing with China to innovate. However, having said that, we don't want to be China in terms of just direct where you go. We want people to have a say. And obviously there's, I was going to let Mrs. King go, but I'll finish because I'm about out of time. But we clearly have a national standard that we need. It was clearly within our jurisdiction with interstate commerce. Not many self-driving cars are made in or any cars made in one state and only sold in one state. So we are, it's clearly within our purview and we have to do it in a way that doesn't have, we can't have 50 different patchwork standards. We can't compete with China if we do that. We need a national standard that's robust, gives people a surety and safety and allows us to compete. So I will, that's what we're working on. Hopefully we can work on it together and we certainly are trying to do that and I will yield back."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4151.99,
+   "end": 4168.44,
+   "text": "Very good, I appreciate it. I agree and I understand Mr. Latta's bill a few years ago passed the House unanimously. So we can get this done in a bipartisan fashion. All right, I'll recognize Mr. Pallone for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4169.2,
+   "end": 4214.687,
+   "text": "Thank you Chairman Bilirakis. Research by Consumer Reports and National Consumer League has found that life-saving car safety features are often sold only on luxury models or as part of expensive add-on packages. with other features like lavish seats and premium infotainment systems. So my bill, the Safety is Not for Sale Act, will let consumers choose the common safety features they want rather than effectively being forced to purchase non-safety options in order to access features that could reduce their risk of crashes and injuries. My questions are of Mr. Brooks, and I have three, so I'm going to try to get through all three. But the first one, Mr. Brooks, is how will improving the accessibility of safety options new car buyers improve affordability and the safety of everyone on our roads?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4215.948,
+   "end": 4259.715,
+   "text": "Well, I believe the way it will work effectively is that more consumers will be willing to buy safety equipment that's offered optionally when it's not tied to more expensive vehicle packages. It allows individual consumers, when they're buying a car, to select safety options and not select a lot of junk that they don't want or need, which is going to increase the amount of optional safety equipment items that are in cars on the road, and that's going to ensure that that safety equipment proliferates across the population of all vehicles on the road quicker than it would if consumers didn't have that ability."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4261.127,
+   "end": 4298.266,
+   "text": "Now NHTSA has the mandate to reduce traffic accidents and deaths by establishing safety standards and conducting research, yet the Trump Administration is impeding progress on this mandate. Three safety updates completed in 2024 that will save hundreds of lives each year have been delayed at the request of industry. Investigations into car safety defects dropped in half and progress on new safety standards stopped completely. NHTSA needs a new path forward to deliver for the American people. So second question, Mr. Brooks, how does Congress need to reform NHTSA's processes, authority, staffing, or funding so it delivers the safety gains Americans were promised?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4299.846,
+   "end": 4370.238,
+   "text": "NHTSA needs a lot of support. You know, they get significantly less support per fatality than the airline industry or the FAA or someone like that for interest, for example. I think it's important that NHTSA receives a lot more funding as vehicles become more complex. Modern vehicles are more complex than ever. They're turning into computers on wheels. NHTSA needs more software experts. We've got artificial intelligence powering vehicles in the future. And there are a lot of questions around things like, how do you repair a defect in an artificial intelligence that's controlling a vehicle's movement? The agency is going to need this committee and Congress's support generally to be able to keep up with the new technology as it comes out. And I think their ability to keep up with new technology is going to make it easier for the industry to work with NHTSA and it's also going to prevent the inevitable delays and lack of response that we often see coming out of the agency."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4370.978,
+   "end": 4406.385,
+   "text": "All right, thank you, and I'm trying to get to my third question. The new car assessment program, also known as Five Stars for Safe Cars, has been a priority of mine for years, and this program has helped consumers compare new vehicles when making a purchase and encouraged motor vehicle manufacturers to make safety improvements. However, over time, it's not been as useful due to technologies changing faster than the ratings and nearly all manufacturers earning four or five stars. So last question, Mr. Rooks, what needs to be done to reform this program and restore it as a valuable tool for consumers and a safety incentive for manufacturers, if you will?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4407.008,
+   "end": 4450.306,
+   "text": "I mean, the power of NCAP is setting new tests and standards frequently so that they can discriminate between vehicles and vehicle offerings from different auto companies. What's happened in the last couple of decades is we're seeing a very large number of vehicles getting four and five stars. And when that happens, consumers have less ability to discriminate between the manufacturer's offerings and Manufacturings have less incentive to make improvements to their vehicles in order to achieve five star ratings, which are, you know, kind of a coveted award for the use in advertising and marketing of these vehicles. So that that would be the number one thing I would recommend for MCAT."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4450.836,
+   "end": 4454.578,
+   "text": "Is it possible that it's because they're all doing better?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4454.598,
+   "end": 4462.221,
+   "text": "When you leave a test the same for twenty or thirty years, it needs to be updated."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4462.302,
+   "end": 4465.943,
+   "text": "It needs to be updated. All right, thanks a lot. Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4466.403,
+   "end": 4474.647,
+   "text": "The gentleman yields back and I will recognize the Vice Chairman of the subcommittee, Mr. Falcher, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 4476.508,
+   "end": 4525.281,
+   "text": "Thank you, Mr. Chairman. I envision a world where my insurance rates are increased because they get access to data that says that I exceeded the speed limit X number of times or performed some driving behavior that was against their standards. Or maybe a world where a rental car company refuses to rent me a car. or requires me to purchase their insurance or gives me a higher rate because they have access to that same data. Are my fears worthy?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4528.083,
+   "end": 4574.223,
+   "text": "You are right to have these fears, but let me tell you a little bit about what we've tried to do as an auto industry to make sure that your fears aren't realized. So back in 2014, the auto industry did a set of privacy principles, essentially privacy code of conduct that governs the collection and use of vehicle data. It's enforceable by the Federal Trade Commission, which is something that's very important to us. And one of the restrictions that is in that code of conduct is a prohibition on sharing sensitive vehicle data with any third parties in the absence of the affirmative consent of the vehicle owner. When we talk about sensitive vehicle data, we're talking about things like location information, driver behavior information, which is probably something you don't want your insurance company to have, and biometric data."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 4575.863,
+   "end": 4600.705,
+   "text": "So as a follow-up to that, I think I understand what you're saying, but if I'm an automaker, And I know that I have to turn over that data, or at least provide access to it. Wouldn't I be concerned about intellectual property being leaked out?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4601.866,
+   "end": 4607.148,
+   "text": "Yeah, sure. I think that would absolutely be something that we would need to think about and be concerned about."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 4608.309,
+   "end": 4621.564,
+   "text": "Mr. Hanvey, I'm going to go back to that same question for you. My fears with the insurance companies and the car rental companies and so on and so forth, are those justified?"
+  },
+  {
+   "speaker": "MR. HANVEY",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4623.486,
+   "end": 4658.342,
+   "text": "They are justified, Congressman, and thank you for your question. And that's why the Repair Act is a very limited piece of legislation that only includes vehicle repair and maintenance data. The automakers are compiling personal data and selling that in the marketplace. But from an insurance standpoint, the Repair Act is not an insurance bill. It simply allows for the consumer to be able to choose where, when, and how their vehicle is being repaired."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 4658.482,
+   "end": 4671.371,
+   "text": "So can you talk to that? I think I understand what you're saying, but can you talk to me about controls a little bit? Certainly. What kind of controls are in place that realistically may ensure"
+  },
+  {
+   "speaker": "MR. HANVEY",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4672.194,
+   "end": 4708.255,
+   "text": "What you're saying is true. Certainly. And we take that very seriously. And this version of the Repair Act ensures that our industry would access the data using the same cryptographic and technological protections as an OEM dealer or any other third party authorized recipient from the automakers. We're not asking for anything more. We're not asking for anything less. It's using the same secure protocols that the automakers are using. And let me reiterate that that's only for vehicle repair and maintenance data."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 4708.995,
+   "end": 4725.84,
+   "text": "All right, thank you for that. I've got about a minute left, Ms. Kane. I'm going to ask you on the innovation issue, do you believe that the Motor Vehicle Modernization Act will actually enable NHTSA to keep pace with innovation at the rate that it's going right now?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4727.292,
+   "end": 4732.495,
+   "text": "We think these are critical reforms for being able to put the agency on the path to being able to do that, yes."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 4732.815,
+   "end": 4739.678,
+   "text": "Okay, so realistically, is that going to happen? I mean, I realize you say the tools, but I'm looking for a little bit more here."
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 4739.858,
+   "end": 4748.522,
+   "text": "Yeah, I sure hope so. I really hope so. The industry does need a regulator that is keeping up with the pace of innovation 100%. Okay."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 4748.562,
+   "end": 4755.886,
+   "text": "Mr. Chairman, I do have more, but it's going to take more than 20 seconds to answer them. So I'll submit those in writing and I yield."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 4757.212,
+   "end": 4766.034,
+   "text": "The gentleman yields back. Thank you. And now we'll recognize Mr. Soto from the great state of Florida for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 4766.603,
+   "end": 4968.077,
+   "text": "And what a great state it is, Chairman. What an exciting day. We're finally here today discussing autonomous vehicles, a fascinating new trend in U.S. transportation. And as technology advances, it can improve mobility, vehicle safety, and more. And they're already here. In Florida's 9th Congressional District, we have BEAP, the longest-running autonomous public transit in the nation at Lake Nona. And, you know, just a few weeks ago, my friend has a Tesla Model X. And I was very surprised. I saw his vehicle pull out of parallel parking, take local roads, then the highway, and end up at our destination nearly nine miles away. And at no point did he actually need to touch the steering wheel. And I think not everybody understands how advanced some of these self-driving technologies are. We also have Waymo that just announced its arrival in Orlando to help shuffle millions of tourists in the the theme park capital of Orlando, and I have three concerns that we have to continue to address as we're looking through this. ensure strong safety standards in collecting debt and support. We have a couple of bills today to do that. Second, access, making sure our seniors, Americans with disabilities, young people continue to get access. This is about getting Americans around the nation. And then liability. You know, in Florida, our state passed a law in 2019, which had both Parts for the vehicle owner for liability, if there's poor maintenance, misuse, or legal modification. Part products liability, if there was a defect in the vehicle or system that caused the crash. And then, of course, human operators. the drivers who failed to properly supervise or renew. And I think that's really important that sometimes it could be the driver, but sometimes it might be the programming or the product. And so that's going to be important as we look forward on it. There are other concerns in labor and transportation that don't involve this committee, but it is important as we look to improving mass transit in places like Central Florida where we're involving SunRail and Brightline that these vehicles play a key role. And then I was excited to see Right to Repair, a growing consensus and compromise on the calendar. It feels like an epic as we're going through this. We have a lot of mom and pop shops in our district. We also recognize that manufacturers have intellectual property rights, so we'll continue to work through it. But what concerns me is the big ugly law cut electric vehicle incentives and we also have a 25% cut to NHTSA staff. So this is something as we're helping lift up AVs, EVs and hybrids are getting cast aside and that's concerning to me given the popularity of them. Mr. Brooks, I want to talk a little bit about redundancy. You know, in a lot of these autonomous vehicles, we have both cameras, radar, and LIDAR, and we do a lot of LIDAR research in central Florida. How critical is it when you have bad weather, obstructions like small children or debris, and expanding the range and improving the accuracy to have that three-fold redundancy in these sensor systems?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 4969.073,
+   "end": 5001.152,
+   "text": "It's very critical, and I think a lot of the issues we have seen with Level 2 vehicles, particularly Tesla, is their inability to distinguish during, distinguish, you know, crash events and potential crash events when there is a, you know, low light conditions when, you know, we've seen them miss flashing lights, we've seen them unable to detect emergency responders and fire trucks and vehicles that are pretty obvious to most of us."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5001.76,
+   "end": 5010.987,
+   "text": "Now, are there manufacturers that are using all three of these redundancies? Because I know that we see that in BEEP and in Waymo and some of these others."
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 5011.167,
+   "end": 5024.837,
+   "text": "Yes, and Waymo is operating at a much higher level of autonomy than Tesla would be. Waymos aren't requiring human drivers to take over at a moment's notice when a problem occurs."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5025.601,
+   "end": 5036.511,
+   "text": "So when we're talking about minimum standards, this redundancy of having multiple different types of sensors is critical, then what other elements do you think the performance standards should include?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 5037.432,
+   "end": 5073.242,
+   "text": "I think the performance standards for, certainly for SAE level two and three vehicles, should really look at the human takeover part of things. Both SAE level two and three vehicles would be conditionally automated, which means essentially they're driving themselves until the human has to take over. Now level three might do that in a slightly higher level, but level two is something we have got to make sure that humans are able to take over the operation of the vehicle when necessary."
+  },
+  {
+   "speaker": "REP. SOTO",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 5073.543,
+   "end": 5074.043,
+   "text": "Thanks, Neil."
+  },
+  {
+   "speaker": "REP. BILIRAKIS",
+   "cluster": "SPEAKER_20",
+   "confidence": "high",
+   "start": 5076.941,
+   "end": 5137.449,
+   "text": "And Mr. Fulton, eventually I'd like for you to comment on that too. I was in one of these two or threes and my good friend was driving just the other day in Tarpon Springs. And the car actually took us, he put the program on, the self-driving program on and The car actually took us, well he realized it, and again he had the ability to change it. But with regard to how to get there, the program would have gotten there like 15 minutes later, which I think, you know, and we realized it. So that needs to be corrected if we have a full full self-driving car where you don't have the ability to do so. So I guess maybe you can address that. But let me get to, let me go ahead and get to Mr. Goldman now. You're recognized for five minutes."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 5137.629,
+   "end": 5147.011,
+   "text": "Thank you, Mr. Chairman. Thank you for this very important hearing. Go ahead, Mr. Fulton. I'm not going to use all my five minutes, so please, you can respond to the Chairman."
+  },
+  {
+   "speaker": "MR. FULTON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 5147.271,
+   "end": 5149.532,
+   "text": "You've got to be careful. Go ahead is the best question. Yeah, right."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 5149.592,
+   "end": 5150.432,
+   "text": "No, it's totally fine."
+  },
+  {
+   "speaker": "MR. FULTON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 5153.173,
+   "end": 5264.881,
+   "text": "critically important to describe correctly the capabilities and limitations of a Tesla and a Waymo or name your brands. Fundamentally, a level two system, which is outside of the scope of what we're talking about in a self-driving act, only part of the driving task is done by the system. The human is still in charge of what is known as object and event, detection and response. If you're not paying attention and you get into a crash, it's your fault. If you think about it the same way you think about professional drivers, truck drivers or otherwise, three-fourths of the crashes they're involved in are caused by other road users, objects, animals, other drivers. Professionally trained and routinely trained drivers work at such a high level. So amateur drivers, 94% of the time, the critical factor is human error. Professional drivers, three-fourths of the time, so only 25% of the time, is it even among that. Three-fourths of the time, it's something else. So when we think about a Tesla that only does part of the systems and automated driving systems that do it all, including figuring out what's going on in the world around them and doing something about it, we absolutely must treat them differently in how we think about them, how we talk about them, and how we regulate them. And this is critically important because it ultimately boils down to what the consumer expects for their vehicle to do. I was involved in a number of efforts and I congratulate many of the safety advocates that have been involved in efforts like my vehicle does what and really working to clarify the capabilities and limitations of the vehicle because we all have to get this right and it impacts how we legislate these technologies. Fundamentally, if you can fall asleep in it the same way you can with an Uber or taxi, then you're looking at a level four vehicle. Otherwise, you're in charge and you're liable if something happens. So that's important as we look at the regulations of these vehicles and the legislations on them."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 5265.041,
+   "end": 5281.19,
+   "text": "Thanks for clarifying that very much. Ms. Kang, considering the National Highway Traffic Safety Administration's resource constraints, what legislative reforms could improve the agency's efficiency in addressing high traffic fatalities, especially in districts such as my own that consists of urban and rural mixes?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 5281.997,
+   "end": 5312.195,
+   "text": "Yeah, thank you so much for the question. We really do think a number of the reforms that are laid out in the Motor Vehicle Modernization Act are precisely the sorts of reforms that are needed in order to make the agency more effective. A couple I'll highlight, we think the research and rulemaking plan that's outlined in the proposal is fantastic, a way to ensure alignment between NHTSA's research program and rulemaking program. The modernization of NCAP will be a critical component of getting new and innovative safety technologies on the road as well."
+  },
+  {
+   "speaker": "REP. GOLDMAN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 5312.655,
+   "end": 5321.084,
+   "text": "Great, thank you very much. Mr. Hamby, how do you limited repair options affect rural communities or people without nearby authorized repair centers?"
+  },
+  {
+   "speaker": "MR. HANVEY",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5322.345,
+   "end": 5386.987,
+   "text": "Thank you for your question, Congressman. Let's start with the numbers, shall we? So there's about 17,000 authorized repair dealerships, GM, Ford, Chrysler, about 17,000. There's 235,000 independent repair shops on the corner of every Elm and Main of every town in this country. So the sheer numbers alone, And number two, our industry typically on average, the repair cycle is 36% less than the dealership. So economic convenience is number one. And then if I live in a rural community, I'll drive 100 miles to buy a new vehicle. But am I going to drive 100 miles to get my oil change? Am I going to drive 100 miles because my check engine light is on? That's why our industry is so critical to the rural community that this is an important piece of legislation. Thank you very much. Mr. Chairman, I yield back the balance of my time."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 5387.347,
+   "end": 5391.65,
+   "text": "Thank you, and the Chair recognizes the gentlelady from Massachusetts, Ms. Trahan, for five minutes."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 5392.611,
+   "end": 5467.936,
+   "text": "Thank you, Mr. Chairman. Well, there are many important bills on today's agenda. I'm going to focus my limited time on autonomous vehicles, specifically Representative Dingles and Latta's self-drive act. I think their discussion draft is incredibly important. And at a minimum, it will force our committee to deal with a real problem. Autonomous vehicles, particularly Waymos, are showing early safety benefit but lack a coherent federal framework to operate within. At best, the Self-Drive Act could create a single set of federal rules for safely deploying AVs across the country while leaving room for local innovation. Like any draft bill, it needs improvements. That's expected, but we shouldn't use that as an excuse to do nothing. All of us should ask those hard questions, look at the facts, and make changes to improve the bill where needed. So I want to focus on areas where the Self-Drive Act could be a little bit better. The bill's main tool is something called a safety case, basically a report arguing an autonomous vehicle is safe. Mr. Brooks, are the safety case requirements in the Self-Drive Act strong enough, and if not, what other information should be required?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 5469.737,
+   "end": 5543.4,
+   "text": "The safety case requirements in the Self-Drive Act are a little problematic for us, mainly because they trigger the preemptive effect of the Act, but also The safety cases are essentially an autonomous vehicle manufacturer doing their homework in secret. There's no requirement in the Self-Drive Act for the safety cases to be submitted routinely in any form or reported to the Secretary of the DOT or to NHTSA. there's no real oversight of that process. And even when the safety case structure is put together and a rule is made by the department around it, there's some optional features that don't have to be included in the safety case that are difficult for us to understand why they're optional. For instance, one of them is around software upgrades. and hardware updates. You would think that that would be a critical component of any safety case because hardware upgrades, and particularly software updates, are taking place all the time in autonomous vehicles. And to have that sitting out there as an optional portion of a safety case makes no sense to us."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 5543.62,
+   "end": 5580.28,
+   "text": "Right. Well, like you, I'm glad the act requires every manufacturer to complete a safety case for each autonomous vehicle. However, I, too, am worried that The current draft may not require companies to submit their safety cases to a federal regulator until it is requested or updated when significant software updates are made. Mr. Fulton, could you clarify what the draft bill requires from manufacturers regarding the safety case? When must the safety case be finalized and does a federal regulator need to approve either the initial version or future updates?"
+  },
+  {
+   "speaker": "MR. FULTON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 5580.917,
+   "end": 5667.45,
+   "text": "So thank you for the question, Congresswoman. It is very important that we make sure that there is a clear and consistent path for regulators to have access to the safety cases and for any issue that raises their attention. They do not have to wait for there to be a situation for them to proactively engage with any of the manufacturers or innovators that are part of the overall automated driving system. The bill does clarify that before these vehicles are introduced into commerce, a safety case must be submitted to NHTSA for their review and presumably would also come and meet and explain it and discuss this with them. I do recommend all of the above. I recommend routine engagements with not only NHTSA but the NTSB. When I was at my automated vehicle startup, we proactively engaged with the regulators. And we found many great lessons learned in ways that we could improve our system through this routine engagement with the regulators. And we found them to be more confident and understanding in what we were trying to do and why. So I do recommend that routinely. But there's not a one size fits all approach to this. And you certainly don't want to put in perverse incentives to prevent software updates, minor updates, tweaks to the system, ways to improve the safety and the performance of the system. So while I do agree that there should be a submission before entering into commerce, I do think that there should be some routine touch points, but I don't know that there's one simple system and one simple way to do that."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_00",
+   "confidence": "medium",
+   "start": 5668.212,
+   "end": 5697.276,
+   "text": "Thank you. I have a couple questions on preemption that I'll submit for the record. But before I conclude, I just want to associate myself with Representative Mullen's focus on requiring safety data from autonomous vehicle manufacturers and his work on the AV Safety Data Act. We need more data on autonomous vehicle deployments, especially on unexpected stoppages and how they affect first responders. And I'm looking forward to working with Representatives Dingle, Latta, and Mullen and the rest of the subcommittee as we move forward. Thank you so much. I yield back."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 5697.608,
+   "end": 5701.31,
+   "text": "Thank you. Chairman recognizes the gentleman from California, Mr. Obernolte, for five minutes."
+  },
+  {
+   "speaker": "REP. OBERNOLTE",
+   "cluster": "SPEAKER_16",
+   "confidence": "medium",
+   "start": 5701.95,
+   "end": 5805.715,
+   "text": "Thank you, Mr. Chairman. Thank you to our witnesses. I have really enjoyed the testimony today. Ms. Kane, I'd like to start with a question for you on advanced driver assistance systems. And as we know, those ADAS systems are becoming increasingly sophisticated and increasingly critical to ensuring safety on the roads. And yet those systems, because they are so complex, require precise calibration and precise knowledge of exact vehicle geometry to be able to do what they do. So the question has arisen, what happens when One of these vehicles is damaged and needs to be repaired. What happens when a vehicle owner wants to modify a vehicle by putting aftermarket parts, for example, on it? How do we ensure that these ADAS systems continue to operate the way they were intended to. So in response to that, I'm sure you're familiar with one of the bills that's a topic of our hearing today, which is a bill that I am very proud to co-lead with my colleague Representative Harshbarger. It's H.R. 6688, the ADAS Functionality and Integrity Act. And basically what we're trying to say is that we don't want to solve this problem with mandates. Instead, we want to direct NHTSA to develop some guidelines which are grounded in empirical testing to make sure that when an ADAS equipped vehicle is damaged and needs to be repaired or when it's modified that a repair shop will have something concrete that they can use to verify that the ADAS systems are still in compliance with their calibration. and will still function the way they were intended. So I assume you're familiar with the bill. Are we on the right track? Is this the right approach?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 5806.229,
+   "end": 5861.139,
+   "text": "You're asking all of the right questions, so we appreciate the fact that you're looking into this. I mean, there's no doubt. I'll just double click on something you said. There's no doubt that ADAS technologies are making vehicles safer, and there's also no doubt that we need to make sure that those systems continue to be properly calibrated so they continue to work. And you're right, repair is an issue, maintenance in terms of just over the life of the vehicle. You want to know that your system in year 11 is working. the same as it was working in year two, and then modification. We appreciate the thoughtfulness that's been going into this. We understand the interest in the topic. We understand trying to find a path forward. I will just share for you that just recently we did send a letter up to NHTSA on this issue specifically. We do think that NHTSA needs to convene a conversation, a dialogue, a forum between all of the various parties, the automakers, the modifiers. to discuss what a path forward looks like here and we look forward to continuing to work with you and Representative Harshbarger on this bill."
+  },
+  {
+   "speaker": "REP. OBERNOLTE",
+   "cluster": "SPEAKER_16",
+   "confidence": "medium",
+   "start": 5861.199,
+   "end": 5935.456,
+   "text": "Excellent. The point we're trying to make is that mandates is probably the wrong approach and a better approach is to make sure that everyone is informed on what needs to be done when a vehicle is repaired or modified and we think that if NHTSA develops that guidance that we'll be able to achieve what mandates couldn't achieve. Mr. Fulton, I'm just fascinated by your background. I'm interested in your views on this intersection between state, local, and federal law when it comes to autonomous vehicles. And you touched on it a little bit in your testimony. On the one hand, we currently live in a world where most of the vehicle standards are set at the federal level, but roadway safety standards, for example, and the rules of the road are set at the state and local levels. As you said in your testimony, the advent of AVs is blurring these lines because, you know, these systems kind of spread themselves across both of those worlds. How should we think about this in terms of preemption? I mean, are there lanes for both federal and state lawmaking here? And if so, what should be preempted and what shouldn't be?"
+  },
+  {
+   "speaker": "MR. FULTON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 5936.794,
+   "end": 6025.775,
+   "text": "Thank you, Congressman. I appreciate that and appreciate your comments. Fundamentally, I think we're only really looking for preemption in a few key areas narrowly scoped and that would play out over time as the Department of Transportation and National Highway Traffic Safety Administration put forth the rulemakings for the federal motor vehicle safety standards around key areas, around just the operational competencies of the vehicles. around how you create and put forth a safety case in the process for doing that. I don't think anybody's looking to have to go to Congress to change the speed limit in their neighborhood. We're not looking for anything like that. State and local authorities would still have right to regulate the rules of the road and how operations can happen around them. When we look at insurance, dealer, distributor issues, safety and emissions inspections, sale distribution, repair and servicing requirements on vehicles, these are all done by the states and sometimes local authorities. We're not looking to change any of that. We're saying we agree on what the states and this committee have put forth on terms of how you make a safety case and what you do with it. There should be access to a federal data repository that's shared with state authorities, state DMVs, so everybody has one place to submit information on these things. We take care of the data submissions that we were talking about and have one database, one way to submit it. so that even if states agree we're not dealing with all sorts of systems around the country we have one place to put it and they can access it there. So what we're talking about with preemption is very narrow and I think this bill does a good job with that."
+  },
+  {
+   "speaker": "REP. OBERNOLTE",
+   "cluster": "SPEAKER_16",
+   "confidence": "medium",
+   "start": 6025.795,
+   "end": 6027.456,
+   "text": "Thank you very much for your testimony. I yield back."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 6027.916,
+   "end": 6031.698,
+   "text": "Thank you. The chair recognizes Mr. Mullen for five minutes."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6033.552,
+   "end": 6104.915,
+   "text": "Thank you, Mr. Chair. I would like to thank the chair and committee staff for carefully considering and putting two of my bills on today's agenda, HR 3360, the Driver Technology and Pedestrian Safety Act. as well as HR 4376, the AV Safety Data Act. Both of these are attempting to address knowledge gaps in automotive safety. If you've been in a car made recently, you know that driver experience has been changing. Touchscreens have been quickly replacing switches and knobs, requiring an increasing amount of driver attention. The user interface of these touch screens also vary widely from car to car, but there has been little research on the effects of these on driver distraction. The Driver Technology and Pedestrian Safety Act would direct NHTSA to study the effects of these technologies and other changing conditions on traffic injuries and fatalities. I'm proud to have the support of the AAA Foundation for Traffic Safety, Advocates for Highway and Auto Safety, National Safety Council, and now the Center for Auto Safety. So Mr. Brooks, I want to thank you for your support for the bill and could you share more about why you think this bill is quote necessary as you put it in your testimony."
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6106.029,
+   "end": 6195.458,
+   "text": "I believe it's necessary because currently there is no research that's been conducted in these systems to determine whether or not we need to put more efforts into figuring out if they're creating distractions for drivers and potentially resulting in crashes. And it's a very difficult data collection because you might have crashes where you're not sure what was taking place during that time period. It's going to be a very difficult data collection to make, but it's necessary that it's done because You know, the National Highway Traffic Safety Administration has been looking at distraction for a couple of decades now. And, you know, the touch screens were never really on the menu then. They were looking at phones and some of the distractions that existed from the early 2000s. But now with touch screens being deployed and, frankly, demanding a lot of driver attention, they're moving a lot of the features that operate various systems in the car to touch screens, migrating those from buttons that might be a little more intuitive for people who have driven for a long time. I think it's really necessary to identify whether touch screens are contributing to distraction, but also whether the features and potentially some safety features such as wipers and other things that have been migrated to touch screens are posing difficulty for drivers accessing those functions while they're operating the vehicle."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6196.953,
+   "end": 6291.223,
+   "text": "Thank you for that and in switching topics I would like to go back to the safety of autonomous vehicles which I mentioned in my opening remarks. My bill, the AV Safety Data Act, would require reporting VMT vehicle miles traveled. Having this data is important because we essentially do not have the denominator to be able to calculate incidents per mile. This bill would also require reporting when AVs stop in the middle of roads and intersections, these unplanned stoppages. causing safety hazards or preventing first responders from getting by. For example, just last week an AV in Miami stopped on a bridge causing a major traffic backup. Human drivers had to go into oncoming traffic to get around it. Just a few weeks ago in San Francisco, there was a power outage. There was a widespread meltdown of hundreds of AVs operating in the city, causing chaos and confusion as to how police, fire, and other agencies should deal with these new vehicles. These examples also highlight a lack of coordination between AV operators and emergency responders. In addition to closing the data collection gap, I am developing legislation to address this, and I hope to work with the committee on it. But there's no question that collecting safety data is an essential first step, and I applaud some industry leaders for being willing to share that data, but cherry-picking data at a one-off press release is not a stand-in for standardized data reporting to a government regulator. So, Mr. Brooks, again, could you share more about why you think expanding NHTSA's data collection would help inform policymakers?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6292.1,
+   "end": 6327.03,
+   "text": "Yes, the first thing I would say in that regard is that currently we are only receiving, or NHTSA's only receiving, under the standing general order, reports of crashes or incidents that could produce injuries or vehicle towaways and that type of thing. What I think is more important is to figure out what the problems are before they occur and so looking at disengagement and other unplanned stoppages and things that AVs are doing that might be able to tell us about ways to prevent those crashes from occurring in the future is very important."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6328.15,
+   "end": 6330.911,
+   "text": "Thank you for that and thank you to the committee again for your work and I yield back."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 6331.712,
+   "end": 6334.713,
+   "text": "Thank you and the chair and I recognize Mr. Kane for five minutes."
+  },
+  {
+   "speaker": "REP. KEAN",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6336.774,
+   "end": 6415.743,
+   "text": "Thank you Mr. Chairman. And thank you to our distinguished witnesses for being here today. State Farm recorded over 20,000 claims of catalytic converter theft in the United States in 2023. Since catalytic converters are challenging to trace, they're often stolen and sold on the black market. As a co-sponsor of the Part Act, I believe it's important to address this issue and better protect American consumers from theft. This bill would inhibit the resale of stolen catalytic converters and decrease the incentives for bad actors to continue committing this theft. And while I'm encouraged to see the Part Act moving forward, I'm concerned that one of the other bills being considered today may not effectively protect citizens in my district. And I have concerns with the Repair Act. On January 8th, I received a letter from one of my constituents, Edgar Chavez Jr., as the owner of an independent repair facility in New Jersey. He is concerned that the Repair Act might ultimately prevent his customers from receiving the parts that they want. Additionally, he does not believe that it will provide his company with access to any new tools. And Mr. Chairman, I have this letter, his letter here, and I ask that it be entered to the record."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 6417.58,
+   "end": 6418.12,
+   "text": "Without objection."
+  },
+  {
+   "speaker": "REP. KEAN",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6418.861,
+   "end": 6450.079,
+   "text": "Thank you. I look forward to discussing how some of the issues raised in this letter would impact my constituents. Ms. Kane, New Jersey is an innovation state. Once home to America's renowned inventor, Thomas Edison, new ideas have long fueled New Jersey's economy. With innovation playing such a vital role in New Jersey's economy, I want to be sure that any law that we pass protects innovators' intellectual property rights. Can you discuss the Repair Act's impacts on intellectual property?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6450.8,
+   "end": 6532.49,
+   "text": "Yeah, thank you very much for the question. The Repair Act, just a little bit of step back, the Repair Act's complicated because it does two things at the same time. The first is making sure that independent repairs have access to the data and information and tools that they need to repair vehicles. That's something that automakers are aligned and wanting to achieve. The second thing, though, that it does is it makes data and information available to aftermarket parts manufacturers so that they can manufacture parts that compete with the parts that the automakers make. And that's where things get sticky and where intellectual property is something that we need to be thinking about. Right now, I think you know this, that automakers are investing billions of dollars every year into research and development, into new parts, new components, new technologies. And I think we would all agree that that research that development and that intellectual property should be protected. I'll end on one last point because I think it's really important. Right now, if an aftermarket parts manufacturer wants to make a part that competes with an OEM part, they have two options. One is to license the intellectual property from the automaker and make an identical part. And the second is to invest in their own research and development to develop a compatible part that differs enough from the automaker's part so as not to infringe on its intellectual property. We think that construct should be preserved and we're not confident that it is in the Repair Act."
+  },
+  {
+   "speaker": "REP. KEAN",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6533.651,
+   "end": 6546.621,
+   "text": "The Repair Act includes a rule that construction that some argue does protect IP and I guess that is your point which is that why isn't that rule a construction sufficient to protect intellectual property?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6546.947,
+   "end": 6578.747,
+   "text": "Yeah, and I'll start by saying that there are intellectual property protections in the bill and we appreciate Dr. Dunn's willingness to put them in. We fear they fall short. I'll give you just two examples of where that's the case. One is it's not clear in the Repair Act that automakers were to retain the legal right to impose a licensing fee for the use of their intellectual property. There is a provision protecting trade secrets, but there's also a strange carve-out attached to it that makes it ultimately look like maybe it doesn't actually apply to aftermarket parts manufacturers."
+  },
+  {
+   "speaker": "REP. KEAN",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6578.767,
+   "end": 6589.315,
+   "text": "Can you discuss how insufficient IP protections could steer consumers towards less tested parts manufactured overseas, particularly in China?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6590.417,
+   "end": 6604.681,
+   "text": "Yeah, it's a very critical point. We're seeing a lot of intellectual property theft and counterfeit parts coming out of China, and our fear would be that reducing the intellectual property protections in the law may encourage more of that."
+  },
+  {
+   "speaker": "REP. KEAN",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 6605.601,
+   "end": 6628.247,
+   "text": "Thank you. Mr. Fulton, innovation has long been a cornerstone of prosperity in New Jersey and across America. The Self-Drive Act takes important steps to ensure that America continues to lead by ensuring a safe regulatory framework for autonomous vehicles. Why is a federal AV framework essential for the U.S. to win the AI race with China?"
+  },
+  {
+   "speaker": "MR. FULTON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6629.547,
+   "end": 6646.448,
+   "text": "Thank you very much, Congressman, for your question. I will be brief. It provides the certainty to innovators, manufacturers and the entire ecosystem, including those who invest in the technology so they can continue to flourish and be integrated safely into our ecosystem. Thank you. I yield back."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 6647.849,
+   "end": 6652.631,
+   "text": "Thank you. The Chair now recognizes the gentlelady from Michigan, Ms. Dingell, for five minutes."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 6653.032,
+   "end": 6757.791,
+   "text": "Thank you, Mr. Chair. I thank the witnesses for being here. There's a lot to cover, so I'm going to jump right in and ask you to be short. I want to touch on autonomous vehicles and the future of our auto industry. Since I've been in Congress, I've been committing to finding a bipartisan path forward on AV legislation. We've made very significant progress in this draft, but we've still got stakeholders that are concerned. So our work is not going to stop. I'm also looking forward to working with all the members of this committee to get it right and welcome the feedback of everyone as we continue in this process. That's why Replata and I call it a working draft and not a bill yet. Every day we fail to act, our global competitors, including China, are racing ahead in AV innovation. Without a clear federal framework, we're putting American leadership, jobs, and safety \u2013 that's my biggest worry \u2013 at risk. We're currently stuck with the patchwork of state laws and outdated federal rules that do not reflect the realities of today's technology. We need a comprehensive federal AV framework that prioritizes safety, protects consumer privacy, supports innovation, strengthens domestic manufacturing, and ensures American workers are part of the future of this industry. And in every discussion I have, I say to my staff and Rep. Latta, we have to make sure that everyone is safe. If we don't provide strong federal leadership, we risk letting bad actors and foreign adversaries exploit gaps in regulation, which they're already doing, at the expense of consumer safety, privacy, and fair competition. Ms. Kane, does China play by the same rules as we do here in the United States?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6758.712,
+   "end": 6759.412,
+   "text": "No, it does not."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 6760.233,
+   "end": 6766.837,
+   "text": "Ms. Kane, if we fail to safely innovate, do we risk losing our domestic auto industry and American jobs?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6767.517,
+   "end": 6768.418,
+   "text": "Yes, I believe we do."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 6769.078,
+   "end": 6772.821,
+   "text": "Ms. Kane, if we don't lead in autonomous vehicle technology, who will?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6773.922,
+   "end": 6774.262,
+   "text": "China."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 6775.64,
+   "end": 6780.464,
+   "text": "And Ms. Cain, is China complying by safety rules the way we do in this country?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6781.205,
+   "end": 6784.167,
+   "text": "I think they have a very different approach to safety rules in China."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 6784.647,
+   "end": 6788.711,
+   "text": "Thank you. Mr. Fulton, does China play by the same rules as we do here in the United States?"
+  },
+  {
+   "speaker": "MR. FULTON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6788.931,
+   "end": 6789.591,
+   "text": "No, Congresswoman."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 6789.992,
+   "end": 6799.619,
+   "text": "If we fail to safely innovate, do we risk losing our domestic auto industry and American jobs? Yes, ma'am. And if we do not lead in autonomous vehicle technology, who will?"
+  },
+  {
+   "speaker": "MR. FULTON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 6799.94,
+   "end": 6800.28,
+   "text": "China."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 6801.05,
+   "end": 6808.401,
+   "text": "So Mr. Brooks, my last question on IVs, why is trust so essential for the safe and eventual widespread adoption of AV technologies?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6809.153,
+   "end": 6842.382,
+   "text": "I think it's a situation where consumer confidence is very important to ensure that autonomous vehicles are trusted. That's one reason we're a little critical of the safety case requirement is that it's not transparent. Consumers don't have the right to see how things are progressing, to see what's going on and to make sure even not just your regular consumers, but all the way up to the top. It's going to be very difficult for consumers to trust that companies have their best interests at heart unless they can see the results."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 6842.542,
+   "end": 6864.429,
+   "text": "Thank you, and you'll continue to work with us to improve this. Thank you. Now, I also have a couple of other bills today. I'm interested in all the bills, but the crime of drunk driving is 100% preventable. We passed the HALT Act. It's sitting over at NHTSA. Mr. Brooks, what do you think the auto industry, NHTSA, and others can do to make the HALT Act a reality as soon as possible?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 6865.944,
+   "end": 6878.711,
+   "text": "They need to work on what happens after the vehicle detects that there's a drunk driver in the vehicle to make sure that the process that takes place is acceptable to everyone."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 6879.111,
+   "end": 6914.513,
+   "text": "Thank you. And lastly, we've got a problem that as vehicles become increasingly connected, we have a responsibility to make sure these vehicles are not putting people in vulnerable situations, especially survivors of domestic violence. We know these technologies are being misused. appreciate the support from both those in the survivor community and in the auto industry on this legislation. I hope we get it across the finish line. Ms. Kane, can you explain why legislation like the Safe Vehicle Access for Survivors Act is so necessary, especially as connected vehicle technologies get more advanced?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6915.133,
+   "end": 6933.621,
+   "text": "Yeah, where this issue gets particularly challenging is when you've got an owner of a vehicle who is the abuser and you have a survivor who is using that vehicle to try to get out of the situation that they're in. So we need a federal law that gives the auto companies the ability to cut off access to the vehicle by the owner of that vehicle."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 6934.022,
+   "end": 6940.228,
+   "text": "Thank you. Mr. Chairman, I have about 100 more questions in 15 seconds, so I'll be submitting them for the record."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 6941.461,
+   "end": 6948.405,
+   "text": "Ms. Dingell, I can relate. I am in the same position. Thank you. Chair and I recognize Mr. Evans for five minutes."
+  },
+  {
+   "speaker": "REP. EVANS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 6949.125,
+   "end": 7031.754,
+   "text": "Thank you Chairman, Ranking Member and of course the witnesses for coming today for this conversation. It's super intriguing to me because of what I did before I came to Congress. I was a cop for ten years and I got to do forensic accident reconstruction. So everything from little fender benders on the roadway all the way up to a full-blown reconstruction that spends the next five years going through litigation. And so I have a lot of questions about a lot of the different things that we're talking about today, specifically with some of the level four and above autonomous vehicles. So we know that most of the time, if an autonomous vehicle, fully autonomous, level four or above, is involved in some sort of collision, it's more than likely going to be the result of human error. But we also know that these things are going to happen regardless of whether, you know, we like it or not. So, you know, my question is that boots on the ground cop who's got to go figure out how to unsort, you know, sort out this whole mess in the middle of rush hour traffic on a Friday afternoon is can you talk a little bit about, and I guess this first question is, to Ms. Kane. Can you talk a little bit about just some of those basic things that a cop would do in a collision involving two manned vehicles, driver's license, registration, proof of insurance, dash camera footage, things like that. Can you talk about how that process happens for the boots on the ground cop with an autonomous vehicle that has no driver in it?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 7032.808,
+   "end": 7065.612,
+   "text": "Yeah, it's a good question, and it's an important question. It's essential. I mean, one of the things that I think I'll point out to you is in the discussion draft that's under consideration, the Self-Drive Act, I think there's a recognition of the importance of getting this right. As you look at the bill, you'll see that there are a couple of places where this interaction with law enforcement is captured. It's identified, I think, as a key element of the safety case. It's also reflected as a key ADS competency. So I think everyone's aligned and needing to figure out what this looks like and get information into the agency about how it will unfold."
+  },
+  {
+   "speaker": "REP. EVANS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7066.321,
+   "end": 7219.803,
+   "text": "Awesome. And I know I talked about crashes here. There's a lot of other categories that come to mind. Fender benders where the vehicles are drivable. We've all seen the signs on the roadway, move minor crashes out of the roadway. How do I do that with an autonomous vehicle? I come from Colorado. We get snow. We have hills. So two-wheel drive cars get stuck sometimes. Or somebody else's two-wheel drive car gets stuck. And then I've got to figure out how to open the roadway up here with a bunch of stalled vehicles scattered all over the lanes of traffic. Those are some of the things that I'm thinking about and so I just want to make sure that we continue to have that very, very intentional emphasis on how the boots on the ground first responders who have to sort this all out, you know, that they're not going to be forgotten in this conversation. Pivoting on from there a little bit to Mr. Hanvey, last question is for you. We also have today the PART Act to address the scourge of catalytic converter theft across the country. Again, I was a cop. I took lots of reports about these things here. It's a particular problem that Colorado has grappled with being the number one state in the nation for auto theft multiple times over the last five years, being the number two state in the nation for property crimes, and having a major, major problem with catalytic converter theft. as a part of that crime tsunami in Colorado. And quite often the result of some of these statewide Democrats soft on crime policies. Our Attorney General, Phil Weiser, just a few years ago on camera remarked, and this is a quote here, people should only be kept in jail after. Here's the quote, someone commits a third or fourth car theft in three months, end quote. And then talking about catalytic converter theft. Our sitting Attorney General said, this is a quote, purchasing insurance that covers your catalytic converter if stolen end quote, is the best way to prevent this. So I'm heartened by the PART Act actually taking this problem seriously because I've seen the impact that this has on my constituents and real people who have a catalytic converter sawed off and have to wait nine months because of a parts backlog to go get a replacement catalytic converter and their vehicles down the whole time, denying them transportation to jobs, healthcare, so many other things. So can you talk from the perspective of the Auto Care Association? Are you ready to go today with all of the logistics, helping drivers get VIN stampings on their catalytic converters and other different procedures? Are you ready to go? Is the Auto Care Association ready to go if we were able to make these funds available?"
+  },
+  {
+   "speaker": "MR. HANVEY",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7220.698,
+   "end": 7247.565,
+   "text": "We think that's a very important issue, and as a matter of fact, as an association, we have had seminars on this catalytic converter issue specifically. Are we ready to go and have VIN stamping immediately done? We are not quite ready for that, but we're more than willing to work with the committee on rules, regulation, enforcement. We take it very seriously, and we would most certainly be a willing participant in that."
+  },
+  {
+   "speaker": "REP. EVANS",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 7248.47,
+   "end": 7252.532,
+   "text": "Awesome. Anything we can do to help you get ready to go, super important to me. Yield back, Chairman."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 7252.932,
+   "end": 7256.314,
+   "text": "Thank you. I recognize the gentlelady from Illinois, Ms. Kelly, for five minutes."
+  },
+  {
+   "speaker": "REP. KELLY",
+   "cluster": "SPEAKER_22",
+   "confidence": "medium",
+   "start": 7256.914,
+   "end": 7292.154,
+   "text": "Thank you, Mr. Chair. I'm glad we're discussing important safety issues to keep our roadways safer for all Americans, and I'm thankful that my bill, the Safe Exit Act, is included in today's hearing. I look forward to discussing the importance of this bill and hearing from our witnesses about how we can strengthen vehicle standards to prevent unnecessary injuries and death. Mr. Brooks, there's been extensive reporting on the dangers of electric door latches, particularly when a vehicle is involved in a crash or the battery loses power. Can you discuss the importance of establishing performance and labeling requirements for these doors?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7292.594,
+   "end": 7401.867,
+   "text": "Yes, there is. It's very important to establish both for access from outside of the vehicle by first responders or Good Samaritans, as well as on the inside of the vehicle. We've seen numerous situations, many of which involve Tesla vehicles, where there is a recessed door handle on the outside that can't be operated unless there's battery power going to it. That prevents firefighters and good Samaritans from being able to operate the door handle from the outside when a crash doesn't disable the doors and they're able to access the interior that way. Also from the point of view of escape from passengers on the inside of the vehicle, Tesla and I believe Rivian had one model as well that did this and there are previous models that aren't electric vehicles. I believe there was a Corvettes in the past and some Chrysler vehicles that had electric door latches that played a role as well. You can't find the of emergency manual release to exit the vehicle unless you've studied your owner's manual and know exactly where they are. Examples in Tesla vehicles, there were manual releases hidden inside of map pockets, under seats. Some of their vehicles in the rear seats don't even have a manual release. And so we think it's incredibly important to standardize these types of systems. A lot of the auto industry has always already done so and made handles easy to use and intuitive you can pull on your handle once or twice and get out of the vehicle. I think we need to move in that direction versus consumers having to figure out what vehicle they're in and go look at its owner's manual if they're in a ride share vehicle or riding with a friend to make sure they're safe if there's a crash and a fire."
+  },
+  {
+   "speaker": "REP. KELLY",
+   "cluster": "SPEAKER_22",
+   "confidence": "medium",
+   "start": 7402.688,
+   "end": 7429.157,
+   "text": "Thank you, and my bill would do just that by requiring the National Highway and Traffic Safety Administration issue a final rule amending standard 206, establish those performance and labeling requirements. Ms. Kane, what steps can automakers take to ensure the safety of passengers within their vehicles, not only driving during an initial collision, but also in the event of an occupant being trapped within a vehicle?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 7429.678,
+   "end": 7477.374,
+   "text": "Yeah, thank you. Thank you for the question and thank you for your leadership on this topic. You know, I do think it makes sense for NHTSA and for Congress for you to be looking at this. We're currently working with our members to figure out what we think makes sense as a next step. I will tell you in some of the preliminary conversations that we've had that we are generally open to some sort of door release redundancy in the event of a primary power loss. One thing I'll just flag for you as you're thinking about this going forward is one thing we've heard is While that may make sense to be a mechanical release, there also might be things like a backup power source that kicks in in the case of a primary power source. So those are the sorts of things that will get you more constructive feedback in the coming days. I appreciate you looking at this, but I think that there is an opportunity for us to work together going forward."
+  },
+  {
+   "speaker": "REP. KELLY",
+   "cluster": "SPEAKER_22",
+   "confidence": "medium",
+   "start": 7477.867,
+   "end": 7501.163,
+   "text": "Well thank you so much and let me be clear regarding my bill and others being considered. I strongly support innovation and American leadership in our automotive sector, but we must not compromise safety as you've heard from all of my colleagues in pursuit of style or convenience. And I look forward to further discussion of the Safe Exit Act and working with my colleagues to address this important issue. Thank you and I yield back."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 7508.428,
+   "end": 7515.223,
+   "text": "All right, thank you. The Chair now recognizes Rip Schreier for five minutes, please."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 7520.548,
+   "end": 7717.798,
+   "text": "Thank you, Mr. Chairman, and thank you to our witnesses. This is a really interesting hearing. And the crossover, if everything were automated, I'd feel super safe. But with the crossover between human behavior and automated cars, things are tricky. I'm really happy to see my bill, the Know Before You Drive Act, included in today's hearing. There's been a lot of discussion about autonomous vehicles, but the reality is that in the short term, we're going to have a mix of what's out there. And most Americans are going to continue to drive cars with much more limited automated systems, if any. My car is almost 20 years old. My household cars are not all. But advanced driver assistance systems, the ADAS systems, are the automated supports that most American drivers are using in their car every day. These are things like collision warnings, collision interventions, driving control assistance. They can be incredible safety tools if used appropriately. And they, as we've heard today, can help. prevent crashes and save lives, and we talked a lot about human error and depending on these. So the tools can actually become quite dangerous when drivers don't really understand their limitations, and we have seen rising numbers of accidents where drivers relied completely on advanced assistance that failed to identify an obstacle or another vehicle. And you talked about exactly that, the outside things. To make things worse, some manufacturers have misrepresented the capabilities of their assistance mode, suggesting that they can be true autopilot or fully self-driving. And I remember test driving, this is just anecdotal, Tesla Model 3 in 2018 when they were just about to come out. and was so wowed by the fact that it could park itself. At that point, I believe you could summon it, although I never tried that in real life. But the staying in the lane, the notion that it could just do that for me, was wild. So we tried it out on straight streets. It worked great. Decided it would be fun to take it on a little spin on a windy country road and figured out very quickly that that had exceeded its limitations. And I'm very glad that I had my hands on the wheel. So that's where this bill comes in because the person who was showing the car didn't give me that bit of information that on a windy road it would not work. The No Before You Drive Act would prevent auto manufacturers from making false or misleading claims about a car's driver assistance system and the bill also requires manufacturers to provide clear, easy to understand explanations of just what these systems are capable of and what responsibilities the drivers need to maintain even while using them. Ms. Kane, can you talk about some of the technical differences between ADAS systems, cruise control, adaptive cruise control, those kinds of things, and a truly autonomous vehicle? And I know Mr. Fulton said, if you can go to sleep in it, it's truly autonomous. But could you expand on some of the ADAS systems?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 7718.46,
+   "end": 7733.312,
+   "text": "Yeah, for sure. I mean, the key differential between just automated features and automated driving systems is the role of a human in the vehicle. And if it's an automated feature, it requires the human to be paying attention to the driving environment at all times."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 7734.593,
+   "end": 7757.788,
+   "text": "Thank you. I appreciate that. And Mr. Brooks, what kind of data do we have on ADAS features and crash statistics? Like, which ones help most? I so that we can prioritize some and I also really appreciate your comments about packaging all the safety safety features together but not packaging them. with other things."
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7758.829,
+   "end": 7784.45,
+   "text": "Currently, I believe the Insurance Institute for Highway Safety has noted that ADAS features don't really have any proven safety benefits at the moment, which is something that could change for things like lane keeping assistance and other things in the future. But for now, I think it's another area where I think we need a lot more data collection and research to be able to make a determination."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 7785.44,
+   "end": 7791.87,
+   "text": "So nothing with proof, is that right? Even the little blinker on the rear view mirrors?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7791.99,
+   "end": 7800.564,
+   "text": "Well, I don't think that would be considered, you know, that would be like a lower level, like not quite ADAS at this point."
+  },
+  {
+   "speaker": "REP. SCHRIER",
+   "cluster": "SPEAKER_17",
+   "confidence": "high",
+   "start": 7800.891,
+   "end": 7824.938,
+   "text": "Thank you. Higher level than my 20-year-old car. Last comment. I just want to say that I appreciate your discussion of the screens and the distraction of having a screen that is not directly in front of you, that is to the side, and that you might need for something like windshield wipers until you learn that there's a button that does the same thing. We need really good instruction manuals right up front. Thank you. Yield back."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 7825.918,
+   "end": 7828.139,
+   "text": "Thank you. The Chair recognizes Mr. Veazey for five minutes."
+  },
+  {
+   "speaker": "REP. VEASEY",
+   "cluster": "SPEAKER_10",
+   "confidence": "medium",
+   "start": 7831.335,
+   "end": 7936.754,
+   "text": "Mr. Chairman, thank you very much. I really appreciate it. Today, I know that we aren't just discussing car safety. We're discussing the global technology race. The automotive industry is a cornerstone of the American economy, supporting over 10 million jobs and representing 5 percent of the GDP. But now we're at a crossroads. And while U.S. vehicle production has dropped since 2004, China has seen a 297% increase and they are moving with incredible speed to dominate the global market in electric and automated technologies. I believe the US must lead in this race, but winning doesn't mean just moving the fastest, it means also moving the smartest. I do believe that the US asserting ourselves in a dominant way in these technologies is the only way to ensure that the future of transportation is inclusive. If we lead the world in AV and safety innovations, we, not our competitors, get to set the standards for quality, safety, and accessibility. Winning this race means expanding access to all communities. As Mr. Brooks rightly points out in his testimony, federal oversight is not a barrier to innovation. It's the foundation for it. By creating clear rules and minimum performance standards, we provide the baseline that both manufacturers and consumers need to move forward with confidence. Mr. Brooks, China is aggressively pursuing leadership in automated vehicle tech. Some say regulation slows us down, but doesn't the absence of clear federal safety standards make us more vulnerable to being leapfrogged by foreign competitors who are operating under a more unified national strategy?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 7938.945,
+   "end": 7992.703,
+   "text": "I believe so. I think we need something more than, you know, what's in the current version of the self-drive act, which is just manufacturers developing safety cases. We need some clarity around all sorts of automation. First of all, I don't believe that, you know, obviously there are significant differences between a level two Tesla and a level four Waymo, but there are a lot of confusion in the public about what is the difference. And if you don't have confidence in, you know, you know, a car that can drive itself 10 to 100 miles without people touching the steering wheel, which is what many people do in Teslas, and people hear that automation is killing people in Teslas, then they don't really know the difference between the automated vehicle at level two versus an automated vehicle that's fully automated where they don't have to continue to monitor the vehicle. So that's important."
+  },
+  {
+   "speaker": "REP. VEASEY",
+   "cluster": "SPEAKER_10",
+   "confidence": "medium",
+   "start": 7994.222,
+   "end": 8009.208,
+   "text": "Ms. Kane mentioned that AVs can expand transportation for people with disabilities. Mr. Brooks, I wanted to ask you, how can Congress provide the baseline of public trust needed to get these vehicles into underserved communities that currently lack reliable transit options?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8010.588,
+   "end": 8031.232,
+   "text": "I think the best way to do that is to get federal standards on the books that can make sure that once these vehicles are deployed that they're actually serving disabled communities and making sure that that's not just, you know, part of the hype or the aspirationalism that goes along with pushing for the introduction of autonomous vehicles."
+  },
+  {
+   "speaker": "REP. VEASEY",
+   "cluster": "SPEAKER_10",
+   "confidence": "medium",
+   "start": 8031.452,
+   "end": 8049.195,
+   "text": "Yeah, yeah. I also want to ask, there's been some discussion on how we can modernize the the the end cap. I'd like your input on what on the matter so that the NCAP better rewards companies that are winning the race on pedestrian detection and impairment tech."
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8049.715,
+   "end": 8081.113,
+   "text": "Yeah, we need, we need NHTSA to effectively rate crash prevention features in vehicles. At the moment they're, you know, giving out a, you know, a checking a box if you have it installed in the vehicle, but They're not discriminating between the performance of each of these systems, and so ultimately NHTSA needs to be testing these systems to discriminate between which ones work the best, which ones aren't working so great, to incentivize the manufacturers that aren't doing so well to, you know, up their efforts in those areas."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 8081.333,
+   "end": 8088.618,
+   "text": "Yeah, yeah, absolutely. Thank you, Mr. Chairman. I yield back. Thank you. The Chair recognizes Mr. Latta for five minutes."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 8092.049,
+   "end": 8158.993,
+   "text": "Well thank you Mr. Chairman and thank you very much for holding this important hearing on vehicle safety and I also appreciate the opportunity to wave on today. I start by acknowledging that the preemption provision in our discussion draft, self-drive, does look different than previous versions. If there is one thing certain, the General Lady from Michigan's 6th District and I are working to get this legislation completed and we believe that this new structure provides the most nimble and narrowly targeted way of doing so. Let me be very clear, we have no intention of upsetting current state and local laws related to issues that are well within state and local purview such as traffic, franchises, titling and licensing. What we are concerned about is making sure on the bumper to bumper how vehicle preemption has always functioned and how it should continue to function for AVs. Mr. Fulton, will you explain why the federal preemption provision is necessary and how its intersection with safety case provision will foster the development of AVs here in the United States?"
+  },
+  {
+   "speaker": "MR. FULTON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8160.034,
+   "end": 8283.29,
+   "text": "Thank you for the question, Congressman, and thank you for your continued leadership on this issue. As I mentioned before, you and Congresswoman Dingell were right a decade ago. You're right today, and I hope you'll continue to be right long into the future on these questions. As we look at the development of safety cases, we're looking at the processes for setting up claims for how you were safely operating within the design of the domain in which the vehicle is operating, how you prove that, and the evidence that you use to prove that. Also part of this is how do you make sure that this evidence actually proves what you think you're proving. All of this comes together through a series of processes, engineering processes and rigor, the point where it takes a significant amount of expertise to be able to put forth a safety case. It is not a quick and easy thing to do. So as we look at sending this to NHTSA, sending these safety cases to NHTSA, it takes a lot of expertise to be able to understand these things and to be able to understand all of the standards that go into it, including, for example, the safety of the intended function to address an issue that was raised earlier. What is the system intended to do? How is it intended to do it? And is it doing that? That's something that's built in to the development of a safety case. All of these things, there are well-intentioned regulators around the country thinking, I've heard, I read in the press that there's a Wild West. Nobody's out there regulating this technology. Nobody's finished the rulemaking. My god, somebody needs to do something. That is not the case. What we're seeing is not only are we looking at different approaches around the country, but there's ultimately agreement with the legislation that came from a decade ago that you championed with the rulemakings that were started in the first Trump administration around a framework for automated vehicle safety and in the safety case provisions that you've got in your self-drive act here. There's a grand agreement among Republicans, Democrats, state and local regulators and the Congress and the executive branch itself across multiple administrations that this is the consensus, industry-driven way to do it that is fully understandable and can be executed upon. Congressman, you're right on this question and you'll continue to be right, and I certainly hope that Congress once again agrees with you and passes this bill with these safety case provisions."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 8283.31,
+   "end": 8308.353,
+   "text": "Well, thank you very much, because someone said the legislative we put forward would just leave AVs unregulated with no power for oversight of this technology. And I've said it from the start, and I've always said this, AVs must be as safe or safer than anything on the road today. Ms. Kane, does the legislation that's currently drafted do anything to upset current NIFA oversight authorities such as recalls and other information gathering?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 8308.474,
+   "end": 8309.155,
+   "text": "No, it does not."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 8311.088,
+   "end": 8362.327,
+   "text": "On the point of safety, the United States has averaged, unfortunately, 41,000 deaths per year due to traffic accidents over the last five years. And according to NFSSA, when you look at the accident numbers here, 94% of the traffic accidents are caused by driver error. And those are from recognition errors, decision errors, performance errors, and non-performance errors. So importantly, the Self-Drive Act directs the FMVSS rulemaking for ADS. We know that FMVSS takes a while and we don't want the technology being regulated in the meantime. That's why we have a requirement for a safety case for the date of enactment. Mr. Fulton, in my last 34 seconds, how would the safety case structure promote AV safety?"
+  },
+  {
+   "speaker": "MR. FULTON",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 8363.74,
+   "end": 8385.749,
+   "text": "Congressman, an AB safety case structure and the structure of this bill would give a consistent approach for innovators to reach the highest bar of safety that this Congress and NHTSA can develop and set today and improve upon over time. This gives a simple, clear way to do it and clear, consistent guidance that only Congress can give innovators around the country to meet those high levels of safety."
+  },
+  {
+   "speaker": "REP. LATTA",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 8386.469,
+   "end": 8392.852,
+   "text": "Well thank you all for being with us today and Mr. Chairman, I yield back the last one second I have."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 8393.385,
+   "end": 8396.387,
+   "text": "Alright, thank you. The Chair recognizes Mr. Ockengloss for five minutes."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 8400.09,
+   "end": 8471.73,
+   "text": "Thank you, Chair. I appreciate the testimony from the witnesses. I've learned a lot. Mr. Brooks, I want to begin with you, sir. I appreciate your testimony today, and I want to highlight an important safety issue that impacts pedestrians, cyclists, and other road users, building off the comments from the gentleman from Texas. Under the new car assessment program, NCAP, NHTSA currently grants four or five star safety ratings to increasingly large vehicles, because the program focuses only on the safety of those within a vehicle and not how those vehicles impact those around them. And we've seen a surge in pedestrian deaths. I'm not going to go over the numbers. You all know them, and it's a tragedy, particularly children. The Biden administration had proposed a crashworthiness pedestrian protection program to evaluate new model year vehicles' abilities to mitigate pedestrian injuries. But earlier this year, NHTSA announced it was delaying implementation of the program. In your testimony, sir, you noted that the Motor Vehicle Modernization Act would weaken NCAP. by allowing manufacturers to submit their own test results in place of NHTSA testing. Given the surge in traffic and pedestrian deaths, can you expand on the danger that this proposal to gut NCAP poses and why NCAP must take into account the safety of all road users?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8473.643,
+   "end": 8495.349,
+   "text": "And yes, and I think that's an important point you bring up about the size of modern vehicles as they grow. Not only do they produce greater forces that are going to unfortunately injure and kill more pedestrians than smaller vehicles, the larger vehicles also contribute to less affordability."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 8495.629,
+   "end": 8520.383,
+   "text": "Yes. And just to put some numbers on that, over the past 30 years, the average U.S. passenger vehicle, 4 inches wider, 10 inches longer, 8 inches taller, and 1,000 pounds heavier. I think we can all kind of feel that. Like you're crossing the street and you're looking at the vehicles waiting at the red light. My head, you know, I'm 6 foot 1. My head is like the grill for a lot of these cars. And I look at my kids crossing the street and it's just You can see what the danger is. Sorry, continue."
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8521.123,
+   "end": 8562.825,
+   "text": "And that's not just a danger because of the vehicle weight. There are also significant blind zones that are created by that. And that's an area that needs to be addressed. The larger the vehicle is, the less drivers have the ability to see children or other vulnerable road users in front of it. I think there's been some really good research done lately by the Insurance Institute showing the patterns of areas where drivers cannot literally see anything on the road based on the design of some vehicles. There has been legislation introduced in the past to address those issues, and I believe that's something that should be considered in the future."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 8566.206,
+   "end": 8582.332,
+   "text": "Ms. Kane, your testimony calls for revitalizing NCAP, including a robust and sustainable 10-year road map. Would you agree that revitalizing NCAP must take into account the safety of pedestrians and other vulnerable road users?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 8583.333,
+   "end": 8583.933,
+   "text": "Yes, we would."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 8584.943,
+   "end": 8597.005,
+   "text": "And so would you support having the NCAP have its four or five star safety ratings, or any of the safety ratings really, take into account the effect of accidents on pedestrians?"
+  },
+  {
+   "speaker": "MS. CAIN",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 8598.565,
+   "end": 8601.026,
+   "text": "If I understand your question, I think we are absolutely open to that."
+  },
+  {
+   "speaker": "REP. AUCHINCLOSS",
+   "cluster": "SPEAKER_04",
+   "confidence": "medium",
+   "start": 8602.106,
+   "end": 8607.307,
+   "text": "Good. And you know what? I will yield my time back."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 8608.727,
+   "end": 8612.648,
+   "text": "Thank you. The Chair now recognizes Ms. Harshbarger for five minutes."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 8613.858,
+   "end": 8729.78,
+   "text": "Thank you, Mr. Chairman. Thank you to the witnesses for being here today. This is what happens when you wave on, you get to be the last one. But, you know, it's this is fun stuff for me with vehicles and things of that nature. I'm an independent retailer at heart. And, you know, it's all about vehicular technology. And As it continues to grow in advance, it's clear we need a national framework for AVs, one that promotes safety, affordability, and, you know, innovation. And that's why I support the ADAS Act and Repairer Act and the Driver Act. So the ADAS Act will mean for millions of Americans who modify their vehicle that they can trust their cars' lane assist or automatic emergency brakes. braking system works as intended. And the Driver Act makes clear that your car's data belongs to you, the vehicle owner. So I commend my colleague, Dr. Dunn, for his hard work in getting the Repair Act ready for prime time. And the Repair Act is motivated to support consumer choice in a fair and open marketplace in the automobile repair industry. And much like with my Driver's Act, if it's your car, then you own the data generated by your car. And there's key supporters of these bills, and I'd like to recognize them, the Specialty Equipment Market Association, the American Vehicle Owners Alliance, and Auto Care Association. And Mr. Chairman, I request that a statement from SEMA CEO Mike Spagnola in support of the ADES Functionality and Integrity Act, a statement from Avoy Executive Director Richard Ward in support of the Driver Act, statement from Dr. Dunn and a letter from Seth Greenstein of Constantine Cannon in support of the Repair Act be entered into the record, sir."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 8729.8,
+   "end": 8730.481,
+   "text": "Without objection."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 8730.621,
+   "end": 8768.517,
+   "text": "Thank you. And I also want to thank the Auto Care Association for its support of my ADAS bill and for its willingness to work with me on the Driver Act. In addition, I want to thank the Alliance for Automotive Innovation for continuing to work with me in good faith to find a constructive path forward on ADAS. And it's a complicated issue. Very complicated. Mr. Hamby? The ADAS Functionality Integrity Act requires NHTSA to engage with stakeholders, including the independent automotive aftermarket. What types of data and real-world experience can your members contribute to help NHTSA develop effective practical guidelines?"
+  },
+  {
+   "speaker": "MR. HANVEY",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8769.238,
+   "end": 8800.185,
+   "text": "Thank you so much for your question, Congresswoman. We are happy to work with NHTSA to provide any data that we need, any data that we have. We'd be happy to provide it. We provide an annual fact book. that is a comprehensive view of the automotive aftermarket that they might find useful. We'd be happy to work with NHTSA to do a survey of our membership and those folks that install those types of systems. So we're very willing and able to work with NHTSA on this very important piece of legislation."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 8800.225,
+   "end": 8838.174,
+   "text": "Very good. You know, it used to be when you wanted to check your oil, you just raised the hood and you got the dipstick and you stuck it in there. to check it yourself. You know, the last vehicle I had didn't have a dipstick, and I almost ordered one so I could do it myself. But some new cars don't have them, and the dashboard screen alerts you to the oil level. And you know, I talked about this last time. When you get in, ladies, you won't like this either. When you get in and that seat weighs you, that's a problem for me. And so does this gatekeeping of data pose a challenge in the future, Mr. Hanvey?"
+  },
+  {
+   "speaker": "MR. HANVEY",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8840.065,
+   "end": 8886.386,
+   "text": "It certainly does Congresswoman and you know right now the restrictions are on the data but there's real two overriding factors for that and number one for the OEMs to drive consumers back to the dealerships for repair. Number two to monetize the data off the vehicles like Stellantis who have business units dedicated to selling that data. And with respect to whether blocking data is a future challenge, it's absolutely correct. The Repair Act protects consumers and their rights to affordable and accessible repair. And the Driver Act would extend those privileges and those protections for all vehicle data. So we're very unsupportive of that. Thank you."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 8886.668,
+   "end": 8908.057,
+   "text": "And I've looked at a lot of different things, but if I buy a car, I buy a car. And I want the data as well. Mr. Brooks, every American relies on public fleet vehicles, whether operated by local police or fire departments or public work agencies. How could the lack of guaranteed access to vehicle data negatively affect state and local governments that manage these fleets?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 8910.658,
+   "end": 8915.48,
+   "text": "It prevents states from being able to track a lot of the data they need to manage their fleets appropriately."
+  },
+  {
+   "speaker": "REP. HARSHBARGER",
+   "cluster": "SPEAKER_18",
+   "confidence": "medium",
+   "start": 8916.0,
+   "end": 8920.822,
+   "text": "Okay. Well, I've got four seconds, so I guess I'll yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 8921.302,
+   "end": 8923.623,
+   "text": "Thank you. Chair recognizes Ms. Clark for five minutes."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 8924.464,
+   "end": 9134.427,
+   "text": "Thank you very much, Mr. Chairman, and I thank our ranking member, Tchaikovsky, for holding this hearing, and thank you to all of our witnesses for joining us today. I'm going to be speaking about the Safe Streets for Everyone Act of 2026. So I want to take this moment to thank Jill and Michael White. for being here today. They are the parents of Magnus, Magnus White. Magnus was a 17-year-old U.S. national cycling champion getting ready for some of the most exciting years of his young adulthood. While on his final training ride before representing the United States at the Mountain Bike World Championships in the summer of 2023, a reckless driver hit and killed him on a designated bike route. Advanced safety features like automatic emergency braking systems could have prevented this tragedy. And that's why I, with Congressman Joe Neguse, plan on introducing the Magnus White and Safe Streets for Everyone Act of 2026, the discussion draft of which is included in today's hearing. The Magnus White and Safe Streets for Everyone Act would require the National Highway Traffic Safety Administration to amend the current motor vehicle standard for automatic excuse me, automated emergency braking systems to ensure these systems can detect cyclists and other vulnerable road users regardless of clothing, color, or skin tone in both day and night. While nothing can bring Magnus back, this legislation could help prevent the unnecessary death or injury to countless other pedestrians, cyclists, or any vulnerable road users. And I applaud the White family's tireless advocacy for such essential protections to ensure no other family should ever experience such a loss. The White family's nonprofit, The White Line, has collected national, state, and local crash data to help identify vulnerable road user risk. They found that from 2001 to 2023, the nationwide vulnerable road user fatality rate increased by nearly 30%. Even more alarmingly is that people of color face significantly higher fatality rates per capita. For every 100,000 fatalities, black Americans are 2.24 times more likely and more at risk. Here's my first question. There's a disparity in road fatalities, which is why I believe it is so essential to improve the accuracy of automatic emergency braking systems in all visibility conditions and for all skin tones. Mr. Brooks, how do you believe the updated standards in the safe roads for every discussion draft could improve safety and reduce the current disparities that we're seeing?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 9135.653,
+   "end": 9185.549,
+   "text": "I believe it would help significantly. You know, essentially we are at a, I would say a middle school level on AAB after NHTSA's last rulemaking, you know, cars are going to be able to detect cars at higher speeds, but they're not going to be able to detect pedestrians at higher speeds. They're not going to be able to do a lot of things that we think automatic emergency braking is ultimately capable of doing. And in the process, avoiding problems like algorithmic bias can be overcome, and particularly can be overcome using, as we were speaking of earlier, with new and better types of sensors. For instance, infrared sensors that sense that thing that's the same about all of us, which is our body types."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 9185.549,
+   "end": 9194.196,
+   "text": "Just quickly, I only have a few seconds, but how do you believe the Magnus White safe streets for every act would benefit all drivers and manufacturers?"
+  },
+  {
+   "speaker": "MR. BROOKS",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 9195.837,
+   "end": 9214.613,
+   "text": "I think it would benefit drivers immensely by giving them the confidence to drive in areas where there are high pedestrian zones and that type of thing. It can be very challenging to see and notice pedestrians in heavy pedestrian environments."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 9215.39,
+   "end": 9220.935,
+   "text": "Very well. Mr. Chairman, I only have nine, seven, six seconds left. I'm going to yield back."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 9221.215,
+   "end": 9264.743,
+   "text": "Thank you. Thank you to the panelists. As you can tell, there's a lot of interest in this and we probably could have done another full session and kept going. I know I could have, but. Your input is very much appreciated and you're highly likely to get a whole slate of questions further here moving forward. So thank you for your contribution to our efforts here. We're trying to do the right thing. I ask unanimous consent that the documents on the staff document list be submitted for the record without objection so ordered. Thank you again to our witnesses. Members may have additional written questions. I'll remind members they have 10 business days to submit questions for the record. Ask witnesses to respond to the questions promptly. Members should submit their questions by the close of business January 28th. Without objection, the subcommittee is adjourned."
+  }
+ ]
+}

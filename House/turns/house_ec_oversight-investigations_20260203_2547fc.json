@@ -1,0 +1,2091 @@
+{
+ "key": "house_ec_oversight-investigations_20260203_2547fc",
+ "title": "Oversight and Investigations: Common Schemes, Real Harm: Examining Fraud in Medicare and Medicaid",
+ "chamber": "house",
+ "committee": "energycommerce/oversight-investigations",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 23,
+ "n_turns": 222,
+ "n_speakers": 19,
+ "unknown_word_share": 0.048,
+ "roster": {
+  "people": [
+   {
+    "name": "John Joyce",
+    "label": "REP. JOYCE",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Oversight and Investigations",
+    "affiliation": "Pennsylvania (R)",
+    "evidence": "Thank you, Chairman Joyce. I appreciate you for holding this hearing"
+   },
+   {
+    "name": "Yvette Clarke",
+    "label": "REP. CLARKE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Oversight and Investigations",
+    "affiliation": "New York (D)",
+    "evidence": "I now recognize our ranking member of the subcommittee, Ms. Clark, for her opening statement."
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "CHAIRMAN GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "Kentucky (R)",
+    "evidence": "The chair now recognizes the chairman of the full committee, Mr Guthrie, for five minutes"
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "New Jersey (D)",
+    "evidence": "The chair recognizes the ranking member of the full committee, Mr. Pallone, for five minutes"
+   },
+   {
+    "name": "Jessica Gay",
+    "label": "MS. GAY",
+    "role": "witness",
+    "title": "Vice President and Co-Founder",
+    "affiliation": "Integrity Advantage",
+    "evidence": "My name is Jessica Gay. I'm currently the Vice President and Co-Founder of Integrity Advantage"
+   },
+   {
+    "name": "Kaye Lynn Wootton",
+    "label": "MS. WOOTTON",
+    "role": "witness",
+    "title": "President, National Association of Medicaid Fraud Control Units; Director, Utah MFCU",
+    "affiliation": "NAMFCU / Utah",
+    "evidence": "My name is Kaylin Wooten, and I am testifying as President of the National Association of Medicaid Fraud Control Units"
+   },
+   {
+    "name": "Stephen W. Nuckolls",
+    "label": "MR. NUCKOLLS",
+    "role": "witness",
+    "title": "Chief Executive Officer, Coastal Carolina Health Care; board member, National Association of ACOs",
+    "affiliation": "Coastal Carolina Health Care",
+    "evidence": "My name is Steven Knuckles, and I serve as the Chief Executive Officer of Coastal Carolina Healthcare"
+   },
+   {
+    "name": "Jessica Tillipman",
+    "label": "PROF. TILLIPMAN",
+    "role": "witness",
+    "title": "Distinguished Professor Lecturer in Government Contracts Law Practice and Policy",
+    "affiliation": "George Washington University Law School",
+    "evidence": "My name is Jessica Tillotman, and in addition to leading the government procurement law program at GW Law School"
+   },
+   {
+    "name": "Russ Fulcher",
+    "label": "REP. FULCHER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Idaho (R)",
+    "evidence": "The Chair now recognizes the gentleman from Idaho, Mr. Fulcher, for his five minutes of questioning."
+   },
+   {
+    "name": "Diana DeGette",
+    "label": "REP. DEGETTE",
+    "role": "member",
+    "title": "",
+    "affiliation": "Colorado (D)",
+    "evidence": "the chair now recognizes the gentlewoman from Colorado, Ms. DeGette, for her five minutes of time"
+   },
+   {
+    "name": "Paul Tonko",
+    "label": "REP. TONKO",
+    "role": "member",
+    "title": "",
+    "affiliation": "New York (D)",
+    "evidence": "Mr. Tonko for his five, Mr. Tonko from New York."
+   },
+   {
+    "name": "Rick Allen",
+    "label": "REP. ALLEN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Georgia (R)",
+    "evidence": "The chair now recognizes Mr. Allen for his five minutes of questioning. ... Thank you, Representative Allen, for that question."
+   },
+   {
+    "name": "Dan Crenshaw",
+    "label": "REP. CRENSHAW",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas (R)",
+    "evidence": "The chair now recognizes the gentleman from Texas, Mr. Crenshaw, for his five minutes of questioning."
+   },
+   {
+    "name": "Gary Palmer",
+    "label": "REP. PALMER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Alabama (R)",
+    "evidence": "The Chair now recognizes the gentleman from Alabama, Mr. Palmer, for his five minutes of questioning."
+   },
+   {
+    "name": "Lori Trahan",
+    "label": "REP. TRAHAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Massachusetts (D)",
+    "evidence": "The chair now recognizes a gentlelady from Massachusetts, Ms. Trahan, for her five minutes of questioning."
+   },
+   {
+    "name": "Troy Balderson",
+    "label": "REP. BALDERSON",
+    "role": "member",
+    "title": "Vice Chairman",
+    "affiliation": "Ohio (R)",
+    "evidence": "The Chair now recognizes the Vice Chairman of the Committee, Mr. Balderson, for his five minutes of questioning."
+   },
+   {
+    "name": "Kim Schrier",
+    "label": "DR. SCHRIER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Washington (D)",
+    "evidence": "The chair now recognizes the gentlelady from Washington, Dr. Schreyer, for her five minutes of questioning."
+   },
+   {
+    "name": "Buddy Carter",
+    "label": "REP. CARTER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Georgia (R)",
+    "evidence": "the chair now recognizes gentleman from Georgia mr. Carter for his five minutes of questioning"
+   },
+   {
+    "name": "Kevin Mullin",
+    "label": "REP. MULLIN",
+    "role": "member",
+    "title": "",
+    "affiliation": "California (D)",
+    "evidence": "The chair now recognizes a gentleman from California, Mr. Mullen for his five minutes of questioning."
+   }
+  ],
+  "presiding": "REP. JOYCE",
+  "notes": "Two members who questioned witnesses were never named in the transcript: a woman recognized after Ms. DeGette (yielded back with the chair saying 'The gentlelady yields') and a woman recognized after Mr. Crenshaw ('General Liddy yields'). Their recognition by name was not captured in the audio, so they are omitted. A background/ambient cluster (coughs, 'Yeah', 'Thank you' during recess) carries no identity and is excluded. Witness Wootton mentioned NAMFCU colleagues F. Edward Kirby and Barbara Zellner as present, but they did not speak. Witness names follow the committee's published spellings despite transcription variants (Gay/Gaye, Wooten/Wootton, Knuckles/Nuckolls, Tillotman/Tillipman)."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Content is only filler ('Yeah', 'Thank you', 'Welcome home') spread over long stretches beginning before the gavel; looks like room noise/crosstalk or an open mic during recess rather than a participant."
+   },
+   {
+    "cluster": "UNASSIGNED",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Seven very short fragments ('Yeah', 'So in that case') with no identifying content; residual crosstalk."
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. JOYCE",
+    "confidence": "high",
+    "evidence": "'The subcommittee on oversight and investigations will now come to order... the chair now recognizes himself', introduces all four witnesses, 'Without objection, so ordered' \u2014 the presiding chair."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. CLARKE",
+    "confidence": "high",
+    "evidence": "Second speaker after the chair's opening, delivers a minority opening statement ('Thank you very much, Mr. Chairman'), enters documents into the record and conducts a full ranking-member question round."
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "CHAIRMAN GUTHRIE",
+    "confidence": "high",
+    "evidence": "Opens with 'Thank you, Chairman Joyce. I appreciate you for holding this hearing' (full-committee chair statement) and later questions on Minnesota/Los Angeles fraud; his turn is prefaced by the recognition of 'the chairman of the entire committee, Mister Guthrie'."
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "Full-committee minority opening right after Guthrie: 'Thank you, Mr. Chairman... fraud has become a convenient excuse for Republicans', Deloitte/Minnesota funding arguments \u2014 the ranking member of the full committee."
+   },
+   {
+    "cluster": "SPEAKER_19",
+    "speaker": "MS. GAY",
+    "confidence": "high",
+    "evidence": "'My name is Jessica Gay. I'm currently the Vice President and Co-Founder of Integrity Advantage.'"
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "MS. WOOTTON",
+    "confidence": "high",
+    "evidence": "'My name is Kaylin Wooten, and I am testifying as President of the National Association of Medicaid Fraud Control Units... Director of the MFCU in Utah.'"
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "MR. NUCKOLLS",
+    "confidence": "high",
+    "evidence": "'My name is Steven Knuckles, and I serve as the Chief Executive Officer of Coastal Carolina Healthcare'; answers 'Thank you, Representative Allen, for that question.'"
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "PROF. TILLIPMAN",
+    "confidence": "high",
+    "evidence": "'My name is Jessica Tillotman, and in addition to leading the government procurement law program at GW Law School...'"
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. FULCHER",
+    "confidence": "high",
+    "evidence": "First member questioner: 'I'm from the state of Idaho, sometimes may not be the first state you think about when there might be fraud.'"
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. DEGETTE",
+    "confidence": "high",
+    "evidence": "'In Colorado, what we're finding lately, a lot of that fraud is from transportation... Colorado's official actions uncovered a ring'; asks unanimous consent to insert articles."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "A standard five-minute Q&A round (penalties, telehealth loopholes, providers unknowingly signing DME orders) with no self-identifying detail, and it falls at a point in the sequence not covered by the roster."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "REP. TONKO",
+    "confidence": "medium",
+    "evidence": "Democratic member arriving late ('Sorry to be a little delayed'), questions Prof. Tillipman on credibility of oversight and yields to 'Mr. Chair'; position in the recognition order matches Mr. Tonko."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. ALLEN",
+    "confidence": "high",
+    "evidence": "Asks Mr. Nuckolls the ACO cost-incentive question that Nuckolls answers with 'Thank you, Representative Allen, for that question.'"
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "REP. CRENSHAW",
+    "confidence": "low",
+    "evidence": "Republican questioner immediately after Rep. Allen, framing fraud as harming eligible beneficiaries; identification rests on recognition order only."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Democratic member ('thank you Chairman Joyce and Ranking Member Clark', 'I'm also in two hearings at the same time') asking about GAO recommendations and DOGE-era firings, but no name, state, or committee clue; extra slot not accounted for in the roster."
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "REP. PALMER",
+    "confidence": "medium",
+    "evidence": "'I've worked on [improper payments] almost from the first day in Congress on the Budget Committee... many discussions with Gene Dodaro, the Comptroller General' and Treasury's Do Not Pay center \u2014 matches Mr. Palmer's long-standing improper-payments focus."
+   },
+   {
+    "cluster": "SPEAKER_21",
+    "speaker": "REP. TRAHAN",
+    "confidence": "low",
+    "evidence": "Democratic member attacking pardons of Medicare fraudsters and work-reporting requirements; placement in the recognition order corresponds to Ms. Trahan, but no self-identifying detail."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. BALDERSON",
+    "confidence": "low",
+    "evidence": "Short, brisk Republican question set to Nuckolls, Wootton and Gay on detection timelines and AI; position in order matches the vice chairman, inference from turn shape only."
+   },
+   {
+    "cluster": "SPEAKER_20",
+    "speaker": "DR. SCHRIER",
+    "confidence": "low",
+    "evidence": "Single continuous Democratic statement ('fraud is being weaponized by this administration only against blue states'); slot in recognition order corresponds to Dr. Schrier, otherwise unidentified."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. CARTER",
+    "confidence": "high",
+    "evidence": "'professionally I'm a pharmacist... during the 90s, I serviced the only hospice in Savannah, Georgia' \u2014 Rep. Buddy Carter of Georgia."
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "REP. MULLIN",
+    "confidence": "low",
+    "evidence": "Final questioner, Democratic, criticizing H.R. 1 and asking whether DHS investigates Medicaid fraud; the chair closes with 'The gentleman yields', consistent with Mr. Mullin as the last member recognized."
+   }
+  ],
+  "notes": "SPEAKER_18 (Guthrie) contains a brief merge: the chair's recognition line ('the chair now recognizes the chairman of the entire committee, Mister Guthrie') is attached to the start of Guthrie's own remarks \u2014 that fragment is REP. JOYCE. There are two more member-sized clusters (SPEAKER_05 at 75:44 and SPEAKER_01 at 142:19) than there are unassigned roster members, so both were left UNKNOWN rather than forced onto a name; the order-based assignments for SPEAKER_17, 21, 10, 20 and 16 are correspondingly uncertain and could each be shifted by one position. SPEAKER_07 and the UNASSIGNED cluster appear to be non-substantive audio (pre-gavel noise / recess crosstalk), not identifiable participants."
+ },
+ "turns": [
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "low",
+   "start": 19.888,
+   "end": 114.283,
+   "text": "Thank you. . . Yeah. Thank you."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 149.633,
+   "end": 149.774,
+   "text": "Yeah."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "low",
+   "start": 178.069,
+   "end": 721.356,
+   "text": "Thank you. All right. Yeah. Okay. . . . ."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 982.328,
+   "end": 1266.73,
+   "text": "Good morning. The subcommittee on oversight and investigations will now come to order. The chair now recognizes himself for five minutes for an opening statement. Welcome to today's hearing entitled common schemes, real harm examining fraud in Medicare and Medicaid recent criminal prosecutions and continued allegations of fraud and the state of Minnesota's Medicaid and other benefit programs have shown a spotlight on how vulnerable these programs are. Americans are outraged. Any amount of waste, fraud, or abuse of resources and taxpayer funds is too much. But it's particularly alarming when it happens on a scale as large as what's being uncovered in Minnesota. What's happening in Minnesota's Medicaid program is critical and worth discussing. But it is just the tip of the iceberg. Medicare and Medicaid fraud is common. It's happening nationwide. and it has been egregious for decades. Some estimates place annual Medicare and Medicaid fraud losses at $100 billion annually. This is only a conservative estimate because fraud can only be accounted for if it's detected. The Government Accountability Office placed Medicare on its inaugural high-risk list in 1990, and it's remained there ever since. Medicaid has also joined Medicare on the high-risk list in 2003. The Department of Health and Human Services Office of the Inspector General has also sounded the alarm on the unsustainable rate of waste, fraud and abuse. We have to adjust and address this issue. Here's just some of the examples of the fraud schemes that we are seeing today in these programs. In New York, an adult daycare owner defrauded Medicaid over $68 million through illegal patient referral kickbacks and bribery schemes. In Arizona, a man based in Pakistan and United Arab Emirates allegedly billed Arizona Medicaid $650 million in a fraud scheme targeting the homeless and Native Americans seeking substance abuse treatment. In another case last year, Seven defendants across Arizona and Nevada were charged in connection with an alleged $1.1 billion Medicare fraud scheme for medically unnecessary amniotic wound allografts, commonly known as skin substitutes. And just a few weeks ago, a Florida laboratory owner pleaded guilty to a $52 million in medically unnecessary genetic tests billed on behalf of Medicare beneficiaries. In all of these cases, patients suffer from unnecessary, inadequate, or a complete lack of medical care. In other cases, patients are unknowingly victims of identity theft or misleading marketing practices perpetrated by these fraudsters. And as highlighted in one of the above examples, nation states and oversee criminal gangs are also targeting Medicare and Medicaid. Recent medical criminal indictments and convictions show the trend is getting worse and exemplify the scale of the fraud. It has been said that health care fraud is becoming easier and more lucrative than the illicit drug trade. Patients will suffer if these health care programs cannot continue on responsible fiscal paths. It is our duty in Congress to protect these programs for our most vulnerable Americans. American taxpayers place hundreds of billions of dollars into Medicare and Medicaid. We must do better to protect these programs from fraud that is draining them of billions of dollars annually. We applaud law enforcement efforts that investigate fraud and prosecute fraud. But we can save more, more money by detecting and preventing fraud before it even occurs, rather than paying and chasing funds after they have already been dispensed to the criminals. The increased focus on this subject from Dr. Oz, the administrator of CMS, has also been an important improvement over the previous administration. I want to thank our witnesses for being here today. Your knowledge about this important topic will help us understand the challenge of Medicare and Medicaid. As our witnesses will testify today, these are real, legitimate fraud schemes. With that, I now recognize our ranking member of the subcommittee, Ms. Clark, for her opening statement."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 1269.252,
+   "end": 1541.098,
+   "text": "Thank you very much, Mr. Chairman, and good morning, everyone. If we really want to get serious about fraud, the administration needs to stop terrorizing our communities. Red line after red line has been crossed by this administration. First, Renee Goode was shot and killed by a federal agent while out protecting her neighbors. Instead of investigating her killing, Stephen Miller, Secretary Noem, and Vice President Vance claimed that Rene was carrying out domestic terrorism. Then Alex Preti, who worked as a VA ICU nurse, was shot multiple times and killed by two federal agents while he was protecting a woman that officers had shoved to the ground. Secretary Noem called him a domestic terrorist and Stephen Miller called him an assassin. This past week, journalists Don Lemon and Georgia Forte were arrested just for reporting on a protest at a church. Several protesters were also arrested in the White House, not content with merely arresting these individuals, even released an altered photo of one of them to make it appear as if she was crying. An individual in ICE custody sustained eight skull fractures that ICE officers said were caused by running into a wall. But medical officials said that the patient's injuries could not have been caused by running into a wall. ICE said that another man who died in ICE custody was attempting suicide and staff was trying to save him. But we learned later from his autopsy that he was actually suffocated when he was held down by guards. in a detention facility. It is lie after lie after lie from this administration and it's only getting worse. Our children are not safe. A five-year-old boy was used by federal agents as bait to lure out members of his family and community from their house. The other day, children in Portland were tear-gassed while participating in a peaceful protest. And it's not just happening in cities. Recent video from rural Minnesota show masked federal agents pulling in front of the vehicle of an observer, getting out with guns drawn, and aiming them at the driver. That's just a sampling of the horrors that we've seen. And these are only the ones that we know about because brave citizens have been out there on the streets recording. I can only imagine how many more abuses are happening away from the cameras. No one is exempt from the tyranny of this administration. And any of my colleagues who think they or their constituents are somehow immune from this administration's flailing cruelty better wake up quickly because it could be your community next. Now, what does all this have to do with fraud? Don't ask me. Ask Attorney General Bondi, who has justified the continued presence of federal agents in Minneapolis due to the existence of fraud in that state. In a letter she sent on January 24th, Attorney General Bondi tried to extort Minnesota by seeking voter data and other sensitive records in exchange for relief from federal terror. And in doing so, she referenced the letter sent by committee Republicans investigating fraud in Minnesota. It was truly a dark day when this committee's reputation is used to justify the oppression of American communities. Our country was founded by people who stood up to the tyranny of a mad king across the ocean. But now, the tyranny and madness is coming from inside the House, specifically the White House. We have seen image after image and video after video of outrageous abuses, any of which could have scandalized any other administration. But for this administration, there's clearly no bottom and totally inability to feel shame. I can assure you that when Democrats are back in charge, we will not sit by silently while the President runs roughshod over the Constitution and the American people. And to the people of Minnesota and other communities who are living in fear, I want you to know that on my side of the aisle, we hear you, we see you, and we will keep fighting for you. With that, Mr. Chairman, I yield back the balance of my time."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 1541.714,
+   "end": 1547.675,
+   "text": "Thank you. The chair now recognizes the chairman of the full committee, Mr Guthrie, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 1547.755,
+   "end": 1713.498,
+   "text": "Thank you. Thank you, Chairman Joyce. I appreciate you for holding this hearing and I really appreciate our witnesses being here today. Today's hearing sounds the alarm on the tremendous loss of taxpayer dollars to fraud and the real consequences for patients, providers and the public trust. Together, Medicare and Medicaid provide health coverage to more than 140 million Americans, including seniors, people with disabilities, low-income families, pregnant women, and children. These programs are lifelines, not abstract budget figures. When they are exploited and plundered, Americans lose access to care, confidence in the system, and resources intended to improve those health outcomes. Each year, tens of billions of dollars are lost to fraud. waste and abuse. But financial loss is not only the consequence of these fraud schemes. When providers bill for services never rendered or criminals fled Medicare or Medicaid with fake claims, the system becomes harder to oversee, less responsive to the legitimate patients and financially unstable. Healthcare costs rise for everyone and trust in these critical programs erode. Operation Gold Rushin' illustrates the growing scale of the problem. This recent nationwide enforcement action by the Department of Justice was the largest healthcare fraud takedown in history. This operation targeted several healthcare fraud schemes leading to criminal charges against 324 defendants in 50 federal districts and 12 state attorneys general's offices across the U.S. The various schemes involved over $14.6 billion in intended loss. 29 of those defendants were charged for their roles in transnational criminal organizations that use stolen identities of over 1 million Americans, spanning all 50 states, to submit over 10 billion in fraudulent claims to Medicare for durable medical equipment that patients never ordered or received. Many seniors learned that their Medicare or other personally identifiable information had been compromised only after being denied legitimate care. This is not an administrative error. It was organized crime exploiting our nation's healthcare programs. We must ensure. Taxpayer dollars are used for quality health care, not siphoned off by criminal enterprises. Republicans took steps in this in HR 1. And we must continue the effort to preserve Medicare and Medicaid for those who need these programs. I look forward to hearing from our witnesses. I appreciate you all taking the time to be here today. And with that, Mr. Chairman, I appreciate this hearing and I will yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 1714.531,
+   "end": 1720.493,
+   "text": "Thank you. The chair recognizes the ranking member of the full committee, Mr. Pallone, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 1720.893,
+   "end": 1990.049,
+   "text": "Thank you, Mr. Chairman. As anyone who has been around long enough knows, fraud is a very real, persistent challenge. Fraud happens in both red states and blue states. But the word fraud has unfortunately become a convenient excuse for Republicans that do just whatever they want. Their solution to combating elusive claims of fraud in Medicaid was cutting millions of Americans off of their health coverage and instead giving money to companies like Deloitte to push eligible beneficiaries off of the Medicaid rolls. Republicans' big ugly bill is cutting $1 trillion from our health care system while also stripping health care away from 15 million Americans and closing hospitals and nursing homes all around the nation. and now fraud is being invoked as a justification for federal agents terrorizing communities. The Trump administration is using claims of fraud in state programs, including Medicaid, as an excuse to recklessly deploy Department of Homeland Security DHS officials from Immigration and Customs Enforcement, ICE, and Customs and Border Protection in Minneapolis, Minnesota. But it has become clear that this was purely a pretext for the administration to continue targeting the states and cities President Trump views as political adversaries, instead of providing assistance to Minnesota and other states in protecting federally funded programs from waste, fraud, and abuse, the Trump administration is mobilized to take drastic punitive measures that do nothing to harm the bad actors that perpetrate waste, fraud, and abuse and instead harm the people who count on these programs for their health care. and their livelihood. In December, the Department of Homeland Security began Operation Metro Surge of Minnesota with the alleged purpose of cracking down on fraud and illegal immigration. Since that time, two innocent Minnesotans, Renee Good and Alex Petty, have been shot and killed by federal agents and countless more have been terrorized and traumatized. Rene Good was shot multiple times and federal agents on the scene refused to allow a doctor who was on site to administer first aid. Rather than investigating the shooting, the Department of Justice instead pushed prosecutors to investigate Rene Good and her widow. At least 14 federal prosecutors as of today have resigned in protest. All told, the Minnesota U.S. Attorney's Office, which handles these fraud cases or prosecutions, is at half its strength. Alex Petty was an ICI nurse who worked at a VA hospital. Video shows he was trying to assist and protect a woman who had been shoved by an agent when he himself was tackled by multiple agents and then shot by two of them. These are two lives lost in a matter of weeks due to the unjustified invasion of federal forces into an American city on the pretext of addressing fraud. And the Republicans on this committee are complicit. Last month, Attorney General Bondi sent a letter to Minnesota Governor Tim Walz seeking to extort sensitive health and voter data in exchange for federal forces withdrawing. In her letter, she cited to an investigation by committee Republicans as a justification. Now, the Department of Homeland Security Operations in Minneapolis must cease immediately for the safety of all, and a thorough independent investigation must be conducted into these two murders. It's also time for the Trump administration to begin work with the states and communities that investigate and prosecute fraud. Instead of providing assistance to Minnesota and other states in protecting federally funded programs from waste, fraud and abuse, the Trump administration has mobilized to take drastic punitive measures that do nothing to harm the bad actors as I've said before. It's also, after all, when it comes to taking real productive steps to prevent and punish fraud, the Republicans failed to do so. Committee Republicans have ignored our request for a hearing to examine Trump's firing of at least 17 inspector generals, including the inspector general of the Department of Health and Human Services. Inspector generals are the very people who work to prevent and detect fraud and abuse in our federal agencies, and Republicans have silently stood by as Trump fired 17 of them. Now, Republicans also refused to join us in raising concerns when Doge pushed out career staff at the HHS Office of the Inspector General. And they haven't said a thing about Trump continuing to pardon criminals who were convicted of Medicare and Medicaid fraud. If you want to get serious about waste, fraud, and abuse, start with President Trump and the harm he's doing to our nation. His federal agents are laying waste to our communities. His actions are making fraud worse, not better. And he is abusing his authority every day. And with that, Mr. Chairman, I yield back the balance of my time."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 2001.868,
+   "end": 2102.11,
+   "text": "We want to thank our witnesses for being here today and for taking time to testify before the subcommittee. You will have the opportunity to give an opening statement followed by a round of questions from members. Our witnesses today are Jessica Gay, Vice President and Co-Founder, Integrity Advantage. Kaylin Wooten, President, National Association of the State Medicaid Fraud Control Units. Steven Knuckles, Chief Executive Officer, Coastal Carolina Health Care. Treasurer and former Board Chair of the National Association of Accountable Care Organizations, and Jessica Tilipman, Government Contracts Advisory Council Distinguished Professor Lecturer in Government Contracts Law Practice and Policy at the George Washington University Law School. We appreciate all of you being here today and look forward to hearing from you. You're aware that this committee is holding an oversight hearing and when doing so has the practice of taking the testimony under oath. Do you have an objection to testifying under oath? Seeing no objection, we will proceed. The chair advises you that you are entitled to be advised by counsel pursuant to house rules. Do you desire to be advised by counsel during your testimony today? Seeing none, please rise. Raise your right hand. Do you promise to tell the truth, the whole truth, and nothing but the truth, so help you God? Seeing the witnesses answered in the affirmative, you are now sworn in and under oath, subjected to the penalties set forth in Title 18, Section 1001 of the United States Code. With that, we now recognize Ms. Gay for five minutes to give an opening statement."
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 2107.053,
+   "end": 2356.356,
+   "text": "Chairman Dr. Joyce, Chairman Guthrie, Ranking Member Polun, Ranking Member Clark, members of the subcommittee, thank you for having me here today. My name is Jessica Gay. I'm currently the Vice President and Co-Founder of Integrity Advantage and the President of the Maryland Chapter of Certified Fraud Examiners. For over 15 years, I've partnered with more than 60 payers across Medicare, Medicaid, FEHBP, commercial plans, CHIP programs, conducting fraud, waste, and abuse detection, analysis, and investigations. The healthcare industry is about $5.3 trillion spent in 2024, and we estimate as high as $500 billion of that is FWA. We process nearly 30 million claims a day across well over 1,000 payers with varying rules, coverage determinations, and data elements. Oversight of this magnitude is bound to need attention. FWA is not a victimless crime. Unnecessary services expose patients to real medical risk, while fraudulent billing drains resources intended for those who legitimately need it. Patient harm occurs through unnecessary or unsafe for the sake of reimbursement. Overall, patients suffer in reduced access. And we are the patients. The taxpayers are also the patients in this scenario. Taxpayers, we're paying for it twice. We're paying for the FWA that is on top of the already big spend, as well as the rising costs for our individual healthcare. and the honest providers whose reputation suffers fraud undermines the trust of our healthcare system. Common schemes in this area, some of which were already addressed, include advanced or applied, excuse me, behavioral analysis services. These are a huge issue across Medicaid fraud, and we see missing records, completely unqualified staff, billing that is inconsistent with authorizations, treatment plans that are not tailored to these members' needs, and excessive services. non-emergency medical transportation continues to be an issue as well. We have trips to nowhere, inflated mileage, and upcoding to hire services. Home and community-based services also continue to be a big issue. We see falsified state authorizations, round-the-clock services for low acuity diagnoses, including hypertension, and billing for one-on-one when delivering care to many patients in one home. Laboratory services and genetic testing continue to be a problem. We mentioned skim substitutes, which is really a highly targeted area due to excessive units. I've seen payments for secondary payers up to $30,000 for one member, and that's after Medicare already paid their portion. DME continues to be an issue. These are not isolated issues to one state or one payer. They are discussed consistently across national platforms and anti-fraud forums. Of course, we have a lot of challenges in anything this big and we could do better. Some of the things that I would recommend is a look at policy. I would invite fraud professionals to the table as we design policy and we think about benefit coverage. We have a different perspective. We tend to think about the holes as a fraud professional. But generally, we see inadequate state, federal, and plan-level policies that result in inconsistent and unenforceable coverage rules. We need to strengthen our frameworks with clear coverage guidelines and federal defaults in the event that states or plans lack sufficient definition. We need resources. And I'm not just talking people, whether that's people, process, technology. Things are changing and the fraudsters are winning. We need to keep up with that and we need some collaboration there and therefore efficiency between the state, the federal, the commercial players, whether that's through data and joint investigations. And for those that know me, I'm just bringing up data as the last point, but data is a big issue in healthcare fraud. We have complicated data and poor data criteria in general. It's very inconsistent and hard to understand. With limited visibility into provider credentialing, sanctions, and improved tracking of rendering personnel. Healthcare FWA harms patients, it undermines legitimate providers, it drains taxpayer resources, and increasingly funds sophisticated criminal networks. With stronger policy, better technology, and enhanced collaboration, we can significantly reduce the waste and protect the integrity of our healthcare system. I'll give you my time back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 2358.216,
+   "end": 2362.618,
+   "text": "Thank you. Ms. Wooten, you are now recognized for five minutes for your opening statement."
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 2363.887,
+   "end": 2667.037,
+   "text": "Mr. Chairman, Chairman Guthrie, Ranking Member Clark, Ranking Member Pallone, and members of the committee, thank you for this opportunity to testify. My name is Kaylin Wooten, and I am testifying as President of the National Association of Medicaid Fraud Control Units, known as NAMFUCU. I also serve as Director of the Medicaid Fraud Control Unit in Utah, or MAFUCU. And with me today are NAMFUCU Vice President F. Edward Kirby, who also serves as the MAFUCU Director in North Carolina, and Barbara Zellner, Executive Director of NAMFUCU. Chairman Joyce, you recently said, ensuring Medicaid program integrity is critical to preserving access to vital health care services for those that need it most. Every dollar stolen from the Medicaid program by fraudsters is taken from children, pregnant women, the elderly and people with disabilities. We agree. Medicaid fraud control units are state-based law enforcement agencies established in the late 1970s to address these exact concerns. Our two-fold mission is to investigate and prosecute fraud committed by providers against the Medicaid program and resident or patient abuse, neglect, and misappropriation of patient funds. To address these problems, Mafukus utilize both criminal and civil enforcement actions. Mafuku actions are often filed in state courts, but Mafuku attorneys may be cross-designated as Special Assistant U.S. Attorneys, or SAUSAs, and prosecuted in federal court. As a SAUSA, I value the opportunity to partner closely with the U.S. Attorney's Office and federal agencies such as HHS-OIG, FBI, DEA, and others who investigate health care fraud. State program integrities are also critical for identifying and referring provider fraud cases and numerous state partners refer cases of abuse and neglect. At times, Mafuku cases overlap with cases of abuse and neglect. For example, a Mafuku receives a referral for allegations of resident neglect and an investigation shows that the resident was indeed neglected. It would not be complicated in that scenario to charge an aide or a nurse for the direct care or lack of care for that resident. But Mafukus have to dig deeper nowadays and hold higher level staff accountable for funds being shoveled off to profits rather than resident care, understaffing so prevalent that employees cannot provide adequate care, and other schemes. Only through these complex cases are we able to hold the real perpetrators accountable and improve nursing home conditions. I have been a registered nurse since 1984. It was not until late in life that I became an attorney and started working for a Mafuku. At first, I believed that providers must have gotten into healthcare for the right reasons and then gone astray and committed fraud. While that is likely true for some defendants, what we are now seeing is far more sinister. Companies are being created for the purpose of committing fraud. For example, last year, the Mafuku directors in the Western Namfuku region met to share fraud schemes and collaborate on ways to combat fraud. Through these conversations, we learned of a substance use disorder fraud that started in Nevada where multiple people were convicted. Then it moved to Arizona. In Arizona, those providers could not treat patients because they had been excluded by HHS-OIG. So instead, they taught others how to commit fraud. Arizona has charged and convicted many people there, but as we met, we realized it's unusual when we have open criminal investigations to share the name of fraudsters or potential defendants. But we became aware that this environment is now different. We became aware that it was the only way to get on top of these schemes is to be able to collaborate more openly. As a result, we have collaborated and now have open cases in numerous states. In Utah, we have six open case with the same parties that were involved in Arizona and Nevada. Namfuku creates this bipartisan forum for all Mafukus to collaborate and trains Mafuku staff how to identify and prosecute fraud. Namfuku has also coordinated a large number of multi-state federal investigations since 92. These global cases have resulted in over $12 billion to the Medicaid program. The return on investment is invaluable. In March of 25, HHS-OIG published the Medicaid Fraud Control Unit Annual Report and reported a total of 1,151 convictions, 1,042 individuals excluded from federal programs, 493 civil judgments totaling $1.4 billion. Again, Chairman Joyce and committee members, thank you for this opportunity to testify, and we at NAMFUCU are proud to be part of the efforts aimed at solving these problems."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 2667.631,
+   "end": 2672.003,
+   "text": "Thank you. Mr. Knuckles, you are now recognized for five minutes for your opening statement."
+  },
+  {
+   "speaker": "MR. NUCKOLLS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 2673.226,
+   "end": 2951.642,
+   "text": "Chairman Guthrie, Chairman Joyce, Ranking Member Pallone, Ranking Member Clark, and members of the subcommittee, thank you for the opportunity to testify today. My name is Steven Knuckles, and I serve as the Chief Executive Officer of Coastal Carolina Healthcare, an independent physician-led practice in eastern North Carolina. I'm also a board member of the National Association of ACOs. I view fraud, waste, and abuse through two lenses, as a rural medical practice where fraudulent billing disrupts patient care, and as an ACO accountable for both costs and quality. Fraud is not an abstract budget problem. In Operation Gold Rush, authorities stopped a transnational scheme that used stolen identities and purchased DME companies to bill $10.6 billion in fraudulent claims. Medicare largely did not pay, but coordination of beneficiary protections fell short. Here are the consequences. First, direct patient harm. When fraudulent claims appear in a beneficiary's record, legitimate medically necessary items can be delayed or denied because coverage appears to be exhausted. For example, one of our patients needed a therapeutic diabetic shoes, but Medicare records showed shoes had already been provided by an out-of-state supplier, which our patient never received. The supplier was no longer operational, and the patient ultimately had to pay out of pocket for the shoes. That is the harm. Legitimate care denied because fraudulent billing contaminated the record. Second, increased cost to the health care system. When CMS follows Department of Justice guidelines and pays suspected fraudulent claims into escrow while an investigation proceeds, supplemental insurers are required to pay those claims. The Operation Gold Rush indictment indicated that Medicare supplemental insurers paid roughly $900 million to DME companies involved. Those costs are passed along to beneficiaries through higher supplemental insurance premiums. Third, hindering the growth and adoption of value-based care and ACOs. ACOs are charged with improving quality while managing total cost of care. Yet in traditional Medicare, ACOs and treating clinicians do not have the same practical tools that Medicare Advantage plans use to prevent fraud, such as prior authorization, prepayment review, and supplier controls. Instead, ACOs operate a pay-and-chase environment. We can identify and report suspected patterns, counsel patients, but we often see the same billing continues for months with no visibility into enforcement. This uncertainty is especially serious for ACOs in two-sided risk, where we repay CMS if spending exceeds the benchmark provided. My practice is in the 100 percent risk ACO reach track. In 2025, we identified 6.3 million in suspected fraudulent DME claims from six companies. In our Arizona market, these claims were more than $1,000 per beneficiary per year. That's triple, triple the national average for DME from just a few years ago. Yet we don't know if these claims were paid, held in escrow, or whether we will be held financially responsible for them. That uncertainty undermines confidence in the model and discourages participation in value-based care. And if organizations like ours are forced to exit, we would have to end successful programs that have rooted out fraud, reduced wasteful spending, and likely our community average over time would revert back and would roughly increase 25% in our market. Even after Operation Gold Rush, fraud continues to harm Medicare beneficiaries, ACOs, and taxpayers. My written statement highlights several ways where my colleagues at other ACOs have seen ongoing fraud over the past year, including concerning spikes in durable medical equipment, billing, and misuse of skin substitutes. To improve coordination and beneficiary protection after detection, we recommend the following. First, close the reporting feedback loop, acknowledge reports, provide case status, and notify impacted ACOs and secondary payers when high-confidence fraud is detected. Second, create rapid notification and beneficiary friendly record correction process. Third, strengthen DME supplier integrity. One simple way to do this would be to require surity bonds as a way to accomplish this. Lastly, hold ACOs harmless for fraud outside their control by excluding fraud waste and abuse from expenditures. ACOs are willing to reduce wasteful spending and deliver better care, but we need timely information and aligned accountability so that fraud is stopped before it harms patients and those trying to do the right thing. Thank you."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 2953.343,
+   "end": 2958.265,
+   "text": "Thank you, Mr. Knuckles. Ms. Tullibman, you are recognized for five minutes for your opening statement."
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 2959.305,
+   "end": 3256.539,
+   "text": "Thank you. Chairman Joyce, Ranking Member Clark, Chairman Guthrie, Ranking Member Pallone, and the members of the subcommittee. Thank you for the opportunity to testify today. My name is Jessica Tillotman, and in addition to leading the government procurement law program at GW Law School, I also teach a course on anti-corruption and compliance. I begin every semester with a simple reminder. No system is immune to misconduct. And when programs are large, complex, and responsible for trillions in public spending, the risk of abuse increases. That understanding shapes the oversight architecture of Medicare and Medicaid. These programs assume misconduct will occur and are designed with multiple layers to address this persistent challenge. Inspectors General, the Government Accountability Office, the Department of Justice, whistleblower incentives, and state fraud control units overlap by design. That structure avoids a single point of failure and creates multiple detection and enforcement channels, to give the government the best chance at preventing, detecting and mitigating fraud. But redundancy only helps to deter fraud when three other conditions are present. The oversight bodies coordinate, they have stable capacity and they are credibly independent. When any one of those breaks, the system becomes slower, more fragmented and easier to exploit. The evidence shows the system can deliver results when it is appropriately resourced and coordinated. Last year, the False Claims Act recovered $6.8 billion, more than $5.7 of which was from healthcare. In the 2025 National Healthcare Fraud Takedown, 324 defendants were charged in schemes involving alleged intended losses exceeding $14 billion. Those results reflect important enforcement work, but they also illustrate a reoccurring pattern. We tend to focus public attention on episodic, high-profile surges. Those surges can be valuable, but they do not substitute for the routine controls that prevent everyday losses. In my experience, many of the most important solutions are, frankly, not that glamorous, robust data infrastructure, risk-based screening and verification practices, and the implementation of open GAO and IG recommendations. That is also what sustains public confidence, because people trust systems that apply rules consistently and do the basics well. With that frame, I want to highlight three areas where the system remains particularly vulnerable. First, there are well-known verification gaps in enrollment and prepayment screening. Programs must balance access and program integrity. The solution must be risk-based. Stronger front-end controls were feasible and targeted post-payment tools when they're not. Technology is also part of that verification story. Advanced analytics and AI can strengthen detection and verification, but only with strong data infrastructure, transparent governance, and meaningful safeguards. But the same tools that help in the fight against fraud can also be used against it. In the 2025 National Healthcare Fraud Takedown, DOJ charged defendants who allegedly used AI-generated audio to fabricate beneficiary consent, underscoring how quickly bad actors adapt. Second, some services are harder to validate because they lack the built-in controls of facility-based care. Telehealth has no physical presence. Home health occurs in private homes. Durable medical equipment is shipped directly to patients. In these settings, a single encounter may generate multiple claims and verification is increasingly more difficult. Third, managed care distributes program integrity responsibility across states and plans. More than 70% of Medicaid beneficiaries receive care through managed care arrangements. When responsibility is diffuse, accountability depends on clear referral pipelines and feedback loops. Audits have flagged gaps in referrals, coordination, and follow-through, and those gaps are not confined to any one state. These vulnerabilities highlight a deeper oversight challenge. Fraud, waste, and error are often treated as interchangeable, but they are not. Fraud is a legal conclusion requiring proof of intent. Recklessness can trigger False Claims Act liability. Improper payments may result from documentation gaps or administrative error. Each of these issues is important, but each requires a distinct remedy. When every error is labeled fraud, we risk misdiagnosing the problem and applying the wrong solution. I'll close with this. Medicare and Medicaid already have robust oversight structures. The question is whether those structures are functioning as designed. Deterrence requires redundancy, coordination, stable capacity, and credible independence. Thank you. I look forward to your questions."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3257.44,
+   "end": 3281.673,
+   "text": "I thank you all for your testimony. We will now move to questioning. I will begin and recognize myself for five minutes. Mr. Knuckles, beyond durable medical equipment, ill intentioned providers are increasingly turning a profit by ordering expensive wound care supplies, also known as skin substitutes. Why are skin substitutes vulnerable to fraud and abuse?"
+  },
+  {
+   "speaker": "MR. NUCKOLLS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3283.591,
+   "end": 3325.852,
+   "text": "That's a great question. I think the main reason that we've seen so much fraud in this is the large profit margins that providers have make when they utilize these products. Under the FDA clearance, the prices are not set by Medicare. and they have increased substantially. We in the ACO community have brought this issue up to CMS and to others for multiple times. We've asked for local coverage determinations to come in on this. The good news is that Secretary Oz has a decisive program that he implemented for starting January 1, and from the industry observers that I've talked to and other providers, I believe this problem is solved."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3326.152,
+   "end": 3346.468,
+   "text": "So you referenced that what happened January 1 was moving to skin substitutes to have a flat rate with the goal of reducing the fraud that had driven the high costs. Again, can I ask you for the record to reiterate, do you believe that this reform will reduce fraudulent or excessive billing for these services for skin substitutes?"
+  },
+  {
+   "speaker": "MR. NUCKOLLS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 3346.808,
+   "end": 3349.209,
+   "text": "It will absolutely reduce it and I believe it will eliminate it."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3350.549,
+   "end": 3358.572,
+   "text": "Ms. Gaye, are there fraud, waste, and abuse risks in state Medicaid programs when providers are allowed to self-attest to becoming a ruled?"
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 3361.476,
+   "end": 3378.269,
+   "text": "I do believe. I will say most of my experience is not working directly with the states, but with managed care organizations and Medicare Advantage plans. But I do think that there needs to be additional oversight in our self-reporting across the board for eligibility, both for provider participation as well as member eligibility."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3378.309,
+   "end": 3461.001,
+   "text": "Do you think that there's increased risk of fraud in state Medicaid programs that provide services that are billed hourly, such as personal care services or adult daycare? Absolutely. New York's consumer-directed personal assistance program is under scrutiny, due in large part to the increases in spending and the lack of provider oversight. In CDPAP, individuals hire their own caregivers, including immediate family members that are paid through a fiscal intermediary to provide assistance with daily living activities. In one case, a man signed up to be a personal caregiver for 10 relatives. To get away with this scheme, this man's brother posed as their mother, a recipient of Medicaid home care services herself and other welfare benefits. However, there's a little detail that was missed. She lives in Bangladesh and she lived in Bangladesh for the entire time. This man was eventually caught and convicted for his crimes. Ms. Gay, are you aware of other state Medicaid programs with similar program design to CDPAP for personal or home care services? Yes. What are the issues that you have identified with how this program and the category with that structuring has opened the door to so much overt fraud?"
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 3462.45,
+   "end": 3521.552,
+   "text": "I think one of the things that we see that might be helpful, so oftentimes these personal care services are being rendered by somebody that doesn't have an MPI. An MPI is your national provider ID that you were supposed to use to bill. If I am setting up care for my mother, I don't have one of those IDs and that billing goes under a TIN for an organization that I might be working with. There is a discrepancy or challenge in how we look at that claims file data, and there is also disparate data sources. If I am working through one MCO for one member and another MCO for another member, they cannot see that I am rendering services to multiple members, nor can they potentially see that it is me individually rendering those services at all. There really is some data issues. I think our system was initially more designed for providers and practitioners that we're billing services. And now that we're extending those services with good intention, we're creating other limitations in our ability to fight back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3522.947,
+   "end": 3551.612,
+   "text": "Ms. Wooten, the HHS Office of Inspector General has recently begun a targeted review of fraud, waste, and abuse in Medicaid non-emergency medical transportation programs. In some cases, we have seen these non-emergent medical transportation providers bill for impossible amounts for the daily service, such as scores of unique trips that cover thousands of miles in a single day, which we know is unachievable. What aspects of these programs open the door for fraud?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3555.905,
+   "end": 3593.672,
+   "text": "Because individuals are performing services where there are, you know, you're not in a hospital where there's administrators overseeing the program and knowing if the services occurred. yet you will operate on a basis of trust. And we do see a great deal in the area of non-medical or on medical non-emergency transport. We see them billing for group rates or individual rates when groups are being transported. We see them billing for toll fees and other charges that were never incurred. We see ghost trips. Patients were never involved. And I think it is because they're a one-on-one type service or one on a small group that it's difficult to oversee."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3594.763,
+   "end": 3600.148,
+   "text": "Thank you. My time has expired. I now recognize the ranking member, Ms. Clark, for her five minutes of questioning."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 3600.428,
+   "end": 3752.283,
+   "text": "Thank you very much, Mr. Chairman. I want to thank all of our witnesses today. Your testimony really centers us where we need to be, were we in a climate that we could actually get something done around this. However, federal immigration agents are terrorizing communities and children across this country There are reports of school buses being pulled over while transporting students and being followed stop after stop to and from school. Families are avoiding public spaces, keeping their children home from school and missing doctors appointments. This experience of living in terror as kids can follow children through adulthood. Hardworking Americans and immigrants are afraid to go to their jobs, restaurants, grocery stores, businesses, particularly now in Minneapolis, are struggling to make ends meet due to the pervasive fear that has gripped their community. All of this is due to the actions of an administration trying to justify its brutality, particularly against immigrants and minorities, as a response to fraud. First, on December 31st, 2025, Post on a post on true social, President Trump said, much of the Minnesota fraud up to 90% is caused by people who came into our country illegally. Low lives like these can only be a liability to our country's greatness. Send them back where they came from. Second, on December 19, 2025, Deputy Chief of Staff Stephen Miller appeared on Fox News and said, we should not be shocked. When you import a population whose primary occupation is pirate, then they're going to come here and steal everything we have. Third, on January 6, 2026, Post on X by the Department of Homeland Security stated, the largest DHS operation is happening right now in Minnesota. POTUS Trump and Secretary Noem have rallied DHS law enforcement personnel to keep Americans safe and eradicate fraud. We're not leaving until this problem is solved. I ask for unanimous consent for these three documents, the December 31st, 2025 Truth Social Post, the transcript segment of the December 19th, 2025 Fox News interview, And the Stephen Miller January 6, 2026 DHS post on X to be entered into the record."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3754.264,
+   "end": 3757.186,
+   "text": "Mr. Chairman? Yes, ma'am."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 3757.606,
+   "end": 3790.718,
+   "text": "Thank you. Ms. Tilikman, one of the things that both you and Ms. Wooten raised in your testimony is the importance of whistleblowers in rooting out fraud. I'm deeply concerned that whistleblowers will not come forward if they think that the federal government is going to use their allegations as part of an agenda that terrorizes immigrant communities. Why is it important for potential whistleblowers to have confidence that the federal government will use their allegations and evidence to root out fraud rather than cynically use it to advance a partisan agenda."
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3805.288,
+   "end": 3824.461,
+   "text": "confidence and comfort that when credible allegations are reported that they'll be kept confidential, that the individual will be secure, and that they believe that a response will be taken in relation to their reporting. So those are important across the board, whether it's a government employee or it's a private citizen."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 3825.164,
+   "end": 3835.491,
+   "text": "Thank you. Ms. Wooten, similarly, it is important for whistleblowers to have confidence in the intentions of the federal law enforcement. What happens when that confidence is lost?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 3837.293,
+   "end": 3863.122,
+   "text": "As with any whistleblower, they need to be comfortable coming forward, telling the truth, and helping with the issue, not being focused on side issues. And those whistleblowers are vital because they often have inside information Whether they're transnational or not, they bring in information they may have seen firsthand with the provider, they may have experienced a fraud, and we need all whistleblowers to feel safe to come in and report those frauds so we can work with them to investigate."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 3864.362,
+   "end": 3905.88,
+   "text": "Again, I appreciate all of your expertise and I thank you for testifying today. I have one last document to enter into the record. This is the statement from the family of Alex Preti. issued after Alex was murdered in cold blood in the streets of Minneapolis. It says, Alex was a kind-hearted soul who cared deeply for his friends and family, also the American veterans for whom he cared as an ICU nurse at the Minneapolis VA Hospital. Alex wanted to make a difference in this world. Unfortunately, he will not be with us to see his impact. I ask for your manner's consent for this statement to be entered into the record. I yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 3906.18,
+   "end": 3913.224,
+   "text": "Thank you, Mr. Chairman. The Chair now recognizes the gentleman from Idaho, Mr. Fulcher, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3913.264,
+   "end": 3949.069,
+   "text": "Thank you, Mr. Chairman, and to the panel, thank you for your input today. I'd like to say that I enjoyed it, but not necessarily enjoy is the right word, but we need to hear it, and it's important information, so thank you. Question for Mrs. Gay first. I'm from the state of Idaho, sometimes may not be the the first state you think about when there might be fraud, but that is kind of the basis of my question. Have you noticed any trends where states might get targeted or regions might get targeted as a function of potentially them having a lower barrier for entry or may be perceived as not being as likely to be audited?"
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 3950.802,
+   "end": 3971.106,
+   "text": "Absolutely. Fraud, we talk a lot in the industry how it can be regionally generated. It tends to start in one particular area, and then I don't know if they're all hanging out talking to each other or how that spreads, but it does tend to start in certain populations and then branch out from there based on controls, but certainly flying under the radar could be something."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3971.126,
+   "end": 3972.466,
+   "text": "You see that happening, okay."
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 3972.886,
+   "end": 3973.426,
+   "text": "Oh, absolutely."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3973.586,
+   "end": 3999.933,
+   "text": "Not surprising. I'm going to go to Ms. Wooten here next, but Either Ms. Wooten or Ms. Gay, if you have a comment. What if the bad actor is foreign? Is a foreign actor? How much of that, or do you see that? And if so, what kind of a challenge does that bring to potentially pursuing that fraud if it's perpetrated by a foreign actor?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4000.367,
+   "end": 4032.654,
+   "text": "Certainly states have seen both fraud cases perpetrated by foreign and by U.S. citizens or people in the U.S. And from our perspective as being a Medicaid fraud control unit, it makes no difference. We look at allegations, try to identify, is there something we can do about them? Is the dollar amount something we can pursue? Are we going to be able to get value back for the Medicaid program? Do we have the laws in place to prosecute whatever type of fraud is referred? And we move forward with that investigation."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4032.694,
+   "end": 4044.841,
+   "text": "Specifically, the laws is kind of what I was trying to get some clarification on. It's more gray pursuing a foreign act. Or is it? Are the laws in place necessary? The tools you need?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4045.912,
+   "end": 4066.186,
+   "text": "The tools are in place if the bad actor is in your own state, right? We can use our state laws and go after that person. Victims are also at risk when people commit fraud and we work regardless of what their background is or what the risks are. I think there are state laws that we can follow and hold people accountable."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4066.206,
+   "end": 4076.473,
+   "text": "Okay, thank you for that. Mrs. Gage, back to you if I may. What are some common fraud schemes? that you run across, just top two, three maybe."
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4076.713,
+   "end": 4123.355,
+   "text": "Yeah, I mean I think some of the biggest ones, as I already mentioned, but the applied behavioral analysis is a huge scheme that we continue to see across particularly Medicaid non-emergency transportation. I mean we see labs, we see a lot of the human the home and community-based services and these are a broad range and they vary based on the state what their Regulation is what services are covered? That takes up a lot of our case time right now as an organization Working with these home and community-based because these are not practitioners. These aren't physicians that are rendering services So we see non licensed individuals. It's very hard for us to know what's actually happening and for myself and my organization we see per data per health plan and not necessarily aggregated data across an entire state."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4123.415,
+   "end": 4128.86,
+   "text": "Okay, so maybe that part of the next question. What's the trigger? What are some of the indicators? What are the red flags?"
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4128.98,
+   "end": 4145.175,
+   "text": "Yeah, I mean some of the indicators are impossible days. When we're looking at that feels impossible, and I'm just looking at one health plan in an area. I'm not considering all the other services that that provider may be rendering. So impossible day is a big one. Outlier analysis is a huge tool of ours."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 4145.614,
+   "end": 4164.46,
+   "text": "Okay, so I'm going to go to Ms. Wooten, but again, either one of you if you have input on this, but how are these schemes evolving, changing? More sophisticated, less sophisticated, more blatant? How are these schemes changing over time and how are we tracking that?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4165.118,
+   "end": 4217.122,
+   "text": "Throughout the time I've been with Medicaid fraud, what we see changing most is, as I mentioned, these are not, for the large part, providers who are just doing a fraudulent act now and then. These are people who are committed to committing fraud. They're working on it. We see that fraud schemes cross state lines far more than they used to. That's why we need to collaborate to find out what's going on. Any time we hear of a fraud, each state goes back, sees what they can find, and then we collaborate. I think that it's difficult as we've put in some provisions into healthcare that are beneficial like electronic medical records and different devices that make it easier for a provider. It's also more difficult on our end to be able to see is it a legitimate document because electronic medical records can print off an amazing medical record that looks like a full service was done. Whereas in the past, if you'd had to write out that note, you might have seen what was really performed."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 4218.034,
+   "end": 4226.599,
+   "text": "Thank you for your input, feedback. Mr. Chairman, I yield back. The gentleman yields. The chair now recognizes the gentlewoman from Colorado, Ms. DeGette, for her five minutes of time."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4226.619,
+   "end": 4261.156,
+   "text": "Thank you so much, Mr. Chairman, and I want to thank everybody for coming today. All of us are concerned about fraud in Medicare and Medicaid. When we do these markups of these bills and we have these debates, so frequently people talk about fraud in these programs as if it's the beneficiaries who are committing the fraud. So Ms. Wooten, I would like to ask you, what is the percentage of fraud in Medicaid that's carried out by providers versus the fraud that's carried out by patients themselves?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4261.716,
+   "end": 4274.644,
+   "text": "Thank you, I appreciate that question. Medicaid fraud control units and thus NAMFUCU, we only have the authority to pursue provider fraud unless the fraud is perpetrated in collaboration with a recipient."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4274.724,
+   "end": 4280.712,
+   "text": "Right, but how much of the fraud would you say is committed by the providers versus the patients?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4281.595,
+   "end": 4291.299,
+   "text": "I couldn't speak to the amount for the individuals exactly, but I would say far more is committed by providers and the large dollar amounts are going to the large types of providers."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4291.319,
+   "end": 4362.224,
+   "text": "The large types of providers, yeah. And you know, states like all of our states are constantly on the lookout for fraud. And Ms. Gaye, I would agree with you. In Colorado, what we're finding lately, a lot of that fraud is from transportation. Just last week, there was a huge coding discovery in Colorado that showed that some people were getting $650 for a transportation under Medicaid versus what should have been $65. Last spring, Colorado's official actions uncovered a ring that improperly charged Coloradoans millions of dollars for non-emergency transportation, resulting in blocking $25 million in fraudulent payments. And I'd like to put in the record a Denver Post article from June 21, 2026. So Ms. Tillman, you said that adequate fraud investigation requires coordination on all levels of government. Is that correct?"
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4363.443,
+   "end": 4364.103,
+   "text": "Yes, that's correct."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4364.203,
+   "end": 4367.845,
+   "text": "And one of those levels is the federal government. Is that also correct?"
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4368.265,
+   "end": 4368.906,
+   "text": "Yes, that is correct."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4368.926,
+   "end": 4397.94,
+   "text": "Now, at the federal level, the Department of Health and Human Services Inspector General was one of at least 17 IGs terminated in the first days of this administration. So Ms. Tiltman, I would also suspect that you and probably the rest of the panel would agree that when you're going to hire Inspectors General, They need to be qualified for the job, and they themselves need to be not committing fraud. Is that right?"
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4398.321,
+   "end": 4398.981,
+   "text": "Yes, of course."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4399.321,
+   "end": 4427.396,
+   "text": "Of course. Now, the Inspector General who used to be there was a respected professional who honorably served in HHS for over two decades. He was replaced by Thomas March Bell, who was once forced out of a Virginia state government job for misspending taxpayer dollars, and I would ask unanimous consent to put into the record this Washington Post article dated June 17, 1997, about Mr. Bell."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 4427.596,
+   "end": 4428.136,
+   "text": "So ordered."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4428.276,
+   "end": 4439.04,
+   "text": "Thank you. Now, Ms. Teleman, about how many fewer employees are at the HHS Office of Inspector General now than there were at the beginning of this administration?"
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4439.93,
+   "end": 4444.517,
+   "text": "Well, I don't have the exact number, I believe, in the OIG's office. It is in the dozens."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4444.657,
+   "end": 4485.173,
+   "text": "It's about 200, and I would ask unanimous consent to put a New York Times article dated January 9th, 2026 into the record. That's a loss of more than 10% of the employees in the office responsible for keeping watch for waste, fraud, and abuse in HHS. So Ms. Wooten, I want to ask you, are states and Medicaid fraud control units better to detect and respond to fraud when the HHS IG office is fully staffed and well resourced?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4485.733,
+   "end": 4499.954,
+   "text": "Certainly in all areas of fraud to research it, we need a team of individuals who can work together to do that. And when there's a shortfall on one side or the other, we collaborate and make sure that we find the resources we can use to combat fraud. Thank you."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4500.495,
+   "end": 4537.888,
+   "text": "Last month, Department of Justice prosecutors, who were leading the fraud investigations in Minnesota that the chairman talked about, resigned in protest after they were directed to investigate the widow of Renee Good, who was murdered by ICE agents in Minnesota. And just yesterday, an additional eight prosecutors in the Minnesota U.S. Attorney's Office left in protest. leaving the office with fewer than 20 staffers. And so, Mr. Chairman, if everybody who's supposed to be doing this enforcement is going to leave, I don't think that it's going to help very much to try to investigate waste, fraud, and abuse, and I yield back."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_05",
+   "confidence": "low",
+   "start": 4544.337,
+   "end": 4555.172,
+   "text": "Thank you, Mr. Chairman, and thank you to the witnesses for being here today. I'll start with Ms. Wooten. Are civil and criminal penalties sufficient to deter repeat offenders who commit Medicaid fraud?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4556.014,
+   "end": 4583.153,
+   "text": "They are if we can find the scope of fraud that we're looking for. Unfortunately, you're sometimes finding the tip of the iceberg, but then we can prevent that fraud from continuing and that helps. There are also penalties. I think the HHS-OIG exclusion that doesn't allow them to bill Medicare and Medicaid sometimes is more impacts a provider more than a civil or a criminal fine. But we try to use all of the tools as we combat fraud."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_05",
+   "confidence": "low",
+   "start": 4583.573,
+   "end": 4593.941,
+   "text": "As long as they check that database. Is there evidence that repeat offenders can enroll as providers in Medicaid programs in other states after enforcement actions, and if so, why?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4594.953,
+   "end": 4611.907,
+   "text": "If the enforcement action has excluded them on the HHS-OIG exclusion, you would at least have remedies if they attempted to practice because they are not allowed to build government programs. It's more difficult if there are pre-filing resolutions and those are not public or in a criminal database."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_05",
+   "confidence": "low",
+   "start": 4612.247,
+   "end": 4622.595,
+   "text": "Absolutely. Do Medicaid fraud control units communicate and share information with one another to identify repeat offenders and recurring schemes?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4622.895,
+   "end": 4646.26,
+   "text": "Absolutely. We meet regularly. We meet with multiple MFCUs. We also meet with federal partners. Three weeks ago, I was with CMS, DEA, FBI, OIG, all trying to get on top of this. And we even conduct training specific to certain types of fraud and teach nurses, auditors, investigators, and attorneys how to combat fraud. There has to be red flags and people know if you've been in the healthcare industry."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_05",
+   "confidence": "low",
+   "start": 4646.74,
+   "end": 4657.872,
+   "text": "I guess this is Mrs. Gay or Ms. Wooten. Is physician participation or authorization required to perpetrate Medicaid or Medicare fraud schemes? Ms."
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4657.892,
+   "end": 4668.043,
+   "text": "Gay? If the proper controls are put into place, then yes, but oftentimes those controls are skirted in some way or another. They totally are."
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4669.471,
+   "end": 4690.76,
+   "text": "I would say another role of the Mafukus besides investigating and prosecuting, we make program recommendations to the state Medicaid agency and often those are to say we believe this code or this practice may open doors to allow fraud and we make program recommendations on how that can be improved. So we're trying to solve the future, not just convict the past."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_05",
+   "confidence": "low",
+   "start": 4690.88,
+   "end": 4706.345,
+   "text": "Totally. Are all providers that commit fraud doing so willingly or are there physicians that unknowingly participate in these schemes? Because not every physician or provider who's in charge of something knows what's being billed."
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4706.86,
+   "end": 4737.541,
+   "text": "I think that's a difficult part of a Mafuku investigation. You're trying to figure out who is culpable and who maybe didn't understand, right? It's shocking sometimes when a physician will say that they didn't understand the billing, but they seem to understand the service and getting through med school and everything else. But there are certainly innocent victims who get caught up in these schemes, I would say particularly in nursing homes. Many of those staff members and providers want to do a great job and they're unaware that the money's being siphoned off to investors or to other uses."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_05",
+   "confidence": "low",
+   "start": 4737.681,
+   "end": 4756.297,
+   "text": "Yeah. Given that physicians are meant to examine and know the patient before authorizing orders, how many providers or do you have a percent of these providers who unwillingly know about these and really that authorize the fraudulent orders for say DME or testing?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4757.118,
+   "end": 4789.505,
+   "text": "that's a great question and it's difficult sometimes because if a name appears on an order it appears they've ordered it and it takes boots on the ground to go out and interview them and say here's is this your signature what have you done here right and all of the programs where there's not oversight in-house i owned a home health agency for many years And there's a lot of trust goes into sending your staff into a home, getting a doctor's order from someone who's not in the home at the same time. So there are avenues that they can be, and we try to study what's required in different types of health care so that we can figure out where could you commit fraud."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_05",
+   "confidence": "low",
+   "start": 4789.525,
+   "end": 4815.043,
+   "text": "Well, you could use AI models to kind of, I mean, there's many ways to do it, but thank you. Ms. Gaye, what aspects of current telehealth regulations can be exploited by criminals to perpetrate Medicare or Medicaid fraud? We'll be controlling the, you know, changing the rules on telehealth pretty soon and extending those things. So where do we need to look at for the loopholes?"
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4815.635,
+   "end": 4831.401,
+   "text": "Yeah, I think we've reduced barriers to care during COVID and I'm not sure that all of those went back up and some of that is to the convenience of many of us. We've probably experienced telehealth and been pleased that we didn't have to go out for those services. But when we reduce those barriers, oftentimes we do open it back up to fraud."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_05",
+   "confidence": "low",
+   "start": 4831.461,
+   "end": 4838.446,
+   "text": "Across state lines, you know, I think that was a a big deal when we did that for COVID and I can see how."
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 4838.827,
+   "end": 4878.937,
+   "text": "Absolutely and if I may about rendering providers, you know one of the things that when I was talking to my team about like the so many solutions that we'd like to bring up, we have often talked to rendering providers and they have no idea that they are complicit in a particular scheme and sometimes these are retired providers there is not any type of feedback loop to somebody with a current MPI saying that you've been billing under these TINs. So when we look at DME or labs or those such things, they really don't have any indication until they get a letter either from an organization like mine or Ms. Wooten to say, what do you mean and how do you mean? And so that is absolutely like an area that's frustrating. Well, my time is up, so I'll yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_05",
+   "confidence": "low",
+   "start": 4878.977,
+   "end": 4879.557,
+   "text": "Thank you, guys."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 4879.577,
+   "end": 4888.743,
+   "text": "The gentlelady yields. Votes have been called. We will recess the hearing. reconvene 10 minutes after the last vote. The subcommittee now stands in recess."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 4906.028,
+   "end": 4933.652,
+   "text": "Yeah. All right."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "low",
+   "start": 4964.386,
+   "end": 5087.943,
+   "text": "Yeah. Yeah. Welcome home. Yeah. Okay. Thank you."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 5118.622,
+   "end": 5118.843,
+   "text": "Yeah."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "low",
+   "start": 5230.9,
+   "end": 5443.342,
+   "text": ". . . ."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 5535.072,
+   "end": 5536.076,
+   "text": "you"
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "low",
+   "start": 6588.797,
+   "end": 6666.186,
+   "text": "All right. . . Yeah."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 6688.437,
+   "end": 6689.337,
+   "text": "Yeah. Yeah."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "low",
+   "start": 6718.545,
+   "end": 6920.283,
+   "text": "Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. Yeah. . Yeah. Yeah. Yeah. Yeah. Yeah."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 6950.18,
+   "end": 6992.588,
+   "text": ". Yeah. . Yeah."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_07",
+   "confidence": "low",
+   "start": 7019.629,
+   "end": 7019.829,
+   "text": "Thank you."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 7063.018,
+   "end": 7063.919,
+   "text": "So in that case,"
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7090.78,
+   "end": 7105.066,
+   "text": "The committee will now come to order. The chair now recognizes the chairman of the entire committee. Oh, I'm sorry. Mr. Tonko for his five, Mr. Tonko from New York. As soon as we let him get seated, uh, from New York for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 7115.691,
+   "end": 7174.308,
+   "text": "Thank you, Mr. Chair and uh, Sorry to be a little delayed here. Let me be clear. We all support rooting out fraud. But that's not what has been happening under this Trump administration. Instead, today, Republicans are attempting to use fraud claims to legitimize the Trump administration's lawlessness in American cities. While the resulting harm might be unprecedented, this strategy is not new. This whole Congress, Republicans have levied massively overbroad allegations of fraud to justify their deeply unpopular policies. Republicans have stretched the word fraud beyond recognition. One way they have done so is by conflating things that routine administrative errors or improper payments with illegal and deceptive behavior. Professor Telemann, can you walk us through the difference between improper payments and fraud, please?"
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7175.569,
+   "end": 7194.337,
+   "text": "Yes, and thank you for the question. Improper payments, all fraudulent payments are improper, but not all improper payments are fraudulent. And in fact, when we see the data points, if you have over $90 billion of improper payments, about 77% of that is administrative error and not actual intentional fraud."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 7195.257,
+   "end": 7213.164,
+   "text": "I thank you for that. And in your testimony, you shared that treating improper payments as fraud, quote, distorts reality. Why is it important for Congress to treat improper payments as distinct from illegal fraud? And what are the consequences of not treating the two separately?"
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7214.165,
+   "end": 7224.089,
+   "text": "One of the biggest consequences is that labels drive remedies. So if you label everything as fraud and you don't make the distinction, you'll be directing scarce resources towards the wrong conduct."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 7225.145,
+   "end": 7243.066,
+   "text": "And one consequence of distorting claims of fraud in Medicare and Medicaid is that it undermines the public's belief in the integrity of federal programs. How can using the term fraud as a catch-all mislead the public? And why is that so damaging for public confidence in government programs?"
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7243.657,
+   "end": 7258.143,
+   "text": "So again, ultimately, you want to make sure you are crystal clear with the labels that you're using because if the taxpayers are led to believe that 100% of their taxpayer dollars are going towards fraud, it causes them to lose confidence and faith in the government operations."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 7259.263,
+   "end": 7282.725,
+   "text": "And Professor, you also shared that oversight of federal programs must remain credible and durable across administrations, and that failures can diminish public confidence in oversight findings. How can instability at agencies responsible for monitoring fraud undermine the public's confidence in the integrity of government programs? And why is that indeed harmful?"
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7283.418,
+   "end": 7305.683,
+   "text": "Ultimately, we want to see stability in how federal programs are being operated because it makes them credible and makes them more capable and it also ensures that they have the capacity to adequately address these issues. If taxpayers believe that some of these things have been disrupted, that again would cause the belief that then to lose confidence in their government operations and the spending of taxpayer dollars."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 7306.648,
+   "end": 7321.459,
+   "text": "I thank you for that. I thank all of our witnesses. We need to ensure that the public does not lose confidence in the ability of Federal programs to help them and their families. Obviously, these programs are rooted in a sense of mission that they"
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7321.959,
+   "end": 7324.401,
+   "text": "are there to serve people truly in need."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_11",
+   "confidence": "medium",
+   "start": 7325.022,
+   "end": 7345.76,
+   "text": "And if we're to destroy that by lack of confidence or other dynamics, we in fact have lost the battle to do well to the program. That means preserving the mechanisms that ensure good governance and making certain that fraud allegations are indeed levied accurately and responsibly. With that, Mr. Chair, I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7346.602,
+   "end": 7413.328,
+   "text": "the gentleman yields chair now recognizes the chairman of the entire committee mister got three for his five minutes of questioning thank you well i just said you're trying to think we're split here's over the word fraud when what's going on with minnesota what's going on and los angeles gosh that that didn't undermine confidence in the system nothing else does and do we not call it fraud because it might under my confidence in the system it's no fourteen billion dollars being taken People, identity being stolen on Medicare or seniors, so when they go to get the product that they desire, that they deserve, they can't get it because somebody's gotten paid for it under their name. I mean, my goodness, we're going to try to redefine the word fraud to not include that. I'm not sure what, why we're sitting here. It's just dumbfounded. Ms. Gaye, the things that you've seen that we're talking about in Minneapolis that's happened in Minnesota and what happened in Los Angeles, is that, would you define that as fraud? Aren't these people purposely setting up fake accounts so they can get money and not serving anyone? I think that would have to be fraud. I don't think that's improper."
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7414.969,
+   "end": 7433.598,
+   "text": "Interestingly, so I can never, we don't use the F word often is what I say in my line of work because I'm not law enforcement or can't speak for the law. However, it is hard not to see fraud when there's very clear intent. Proving that intent is often what is difficult."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7434.498,
+   "end": 7460.908,
+   "text": "So Ms. Wooten, your organization, you have people that are police, you have your law enforcement. So would you define these, what you're seeing in Minneapolis and what we've seen with the Somali population particularly and in Los Angeles with domestic medical women, would you define that as fraud or is there some kind of law school term we need to use to try not to call people fraud when they're being fraudulent?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7462.106,
+   "end": 7517.316,
+   "text": "Given that the information I have about those states is what I've read in the news, it's difficult to address those exact investigations. However, Medicaid fraud control units look at fraud and we call it fraud. We do not have authority to look at waste and abuse. We are specifically designated. People refer to us a case and they say here's a credible allegation of fraud or we data mine and find what appears to be an outlier. We only pursue investigations if we think they're credible. But we do learn from other states, and yes, the schemes that we see there, we see schemes in our own states where it's definitely fraud. Companies, like I said before, set up with the sole purpose of committing fraud. Substance use disorder providers who never had a real provider provide services, even though they're so desperately needed. But I think In this conversation, we're fortunate that we focus on fraud, we call it fraud, we prosecute and litigate fraud."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7517.476,
+   "end": 7532.88,
+   "text": "So this is fair, I had a physician one time show me that he had Medicare money reclaimed because he didn't put the time down, he did the service. Although he did the service, just didn't have the paperwork absolutely correct. That's not what we're talking about. That's absolutely not what we're talking about here, is it?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7533.255,
+   "end": 7533.915,
+   "text": "Absolutely."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7533.935,
+   "end": 7558.64,
+   "text": "We're talking about foreign entities in some cases setting up dummy accounts to take money out of the Medicaid and Medicare system, which seems like everybody in this room would want to get rid of because it takes money away from people who really deserve it. And I understand why we're splitting hairs on the definition when we have this kind of crime going on. So would you like to talk about, Ms. Gay, too, as well, people setting up these entities just to take money from the taxpayers?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7559.598,
+   "end": 7574.284,
+   "text": "Yes, and I'd want to say absolutely we do see some of the fraud you're describing, we also see domestic individuals stepping in who are not appropriate, they're not providers, and they're billing Medicaid and Medicare. So we see it across the gamut, but yes, it harms the system."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7574.504,
+   "end": 7583.328,
+   "text": "So how do they set up systems to get money if they're not providing care? So, they use- I'm going to ask that rhetorically because I know they do it. So what are they doing?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7583.992,
+   "end": 7613.036,
+   "text": "OK, so they set up a company. You don't necessarily have to be a health care provider to own a company, home health agency, substance use disorder clinic, nursing home. And then maybe some of the people at the lower level are doing what they think they're supposed to do as services. But the reality is those lower level people don't know what the Medicaid regulations are and the Medicare regulations are. And so the people who are supposed to be billing and knowing the process and who signed the provider agreements, there are no therapists involved in some of these behavioral health schemes."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7613.416,
+   "end": 7616.117,
+   "text": "So for billing for therapy and you don't have therapists, would that be fraud?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7616.677,
+   "end": 7617.637,
+   "text": "Absolutely. Ms."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7617.657,
+   "end": 7618.998,
+   "text": "Gay, would you agree that would be fraud?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7619.138,
+   "end": 7620.638,
+   "text": "Absolutely."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7620.878,
+   "end": 7628.881,
+   "text": "So what are you seeing? I mean, we're now, it looks like that's what this hearing turned into, trying to define what fraud is. And I think fraud should be prosecuted."
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7629.401,
+   "end": 7640.978,
+   "text": "Absolutely. And so our role, so most of the work that I do is directly for the MCOs and MA plans and they work then with law enforcement. refer these and to get the the official stamp of the of the fraud."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7640.998,
+   "end": 7652.83,
+   "text": "Do you see more fraud in in states and Medicaid particularly that don't have MCOs or Medicaid managed if it's just bill for service Medicaid or Medicare do you see more fraud in that versus when the private insurance market is trying to"
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7653.55,
+   "end": 7655.831,
+   "text": "I see a lot of MCO fraud, a lot."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7656.131,
+   "end": 7657.191,
+   "text": "Across all of them?"
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 7657.311,
+   "end": 7675.237,
+   "text": "Yeah, and not the plans committing the fraud, let me be clear. But we see a lot in the states that we're working with, that is through the managed care organizations and the difficulty to stop those. But it is, many of the cases that we are working now are with law enforcement and are being prosecuted for such things."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 7675.537,
+   "end": 7678.318,
+   "text": "Thank you. Well, I see my time's expired, so thank you for your time. Appreciate it."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7678.73,
+   "end": 7684.032,
+   "text": "The gentleman yields. The chair now recognizes the ranking member of the committee, Mr. Pallone, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7684.472,
+   "end": 7734.197,
+   "text": "Thank you, Mr. Chairman. The terror and violence we're witnessing in Minneapolis is the extreme result of congressional Republicans' unwillingness to hold the Trump administration accountable. And the use of fraud as a justification for every cut to programs is really getting old. Today's hearing is yet another attempt by Republicans to convince the public that they're generally concerned about fighting fraud, even though they've been silent. While the very individuals responsible for fighting fraud were fired, pushed out, or resigned in protest. But let me go to Ms. Tillotman. You say in your testimony that overstating fraud has the potential to, quote, stigmatize program participants. Could you talk about the risk to programs and program participants when fraud is overstated or action against fraud is taken preemptively?"
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7734.878,
+   "end": 7772.066,
+   "text": "Yes, thank you for the question. First, I also want to just be clear. There is definitely a lot of fraud out there. But the reason that we want to be clear about our labels is, again, because different things have different consequences. Fraud can result in imprisonment. False claims act can result in substantial liability financially. And then, of course, some of the other types of things, including improper payment, should have greater resources than being directed to oversee those processes to result in fewer improper payments. So the risk to that and the risk to the integrity of the entire system happens when we're not appropriately directing the appropriate remedies to the appropriate act."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7772.907,
+   "end": 7783.313,
+   "text": "And then when fraud is exaggerated or overstated, how might that impact the efforts of investigators and prosecutors who are trying to root out actual illegal fraud?"
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7783.914,
+   "end": 7797.983,
+   "text": "So again, we have finite and scarce resources within the federal government, state governments, and of course, all the actors across the entire landscape. And so you want to make sure you're being efficient with taxpayer dollars and how you're directing those resources."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7799.533,
+   "end": 7845.927,
+   "text": "In the case of Minnesota, the Trump administration is withholding as much as billions of dollars in funding that the state relies on to provide health care to residents. and it appears poised to take similar action in many other states. They're doing that despite the numerous improvements that Minnesota has been implementing to prevent and prosecute fraud across the board, and this is only going to end up hurting Americans who need care. Already, the White House has directed federal agencies to review nearly all federal funding for 14 states and DC that supported Vice President Harris in the 2024 presidential election. Ms. Tilton, again, what are effective approaches that can be taken to prevent and prosecute fraud without unfairly punishing Americans who rely on those programs?"
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7846.488,
+   "end": 7874.846,
+   "text": "So, you know, ultimately each, what you want to do is look at things from an institutional level. We know that fraud occurs in all, you know, 50 states and then the territories as well. And so the goal is to make sure that we're not not seeing what's behind us. We're so focused on some aspects that we don't look at the entire system as a whole. So that would be critical as to make sure we're accounting for all of these risk areas, which by the way are in all states, so that again we're not misdirecting resources."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7875.442,
+   "end": 7890.699,
+   "text": "Well, thank you. Ms. Wooten, in your testimony, you refer to federal, state, and local partnerships as vital. Could you talk about how partnerships and collaboration rather than hostility between federal and state partners could help fight fraud? It's about a minute and a half yet left."
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 7891.079,
+   "end": 7933.037,
+   "text": "Okay. I can speak to partnerships. They're invaluable. And examples would be as fraudsters are no longer staying within one state, they're crossing state lines. We have limited jurisdiction as a state prosecutor, state investigator, and we rely on those federal partners, whether it's the FBI's healthcare task force, whether it's the HHS-OIG, they are able to take what we can provide, the resources we have, but they can also cross state lines and we can involve other states in that. So they are critical. State partners are invaluable in the area of patient safety and protection because they are the ones who get complaints of abuse, neglect, and exploitation. And we work those cases as well, more at the state level."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_13",
+   "confidence": "high",
+   "start": 7933.475,
+   "end": 7972.575,
+   "text": "Well, thank you. I just think we're at a dangerous moment in our country. The committee Republicans are amplifying the Trump administration's reckless rhetoric targeting Minnesota and Los Angeles. And I don't think fraud is a partisan issue. It just doesn't happen in blue states. We should all want to go after actual fraudsters. However, using the facade of fraud prevention as a weapon to hurt people who did not vote for President Trump is really unconscionable. And the Trump administration must be held accountable, and the Republican majority should not be providing the administration with excuses for harming even more Americans, in my opinion. But I yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 7972.755,
+   "end": 7977.278,
+   "text": "The gentleman yields. The chair now recognizes Mr. Allen for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 7978.859,
+   "end": 8020.394,
+   "text": "Thank you, Chair Joyce, for holding this important hearing on fraud in Medicare and Medicaid. I thank the witnesses for being here to testify. It is critical we examine how bad actors use Medicare and Medicaid to manipulate the system and that it has negative impacts for beneficiaries and taxpayers alike. My hope is we can look for solutions on how to prevent this in the future. Mr. Knuckles, as an accountable care organization, you are incentivized to lower health care costs for Medicare patients. What impact do fraudulent claims have on an ACO's ability to make health care more affordable for seniors?"
+  },
+  {
+   "speaker": "MR. NUCKOLLS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 8022.176,
+   "end": 8089.039,
+   "text": "Thank you, Representative Allen, for that question. So as an accountable care organization, we are responsible for the costs. Medicare shares with us the claims that they pay on behalf of our patients that are assigned to us by the program. So if our spending overshoots the budget, we have to pay Medicare back. In the current program they're at, we are 100% at risk. So we talk about the risk and harm to the taxpayers. In this case, the risk and harm is to provider groups like us that are trying to do the right thing. We're trying to give higher quality care, and we're trying to reduce wasteful spending. We work within our community to do that. And so if these fraudulent claims are paid out and we don't have control over it, we report it to the federal government, more of us are going to leave the program. We've been able to reduce costs in our community by 25% over a group from where we were in the past compared to the counterfactual. these claims keep going out and we're held accountable for claims for fraud over which we have no control, then we'll have no choice but to leave the program and costs for the overall entitlement programs are going to go up. And so we want to keep those costs low. Thank you."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8092.759,
+   "end": 8108.569,
+   "text": "Ms. Rutten, from my understanding, it is not uncommon for fraudsters to target Medicaid to commit fraud to take advantage of vulnerable populations such as the homeless or those with substance abuse disorders. How does Medicaid fraud harm these patient populations?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8109.257,
+   "end": 8142.034,
+   "text": "In so many ways it's difficult for many of the patients in those populations to seek services for what can be a very difficult diagnosis to let people know that you're truly an addict. And when they don't receive the services they need, not only is Medicaid wasting money paying for them, but that person still needs the treatment at the end of that, so it becomes neglect as well. So it's a very difficult population to work with, and we have difficult laws federally that make it difficult to get some of the medical records without jumping through hoops, but we need to because this population needs to be treated."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8142.433,
+   "end": 8154.81,
+   "text": "Ms. Gay, in your experience, can fraud be prevented if the government and regulators lowered information barriers and increased scrutiny on certain providers?"
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 8156.065,
+   "end": 8176.895,
+   "text": "Absolutely. Yeah, I think there's a gap in our credentialing process across the board as far as letting practitioners into programs and keeping up with the screening. It's a big job, but most organizations that I work with, they are screening their providers once every three years, and that's just not often enough to deter the bad players out there."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 8178.838,
+   "end": 8208.969,
+   "text": "Obviously, we have news coming out on this every day, and the public is really discouraged about the way people are using these programs in a fraudulent and abusive way. We've got to get to the bottom of it and I thank you for your work and certainly Congress needs to help you in any way we can. Thank you and I yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 8210.19,
+   "end": 8215.796,
+   "text": "The gentleman yields. The chair now recognizes the gentleman from Texas, Mr. Crenshaw, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 8216.806,
+   "end": 8258.178,
+   "text": "Thank you, Mr. Chairman. Thank you, everyone, for being here. Ms. Gay, when we talk about Medicare and Medicaid, we're not talking about just paperwork errors, right? We're talking about really actual people being harmed, whether those are seniors, kids, or the disabled. And your experience when it comes to fraud in federal health care programs, it's not a victimless crime is it it it directly harms beneficiaries so i'm just drawing on your experience across medicare medicaid and the commercial plans of why is it that medicare medicaid some are so much more vulnerable to fraud in in than private insurance it did the the fraud is a crime also waste you know i'd like to differentiate between these two terms but both"
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 8259.205,
+   "end": 8308.976,
+   "text": "Yeah, I mean, I think one, there's just scope and span. Medicaid in particular is difficult because each plan has varying regulations and guidance, as well as benefit coverage determination. So it gets more difficult at the state level. There's a saying, you know, if you've worked for one Medicaid plan, you've worked for one Medicaid plan. And so That certainly offers some challenges there. I think there's also, I don't know, personally I can say I don't often read my EOBs, but I think that goes down too in certain populations where whether they don't have access to a computer, they don't even mail these EOBs out. We talked a little about the homeless population. Where would that go? I'm not exactly sure. So do you even know what's being billed under your Medicaid or your Medicare number? It's just a difficult process to wrap around. It's complicated from a data standpoint."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 8310.836,
+   "end": 8339.366,
+   "text": "The more we waste on people who really are not even eligible for it in the first place, the less space there is for people it's designed for. That doesn't get said enough. And I guess my next question, I mean, who really bears the brunt of the harm? You know, is it the system? I mean, yeah, a little bit, right? Because the taxpayers are on the hook, so the system is hurt. Uh, but it's also, it's really the patient, you know, for, for all the reasons we just stated, right?"
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 8339.406,
+   "end": 8339.826,
+   "text": "Absolutely."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 8340.287,
+   "end": 8368.714,
+   "text": "They're there. Can their care become delayed or, or we've heard of providers just, we'll, we'll, we'll won't even take Medicaid anymore. Um, now, you know, so what's the solution here? I mean, some, some argue stronger oversight would just, would actually threaten access to care. But based on your experience, what actually happens to access when fraud is not controlled? And that gets to, again, who bears the brunt of this?"
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 8369.284,
+   "end": 8413.411,
+   "text": "Yeah, I mean, I think there's certainly the patient harm attribute. You mentioned, you know, not getting the care that you need. And Ms. Wooten brought up, uh, you know, sub treatment facilities and we dealt with some cases with, um, ACA enrollments. And by the time we verified with CMS that those were eligible recipients, um, they, the health plan was already on the hook for one, two, $3 million. Um, were these patients even receiving the care in some case? Yes. In other cases, they had no idea that they were in a facility for such treatment. And I think to Ms. Wooten's point with having that stigma, now you have somebody that doesn't even have that challenge, but that is now on their record. And even worse, those that do that are getting subpar treatment at a very exorbitant rate and still not getting better."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 8414.812,
+   "end": 8445.328,
+   "text": "Yeah, and this gets to, in my time left, you know, asking what the solutions are. I mean, how do you tackle fraud, waste, and abuse in a way that helps the patients and the taxpayer? I guess anybody can answer that question. Maybe Ms. Wootten, since giving your role in the National Association of State Medicaid Fraud Control. What are some of the worst two questions? What are some of the worst examples you've seen? And then again, how do we fix this? And that goes to anybody."
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8446.205,
+   "end": 8522.265,
+   "text": "I think one example I would use as a nurse that was most shocking to me was hospice fraud. You have individuals who need this care at the end of life that is so valuable, but we see hospice schemes where patients are enrolled. They may be in a facility enrolled. They don't even know they're put on hospice. But hospice is not just a billed service. Hospice declares that they are terminally ill. It discontinues the treatments they need for preventative care. And if they don't even know they're on hospice, essentially their health care plan has been changed just because somebody's trying to defraud Medicaid. That is, in my mind, the most egregious. But I worry a lot about nursing homes right now because as we're all aging, especially me, the facilities are not operating in a way that always that verifies that patients are going to get or residents in that situation are going to get the care they need. And it becomes terrifying because people need care. We need patients to feel safe going to their providers. And most providers are amazing. But we've got to be able to share these schemes so that somebody knows what's being billed on their behalf. And I think in Medicaid, not having explanations of benefits makes it very difficult for them to be part of the conversation and solution."
+  },
+  {
+   "speaker": "REP. CRENSHAW",
+   "cluster": "SPEAKER_17",
+   "confidence": "low",
+   "start": 8523.205,
+   "end": 8531.873,
+   "text": "So an explanation, I'm out of time, but an explanation of benefits seems like a solution, kind of rabbit hole that we should dive into at a later point. Thank you."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "low",
+   "start": 8539.388,
+   "end": 8748.862,
+   "text": "Well, thank you Chairman Joyce and Ranking Member Clark for holding today's hearing. Thank you to our witnesses for your time today. Like many of my colleagues, I'm also in two hearings at the same time, but I appreciate you being here and to follow along with several of the things I've heard, which I want to get into in just a minute. But I do want to note that this subcommittee has an important job. And our purpose on the oversight and investigation subcommittee is to protect our communities, to protect the rights of our citizens, and to make sure that what we see in the executive branch and beyond is not overreaching and certainly is not violating the rights of Americans. And I think it's fair to say, in face of the lawlessness that we are seeing across the country right now, that this Congress as a whole has failed to conduct necessary oversight over the last year, ceding Congress's authority to the executive branch and rubber-stamping the president's agenda, even when it's unlawful and even when it's unconstitutional. And I'm concerned from some of the comments that I've heard from this hearing already today as I've been following it, that this hearing is designed to support the Trump administration's use of claims of fraud in state programs, including Medicaid and Medicare. to recklessly deploy ICE agents to cities and states to cut necessary funding and to make fraud prevention and detection more difficult rather than less difficult. And there's a lot to say there. There's a lot going on, but we have limited time. So certainly I understand that the Medicaid system in states and the Medicare system are not without real challenges, substantive challenges, and that there is opportunity for real fraud to occur. And certainly, we know that it has occurred. In administration after administration, there have been professionals whose sole job it is to monitor, oversee, and root out fraud and abuse, to prosecute cases against those who are committing it. And what we've seen is that early on in this administration, the Trump administration fired most of those people who are responsible for doing this work. So we know that to detect this fraud, we really need experts in the field. We need responsible nonpartisan investigations. And that's just not happening in this administration. And it's not happening in this Congress. So we have limited time, of course. And I do want to get to a couple of things questions for Ms. Tilipman. In your testimony, you mentioned the risk of resource management or mismanagement when we don't have reliable data to look at, when the incidence of fraud as it is defined are inflated. And so can you just talk a little bit more about how it leads to a misuse of resources and so that you can have just a long time to answer sort of the second part of like how does that interfere with our job here in terms of proper oversight and reform and what are the things that we should be thinking about looking at and asking for so that we can properly utilize resources and properly conduct oversight."
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 8749.535,
+   "end": 8807.363,
+   "text": "Thank you for the question. So, you know, ultimately, oversight is only going to function well if it is independent, well-resourced, highly capable, and then there's a coordinated effort amongst all the individuals that are responsible for rooting out fraud, waste, and abuse in the system. So that's the baseline expectation. The loss of data, data is everything. I think you've heard this already from several of the other witnesses today that data quality is a problem and that's actually been something that's been highlighted by both the IG and GAO routinely. So that's an issue that needs to be addressed. And the final thing I'll say is there's a very great starting point for Congress right now, which is all the many unimplemented GAO and IG recommendations. And so when necessary, even providing some sort of timeline to the agencies for completing some of those unimplemented recommendations. And so there's a whole long list, but there's an easy place for people to start, and it's written down and available right now."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "low",
+   "start": 8808.223,
+   "end": 8832.867,
+   "text": "Well, thank you. I think that's extremely helpful and we have limited time here. So the other thing I want to ask is one of the things we saw at the very beginning of this administration last year was the efforts from Elon Musk and others to go through and cut personnel. Can you talk with the 15 seconds we have left about how those recommendations from GEO can be implemented if we're firing the people who are responsible for doing the work?"
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 8833.567,
+   "end": 8863.223,
+   "text": "Certainly. I think most of us can all get behind the idea of efficiency, but ideally when we are dealing with oversight processes, we want to make strategic and more targeted cuts. Since a lot of this was through buyouts, RIFs and other mechanisms, incentivized retirements, I think if it is not as targeted as it could be, that necessarily does not reach the efficiency we would hope when we are dealing with employment issues involving the federal government."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "SPEAKER_01",
+   "confidence": "low",
+   "start": 8863.403,
+   "end": 8867.063,
+   "text": "Well, thank you so much. I've gone over my time. Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 8867.083,
+   "end": 8873.704,
+   "text": "General Liddy yields. The Chair now recognizes the gentleman from Alabama, Mr. Palmer, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 8874.244,
+   "end": 8953.003,
+   "text": "Thank you, Mr. Chairman. This is something that I've worked on almost from the first day in Congress on the Budget Committee, working to get the Budget Committee to include in the budget accounting for improper payments and the reduction of that. I just looked at a report that indicates that the GAO says that the fraud could be between $233 to $521 billion annually. And that's a stunning number considering that we budget on 10-year windows that you're talking $2.3 trillion to $5.2 trillion plus interest because we're operating in deficit. We're borrowing that money to send it out. improperly or in some cases fraudulently, as we're seeing played out in states like Minnesota and California and other places. One of the things on the Medicare side and the Medicaid side that should be, in my opinion, fairly easy to address, and that is the failure to verify eligibility. That's one of the biggest reasons that payments are going out fraudulently. Director Wooten, Is that something you think that we can fix?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8954.123,
+   "end": 8975.653,
+   "text": "So as I mentioned earlier, the Medicaid fraud control units only have authority to pursue provider fraud and fraud committed in collusion with a recipient. But we do partner when we have cases that involve that collusion, we work with the recipient fraud and try to solve that angle as well. But our primary focus is on provider fraud."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 8976.258,
+   "end": 8982.326,
+   "text": "Would that include making sure that terminated Medicaid providers no longer enrolled in multiple Medicaid programs across state lines?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 8983.692,
+   "end": 8994.839,
+   "text": "Absolutely, and a lot of that work is done through various state program integrity units where they're looking for waste, abuse, and whether or not they have a case to refer for fraud. So those efforts are going on and they're critical."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 8994.879,
+   "end": 9006.267,
+   "text": "How about authorizing state auditors to access certain personal data like taxpayer identification numbers to eliminate duplicative enrollments in Medicaid?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 9006.798,
+   "end": 9017.863,
+   "text": "There needs to be a system to identify duplication for sure, whether it's Medicaid numbers or other numbers, but for sure that needs to be done. Nobody benefits when fraud is committed or when money is wasted."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 9018.47,
+   "end": 9064.157,
+   "text": "I do think, and I think we would have bipartisan agreement on this, that Congress could do a whole lot more in writing our laws and the guidance much better to help states ensure that they can manage the money without as much fraud and waste. One of the other things that I've been focused on and I've had many discussions with Gene Dodaro, the Comptroller General, about this is antiquated data systems. We have federal agencies that their data systems are so antiquated they don't communicate. That is another source of improper payments. What would you suggest on that?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 9065.388,
+   "end": 9101.961,
+   "text": "I would suggest that we need to find a way to be able to use all of the data as we're investigating and deciding whether fraud has occurred. An example of that, if a provider has submitted claims for services that exceed a 24-hour day, we call that an impossible day. But often we're limited to the Medicaid data we can get from our own states, and then we work with HHS-OIG to get Medicare claims data, and that makes the day even more suspicious. But there's got to come a day where we can be able to use third-party payers and private payers because those impossible days would just be so blatant, nobody would question that it's fraud."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 9102.281,
+   "end": 9131.192,
+   "text": "Well, one of the suggestions that's been made is for the Treasury Department that operates that Do Not Pay business center. for them to be able to do their prepayment verification of Medicaid and assist reduce the improper payments and fraudulent activities and to have some way to collaborate with the states on that. I don't know if the states have access or the training necessary to use a resource like the Do Not Pay system."
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 9132.453,
+   "end": 9148.574,
+   "text": "Right. And maybe access is even the bigger issue. We have separate systems. We do the best we can with personnel to tie those systems together. But I think, as I said, any time that we could have more access and more education on tools that would help us all combat fraud, it would be invaluable."
+  },
+  {
+   "speaker": "REP. PALMER",
+   "cluster": "SPEAKER_15",
+   "confidence": "medium",
+   "start": 9148.714,
+   "end": 9171.392,
+   "text": "We need to do audits on a more regular basis. And one of the suggestions I made to General Dodaro is that rather than be punitive in our actions toward agencies with high improper payment rates, that maybe we think about if they can reduce their improper payment rate, that we use the savings to bring their data systems in the 21st century, which is kind of a novel idea. I yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 9171.932,
+   "end": 9177.977,
+   "text": "The gentleman yields. The chair now recognizes a gentlelady from Massachusetts, Ms. Trahan, for her five minutes of questioning."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_21",
+   "confidence": "low",
+   "start": 9178.857,
+   "end": 9243.392,
+   "text": "Thank you Mr. Chair and thank you to the witnesses today. I have to say there is a perverse irony in today's hearing. Republicans tout their big bill as a fraud crackdown while President Trump quietly pardons major Medicare and nursing home fraudsters involving tens of millions of dollars stolen from taxpayers. Look, no one disputes that fraud, waste, and abuse exists in our healthcare system. We see it in Medicare Advantage, where insurers upcode diagnoses that don't exist to inflate payments and pad shareholder profits at taxpayer expense. But when it comes to the real fraudsters, this administration has granted impunity. Last May, President Trump granted clemency to Lawrence Duran, who stole $87 million from Medicare. In November, the President pardoned a nursing home operator after just three months of a three-year sentence despite stealing from taxpayers while neglecting elderly residents in his care. Professor Tillotman, what message is sent to fraudsters when the President of the United States pardons people convicted of serious Medicare and Medicaid fraud?"
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 9245.307,
+   "end": 9274.95,
+   "text": "Thank you for your question. While I can't speak to any particular case, I can simply say that one of the features of enforcement is the importance of deterrence. And so certainly when individuals are considering whether or not they're going to commit fraud, they will look to whether or not the government is actively enforcing its laws, and they will look to some of these cases. and it might be a factor in deciding whether or not the system could be credible or reliable. But again, I wouldn't speak to a specific case."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_21",
+   "confidence": "low",
+   "start": 9275.21,
+   "end": 9364.798,
+   "text": "Thank you. I appreciate you stating the obvious. This claim that Republicans are serious about fighting fraud just doesn't appear to hold up in practice. The big ugly bill doesn't target fraud. It cuts health care for Americans while delivering tax breaks to the wealthiest in our country. Instead of going after large-scale fraud schemes, Republicans imposed complex work reporting requirements that forced states to build costly new infrastructures. The Government Accountability Office has found states spending anywhere from $10 million to more than $270 million just to set up and run these systems. In Georgia, when the state imposed these red tape requirements on its residents, more than 80% of spending went to administration and system upgrades rather than patient care, with enrollment falling and little to no impact on employment. And the real winners, I think, are clear. I mean, just days after the bill was signed into law, the CEO of Equifax publicly celebrated as a profit opportunity. While eligible patients face new paperwork barriers, private data vendors stand to make millions administering requirements we already know don't work. Professor Tillotman, rather than investing in fraud enforcement, Medicaid work requirements rely heavily on private companies to build and run verification systems. What oversight risks does this pose when the rules are vague and taxpayer dollars are flowing to contractors with limited public accountability?"
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 9365.779,
+   "end": 9388.105,
+   "text": "Well, I think ultimately the whole goal of an entirely effective oversight system is to prioritize your money by risk. And that works not only for the federal government or state governments, but also private entities who make risk based decisions. So ultimately, I would recommend to anybody looking on how to reform a system to look where your biggest risks are, and then focus your enforcement and attention activity there."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_21",
+   "confidence": "low",
+   "start": 9389.726,
+   "end": 9411.895,
+   "text": "That seems logical. We've run this experiment. Work reporting requirements haven't reduced fraud. They haven't meaningfully increased employment, and they've drained millions into administrative systems instead of care. If the goal is actually protecting taxpayer dollars, what guardrails would work without pushing eligible people off of their coverage?"
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 9413.69,
+   "end": 9445.758,
+   "text": "So I think looking at it from an institutional perspective, again, I think one of the recommendations I had was the many unimplemented recommendations by GAO and the IG. One of the bigger areas we see, and especially it's been touched upon today with MCOs, is the diffuse responsibility and ensuring that when weaknesses are identified, like lack of referrals or lack of feedback loops or lack of training at the state and local level, that we follow up on those recommendations to address some of those weak points within the system. Thank you. I yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 9446.979,
+   "end": 9453.462,
+   "text": "The General Lady yields. The Chair now recognizes the Vice Chairman of the Committee, Mr. Balderson, for his five minutes of questioning."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 9454.222,
+   "end": 9471.39,
+   "text": "Thank you, Mr. Chairman. Thank you all for being here today. My first question is for Mr. Knuckles. Are Medicare and Medicaid beneficiaries provided with clear, actionable information on how to detect and report suspected fraud?"
+  },
+  {
+   "speaker": "MR. NUCKOLLS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 9473.36,
+   "end": 9478.104,
+   "text": "not by organizations like us, but it is available, you know, online if they were to go to the right websites."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 9479.004,
+   "end": 9484.528,
+   "text": "Okay, what information can be shared with them that would allow for better detection and reporting of suspected fraud?"
+  },
+  {
+   "speaker": "MR. NUCKOLLS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 9485.569,
+   "end": 9498.257,
+   "text": "I think, in my experience, that Medicare beneficiaries have done a good job reporting fraud when they see it. The real question is what happens after they report it and see it in the actions that take place or don't take place."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 9498.837,
+   "end": 9516.216,
+   "text": "Thank you. Next question is for Ms. Gay. My understanding is the timeline from the moment fraud occurs until it is identified and resolved is far too long. How long does it typically take for a fraud examiner to identify suspected fraud in a post payment review?"
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 9519.174,
+   "end": 9554.258,
+   "text": "We see an average case take about a year. By the time we do conduct the data analysis, your investigation, conduct member surveys, request records, review those records, and then give the appropriate appeal timeframe, it's usually between nine months and a year before we have really credible allegations of fraud at which point we can pull in our law enforcement partners. It can happen sooner than that in a great case. Sometimes it is as soon as we get it, it is glaring. Other times it takes even longer as we try and peel back the networks of who owns what and what is connected."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 9554.659,
+   "end": 9558.802,
+   "text": "It's kind of a follow up with it. How long does it take to then investigate the identified fraud?"
+  },
+  {
+   "speaker": "MS. GAY",
+   "cluster": "SPEAKER_19",
+   "confidence": "high",
+   "start": 9560.497,
+   "end": 9565.322,
+   "text": "Once it's identified as fraud, that goes to law enforcement and I back off. Thank you."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 9566.683,
+   "end": 9582.438,
+   "text": "My next question is for Ms. Wootten. As the leader of the state Medicaid fraud control unit, how quickly are you able to identify the instances of fraud? And then a follow-up would be, and how successful are these units at recovering fraudulent payments once they have gone out the door?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 9583.265,
+   "end": 9616.929,
+   "text": "The speed of an investigation and a prosecution depend on many issues. Say a patient calls in and they say, my provider did not see me and I found out they billed. That can go very quickly if we're just looking at one provider. In the scheme that I described in my written testimony with behavioral health, we don't want to just get the one patient, one provider situation. We're trying to find out, are there related companies? How high in the organization does it go? Because that's where the true fraud and a lot of money is there. Those can take a long time. And I'm sorry, will you repeat the second question?"
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 9616.989,
+   "end": 9622.595,
+   "text": "I can. And how successful are these units at recovering fraudulent payments once they have gone out the door?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 9622.915,
+   "end": 9664.766,
+   "text": "So we of course diligently try. Unfortunately, some of these fraudsters have spent the money or the money has gone elsewhere and it's difficult to track. But we work closely with our single state agencies, our Medicaid programs, to let them know that if we no longer need, say, a law enforcement exception for payment suspension, if we think we're going to do some kind of an operation that could be jeopardized if the provider becomes aware of the investigation, then we ask them to give us a little time to do that. But once the provider's aware we're looking at them or we've done everything we need to do, we can notify the Medicaid program that we no longer need that exception. And if they can suspend payments, those payments could come in much better. We can get much more back."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 9665.865,
+   "end": 9681.869,
+   "text": "Thank you. Well done. Follow-up to also Mrs. Wootten. Are fraudsters using emerging technology such as artificial intelligence to deal with these Medicaid fraud schemes?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 9682.009,
+   "end": 9702.22,
+   "text": "Yes, we see that evidence across the nation and we've been bringing in speakers on that topic to try to educate us. It's frightening as you watch presentations on how quickly an MRI or an x-ray can be altered and we need to be able to determine which is the correct one. So we're trying to combat fraud with tools but we need more tools."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 9702.889,
+   "end": 9712.705,
+   "text": "It's a great point, and I will ask you, are you all doing anything to adapt to figuring out this AI piece and the fraudulent with that?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 9712.953,
+   "end": 9747.215,
+   "text": "Yes, it varies by state how much we've been able to use it, but these presentations are showing us how we could use them to look at medical records and at least identify that they're cookie cutter records, that every patient there has the same diagnoses, same treatment. And I think that will be able to be done sooner rather than later. But we may, you know, we're going to have to have more resources to be able to combat fraud where they're altering images or falsifying surgeries or that kind of a thing. But our association, like I said, is committed to learning this, and we've been bringing in speakers for about the last three years."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_10",
+   "confidence": "low",
+   "start": 9747.435,
+   "end": 9749.277,
+   "text": "Thank you very much. Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 9749.657,
+   "end": 9755.682,
+   "text": "The gentleman yields. The chair now recognizes the gentlelady from Washington, Dr. Schreyer, for her five minutes of questioning."
+  },
+  {
+   "speaker": "DR. SCHRIER",
+   "cluster": "SPEAKER_20",
+   "confidence": "low",
+   "start": 9759.086,
+   "end": 9983.732,
+   "text": "Thank you, Mr. Chairman, thank you, Madam Ranking Member, and thank you to all the witnesses for being here today and for your work. I'm really happy that this committee is taking on the issue of fraud, an issue that we all want to crack down on. Fraud and abuse hurts patients, honest providers, as we've heard a lot today, and the taxpayer, and this is not a partisan issue. But right now, fraud is being weaponized by this administration only against blue states. I'm sure you have noticed. It is being used as a pretext for cutting funding to 14 states, all of which happen to be run by Democrats. criminals should be prosecuted whether they are in red states or blue states. And we have heard over and over again in this hearing from all of you that it happens everywhere. It happens in red and blue states. And so I just want to say that I am tired of the weaponization. I am ready to work with my Republican colleagues on common sense ways to improve oversight so that we can truly root out fraud everywhere. But other than when it's politically convenient, this administration's also made it harder to investigate Medicare and Medicaid fraud. Just four days into his presidency, President Trump illegally fired 18 inspectors general, as we've talked about. These are the very people responsible for rooting out fraud and abuse in federal programs. And they are independent, nonpartisan officials. And President Trump fired them in favor of his highly political and highly ineffective doge would slash programs indiscriminately. And one of the IGs that he fired was the highly respected, highly experienced HHS inspector general who oversaw and was in the process of doing a lot of crackdowns on this type of fraud. And then of course, about a year later, he was replaced by Thomas Bell, who himself has a very concerning history of misuse of taxpayer dollars. This is hardly the right man for the job. So if we want to root out fraud, I suggest for this committee that a great place to start is Medicare Advantage, because that is where a lot of the really big dollars are being wasted. Medicare Advantage is the type of Medicare plan that contracts with private insurance companies, as you know, to deliver care. This is a public-private partnership that was initially championed by Republicans as a great way to use the private market to save money to administer health care. They thought more efficiently, but it turns out it just has not saved Americans money. It allows massive insurance companies like United Health Group to swindle the taxpayers by making their patients look sicker than they actually are so they can make more money per patient and we taxpayers end up footing the bill. In fact, a 2024 inspector general report found that taxpayers spend billions of dollars in overpayments to Medicare Advantage companies each year based on unsupported diagnoses for MA enrollees. That was a quote. Professor Tillotman, thank you for being here today. And I really appreciate your comments on the record of enforcement of rules being a great deterrent for other fraud. I think that's an important lesson and also a very obvious lesson for anybody in here who is a parent. What specifically more do you think HHS could be doing to strengthen accountability for managed care plans like Medicare Advantage?"
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 9987.108,
+   "end": 10065.712,
+   "text": "Thank you for your question. So again, and I feel like I've said this a few times, there are some unimplemented recommendations from the GAO and IG that relate to that plan in particular. There's a long list you can go online. They have actually a tracker that identifies them, but I think would be the most useful in terms of oversight. There is one thing I will raise, though, particularly because so much of the recoveries from this year's False Claims Act were related to health care, and a big priority has been managed care from FCA enforcement. Right now there's an 11th Circuit case on appeal challenging the constitutionality of the key TAM components of the False Claims Act, which is a huge driver, $5.3 billion of these False Claims Act recoveries. So Congress, it would behoove Congress to pay close attention to the outcome because if the key tamra later whistleblower provisions and incentives go away I think we're going to see significantly reduced anti-fraud or not anti-fraud but a false claims act activity I really appreciate those comments I will keep a very close eye on that case it sounds like it will have gigantic ramifications thank you I'll yield back the gentle lady yields the chair now recognizes gentleman from Georgia mr. Carter for his five minutes of questioning"
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 10065.82,
+   "end": 10189.869,
+   "text": "Thank you, Mr. Chairman, and thank all of you for being here. I'll preface my remarks by telling you that professionally I'm a pharmacist, and I have dealt with hospices in my career. In fact, one of my businesses was entirely dedicated to hospices and nursing homes and personal care homes. So I've got a lot of knowledge, a lot of experience. And I will tell you, during the 90s, I serviced the only hospice in Savannah, Georgia. And it seemed like overnight they proliferated. and exploded and all of a sudden we had 12 and 13 and 14 and 15. And I always wondered what happened there? How did this happen? Now I'm not saying that they were all committing fraud, but what I am saying is that they called on to the fact that they could make a lot of money. And we saw the proliferation of it. And I'm concerned about what's happening, what I've heard is happening particularly in California, where the state auditors have reported an unprecedented surge in home health and hospice fraud. My wife's a physical therapist and she worked home health as well. So this is why I ask and I appreciate you letting me wave on to this committee, Mr. Chairman. So this is why I'm very interested in this. In a shocking example, auditors found that 112 hospice providers operating out of a single physical address. 112. Holy cow! As a result, hospice agencies in LA County alone likely over-billed Medicare by $105 million in just one year. Let me tell you. There's a special place in hell for people who commit fraud with hospice. Special place. This is something we've got to look at. And it looks like it's not just an isolated problem. It looks like it's a problem in a lot of different places. And that's why I want to ask you, Ms. Wooten, have you seen instances of copycats where fraudsters see a successful fraud scheme happening in one location so they try to replicate it, the same fraud elsewhere?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 10190.741,
+   "end": 10237.098,
+   "text": "Absolutely. We definitely see replicated fraud schemes and hospice is an excellent example. I share your concerns about home health and hospice because I owned a home health agency for many years and I didn't even choose to be a hospice because there were specialized agencies that could handle that part and we would refer to them under the right circumstances. What we now see though, hospices who are admitting patients who are not terminally ill, patients who don't know they were put on hospice, patients who maybe aren't getting treatments that they need because the hospice philosophy, as you know, is for comfort care, not for treating illnesses. So in our state we have seen the same thing in Utah, that the hospices have exploded. Now I'm not saying they're all fraudulent either, but absolutely fraudsters learn from fraudsters and it's an area we have to investigate."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 10237.098,
+   "end": 10243.229,
+   "text": "Do you share this information with other states whenever you find out that there's a certain scheme going on?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 10243.695,
+   "end": 10271.161,
+   "text": "Absolutely. That is the value of NAMFUCU, our national association. All 50 states and the three territories work together to share schemes and we talk more openly than I think we had to even several years ago because we need to know who are these people and how do we get on top of it, how do we collaborate. We teach training programs. Right now we have a group over at our main office who are preparing on nursing home fraud and they're creating a curriculum to teach MFCUs how to identify that fraud."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 10271.201,
+   "end": 10352.535,
+   "text": "I'm telling you, special place in hell for these people. Let me shift gears here. I want to talk about something else that I'm interested in. That's skin substitute pricing and cost. Over the past two years alone, Medicare Part B expenditures for skin substitutes have skyrocketed from roughly $400 million in 2022 to more than $10 billion. Hear me. $400 million in 2022 to more than $10 billion with a B in 2024. That's a staggering 640%. Again, they see this happening? Man, like buzzards just coming together. So I introduced the Skin Substitute Access and Reform Act, and this targets runaway pricing and inappropriate prescribing through program integrity reforms that target the top 3% of providers generating nearly two-thirds of the Medicare skin substitute billing with program integrity reforms and setting a payment rate at a sustainable level that protects patient access. I'm concerned, and Mr. Knuckles, I'm gonna ask you this one, I'm concerned that the approach of setting a very low payment rate without specifically targeting problematic providers may be harming patients. From your perspective, does an artificially low reimbursement rate risk restricting access for legitimate patients and providers?"
+  },
+  {
+   "speaker": "MR. NUCKOLLS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 10354.196,
+   "end": 10376.53,
+   "text": "Thank you very much for the question, Representative Carter. From where I sit on the business side of things, I can tell you that no one will give skin substitutes. Patients will not receive skin substitutes based on the current regulations that were passed by the Secretary. HHS. I couldn't tell you whether it's comparable or better than existing treatments you would have to ask a physician."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 10376.57,
+   "end": 10386.358,
+   "text": "We don't want to swing that pendulum too far. I mean we got to correct it but you got to be careful not to swing it too far. So would a more targeted program and territory approach be a better way to do it?"
+  },
+  {
+   "speaker": "MR. NUCKOLLS",
+   "cluster": "SPEAKER_12",
+   "confidence": "high",
+   "start": 10387.82,
+   "end": 10397.952,
+   "text": "I don't know that I'm qualified to say that because I just I don't know I know this the current program will cease almost all skin substitutes from being Exactly and that and see again."
+  },
+  {
+   "speaker": "REP. CARTER",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 10398.012,
+   "end": 10411.753,
+   "text": "I don't want that to happen, and I don't think anybody wants it happen We ought to be targeting those those bad actors, and and how we can get to them Thank You mr. Chairman again for let me sign on to this and thank y'all for being here and I yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 10411.813,
+   "end": 10418.956,
+   "text": "The gentleman yields. The chair now recognizes a gentleman from California, Mr. Mullen for his five questions, five minutes of questioning. Thank you, Mr."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "low",
+   "start": 10418.976,
+   "end": 10503.203,
+   "text": "Chair. Thank you all for being here today. At face value, fraud in government programs is an important topic for this subcommittee to consider. We have a responsibility to ensure federal programs under our jurisdiction are being implemented as intended by Congress and that federal dollars are going to communities that need assistance. However, we cannot discuss healthcare fraud without discussing the deeply troubling actions by this administration in the name of addressing fraud. The Trump administration has deployed ICE agents to Minnesota under the guise of at least partially addressing Medicaid fraud. We have all seen with our own eyes that this mission is leading to the killing of American citizens and terrorizing innocent families. But what has the majority on this committee chosen to do? While American citizens are being executed by their own government on American soil, they open an investigation on Minnesota's Medicaid program. Ms. Wootten, CMS has specified in its comprehensive Medicaid integrity plan that individual states are empowered to best address program integrity challenges with CMS supporting. And yet the federal government is attempting to take the lead on fraud allegations in Minnesota out of nowhere. Ms. Wootten, do you believe we can get better outcomes in Medicaid fraud investigations and enforcement actions when local, state, and federal agencies closely collaborate? And why would that be the case?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 10503.523,
+   "end": 10533.729,
+   "text": "That collaboration is critical because fraudsters are not just in one state doing one particular fraud. They travel from state to state. And the states don't have the tools to cross state boundaries. We don't have authority to prosecute or investigate in those states. We collaborate closely with federal partners. They are integrally involved with us. In fact, HHS-OIG pays 75% of everything we do so we can collaborate. So we need to put all the tools we possibly can in this toolbox to combat fraud. That would include state, federal, and local partners."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "low",
+   "start": 10534.75,
+   "end": 10549.664,
+   "text": "I do appreciate that. In your experience leading fraud in guest investigations, could you tell us, does the Department of Homeland Security typically play any role in investigating Medicaid fraud?"
+  },
+  {
+   "speaker": "MS. WOOTTON",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 10550.125,
+   "end": 10550.325,
+   "text": "No."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "low",
+   "start": 10552.326,
+   "end": 10628.118,
+   "text": "So-called fraud is also being used by this administration as a catch-all excuse to cut health care spending and punish states that didn't vote for the president. In H.R. 1, the Republicans' big ugly bill, they cut $1 trillion in health care spending to supposedly address waste, fraud, and abuse. But when you look past their messaging, this bill is stripping 15 million Americans of their healthcare coverage and giving a tax break to corporations and billionaires. There are also countless examples of this administration freezing or canceling federal dollars for political reasons. Just a month ago, the Department of Health and Human Services froze child care and family assistance grants going to five states with Democratic governors, including my home state, California. They claim it was to ensure program integrity and fiscal responsibility, but families relying on these programs are hurt in the process. So, Ms. Tilliman. As you highlighted in your testimony, fraud on some level is inevitable, but well-resourced oversight can successfully detect and address widespread issues. So my question is, is unilaterally freezing billions of dollars in assistance a smart, targeted way to address fraud, especially when it comes at the expense of ripping essential health services away from beneficiaries? And what are some more effective approaches?"
+  },
+  {
+   "speaker": "PROF. TILLIPMAN",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 10629.579,
+   "end": 10683.513,
+   "text": "Thank you for your question. I haven't examined those specific states, particularly in preparation for this hearing, but I will say this. Ultimately, once you are completely shutting down programs, whether it's cutting off contractors from their access to contracts, shutting down spending in certain areas in a kind of blanket way, it may be able to stop any type of fraud, but it could also harm innocent individuals as well. And so what we typically would say is you'd want to have a response that's proportional to what you're detecting. And while I wouldn't be able to say without examining those particular states what that is, generally when we see either fully excluding from a program, completely ceasing funding something, or again, kicking certain contractors or companies out of a system, usually that is the nuclear option and so ultimately again people I usually like to recommend a scalpel instead of a sledgehammer."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_16",
+   "confidence": "low",
+   "start": 10685.502,
+   "end": 10702.073,
+   "text": "Thank you for that. I just want to wrap by saying I'm deeply concerned about the weaponization of allegations of fraud to enact a political agenda. And I know that my colleagues on this side of the aisle and I will not stop calling out that hypocrisy. Mr. Chair, appreciate the time and I yield back."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 10702.353,
+   "end": 10738.597,
+   "text": "The gentleman yields. Seeing there are no further members wishing to ask questions, I would like to thank our witnesses again for being here today. I ask unanimous consent to insert in the record the documents included on the staff hearing documents list. Without objection, so ordered. Pursuant to committee rules, I remind members that they have 10 business days to submit additional questions for the record. I ask the witnesses submit their response within 10 business days upon receipt of the questions. Members should submit their questions by the close of business on Wednesday, February 18th. Without objection, the subcommittee is adjourned."
+  }
+ ]
+}

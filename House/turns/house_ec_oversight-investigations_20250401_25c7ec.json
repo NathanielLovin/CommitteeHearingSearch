@@ -1,0 +1,1983 @@
+{
+ "key": "house_ec_oversight-investigations_20250401_25c7ec",
+ "title": "Oversight and Investigations Subcommittee: \"Aging Technology, Emerging Threats: Examining Cybersecurity Vulnerabilities in Legacy Medical Devices\"",
+ "chamber": "house",
+ "committee": "energycommerce/oversight-investigations",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 25,
+ "n_turns": 202,
+ "n_speakers": 24,
+ "unknown_word_share": 0.001,
+ "roster": {
+  "people": [
+   {
+    "name": "Gary Palmer",
+    "label": "CHAIRMAN PALMER",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Oversight and Investigations",
+    "affiliation": "Alabama, Republican",
+    "evidence": "The subcommittee on oversight and investigations will now come to order. ... 'Chairman Guthrie, Chairman Palmer, Ranking Member Pallone, Ranking Member Clark'"
+   },
+   {
+    "name": "Troy Balderson",
+    "label": "REP. BALDERSON",
+    "role": "member",
+    "title": "Vice Chairman, Subcommittee on Oversight and Investigations",
+    "affiliation": "Ohio, Republican",
+    "evidence": "The chair now recognizes the vice chairman of the subcommittee, Mr. Balderson for five minutes for his question."
+   },
+   {
+    "name": "Yvette Clarke",
+    "label": "REP. CLARKE",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Oversight and Investigations",
+    "affiliation": "New York, Democrat",
+    "evidence": "The chair recognized subcommittee ranking member Ms. Clark for five minutes for an opening statement."
+   },
+   {
+    "name": "Brett Guthrie",
+    "label": "CHAIRMAN GUTHRIE",
+    "role": "member",
+    "title": "Chairman, Committee on Energy and Commerce",
+    "affiliation": "Kentucky, Republican",
+    "evidence": "The chair now recognizes the chairman of the full committee, Mr. Guthrie, for five minutes for an opening statement."
+   },
+   {
+    "name": "Frank Pallone",
+    "label": "REP. PALLONE",
+    "role": "member",
+    "title": "Ranking Member, Committee on Energy and Commerce",
+    "affiliation": "New Jersey, Democrat",
+    "evidence": "The chair now recognizes the ranking member of the full committee, Mr. Pallone, for five minutes."
+   },
+   {
+    "name": "Christian Dameff",
+    "label": "DR. DAMEFF",
+    "role": "witness",
+    "title": "Emergency physician; Co-Director, Center for Healthcare Cybersecurity",
+    "affiliation": "UC San Diego Health",
+    "evidence": "My name is Dr. Christian Demeth, and I'm a practicing emergency medicine physician."
+   },
+   {
+    "name": "Erik Decker",
+    "label": "MR. DECKER",
+    "role": "witness",
+    "title": "Vice President and Chief Information Security Officer",
+    "affiliation": "Intermountain Health",
+    "evidence": "I'm Eric Decker, Vice President and Chief Information Security Officer for Intermountain Health"
+   },
+   {
+    "name": "Michelle Jump",
+    "label": "MS. JUMP",
+    "role": "witness",
+    "title": "Chief Executive Officer",
+    "affiliation": "MedSec",
+    "evidence": "I'm Michelle Jump, CEO of MedSec, a compliance and technical services firm"
+   },
+   {
+    "name": "Greg Garcia",
+    "label": "MR. GARCIA",
+    "role": "witness",
+    "title": "Executive Director, Cybersecurity Working Group",
+    "affiliation": "Health Sector Coordinating Council",
+    "evidence": "I am Greg Garcia, the Executive Director of the Health Sector Coordinating Council's Cybersecurity Working Group"
+   },
+   {
+    "name": "Kevin Fu",
+    "label": "DR. FU",
+    "role": "witness",
+    "title": "Professor, Northeastern University; former Acting Director of Medical Device Security, FDA CDRH",
+    "affiliation": "Northeastern University",
+    "evidence": "Dr. Fu, five minutes, please. ... I'm a professor at Northeastern University in Boston, Massachusetts"
+   },
+   {
+    "name": "Lori Trahan",
+    "label": "REP. TRAHAN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Massachusetts, Democrat",
+    "evidence": "The chair now recognizes the gentlelady from Massachusetts, Ms. Trahan, for five minutes"
+   },
+   {
+    "name": "Morgan Griffith",
+    "label": "REP. GRIFFITH",
+    "role": "member",
+    "title": "",
+    "affiliation": "Virginia, Republican",
+    "evidence": "the chair now recognizes the gentleman from Virginia Mr. Griffith for five minutes"
+   },
+   {
+    "name": "Paul Tonko",
+    "label": "REP. TONKO",
+    "role": "member",
+    "title": "",
+    "affiliation": "New York, Democrat",
+    "evidence": "the chair now recognizes the gentleman from New York, Mr. Tonko for five minutes"
+   },
+   {
+    "name": "Randy Weber",
+    "label": "REP. WEBER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas, Republican",
+    "evidence": "the chair now recognizes the gentleman from Texas, Mr. Weber, for five minutes"
+   },
+   {
+    "name": "Kevin Mullin",
+    "label": "REP. MULLIN",
+    "role": "member",
+    "title": "",
+    "affiliation": "California, Democrat",
+    "evidence": "The chair now recognizes the gentleman from California, Mr. Mullen, for five minutes"
+   },
+   {
+    "name": "Neal Dunn",
+    "label": "REP. DUNN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Florida, Republican",
+    "evidence": "The chair now recognizes the gentleman from Florida, Mr. Dunn, for five minutes"
+   },
+   {
+    "name": "Alexandria Ocasio-Cortez",
+    "label": "REP. OCASIO-CORTEZ",
+    "role": "member",
+    "title": "",
+    "affiliation": "New York, Democrat",
+    "evidence": "The Chair now recognizes the gentlelady from York, Ms. Ocasio-Cortez, for five minutes"
+   },
+   {
+    "name": "Rick Allen",
+    "label": "REP. ALLEN",
+    "role": "member",
+    "title": "",
+    "affiliation": "Georgia, Republican",
+    "evidence": "Chair now recognize gentleman from Georgia, Mr. Allen for five minutes"
+   },
+   {
+    "name": "Diana DeGette",
+    "label": "REP. DEGETTE",
+    "role": "member",
+    "title": "",
+    "affiliation": "Colorado, Democrat",
+    "evidence": "The Chair now recognizes the gentlelady from Colorado, Ms. DeGette, for five minutes"
+   },
+   {
+    "name": "Michael Rulli",
+    "label": "REP. RULLI",
+    "role": "member",
+    "title": "",
+    "affiliation": "Ohio, Republican",
+    "evidence": "The chair now recognizes the gentleman from Ohio, Mr. Ruley, for five minutes"
+   },
+   {
+    "name": "Lizzie Fletcher",
+    "label": "REP. FLETCHER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Texas, Democrat",
+    "evidence": "The chair now recognizes the gentlelady from Texas, Ms. Fletcher, for five minutes"
+   },
+   {
+    "name": "Russ Fulcher",
+    "label": "REP. FULCHER",
+    "role": "member",
+    "title": "",
+    "affiliation": "Idaho, Republican",
+    "evidence": "The Chair now recognizes the gentleman from Idaho, Mr. Fulcher, for five minutes"
+   },
+   {
+    "name": "Debbie Dingell",
+    "label": "REP. DINGELL",
+    "role": "member",
+    "title": "",
+    "affiliation": "Michigan, Democrat",
+    "evidence": "the chair now recognizes the gentlelady from Michigan, Ms. Dingell, for five minutes"
+   },
+   {
+    "name": "John Joyce",
+    "label": "REP. JOYCE",
+    "role": "member",
+    "title": "Vice Chairman, Committee on Energy and Commerce",
+    "affiliation": "Pennsylvania, Republican",
+    "evidence": "the gentleman from Pennsylvania, the vice chairman of the full committee, Mr. Joyce for five minutes"
+   }
+  ],
+  "presiding": "CHAIRMAN PALMER",
+  "notes": "Chairman Palmer presides for most of the hearing; Vice Chairman Balderson chairs the segment covering opening statements of full-committee leaders and the witness introductions/swearing-in. The witness surname 'Dameff' appears variously as 'Demeth', 'Damath', 'Damoff', 'Danoff' in the transcript. Ranking member 'Ms. Clark' is Rep. Yvette Clarke of New York."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "UNASSIGNED",
+    "speaker": "UNKNOWN",
+    "confidence": "low",
+    "evidence": "Mostly pre-gavel room noise ('you you you') at 5:31 plus one stray answer fragment ('I appreciate the chairman's question') that cannot be tied to a specific person."
+   },
+   {
+    "cluster": "SPEAKER_21",
+    "speaker": "CHAIRMAN PALMER",
+    "confidence": "high",
+    "evidence": "Opens the hearing ('The subcommittee on oversight and investigations will now come to order'), recognizes himself and the vice chairman, closes with unanimous consent/10-business-day boilerplate \u2014 classic presiding chair pattern with many short turns."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. CLARKE",
+    "confidence": "high",
+    "evidence": "Speaks immediately after the chair's opening ('Thank you, Mr. Chairman, and I thank our witnesses'), delivers minority opening on HHS/DOGE cuts and notes 'the administration has not responded to Democrats' requests' \u2014 the subcommittee ranking member."
+   },
+   {
+    "cluster": "SPEAKER_11",
+    "speaker": "REP. BALDERSON",
+    "confidence": "high",
+    "evidence": "Presides for part of the hearing (recognizes full committee chairman Guthrie and ranking member Pallone, instructs witnesses on statements) and also asks a five-minute question round beginning 'Thank you, Mr. Chairman' \u2014 the vice chairman recognized by Palmer."
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "CHAIRMAN GUTHRIE",
+    "confidence": "high",
+    "evidence": "Recognized at 28:46 right after Balderson calls the full committee chairman; opens with 'Thanks, Chairman Ballerson, for holding this important oversight hearing' and later questions witnesses about Chinese-made devices."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "REP. PALLONE",
+    "confidence": "high",
+    "evidence": "Full committee minority opening on the 'unprecedented attack on the federal health workforce' and says 'Chairman Guthrie, we had this exchange in the other committee, in the health subcommittee' \u2014 the full committee ranking member."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "DR. DAMEFF",
+    "confidence": "high",
+    "evidence": "Self-identifies: 'My name is Dr. Christian Demeth, and I'm a practicing emergency medicine physician... co-director of the UC San Diego Center for Healthcare Cybersecurity.'"
+   },
+   {
+    "cluster": "SPEAKER_16",
+    "speaker": "MR. DECKER",
+    "confidence": "high",
+    "evidence": "Self-identifies: 'I'm Eric Decker, Vice President and Chief Information Security Officer for Intermountain Health and former Chair of the Health Sector Coordinating Council's Cybersecurity Working Group.'"
+   },
+   {
+    "cluster": "SPEAKER_23",
+    "speaker": "MS. JUMP",
+    "confidence": "high",
+    "evidence": "Self-identifies: 'I'm Michelle Jump, CEO of MedSec, a compliance and technical services firm.'"
+   },
+   {
+    "cluster": "SPEAKER_15",
+    "speaker": "MR. GARCIA",
+    "confidence": "high",
+    "evidence": "Self-identifies: 'I am Greg Garcia, the Executive Director of the Health Sector Coordinating Council's Cybersecurity Working Group.'"
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "DR. FU",
+    "confidence": "high",
+    "evidence": "Witness describing 'my previous experience as the inaugural Acting Director of Medical Device Security at FDA's Center for Devices and Radiological Health' \u2014 matches Dr. Fu."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. TRAHAN",
+    "confidence": "high",
+    "evidence": "Member block at 95:12 citing 'In Massachusetts, NIH funding supports...' and 'In my district, federal research funding drives medical innovation at a leading biotech' \u2014 Massachusetts Democrat."
+   },
+   {
+    "cluster": "SPEAKER_13",
+    "speaker": "REP. GRIFFITH",
+    "confidence": "medium",
+    "evidence": "Next member block after Trahan; folksy framing for 'folks who'll be watching this... on C-SPAN', asks what Five Eyes means 'for the folks back home', and leaves early for the floor \u2014 consistent with Griffith's slot in the recognition order."
+   },
+   {
+    "cluster": "SPEAKER_20",
+    "speaker": "REP. TONKO",
+    "confidence": "medium",
+    "evidence": "Democratic member block at 105:02 on FDA workforce reductions under Musk/Kennedy; position in recognition order corresponds to Mr. Tonko."
+   },
+   {
+    "cluster": "SPEAKER_17",
+    "speaker": "REP. WEBER",
+    "confidence": "medium",
+    "evidence": "Short Republican questioning round at 110:22 polling every panelist on manufacturer liability, ending 'I appreciate that, Mr. Chairman. I yield back'; slot matches Mr. Weber."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. MULLIN",
+    "confidence": "medium",
+    "evidence": "Member block at 115:38 praising FDA as 'worldwide gold standard' and warning about lost expertise and research investment; recognition-order slot matches Mr. Mullen."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. DUNN",
+    "confidence": "medium",
+    "evidence": "'As a medical doctor, I've seen the landscape of medical devices change dramatically throughout my time practicing' and ICU anecdotes \u2014 physician member, matching Dr. Dunn's slot in the order."
+   },
+   {
+    "cluster": "SPEAKER_19",
+    "speaker": "REP. OCASIO-CORTEZ",
+    "confidence": "medium",
+    "evidence": "Democratic block at 124:30 methodically questioning Dr. Fu and Mr. Decker on whether anyone advocated shrinking CDRH before February 2025; slot corresponds to Ms. Ocasio-Cortez."
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "REP. ALLEN",
+    "confidence": "medium",
+    "evidence": "Republican rebuttal that 'Elon Musk has no authority to hire and fire anybody... In a meeting with him two weeks ago'; slot in recognition order matches Mr. Allen."
+   },
+   {
+    "cluster": "SPEAKER_22",
+    "speaker": "REP. DEGETTE",
+    "confidence": "high",
+    "evidence": "'I'm the ranking Democrat on the House subcommittee... hearing downstairs right now' on user-fee/OTC monograph reauthorization, and recounts asking Chairman Guthrie with Pallone for an oversight hearing \u2014 the Health Subcommittee ranking Democrat."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. RULLI",
+    "confidence": "medium",
+    "evidence": "Republican block: 'I'm more concerned about the blue-collar, rural county hospitals. I've lost two in my district' and questions to Mr. Garcia; slot matches Mr. Rulli."
+   },
+   {
+    "cluster": "SPEAKER_12",
+    "speaker": "REP. FLETCHER",
+    "confidence": "medium",
+    "evidence": "Democratic member at 142:50 apologizing for missing testimony due to another FDA hearing and asking about outside consultation and workforce layoffs; slot matches Ms. Fletcher."
+   },
+   {
+    "cluster": "SPEAKER_14",
+    "speaker": "REP. FULCHER",
+    "confidence": "high",
+    "evidence": "'if my hospitals in Idaho wanted to do that, how would that happen?' \u2014 Idaho member questioning Garcia and Decker."
+   },
+   {
+    "cluster": "SPEAKER_18",
+    "speaker": "REP. DINGELL",
+    "confidence": "high",
+    "evidence": "'a novel mechanical heart pump first used in my district at the University of Michigan' and a roundtable with University of Michigan NIH researchers \u2014 Michigan Democrat."
+   },
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. JOYCE",
+    "confidence": "high",
+    "evidence": "Opens 'Thank you Chairman Palmer and Ranking Member Clark', speaks as a physician about Medicare reimbursement and 'rural areas that I represented and practiced', and asks about residencies/fellowships \u2014 last member recognized."
+   }
+  ],
+  "notes": "SPEAKER_11 (Balderson) contains both presiding-chair turns and his own question round; Palmer (SPEAKER_21) handed the gavel to the vice chairman during witness statements and full-committee openings, which is why two clusters both show chair-like language. Non-member/unlabeled audio at the start is grouped in UNASSIGNED and left UNKNOWN. Member identifications from 110:22 onward for SPEAKER_17, SPEAKER_08, SPEAKER_20, SPEAKER_19, SPEAKER_07, SPEAKER_10 and SPEAKER_12 rest largely on the recognition order given in the roster plus party/tone, so they are medium confidence."
+ },
+ "turns": [
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 331.996,
+   "end": 806.869,
+   "text": "you . you you you you"
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 1137.8,
+   "end": 1378.074,
+   "text": "The subcommittee on oversight and investigations will now come to order. The chair now recognizes himself for five minutes for an opening statement. Good morning, and welcome to today's hearing entitled Aging Technology and Merging Threats, Examining Cybersecurity Vulnerabilities in Legacy Medical Devices. Legacy medical devices are medical devices that cannot be reasonably protected against current cybersecurity threats. In some instances, these are older devices that were made before existing cybersecurity requirements were established. but they can also be newer devices that have outdated software and lack the necessary cybersecurity protections required to defend against current threats. There's a broad range of medical devices that can be vulnerable to cybersecurity threats, but examples include patient monitors, infusion pumps, and imaging systems. With over 6,000 hospitals in the United States, each housing a range of rooms and beds, and an average of 10 to 15 connected devices per bed, it is clear how integral medical devices are to delivering health care in the United States. One challenge with these devices is that the hardware can last 10 to 30 years. but the software becomes obsolete much sooner. Patching and updating software are common ways to address cybersecurity vulnerabilities, but it is unlikely that such vulnerabilities can be sufficiently mitigated through these approaches due to outdated technology and compatibility issues. Moreover, merely replacing devices comes with financial and logistical challenges, which leads many hospitals to retain these legacy medical devices well beyond their life expectancies, often without the software support to handle modern cybersecurity risk. This is particularly true in small rural and under-resourced facilities, making it crucial to find practical solutions. It is also important to recognize that the healthcare sector is one of the 16 critical infrastructure sectors in the United States and has become a significant target for cyber attacks. For example, in 2017, The global WannaCry ransomware attack severely impacted the healthcare sector. In the United States, medical device manufacturers rushed to patch affected devices after WannaCry showed that malware could jump from PCs to embedded medical devices. This attack demonstrated how unpatched older Windows-based systems and medical devices can be immobilized by ransomware. Additionally, the risk of harm to patients is a big concern because if a medical device's vulnerability is exploited, the ability for a device to help monitor, diagnose, or treat a patient can be compromised. There's also national security concerns. On January 30th, the Cybersecurity and Infrastructure Security Agency in the Food and Drug Administration released an alert about a Chinese-made patient monitor that had a hidden backdoor that could enable remote control and data exfiltration. While the vulnerability may have been unintentional, It raised concerns and highlighted the risk of nation-state actors pre-positioning destructive malware in our healthcare sector as part of a potential large-scale cyberattack to disrupt one of our nation's critical infrastructure sectors. Progress was made to address legacy medical devices in 2022 with the enactment of the PATCH Act, which increased FDA's authority over medical device cybersecurity. The law now requires manufacturers to submit cybersecurity plans for new devices. Legacy medical devices that were on the market before this law took effect, however, still pose a significant risk. Therefore, addressing cybersecurity threats and legacy medical devices is critical. Fortunately, thanks to the ongoing work of the experts represented by our witnesses today, we have valuable partnerships and coordinated efforts to help address these risks and threats. I thank our witnesses for joining us today and sharing their expertise to guide the efforts in addressing these challenges and look forward to their testimony. The chair recognized subcommittee ranking member Ms. Clark for five minutes for an opening statement."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 1379.135,
+   "end": 1717.86,
+   "text": "Thank you, Mr. Chairman, and I thank our witnesses for appearing before us today and bring your expertise to bear. However, I'm deeply alarmed by the Trump administration's announcement that the Department of Health and Human Services is Doge's next target. HHS Secretary Kennedy has announced that he is terminating 20,000 physicians and shuttering regional offices across the country, creating further chaos and turmoil for federal employees and the people who depend on the services they provide. I have difficulty seeing how we can have a hearing about how the FDA should approach legacy medical device cybersecurity without first addressing the fact that the Trump administration and Doge are dismantling the very agency responsible for medical device safety. The Trump administration's attacks on the health and safety of the American people have already done serious damage. Proposed cuts to the National Institutes of Health grant funding for medical research, abrupt terminations of research projects already underway, and cancellations of advisory committees and review panels are stifling the scientific community. The government's partnership with the scientific community made the United States the undisputed global leader in scientific research and innovation for decades, and now that is being recklessly destroyed. Just last week, Peter Marks, who served as a critical role at FDA, by overseeing the regulation of vaccines, was forced to resign. And in his resignation letter, he stated that, quote, it has become clear that truth and transparency are not being desired by the secretary, but rather he wishes subservient confirmation of his misinformation and lies, end quote. In February, Elon Musk and Doge made the first workforce cuts to HHS and other agencies across the government, targeting probationary employees. Those terminations included hundreds of new hires from the Center of Device and Radiological Health, or CDRH, who had been recruited because of their expertise in artificial intelligence and other technological fields that support a review of medical devices. It took about a week for Elon Musk to realize the value of the work these employees were doing, and many were offered reinstatements. We need to know how many employees have returned to CDRH and which positions are still vacant. The administration has not provided us that information despite several requests from Democratic members and staff. After two federal judges ruled all of the probationary employees had been fired illegally, the administration has appealed to the Supreme Court to avoid complying with the court orders. We don't know. We yet don't know. exactly how many of the 3,500 FDA employees are expected to be fired according to Secretary Kennedy's latest announcement work on medical device cybersecurity. HHS claimed that the medical device reviewers will not be affected, but said nothing about the many officials who are not considered reviewers, but do, in fact, support the premarket review process and assess reports of postmarket adverse events. Securing medical devices being used in health care facilities and for home care every day requires coordination between the FDA, manufacturers, and providers. Congress passed an appropriations bill in 2022 that tasked FDA with improving its process to strengthen cybersecurity of medical devices to protect against malicious activity that threatens health care institutions and individual patients. Medical device manufacturers must meet enhanced cybersecurity standards in their premarket applications to FDA and also conduct postmarket monitoring of adverse events. This process is intended to provide clarity for manufacturers and hold them accountable for the safety and effectiveness of the products they are bringing to market. The standards become completely irrelevant, however, if FDA doesn't have the capacity to assess whether applicants have met the standards. Day by day, the instability caused by the Trump administration is further undermining the ability of HHS divisions to carry out their public health missions. If Secretary Kennedy moves forward with the Doge plan to cut a quarter of the HHS workforce, including the 3,500 FDA staff, any progress FDA was making on cybersecurity review would be erased. The agency will have lost the people it needs to carry out fully informed cybersecurity reviews of devices, and patient security will suffer as a result. This chaos is totally unnecessary. President Trump and Elon Musk are intentionally making broad, unjustifiable cuts to the HHS workforce with no regard for the consequences on the health and well-being of the American people. It is impossible to make government work well with an administration in charge that is intent on dismantling it. And unfortunately, congressional Republicans are letting the destruction happen without the slightest pushback. I urge the majority of this committee to prioritize our oversight authority and hold hearings with administration officials responsible for these attacks on our nation's health. And with that, Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 1719.175,
+   "end": 1726.4,
+   "text": "Thank you. The chair now recognizes the chairman of the full committee, Mr. Guthrie, for five minutes for an opening statement."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 1726.7,
+   "end": 1972.777,
+   "text": "Thanks, Chairman Ballerson, for holding this important oversight hearing on cybersecurity vulnerabilities and legacy medical devices. The vulnerabilities in these devices pose serious risks to patient safety, care delivery, and the resilience of our healthcare infrastructure, which makes it critical to our healthcare ecosystem and national security that we examine this issue. Legacy medical devices are devices that cannot be reasonably protected against current cybersecurity threats, regardless of when they were manufactured. These include technologies such as patient monitors, infusion pumps, implantable devices, and diagnostic equipment that hospitals and patients rely on every day. According to a cybersecurity firm report cited by the FBI, as of January 20, 22, 53% of connected medical devices and other Internet of Things devices in hospitals had known critical vulnerabilities. This figure illustrates the potential scope of the problem. In 2022, Congress passed the Patch Act, which enhanced the FDA's authority over cybersecurity for new medical devices. This was an important step forward, but it only applies to new devices, leaving older devices unaddressed. This leaves a significant gap in our defenses. and extremely concerned, and hopefully to everybody in this room, in January, the federal government issued an alert about the discovery of a patient monitor made in China that had been in the US market since 2011. The device, made by Kontak Medical Systems in China, was configured to connect to an IP address belonging to a university in Beijing, which had no apparent connection with the manufacturer. Then we can guess what the connection is. According to the Cybersecurity and Infrastructure Security Agency, the backdoor enables the IP address at the university to remotely download and execute unverified files on the patient monitor. Moreover, a cybersecurity firm noted that hackers working from the university to which the patient monitors backdoor is connected targeted US energy companies. communications companies and state government of Alaska in 2018. Regardless of whether the patient monitors just a low quality product with inadequate cyber security controls, or as I believe the design was intentional, the discovery is concerning from a patient safety and national security perspective. FDA issued a safety communication with recommendations for healthcare providers and patients on how to mitigate the risk with this device. While we thankfully have no indication of direct harm caused by the vulnerability in these patient monitors, the risk identified calls attention to the patient's safety risk posed by the vulnerabilities in legacy medical devices. Another example that is illustrative of these risks is that there have been cases where insulin pumps have been hacked. And this security flaw meant that hackers could raise dose limits without the patient's knowledge or consent.\" Additionally, compromised devices can serve as entry points for larger network attacks, potentially disrupting hospital operations or exposing sensitive patient data. Stakeholders, including medical device manufacturers, healthcare delivery organizations, cybersecurity experts, and the federal government have been coordinating to address these risks, but the challenges remain. We must continue to support these efforts to ensure comprehensive protection of our healthcare infrastructure. I thank Chairman Palmer for holding this hearing. I thank Chair Troy Holderson for doing this, Balderson for doing this. And this discussion will help us to continue addressing the practical technological concerns, protect patients, and help close security gaps. Again, Chair Balderson, I appreciate this, and I look forward to hearing from our witnesses. And I yield back."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 1973.512,
+   "end": 1983.855,
+   "text": "Thank you, Mr. Chairman. The chair now recognizes the ranking member of the full committee, Mr. Pallone, for five minutes."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 1983.875,
+   "end": 2285.277,
+   "text": "The topic of this hearing, while important during normal times, is deeply divorced from the reality that we're in. The Trump administration has launched an unprecedented attack on the federal health workforce. The committee Republicans are ignoring that fact and instead examining the narrow issue of cybersecurity and legacy medical devices. In fact, at this very moment, there are civil servants at HHS buildings who have shown up to do their important work, but are being told that their position has been terminated. And I think they deserve much better than how they're being treated now. And this is really a shameful day for the Trump administration. What we really should be doing is conducting oversight of how the Department of Health and Human Services and the Food and Drug Administration are supposed to function after massive restructuring and layoff announcements. Last week, HHS Secretary Kennedy announced his plan to cut 20,000 full-time employees from the department. That's 25 percent of the agency's total workforce. He also wants to consolidate the functions of several operating divisions. Kennedy claims that health care services will not be harmed by the dramatic downsizing, but he's wrong, and everyone who's paying any attention knows that he's wrong. You can't cut 3,000 or 3,500 employees from FDA and say to the American people that there will be no effect on their health and safety. You can't cut 2,400 employees from the Centers for Disease Control and Prevention, some of whom are working to protect the public against bird flu and measles that are actively spreading through our communities, and tell the American people everything's just going to be fine. And you can't cut 1,200 scientists from the National Institutes of Health and say that America will continue to be at the cutting edge of innovation and developing life-saving medical breakthroughs. This needless destruction is already hurting people and will only get worse unless congressional Republicans join Democrats in demanding accountability and saying enough is enough. Secretary Kennedy must testify before this committee immediately on this drastic action and how it will affect public health and safety. And it's also inexcusable that the Republican majority has ignored committee Democrats' request for an oversight hearing on the measles outbreak that has already resulted in two deaths and 483 cases across 31 states and the District of Columbia. There have already been more cases of measles than was reported all of last year. And this is a disease that was declared eradicated 25 years ago But that status is in serious jeopardy with experts telling us the outbreak might rage on for a year. In addition to massively downsizing the CDC that responds to outbreaks like these, Secretary Kennedy has pushed unproven treatments while stripping billions of dollars of grant funding from local health departments, including in Lubbock, Texas, which is the center of the measles outbreak. Last week, the Trump Administration pushed out Dr. Peter Marks, the FDA's top vaccine official. In his resignation, Marks wrote, and I'm quoting, it has become clear that truth and transparency are not desired by the Secretary. but rather he wishes subservient confirmation of his mismanagement and lies.\" This is a crisis that the Trump administration is actively making worse, and yet committee Republicans have refused to schedule a hearing on this critical issue. The American people cannot wait any longer for congressional Republicans to start holding this administration accountable. We've had numerous cybersecurity hearings over the years. We know cybersecurity in healthcare is a problem that needs to be addressed, but nothing will improve if thousands of federal employees who work to solve health challenges every day are laid off. FDA cannot address cybersecurity vulnerabilities of legacy medical devices if cybersecurity experts at FDA are fired. And we still don't have firm details on the results of the first round of Doge layoffs at HHS. Committee Democrats have asked multiple HHS agencies for specific details about how many employees were terminated, what programs they were working on, how many were reinstated. These are basic questions, but none of them have been answered by the Trump administration. We're sending another letter to Secretary Kennedy today on the massive layoffs and reorganization announced last week. It's time that this committee start getting answers from the Trump administration, and I invite the Republican majority to exercise oversight and join us in our request for information. Maybe they'll have better luck at getting some answers. Under ordinary circumstances, I would welcome a hearing on the topic of medical advice safety because it's important. But I simply cannot pretend that these are ordinary circumstances. Americans are going to get hurt by President Trump and Elon Musk's recklessness, and we have a responsibility to prevent it. And that's what we should be doing. I just wanted to say, Mr. Chairman, I'm getting caretakers, doctors, constituents who are telling me that they will no longer consider advice, medical, scientific advice, from HHS or FDA. They think that it's not reliable. So we've gone from where at one time we were the gold standard to now where a significant number of Americans and more every day say, I cannot rely on the advice. I'm a doctor. If the FDA or CDC tells me to do certain things, I have to assume that it's false. It's a sad situation. I yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2286.717,
+   "end": 2467.191,
+   "text": "Thank you, Ranking Member Pallone. That concludes member opening statements. The chair would like to remind members that pursuant to the rule committee rules, all members' written opening statements will be made part of the record. Please provide those to the clerk promptly. We want to thank our witnesses for being here this morning and taking the time to testify before the subcommittee. You have the opportunity to give an opening statement followed by a round of questions from members. Our witnesses today are Dr. Christian Dammeth, an emergency physician. I hope I got that correct, sir. Emergency physician and co-director of the Center for Healthcare Cybersecurity at the University of California, San Diego Health. Next is Mr. Greg Garcia, the executive director of the Healthcare Sector Coordinating Council Cybersecurity Working Group. We also have with us today Mr. Eric Decker, the Vice President and Chief Information Security Officer of Intermountain Healthcare. We also have with us Ms. Michelle Jump, the Chief Executive Officer of MedSec. And finally, Dr. Kevin Fu, a professor in the Department of Electrical and Computer Engineering at Kilroy College of Computer Sciences, Department of Bioengineering and Costas Research Institute, KRI. for Homeland Security at Northeastern University. We appreciate you being here today, and I look forward to hearing from all of you. You are all aware that the committee is holding an oversight hearing, and when doing so, has the practice of taking the testimony under oath. Do you have an objection to testifying under oath? Any of you? Seeing no objection, we'll proceed. The chair advises that you are entitled to be advised by counsel pursuant to house rules. Do you desire to be advised by counsel during your testimony today? Seeing none, please rise and raise your right hand. Do you promise to tell the truth, the whole truth, and nothing but the truth, so help you God? Thank you. Seeing the witnesses answered in the affirmative, you are now sworn in under oath and subject to the penalties set forth in Title 18, Section 1001 of the United States Code. With that, we will now recognize Dr. damn if for damn if for five minutes to give an opening statement I would let all the witnesses today also know that we have Timeframes when you see the yellow light that means you're down to almost done And then when you see the red light we'd like you to wrap up so in Congress of a time, but with that doctor him off for five minutes to give your opening statement and"
+  },
+  {
+   "speaker": "DR. DAMEFF",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 2469.417,
+   "end": 2775.721,
+   "text": "Thank you. Chairman Guthrie, Chairman Palmer, Ranking Member Pallone, Ranking Member Clark, and distinguished members of the subcommittee, thank you for the opportunity to testify today. My name is Dr. Christian Demeth, and I'm a practicing emergency medicine physician. I'm a little different than your typical emergency room doctor, however. I'm a hacker. I now conduct research on the patient safety impacts of cyber attacks as co-director of the UC San Diego Center for Healthcare Cybersecurity. In over my 15 years of medical training and practice, I have treated thousands of patients in over a dozen healthcare systems. I have worked at large academic medical centers and small rural hospitals. Across all healthcare settings, I know this to be true. Medical devices are miraculous. Doctors and nurses use them every day to restart stopped hearts, deliver life-saving medications, and precisely target disease. At their core, many modern medical devices are just computers. And this means there will be unavoidable flaws in software and hardware, flaws that can be exploited by malicious hackers and our nation's adversaries. The truth when it comes to the cybersecurity of medical devices is that we lack many of the basic statistics needed to understand this threat. Legacy devices are ubiquitous across our hospitals, but how many? Which types? How secure? Or not? These are all open questions that exist in a vacuum of data. Such is the case with contact and the next dozen devices we find with significant vulnerabilities. No one knows how many CMS 8000s there are in US hospitals or where they are. The FDA has done a tremendous job over the last 12 years of improving the cybersecurity of medical devices. However, it is critical to understand that cybersecurity is not a solvable problem. Cybersecurity is a dynamic and ever evolving game of cat and mouse. Attack methods of the past have waned with improved defenses only to be reinvented to exploit new vulnerabilities in an ever raging virtual arms race. The modern medical devices of today are the legacy medical devices of tomorrow and this paradigm is unlikely to change. The financial and operational stress that rural and critical access hospitals are currently under means they are unable to invest in the latest generation of medical devices. Many are using medical devices that are no longer supported by their original manufacturers. I have personally witnessed a hospital system struggling to fix an old CT scanner and ultimately resorting to purchasing parts off of eBay because of the cost of a new scanner being prohibitive. Financial considerations aside, many rural and critical access hospitals also lack the necessary workforce. The unique combination of cybersecurity ability and biomedical engineering talent required to properly deploy, proactively patch, and continuously protect legacy devices is scarce, even in urban, heavily populated regions. I respectfully offer three recommendations for consideration. One, national healthcare dependency mapping. Strategic cyber defense of our critical healthcare infrastructure requires identifying weak points in hardware, software, vendors, supply chains, cloud computing, and networks. How can we defend hospitals against malicious hackers and highly skilled state actors when we ourselves lack even a basic understanding of the interconnections and dependencies that sustain the overall system? I support the important work led by the Health Sector Coordinating Council to map healthcare's dependencies and associated risks. Two, we need to remove barriers to security research. The progress made over the last decade on improving medical device cybersecurity is commendable, but credit must also be given to the seminal work of ethical hackers and security researchers who first demonstrated these medical device vulnerabilities. Efforts to continue to make devices available for security research should be encouraged. Legal protections for ethical hackers and security researchers acting in good faith and using coordinated disclosure practices should be strengthened. Current DMCA exemptions related to medical device cybersecurity research should be made permanent to ensure the exact types of discoveries, like the contact vulnerability, happen again. build and automate resilient systems. The enormous effort required not just to respond to known vulnerabilities, but proactively discover new threats and patch them at scale is hard to comprehend. Government leadership in the form of evidence-based policy development and research support, coupled with innovative technology solutions from industry and academia, may provide the force multiplier needed to address these threats. The universal patching and remediation for autonomous defense upgrade program created by ARPA-H provides one such example of a next generation approach to legacy medical device cybersecurity by innovating new ways for hospitals to proactively defend their legacy devices. If successful, technologies from this program may transform how we approach medical device cybersecurity. In conclusion, legacy medical device cybersecurity vulnerabilities threaten our ability to deliver care to our patients when it matters most. But we can make progress on this pressing challenge. I applaud the committee's leadership on this critical issue. I'm optimistic that we can improve cyber resiliency in healthcare and sincerely thank you for this opportunity to share my perspective and recommendations."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 2778.638,
+   "end": 2781.62,
+   "text": "Thank you very much. Mr. Decker, five minutes."
+  },
+  {
+   "speaker": "MR. DECKER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 2785.743,
+   "end": 3090.702,
+   "text": "Thank you, Chairman. Chairman Palmer, Vice Chairman Balderson, Ranking Member Clark, and members of the subcommittee, in the health sector, we believe cyber safety is patient safety. I'm Eric Decker, Vice President and Chief Information Security Officer for Intermountain Health and former Chair of the Health Sector Coordinating Council's Cybersecurity Working Group. Intermountain is a not-for-profit integrated health system with facilities in six states, Colorado, Idaho, Montana, Nevada, Utah, and Wyoming. Thank you for the opportunity to speak on behalf of Intermountain to share the thoughts on aging technology, cyber threats, and achieving defensive resilience of our critical health sector. I will seek to address the following questions. Who are our adversaries and how do they operate? How are we defending medical technology? How can we leverage shared defense to get better? The health sector is a utility largely owned and operated by private entities, yet as a society we rely on the safe and 24-7 availability of care. Thus, we must tackle this problem together, the federal government and the private health sector working in close collaboration. I'd like to focus on two cyber-adversarial groups, nation-state actors and organized crime. Nation-state actors are state-sponsored and backed with the resources of their respective national intelligence apparatus. Their motives are primarily focused on intellectual property theft for economic gain and positioning for advantage in case of a geopolitical conflict. To illustrate, the Five Eyes and the Cybersecurity Infrastructure Security Agency warned about Volt Typhoon, a Chinese state-backed hacking group, targeting US critical infrastructure to preposition malware in anticipation of a cyber conflict. It is unknown if similar prepositioning has occurred in medical devices. The second adversarial group is organized crime, who generally present themselves as Russian-speaking, financially motivated criminal actors that regularly target the health sector through ransomware attacks. These attacks can also cause disruption to medical technology. The sophistication of the nation-state and organized crime threat groups is evidenced by their ability to run cyber operations at scale. They use the tactics such as social engineering, exploitation of internet-accessible vulnerabilities, and attacks on connected third parties. We should defend accordingly. The good news is the health sector and the federal government have been actively collaborating to do so since 2018. Under the Cybersecurity Act of 2015's Section 405D, we produced the Health Industry Cybersecurity Practices, Managing Threats, and Protecting Patients publication, also known as HICUP. HICUP was aligned to the NIST cybersecurity framework and serves as a how-to guide for implementing 10 key cyber practices. It has a dedicated section focused on managing medical device security. However, in the 2024 Hospital Cyber Resiliency Landscape Analysis, another jointly produced and freely available study, we saw that only 55% of hospitals have implemented the medical device security practices recommended in HICCP. It's understandable why these practices are lagging. For example, to ensure the clinical effectiveness of medical devices, before patches can be applied, they must go through vigorous quality checks and testing to ensure the device will continue to operate in a safe manner. This intrinsically introduces a time lag in patching vulnerabilities. We've made progress with incentives. As part of Public Law 116-321, signed by President Trump in January of 2021, HICCP was identified as a recognized security practice, which provides relief to organizations who have adopted it in the case of a regulatory enforcement. More incentives, especially for small, rural, and under-resourced organizations, is needed. I'd like to highlight three recommendations to establish a better collective set of defenses and more within my written testimony. Number one, as of March 7th, all 16 critical infrastructure policy advisory committees were disbanded through executive order. We urgently need these reestablished so we can get back to work on securing our critical infrastructure without fear of our most sensitive vulnerabilities being publicly exposed. The critical infrastructure policy advisory committees allow for all critical infrastructure sectors to partner with their respective federal agencies in a protective forum. Number two, leverage the private sector clearance program and the cybersecurity working group to get more cybersecurity professionals cleared for participation. This is then established a joint task force among industry, academics, and our intelligence agencies to study the very real threat of nation state actors attacking and compromising medical technology. We need to connect the dots between national security intelligence and the critical infrastructure cyber defenders. Number three, and finally, promote the health sector's cybersecurity working group, which is free to join and actively amplify the materials and solutions developed by this working group. In closing, and in words of Chris Inglis, the nation's first cybersecurity director, we must build our critical infrastructure in such a way that one would need to, quote, beat all of us to beat one of us, end quote. I welcome your questions."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 3091.804,
+   "end": 3093.654,
+   "text": "Thank you, Mr. Decker. Ms. Jump."
+  },
+  {
+   "speaker": "MS. JUMP",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 3097.268,
+   "end": 3400.115,
+   "text": "Good morning. Mr. Chairman, Vice President Balderson, Vice Chairman, excuse me, Ranking Member Clark, and members of the committee, thank you for inviting me to testify today on the challenges of managing security of the healthcare critical infrastructure. I'm Michelle Jump, CEO of MedSec, a compliance and technical services firm dedicated to helping medical device manufacturers and hospitals to develop and maintain more secure medical devices. While our organization is not large, our footprint is. Taken together, the combined revenue of our clients represents over 70% of the global market. We partner with these clients to develop their product security programs, navigate their regulatory goals, and perform penetration tests on their devices. Prior to this, I worked as a regulatory expert within various large medical device companies. I've also spent the last 15 years working in both domestic and international standards to drive better practices. I've made it my life's goal to support this work and have been witness and a contributor to the significant gains that we've achieved to make medical devices safer and more secure for the patients and users who depend on them. One of my specific areas of specialty is risk management. As such, I am glad to see the committee focusing on this important issue today. Over the past 12 years, I've seen the industry take great strides in the pursuit of more secure devices. When the FDA released its first premarket cybersecurity guidance back in 2013, very few medical device manufacturers employed dedicated cybersecurity engineers, nor did they have other staff focused on this particular challenge. As larger medical device manufacturers started investing in focused cybersecurity programs, they began speaking out and sharing best practices. FDA's initial efforts brought this group of stakeholders together and hosted workshops while the first FDA meeting back in 2014 fit into a small room, I was there, the one in 2016, it filled an entire conference hall. Today, the FDA bar for cybersecurity is the highest in the world and new laws from Congress have enabled the FDA to enforce cybersecurity on its own merit. This has driven the most effective push for cybersecurity compliance that I've seen in my career. There's one point that I'd like to successfully convey in my testimony today, and that is that people in process are as much of this issue as a technical one. While the regulatory oversight may be impactful in driving the industry to do better, we can't regulate ourselves out of this issue. While new technology, better encryption, powerful tools continue to become available, this will not solve our problem completely. We don't have enough skilled people with security knowledge to help protect the patients and care systems from the growing cybersecurity threats. Another significant driver of the Lexi issue is that medical devices are built using numerous software components, many of which are developed and maintained by third-party vendors. These may include commercial operating systems, communication protocols and open source libraries. While these components enable innovation and efficiency, they are often only supported by these component developers for a limited amount of time. Once that support ends, the component and therefore the medical devices become increasingly difficult to secure. This creates a mismatch. Medical devices used in clinical environments to 10, 15, or 20 years, but their underlying software components may only be supported for a fraction of the time. As a result, devices that were secure at launch become vulnerable. It is not just the medical devices that are vulnerable, but the whole healthcare infrastructure, which is not regulated in the way that medical devices are. So why not just replace all the outdated devices, you might ask? Unfortunately, it's not that simple. Most hospitals cannot afford to replace medical devices as they age at the pace needed to keep up with these software changes and the life cycle. As these devices age in manufacturers and support, hospitals are often less to assume the associated risk. However, taking on this responsibility requires more than acceptance. It demands careful and proactive management. So what do we do? Manufacturers need to commit to patching as many vulnerabilities as possible, not just those that are unacceptable, and do so on a regular basis as part of maintenance. I also support hospitals leveraging the cyber performance goals to better secure their networks and also maintain better asset inventories to know what they have to protect. In closing, I would like to share my opinion that what I have seen develop in this space over the past 12 years, this community of stakeholders has come together to achieve great things in this space. And I think that if provided more resources, especially for smaller and rural hospitals, this will continue and we will hold the line on cybersecurity, but it will take effort. Thank you."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 3401.325,
+   "end": 3408.409,
+   "text": "Thank you, Mr. Chairman. Mr. Garcia, five minutes."
+  },
+  {
+   "speaker": "MR. GARCIA",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 3409.65,
+   "end": 3736.711,
+   "text": "Mr. Chairman, Ranking Member Clark, members of the committee, thank you for inviting me to testify about health care and medical device cyber security. I am Greg Garcia, the Executive Director of the Health Sector Coordinating Council's Cybersecurity Working Group, or CWG. And I'm also the nation's first Assistant Secretary for Cybersecurity and Communications for the U.S. Department of Homeland Security from 2006 to 2009. The CWG is a government-recognized, critical infrastructure industry council of more than 470 healthcare providers, pharmaceutical and medical technology companies, payers, health IT entities, and government agencies. We partner with government to identify and mitigate cyber threats to health data, research, systems, manufacturing, and most importantly, patient care. The CWG membership collaboratively develops and publishes free healthcare cybersecurity leading practices and policy recommendations, and we produce outreach and communications emphasizing the imperative that cyber safety is patient safety. We're glad the committee is taking up the important issue of legacy medical device security. It is a complex issue involving technical, operational, and business interdependencies between manufacturers and health providers. And while cyber attacks more often go through medical devices to reach other health care data than they actually target the devices for disruption, we cannot ignore the many vulnerabilities in both new and legacy devices. But we also cannot ignore how the broader healthcare ecosystem is the most targeted now of all critical infrastructure sectors by both criminal gangs and nation states, as Mr. Decker attested. This fact requires a more urgent effort by public-private partnerships to protect healthcare systems that cannot match the firepower of nation-state cyber tradecraft. For our own part on medical device security alone, the CWG has published five extensive cyber security practices that were negotiated between medical device product manufacturers and health providers. These publications guide manufacturers and health systems on how to One, design and build cybersecurity into medical devices from the ground up rather than bolted on later. To manage the security of medical devices as they age in the clinical environment, recognizing it is a shared responsibility. To write model terms and conditions into contracts for the sale and service of medical devices. Two, deliver simple and actionable and consistent cybersecurity vulnerability communications related to products or services. to respond and recover from cyber incidents that impact computer-controlled medical manufacturing and, still to come, soon, later this spring, to safely and cost-effectively patch and update devices used in the clinical environment. While we continue to improve on these practices, cost and operational pressures among both manufacturers and health providers continue to complicate uniform implementation. But a key point to be made is that the health sector is an interconnected, interdependent ecosystem. We cannot address the security of our medical device manufacturing in a vacuum. We must scrutinize the procurement of unregulated software and components that support medical devices and other network systems. And the government needs to bolster its counter espionage capabilities to protect America's critical infrastructure from nation state cyber attacks. So there are many moving parts. Fixing a flat tire won't do us much good if the steering column is loose and the oil warning light is dark. So let me summarize with recommendations relative to the importance of medical device cybersecurity. First, we submitted to the administration yesterday a policy statement, which I would ask be entered into the record. In it, we recommend initiation of a consultative process between the health sector and the government that starts with the best practices that we have developed by the sector, for the sector, and jointly with HHS. This process would supplant one-way government regulation that presumes the best way to do things with a more deliberate pathway toward eventual requirements for minimum cybersecurity accountability. Such discussions could include, for example, recommendations that CMS review bundled payments to more thoroughly account for the expense of medical devices and the need to keep devices patched and update. development and enforcement of higher standards of secure by design, secure by default for otherwise unregulated third-party technology and service providers that sell into critical healthcare infrastructure and medical device manufacturers. This recommendation involves our national effort to diagram essential medical workflows supported by critical third-party services and functions that Dr. Demeth referred to, that can cause systemic risk and cascading damage to patient care and operational resiliency if they are disrupted. Finally, in closing, mobilization of a more reflexive government and industry intelligence preparedness and rapid response capability is essential for cyber events at the federal, state, regional, and local levels, particularly against resource constrained health systems and connected medical devices. That concludes my opening statement, and I look forward to discussing your questions."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 3737.172,
+   "end": 3739.846,
+   "text": "Thank you, Mr. Garcia. Dr. Fu, five minutes, please."
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 3741.718,
+   "end": 4062.172,
+   "text": "Good morning, Chairman Balderson, Ranking Member Clark, and distinguished members of the Committee. Thank you for the opportunity to provide testimony on the critical issue of cybersecurity vulnerabilities in legacy medical devices. My remarks today are informed by my over 30 years of working in healthcare and cybersecurity, despite my looking youthful, and include my previous experience as the inaugural Acting Director of Medical Device Security at FDA's Center for Devices and Radiological Health. I'm a professor at Northeastern University in Boston, Massachusetts, where I conduct fundamental cybersecurity research, I teach medical device security engineering, and I serve as the director of the Archimedes Center for Healthcare and Medical Device Cybersecurity. My educational qualifications include three degrees from MIT, and today I am speaking as an individual. All opinions, findings, and conclusions are my own and do not necessarily represent any views of my past or present sponsors or employers. Let me make a few observations. If we fail to better manage the cybersecurity risks of legacy medical devices, the consequences are not theoretical. They are immediate and potentially life-threatening. In 2008, I co-led a research team that wirelessly exploited a legacy implantable defibrillator, demonstrating how an attacker could induce fatal heart rhythms wirelessly without physical contact. These are not abstract scenarios. Devices with similar insecurities remain in hospitals today. A bad actor who discovers a vulnerability could disable patient monitors during surgery, spoof vital signs and intensive care units, or hijack infusion pumps to administer incorrect dosages. Without proactive cybersecurity measures, including post-market oversight, we risk turning these life-saving equipment into attack surfaces that endanger patient safety. Now, a legacy medical device is one that is not merely insecure, but is insecureable. Its software simply cannot be patched. It was never designed to be patched. It's the difference In my opinion, between an unbuckled seatbelt versus a car without any seatbelts at all. Unsafe at any speed. While these devices are vital to patient care, many lack the necessary security features to defend against modern threats. They often operate on unpatchable software and unsupported operating systems. making them vulnerable to attacks that can disrupt clinical operations or endanger patient safety. Unlike consumer smart home devices, failures in medical device cybersecurity can have life or death consequences. With regards to the cybersecurity concerns of the contact patient monitor, in my opinion, the cybersecurity flaws are likely the result of poor engineering rather than malice, although I previously suspected malice. However, a key lesson from that advisory is that the FDA scrutiny of legacy medical devices should not simply be about pre-market, but needs to also focus on post-market risk management. Moreover, in my testimony to this committee nine years ago, I emphasized that the nation lacks an independent large-scale testing facility such as those comparable to the NTSB, automotive crash safety testing, or the Nevada National Security Test Site for destruction and survivability testing. Such proving grounds would be essential for evaluating the cybersecurity defenses of medical devices in whole hospital environments. In my written testimony, I offer several recommendations to manage these cybersecurity risks, but let me just highlight one this morning. For patient safety and national security, I believe it's important to preserve and expand FDA's in-house cybersecurity expertise. Post-market vulnerability management requires FDA staff with deep technical expertise in cybersecurity, not just regulatory affairs, and these cybersecurity staff are crucial to national security and are not necessarily the same as the premarket review team, but these are often non-review staff who monitor and manage newly discovered vulnerabilities and incidents and coordinate. These subject matter experts are essential for evaluating the risks, working with manufacturers on coordinated vulnerability disclosures, and issuing effective guidance. The loss of SME capacity at FDA would seriously hinder national readiness to respond to emergent threats, posing risks to national security. In my opinion, if two cybersecurity incidents were to occur simultaneously at present staffing levels as of yesterday, it's unlikely the FDA would be able to meet its congressionally mandated duties to ensure the availability of safe and effective medical devices. In summary, I believe that cybersecurity is not a problem, but rather it's part of the solution to protecting medical devices. It enables trust in medical technologies and ensures continuity of patient care. Legacy medical device security is spoiled milk, not fine wine. It does not age gracefully. It's lumpy. With that, I'll end here and I thank the committee for your leadership in bringing attention to this important problem and I'd be happy to respond to your questions."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 4063.232,
+   "end": 4102.46,
+   "text": "Thank the witnesses for your testimony and we'll now move to questioning. I will begin and recognize myself for five minutes. Mr. Decker, according to a research report cited in a September 2022 FBI Cyber Division notification, as of January 2022, 53% of connected medical devices and Internet of Things devices in hospitals had known critical vulnerabilities. Are there updated estimates of how many legacy medical devices are currently in use across the U.S. healthcare system."
+  },
+  {
+   "speaker": "MR. DECKER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4113.943,
+   "end": 4164.293,
+   "text": "Especially when we start talking about the concept of what is legacy versus what is non-legacy devices. This is an undefined term. If we decided that it was based on the Patch Act and all devices that were released post-Patch Act, we're still very early in the phases of those devices entering the market. Now we can estimate how many devices we think exist. So if you look at inside any typical hospital you have for any bed, you have between 10 to 15, 8 to 10, 8 to 15 some devices connected to it. There's stats that show there's about 913,000 beds in the United States. So extrapolating that, you get to about easily 10 million devices that exist. So it's very pervasive. Lots of devices that are out there."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 4166.708,
+   "end": 4180.921,
+   "text": "How can a cybersecurity vulnerability when exploited in a legacy medical device directly impact patient safety? Is that a big concern that that someone would manipulate a device to harm a patient?"
+  },
+  {
+   "speaker": "MR. DECKER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4181.159,
+   "end": 4239.576,
+   "text": "Yeah, so the devices themselves, we have to think of this as a connected ecosystem. So we have the ability to cause damage to a device, which is doing that at scale is actually quite difficult to do unless an actor has those credentials and those accesses. These devices are also connected to systems. Systems run the devices. uh... in large-scale attacks like ransomware attacks what you see is intruders breaking into the environment taking over the IT credentials that exist that IT uses to control the whole stack of health IT and shutting down systems that they have access to that the IT folks have access to So if you shut down an upstream system from a medical device, then the medical device could be operating, but it's operating in a silo and standalone method. A charge nurse sitting in the floor monitoring the devices from a central location would be unable to monitor that. So you lose your scale."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 4241.001,
+   "end": 4270.235,
+   "text": "Mr. Garcia, how does the widespread use of legacy medical devices make healthcare sector more susceptible to cyber attacks? And I have a particular interest in this. There have been ransomware attacks against hospitals, and I don't know that I've ever gotten a clear explanation for how those occurred. Is it possible that an entire hospital could be subject to a cyber attack because they gained entry through a medical device?"
+  },
+  {
+   "speaker": "MR. GARCIA",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 4270.695,
+   "end": 4305.963,
+   "text": "I think there's many different ways that hackers can get into hospitals through medical devices. Certainly one of them, Mr. Decker. highlighted three other methods, vulnerabilities from unpatched internet-facing devices or social engineering like email phishing. There's so many different ways that you can get into a hospital system and where the medical devices aren't targeted so much directly, it's more about getting money out of the hospitals when you ransom the entire hospital system and all of the data and devices."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 4306.247,
+   "end": 4326.258,
+   "text": "But when you do that, Mr. Danoff, I think there, I just wonder if there's other ways that if you had, let's say the cyber attack occurred on the hospital, could there be, for lack of a better way to describe it, a backflow into a medical device where they could park something that they could use later?"
+  },
+  {
+   "speaker": "DR. DAMEFF",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4328.499,
+   "end": 4360.0,
+   "text": "The theoretical yet to be proven example that you bring up is definitely possible. So some of these medical devices are just computers, like they're sitting right in front of you with your laptop. They can have the same type of malware on them that you could experience in just run-of-the-mill infections. Those types of cascading failures are spread through those devices to the rest of the healthcare system. It's definitely possible. We typically have seen hospital systems be ransomed by much easier ways."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 4360.62,
+   "end": 4373.693,
+   "text": "Yeah, but once they solve the initial attack, Could they have at the same time planted something into a medical device that you don't even pick up because you've solved the main problem in the facility?"
+  },
+  {
+   "speaker": "DR. DAMEFF",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4374.929,
+   "end": 4419.851,
+   "text": "It's absolutely possible that a skilled adversary, someone like a state actor, could deploy advanced tactics like that to persist on a network, despite you trying to clean it up. So if a hospital's been ransomed, they think they can get rid of the infection, to have some type of foothold in a network in something like a medical device is likely possible. It depends on the medical device and, again, the sophistication of the adversary. But then again, to just highlight, We don't even have the capability to detect those types of attacks with our normal hospitals. Our hospitals don't have advanced cybersecurity staff most of the time. They don't have these types of advanced tools. The answer to that question is, is it theoretically possible? Yes. Is it likely we would discover that with what we have in place across this country? The answer is no."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 4420.871,
+   "end": 4427.533,
+   "text": "I think my time has expired. The chair now recognizes the ranking member of the committee, Ms. Clark, for her questions."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4427.993,
+   "end": 4480.71,
+   "text": "Thank you very much, Mr. Chairman. According to HHS's announcement on Thursday, it'd be cutting 20,000 positions. FDA would see the largest staffing cut compared to other operating divisions. 3,500 employees will be terminated under the plan. Stripping thousands of FDA employees from their jobs all at once poses incredible risk for the public. We count on the FDA to, among other things, ensure food, drug, and device safety for the country. Top scientists at FDA and elsewhere are also resigning and being forced out by HHS leadership. Dr. Fu, what impact could such a massive staff reduction have on the ability of the FDA to carry out its missions, including for the review, approval, and oversight of medical devices?"
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4482.312,
+   "end": 4538.961,
+   "text": "I think any reduction would have a tremendous negative impact on the cyber security of medical devices and the reason for that belief is because when I was the acting director of medical device security at FDA a few years ago, it was a skeleton crew, a very small number of individuals where it would have been already stressed at that point. I think losing any of those very capable individuals, those subject matter experts, would be very difficult to address the next contact kind of vulnerability or the next ransomware outage that affects at nation scale hospitals across the country. It's really a capacity issue in my view. It takes very specific expertise and interdisciplinary skills to execute this. And FDA has some very qualified individuals on the cybersecurity space."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4539.341,
+   "end": 4566.765,
+   "text": "Very well. Thank you, Dr. Fu. Mr. Decker, in your testimony, you mentioned that FDA is a key stakeholder in securing medical devices and the ongoing collaboration that's necessary. to maximize safety. Would a depleted FDA workforce negatively affect what you see as FDA's role in improving the response to cybersecurity threats from legacy medical devices and new devices being reviewed by the FDA?"
+  },
+  {
+   "speaker": "MR. DECKER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4568.137,
+   "end": 4614.528,
+   "text": "Yes, it will have an impact. This is a three-legged stool when we think about the medical technology. We talk about the manufacturers, we talk about the hospital organizations that deploy the medical technology, and then we talk about the FDA who help make sure the quality of the devices being released and managed post-market are entered into the environment. So all three parties, we have to partner together on that. And one of the major ways we actually do that, we used to do that, and I think we should get back to it, is the Critical Infrastructure Policy Advisory Committee construct. All three of those parties are part of that construct. It actually allows for a lot of excellent work to happen, a lot of strategy work to happen. and potentially even policy changes that need to occur."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4615.129,
+   "end": 4668.268,
+   "text": "Absolutely. Thank you. In February, Doze removed thousands of probationary employees across HHS. After outcry from stakeholders, particularly the medical device industry, Doze reversed course, and HHS offered reinstatement to more than 200 employees it fired from FDA's Center for Devices and Radiological Health. Our understanding is that while many of them accepted the offer to return to work, some did not. I will reiterate that the administration has not responded to Democrats' requests for information about the status of the FDA employees who were fired and possibly rehired, so we don't know the full fallout from the first round of firings as we anticipate the next one. Dr. Fu, does the staffing instability at the FDA interfere with its ability to efficiently conduct medical device safety oversight, including post-market surveillance?"
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4669.867,
+   "end": 4677.152,
+   "text": "Yes, I believe it does. It would be difficult with any kind of staffing reduction to manage the post-market or pre-market cybersecurity."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4677.513,
+   "end": 4690.202,
+   "text": "And who are the specialists at the FDA who may not be a direct reviewer of device applications but still contribute to the pre- and post-market review processes by directly assisting reviewers?"
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4692.103,
+   "end": 4715.623,
+   "text": "Sure. Well, there are regulatory experts who understand both the technology but also the regulatory guardrails there. I think those are a very special breed of communicators that are really important to connect with the hospitals, the law enforcement organizations, the medical device manufacturers. In order to speak that language, you need more than a scientist. You need more than a technical reviewer."
+  },
+  {
+   "speaker": "REP. CLARKE",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4716.503,
+   "end": 4745.241,
+   "text": "Very well. Well, thank you for being here today. Your expertise is invaluable. Secretary Kennedy claims that food and drug and medical device reviewers and inspectors ignores the many other kinds of personnel that are vital to allowing reviewers and inspectors to do their jobs. With the huge cuts they have planned, there's no doubt that the entire agency will be left severely hamstrung in the aftermath. That should be where we conduct congressional oversight immediately. I yield back, Mr. Chairman."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 4746.32,
+   "end": 4752.345,
+   "text": "The gentlelady yields. The chair now recognizes the chairman of the full committee, Mr. Guthrie, for five minutes for his questions."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4752.626,
+   "end": 4769.3,
+   "text": "Thank you, Mr. Chair. I appreciate that. And so, Mr. Decker, Ms. Jump, so we're talking about backdoor medical device and what that means and in the discovery and what vulnerabilities that has and how it's concerning. So, how often do we find this type of thing? Mr. Decker, Ms. Jump?"
+  },
+  {
+   "speaker": "MR. DECKER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 4772.211,
+   "end": 4800.692,
+   "text": "uh... well within medical devices specifically it's unknown you know there was that report that came out about the uh... contact chinese uh... device and uh... in your opening comments you mentioned there's two potential opportunities for that to occur we we know that there we know that certain nation-state adversaries are pre-positioning themselves into critical infrastructure and other critical infrastructure have been targeted for this so it's certainly within the realm of possibility that that's occurring within health care okay"
+  },
+  {
+   "speaker": "MS. JUMP",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 4803.283,
+   "end": 4853.416,
+   "text": "Thank you. I would say that as a risk management expert, I think that with the increased enforcement of risk management efforts, pen testing, threat modeling that FDA has placed on manufacturers, not only for new devices, but also for any devices going in for a significant change of modification, so older devices do still go through this process, that manufacturers are being forced to actually look critically at their devices across the whole spectrum. the entire threat landscape of that device. And therefore, I think that we are going to find more and more of these. Certainly, with my clients, I'm a risk management expert. We do threat modeling. We do pen testing. We help those manufacturers find those issues before they become problems and start causing issues within the health care industry."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4853.837,
+   "end": 4858.44,
+   "text": "So when you say you find these, are they mostly Chinese, or are they other countries of origin?"
+  },
+  {
+   "speaker": "MS. JUMP",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 4863.064,
+   "end": 4910.113,
+   "text": "any kind of back door source really the manufacturers typically vulnerabilities are not necessarily anything but design issues that people have gotten creative and figure out how to break the original design to do things that are malicious right where this is fighting what we're doing is we're fighting problems uh... against a targeted group of people regardless of where they are in the globe and they have various reasons as as Mr. Garcia mentioned sometimes it's financial ransomware if they can shut down a hospital they can make money doing that Sometimes it's just to disrupt critical infrastructure is a scary place and if we don't feel safe Going to get health care that can cause a problem and it can cause disruption in a society But it's also for espionage as well, right?"
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4910.353,
+   "end": 4919.42,
+   "text": "Yeah, so if you're NIH, would you buy medical equipment from China like say? diagnostic diagnostic equipment or any other medical devices"
+  },
+  {
+   "speaker": "MS. JUMP",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 4920.547,
+   "end": 4926.752,
+   "text": "I'm not sure I could speak for being in a hospital environment and what I would purchase."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4926.772,
+   "end": 4951.442,
+   "text": "Well, a federal government. What would you think it would be more? I would assume if you're China, you're an adversary like China, you're looking more. I don't know what they look for. We know what's going on with TikTok, right? So the question is, do you think, and I believe if I'm accurate, at least I've been told that Our governmental institutions do buy medical equipment from China, federal government, we're real concerned about. Would you be concerned about that?"
+  },
+  {
+   "speaker": "MS. JUMP",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 4951.462,
+   "end": 4988.384,
+   "text": "Well, first of all, if I was in that position, I would make sure that I was purchasing devices that have recently gone through the FDA's oversight, right? Some kind of submission. Because if you've gone through the FDA in the last two years, you are under a much higher scrutiny and a much higher bar than you ever would have. Also, if you're going to be selling into the government, there is an additional bar of excellence that you have to meet in order to achieve that. So any device, regardless of where it's purchased, if they can get through those levels of review and acceptance, I would feel comfortable with those devices."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 4988.924,
+   "end": 4998.044,
+   "text": "Okay. Thanks, Mr. Decker. Anybody else want to kind of? So you're right. So you have the ransomware issue. And then you have the espionage issue that we're concerned about. Dr. Fu?"
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4999.204,
+   "end": 5036.231,
+   "text": "I think there are examples that you need to worry about. In particular, don't forget the cloud. Many medical devices now use cloud technology, and they're just like any other computer, as has been stated. For example, there's published reports on nation states compromising what's known as certificate authority. the key managers of the world. And those also affect medical devices. There have been nation-state backed ransomware that brought down cancer radiation therapy devices. So a government entity might be purchasing a medical device, and they might not even realize there's technology from country X or country Y on the inside, and the manufacturer might not know as well."
+  },
+  {
+   "speaker": "CHAIRMAN GUTHRIE",
+   "cluster": "SPEAKER_06",
+   "confidence": "high",
+   "start": 5037.092,
+   "end": 5048.045,
+   "text": "OK. Thank you. Well, we're just 15 seconds left. I really can't get to my next question, so I will yield back. And I appreciate the witnesses for being here. This is very concerning. And we're going to be on top of it. I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 5048.085,
+   "end": 5053.85,
+   "text": "The gentleman yields. The chair now recognizes the ranking member of the full committee, Mr. Pallone, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 5054.49,
+   "end": 5094.331,
+   "text": "Thank you, Mr. Chairman. The staffing and funding cuts being implemented at HHS are going to have serious consequences for health care across the nation. And if we're going to be able to respond effectively to health crisis today in the future, we need a strong, experienced workforce at HHS and resources devoted to risk mitigation and preparedness. enabling rapid action when it's needed. So I wanted to ask Dr. Fu, how do the cybersecurity experts and other subject matter experts support the medical device reviewers, and how might the speed and quality of device reviews suffer without that expertise on hand, if you will?"
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5095.732,
+   "end": 5130.901,
+   "text": "So there are several experts at the table, I think, who can opine on this as well. There's a council of, I would say, a council of elders who have been through special cybersecurity training who helped to bring more consistency to the cybersecurity reviewing process. I think that's one way to describe it at the high level. But it's really important to both have that rigor to ensure the controls are in place to manage those cybersecurity risks, but also to be consistent, and that's very important for the manufacturers to ensure that consistency across product lines and such."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 5131.662,
+   "end": 5166.857,
+   "text": "All right, let me ask you also, my understanding is that individuals with expertise in cybersecurity and artificial intelligence, both are needed to examine medical devices and that those people are in very high demand. So are you concerned that the way the administration is treating federal employees, you know, I talked about how some were fired today, when they just showed up for work. Are you concerned at all that the way the administration is treating federal employees will harm FTA and HEH's ability to recruit and retain this top talent? That's very much in demand, if you will."
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5168.734,
+   "end": 5211.553,
+   "text": "I think it will be very difficult for FDA to recruit and retain the type of qualified individuals you'll need for this very specialized work, cybersecurity medical devices. You won't find too many people who study this in school or even do it in the industry. So the people I've met and worked with at the FDA during my time were highly dedicated public servants. patriots and I think by and large they did it because they felt it was good for the country and no one's going into public service for a great salary. So I think it'll be very difficult in the current climate."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 5212.774,
+   "end": 5321.164,
+   "text": "I appreciate that. Let me say, you know, I have a lot of concerns about not only what Secretary Kennedy is doing with these firings but the indiscriminate nature of this downsizing. And I don't want to repeat a note, Chairman Guthrie, we had this exchange in the other committee, in the health subcommittee, because he said that he was hopeful, I guess, that all these firings and downsizing would lead to a more efficient agency, whether it was the FDA or the HHS or whatever. And my concern is that I haven't seen In other words, it seems like it's very indiscriminate. There's no indication that this is being done in a way that's going to be more efficient. And that's why we need to have a hearing on what's happening with these firings. And I think he said that he was willing to do that at some point. And I'm going to follow up on it. But what I said at the other hearing also was that, and I think you're hinting at it, is that what I'm hearing from industry You talked about certainty, right? They always worry in industry, whether it's medical devices, dietary supplements, prescription drugs, that there's good and bad actors, right? And that if you're a good actor, you want certainty. You don't want the bad actors to sell things that are not safe or are not actually going to help out. So we've got 45 seconds. Just talk about the importance of certainty with industry and the dangers, if you will, of not having people that you can rely on, FDA anymore, if you wouldn't. 30 seconds or so."
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5322.284,
+   "end": 5365.987,
+   "text": "I'll try. So there are many different kinds of certainty. There's technical certainty. We'll never have 100% certainty of cyber security, and that's something we have to accept. But the industry, FDA, they understand how to do the risk management of that and get it to tolerable levels. On the business front, medical device manufacturers, many of whom are part of my research center, care deeply about the consistency of reviewing as well as the certainty of what to expect. And when you have a lead reviewer suddenly disappearing, that's going to create market uncertainty of time to market, and that's going to hit the bottom line of the company if they cannot get their products to market for these lifesaving devices for patients."
+  },
+  {
+   "speaker": "REP. PALLONE",
+   "cluster": "SPEAKER_05",
+   "confidence": "high",
+   "start": 5366.447,
+   "end": 5367.888,
+   "text": "Thank you. Thank you, Mr. Chairman."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 5369.547,
+   "end": 5397.989,
+   "text": "gentlemen yields before I recognize Mr. Balderson, I just want to point out to the committee that we recognize that there's some confusion around the modernization effort for the American people. And we've already requested a briefing from HHS. So we have a better understanding of the potential impact to our constituents. Chair now recognizes the vice chairman of the subcommittee, Mr. Balderson for five minutes for his question."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5398.698,
+   "end": 5416.264,
+   "text": "Thank you, Mr. Chairman. Thank you again for all of you for being here today. My first question goes to Mr. Domath. Dr. Domath, I apologize, sir. What challenges do hospitals face because of the differences between the life cycles that medical device hardware and software have?"
+  },
+  {
+   "speaker": "DR. DAMEFF",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5418.059,
+   "end": 5487.985,
+   "text": "The impacts to those hospitals are multifactorial. So number one, they don't have the latest and greatest medical technology in some cases, especially if they can't afford that. Let's think about rural critical access hospitals. Because of the financial constraints, they don't have the latest generation medical devices. So any of the features that are released in these newer devices, they don't have too. Because of the other constraints they have with staffing expenditures, their thin margins, et cetera, these types of devices are going to persist on their networks for years and years and years until they are physically broken for the most part. Many hospitals in this country do not have the luxury of replacing medical devices solely for cybersecurity risk concerns And so as I mentioned in my testimony, there's a health system I've personally witnessed who will buy parts from the third party Secondary markets just to keep an old CT scanner going that is a absolute legacy medical device It is vulnerable to attack. It's running an outdated operating system. It is nearly impossible to defend without significant resources and So these are just some of the impacts and limitations that hospitals have when it comes to these types of devices, mainly due to their financial constraints. Thank you."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5488.785,
+   "end": 5505.11,
+   "text": "Thank you. My next question is for you, Doctor, again, but I also want to include Mr. Decker. Mr. Decker, can you explain why cybersecurity risks are unlikely to be sufficiently mitigated through patching and updating a device's software?"
+  },
+  {
+   "speaker": "MR. DECKER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5508.528,
+   "end": 5568.125,
+   "text": "Yes, so as I mentioned in my testimony, there's a life cycle to the quality management of the devices themselves. So there's a time lag by when a patch can actually be released and installed on a device that has to generally be cleared through the manufacturer and be deemed safe, and then we have to deploy it into the environment. and confirm that. So you might have a critical vulnerability, and that critical vulnerability maybe in an IT system can be patched within three days. It could take upwards of 30 to 60 days for that to happen inside a medical device, if it's even a certified patch. The other thing that I would just note is the vulnerability itself is not necessarily the only problem. There's three factors that are involved in an device being exploited for harm. You have to have the vulnerability. It has to have some kind of exposure by which that vulnerability can be accessed. And there has to be an actor that actually does something with it. So you can manage all three of those factors. Thank you."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5568.965,
+   "end": 5569.886,
+   "text": "Dr. DeMa."
+  },
+  {
+   "speaker": "DR. DAMEFF",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 5572.764,
+   "end": 5633.504,
+   "text": "I think this comes down to another thing that I tried to highlight in my testimony, which is that hospitals lack the workforce that are able to effectively mitigate these concerns. So even if there's a patch available, miraculously, vulnerability has been identified, device manufacturer has made a patch. It still has to be deployed, and these devices are sometimes in the most sensitive and time critical parts of the hospital, operating systems, trauma bays, emergency departments. It's sometimes not a trivial process to go and update all of those devices. You can't update it in the middle of a surgery when it's connected to a patient. So these are some of the considerations we have that these are critical devices, they are hard to patch at scale, and that the hospitals would Far often, there are many hospitals that would have other constraints and concerns that that staff would be used for before taking them away from their daily duties to do something like patching. It's hard for hospitals to understand theoretical cyber risk versus seeing the things right in front of them, which is this scanner has to work for the stroke patient. That's the number one priority. We'll take cyber as it comes. Thank you."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5634.633,
+   "end": 5648.518,
+   "text": "My next question is for Mr. Decker and Mr. Garcia. Mr. Garcia, you may lead off. How does removal of legacy medical devices that are still broadly in use present risk to patient safety and clinical operations?"
+  },
+  {
+   "speaker": "MR. GARCIA",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 5650.603,
+   "end": 5660.268,
+   "text": "I actually would defer to Mr. Decker on that as I'm not involved in the operational side of protecting patients and devices. Perfect, sir. Thank you. Mr. Decker."
+  },
+  {
+   "speaker": "MR. DECKER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 5661.009,
+   "end": 5702.996,
+   "text": "So to confirm, the question's about how does removal of the legacy device? Yes. Yes, sir. So if we get a clinically effective device that is patchable and has security baked in by design, then one would surmise that that's going to make it a better clinically effective device that has better security associated to it. But those elements, we have a fair amount of this over the last several years that has been baked in with some of the newer devices, but as we've said, as many other witnesses have said on the panel, some of these devices are 10 years old or longer because of just sort of the lifespan of them as well. It's gonna take five to 10 years for them to get cycled out. Thank you very much."
+  },
+  {
+   "speaker": "REP. BALDERSON",
+   "cluster": "SPEAKER_11",
+   "confidence": "high",
+   "start": 5703.076,
+   "end": 5704.097,
+   "text": "Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 5705.964,
+   "end": 5711.129,
+   "text": "Thank the gentleman. The chair now recognizes the gentlelady from Massachusetts, Ms. Trahan, for five minutes for her question."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 5712.41,
+   "end": 5728.886,
+   "text": "Thank you to the chair. Thank you to the ranking member and for our witnesses here today. Just a question for the chair. The briefing that you mentioned in your remarks, the briefing on the department, is that going to include all of us? Will that be bipartisan?"
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 5729.686,
+   "end": 5730.307,
+   "text": "We'll let you know."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 5732.329,
+   "end": 5810.362,
+   "text": "I look forward to it. So this administration's reckless, across-the-board cuts to NIH grant awards have been described by one researcher as, quote, the apocalypse of American science, end quote. While a federal court has temporarily blocked these unlawful cuts from taking effect, the damage is already being felt. Researchers and institutions across the country are facing uncertainty, disruptions, and in some cases the threat of projects ending altogether. In Massachusetts, NIH funding supports groundbreaking research on heart transplant risks and the potential of gene editing as a treatment for spinal muscular atrophy. And these are just two examples of the life-saving work that could be that will be jeopardized by these cuts. While NIH funding is often associated with drug development, it also plays a critical role in advancing medical devices, ensuring they are effective, they're safe, and accessible to patients. Significant cuts to research grants would stifle that innovation, slow down the development of medical technologies that improve and save lives. So Dr. Fu, what role does federally funded biomedical research play in the development of medical devices that eventually reach our patients?"
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5811.992,
+   "end": 5860.792,
+   "text": "So I do not presently take any funding from NIH, nor have I, but I have colleagues who do. And I work with companies that benefit from the discoveries at NIH. And I would say the NIH research is extremely important for the fundamental beginning of the science and for lack of a better term de-risking before it becomes a business uh... and also understanding what therapies and diagnoses are going to be effective uh... you'll find a lot of collaboration to ensure that the safe and effective drugs and devices will eventually reach the market but it takes a huge amount of effort in order to sort out uh... the effective from the less effective and how essential is federally funded research in ensuring that medical devices"
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 5861.432,
+   "end": 5867.336,
+   "text": "enhance effectiveness, improve patient health outcomes, and uphold public safety."
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 5869.138,
+   "end": 5890.953,
+   "text": "So how important is it? How essential is it? So post World War II, I think it would be very difficult to have it be anything but essential. It's become essential to just how America discovers new therapies and diagnostics. I think the U.S. has historically led in that domain."
+  },
+  {
+   "speaker": "REP. TRAHAN",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 5892.865,
+   "end": 5966.548,
+   "text": "If these cuts move forward, they won't just limit research. They'll force some labs to close entirely. And I hope the majority does convene us in a bipartisan way to do our primary function in this subcommittee, which is oversight. Despite the nationwide impact on scientific progress, should these cuts go through, the majority should not show, they must show interest in fulfilling our obligation for oversight. In my district, federal research funding drives medical innovation at a leading biotech incubator, where NIH-backed projects turn early-stage ideas into real-world solutions, like you mentioned, Dr. Fu. These investments, they fuel breakthroughs, they create high-quality jobs, and sustain the small businesses that power our region's economy. Cutting this funding will cost jobs, stall economic growth, and set back life-saving advancements. Federal support for biomedical research isn't just about science, it's about our nation's health, competitiveness, and security. And I think every member on this committee should oppose reckless NIH cuts and be in attendance when that briefing happens. Thank you."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 5969.082,
+   "end": 5975.897,
+   "text": "So lady yields the chair now recognizes the gentleman from Virginia Mr. Griffith for five minutes for his question."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "medium",
+   "start": 5976.258,
+   "end": 6005.039,
+   "text": "Thank you very much, Mr. Chairman. Miss jump. We've been hearing all this stuff going on and y'all know what you're talking about and some of us have some idea of what you're talking about. But we got all these folks who'll be watching this either now or sometime in the middle of the night when we're the rerun on C-SPAN. So could you give us an example of a common legacy medical device where a backdoor into the system may be present but the capability of generating an alert is not?"
+  },
+  {
+   "speaker": "MS. JUMP",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 6009.978,
+   "end": 6064.405,
+   "text": "I'm not sure I could give you an example other than the example of the contact situation that we've been discussing. However, as has been mentioned previously from other folks on this panel, there are not a lot of ways of monitoring when this is happening. So from my perspective, I think it is very important that we put a lot of focus on preemptively finding these issues through risk management, and testing these devices to make sure that we understand what kind of soft spots are there in the form of vulnerabilities. So whether it's a back door, whether it's another way of entering a medical device, either for malicious behavior inside the medical device or for pivoting into a hospital as an easy access point, all of those aspects are there."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "medium",
+   "start": 6065.175,
+   "end": 6071.84,
+   "text": "So the concern is if you're in a hospital, they may be getting data on the population in general. Is that correct?"
+  },
+  {
+   "speaker": "MS. JUMP",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 6072.901,
+   "end": 6087.892,
+   "text": "There's a long-standing concern for privacy breaches in hospitals from a variety of sources. However, I'm not aware of any instance where there has been a backdoor has been the source of that, like we've talked about here."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "medium",
+   "start": 6088.032,
+   "end": 6128.598,
+   "text": "And then another concern might be that if, and I heard somebody in the opening statements say that there was a concern about a device that had been discovered, and while it might not be used that way, there was a backdoor way to maybe turn the device off, so that if we found ourselves in a conflict with China or some other nation that makes some of these devices, and they had a way to turn it off, they could, along with all the other typical wartime things that are done, they could turn off a bunch of medical devices, in theory, they could turn those devices off to create chaos in the domestic scene. Is that correct? Is that one of the concerns?"
+  },
+  {
+   "speaker": "MS. JUMP",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 6129.118,
+   "end": 6130.278,
+   "text": "I'm not aware of that concern."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "medium",
+   "start": 6130.578,
+   "end": 6133.78,
+   "text": "Somebody raised that issue. Yes, sir. Mr. Decker, go for it."
+  },
+  {
+   "speaker": "MR. DECKER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 6134.12,
+   "end": 6182.248,
+   "text": "Yeah, I raised pre-positioning malware. So we know that that, I mean, it's been publicly announced, the Five Eyes have announced that they've done this in water and communications. We don't know if it's happening in healthcare. It's a largely unanswered question at this point. I think the way to answer that question is to get together with our national intelligence apparatus, with our HDOs, our health delivery organizations, with the medical device manufacturers, put it under clearance, clear the entire task force and study, and actually study this problem. Bring the academics in and see where this could occur. The problem is on the delivery side, we're unaware of the intelligence outside of what comes through the flash reports from the FBI and CISA."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "medium",
+   "start": 6183.209,
+   "end": 6186.071,
+   "text": "And you mentioned Five Eyes for the folks back home. Five Eyes is?"
+  },
+  {
+   "speaker": "MR. DECKER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 6186.091,
+   "end": 6195.237,
+   "text": "Yeah, that's the five intelligence agencies, United Kingdom, United States of America, Australia, New Zealand, and Canada."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "medium",
+   "start": 6195.257,
+   "end": 6210.147,
+   "text": "Canada, right. All right. Dr. Demef, last Congress subcommittee saw the effects of a large cybersecurity incident with United Health, but on a smaller scale, have you seen any example of an incident where vulnerabilities were not being assessed and it contributed to patient harm or operational disruptions?"
+  },
+  {
+   "speaker": "DR. DAMEFF",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6211.404,
+   "end": 6281.464,
+   "text": "I think the best example of that is ransomware. It's a scourge upon healthcare. We are the most commonly targeted critical infrastructure for it. Those are vulnerabilities in healthcare infrastructure. They are attacked. Malware and ransomware is deployed. And what we see as a consequence of that is huge cascading failures, not just at the hospitals that are infected, but also in the regions around them. So I'll give an example. There was a ransomware attack in San Diego in 2021. Five hospitals went out. The adjacent hospitals to those ransomed hospitals saw huge spikes in emergency department visits, waiting times, ambulance traffic skyrocketed. We did a follow-up study about a year later that looked at what happened to patients that had cardiac arrest. Their hearts stopped and they needed something like CPR. We looked at their outcomes from the same attack and saw a tenfold decrease in their survivability just because there was a ransomware attack in the city. These are the true meaningful patient impacts to these types of cyber attacks. Legacy medical devices are one risk of that, but there are so many other ways that these adversaries are getting into our hospitals."
+  },
+  {
+   "speaker": "REP. GRIFFITH",
+   "cluster": "SPEAKER_13",
+   "confidence": "medium",
+   "start": 6282.264,
+   "end": 6296.291,
+   "text": "I appreciate that very much, Mr. Chairman and witnesses. I think this is a very important hearing. I apologize that I had another hearing going on and I'm now being called to the floor. I usually like to sit and listen from beginning to end because I learned so much, but thank you all so much for being here and educating us on this important issue. I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 6296.893,
+   "end": 6301.819,
+   "text": "Gentlemen, the chair now recognizes the gentleman from New York, Mr. Tonko for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 6302.22,
+   "end": 6359.799,
+   "text": "Thank you, Mr. Chair. A strong FDA is central to keeping patients who use medical devices safe. While FDA rigorously reviews new medical devices before they enter the market, it is important to maintain vigilance once a product is being marketed and in use. Despite the Republicans' interest in discussing medical device security, they're turning a blind eye to Elon Musk and Secretary Kennedy's workforce reductions that will make it impossible for FDA to effectively regulate medical devices and protect patient safety. Secretary Kennedy has announced that HHS will lose 20,000 staff. More than a third of the employees that HHS plans to lay off currently work at FDA. So, Dr. Fu, can you explain what the subject matter experts in cybersecurity, device connectivity, and other technical fields contribute to the medical device review process in both pre- and post-market stages?"
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6361.644,
+   "end": 6441.711,
+   "text": "Sure, I'll give a go at that. So there are a number of cybersecurity experts who are not just good at the information technology, but also understanding how it affects kinetic systems, systems that move, systems that emit electricity to change your heart characteristics. You will find these both in the review staff themselves, but you will also find subject matter experts that have to bridge the divide with other constituencies, not just with the manufacturers, but also with the healthcare systems, with law enforcement organizations, especially when there's a suspected crime. I would draw the attention to when I was acting director of medical device cybersecurity at FDA, we witnessed the first case of patient harm from ransomware. This ransomware had infected the private cloud of a radiation therapy device company. I believe it was marketed to be able to have an uptime loss of no less than two hours a year, but it was down for six weeks because of ransomware. And having those subject matter experts as that interstitial tissue to connect with all the groups was extremely important to rectify that situation and get these devices back online."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 6441.931,
+   "end": 6491.446,
+   "text": "Well, thank you very much for that. On this committee, we have repeatedly heard from the Government Accountability Office and others of the challenges FDA faces in recruiting and retaining staff in jobs like foreign and domestic inspections and in positions requiring specialized technical skills. FDA's ability to oversee medical devices is supported by subject matter experts who can advise on the review of medical device applications, which involve increasingly complex technology. We need people in these positions who know how to spot vulnerabilities that can indeed harm patient safety. So, Mr. Garcia, even the highest tech devices eventually age. What are some of the challenges of identifying cybersecurity risks in devices already on the market?"
+  },
+  {
+   "speaker": "MR. GARCIA",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6492.916,
+   "end": 6559.469,
+   "text": "Well, I think the health care sector has a very broad mandate for evaluating technology. And that includes medical devices. That includes all of the IT and communication systems and all of the software that runs them. It is a vast task. And what we're focused on in the sector coordinating council is looking at the totality of risk management requirements of the health care industry, knowing that medical devices is just one component in this broader infrastructure. So it's very difficult. And we're focused on developing best practices, leading practices in the whole range of cybersecurity functions, whether it's medical device security, whether it's supply chain cybersecurity, knowing who your third parties are, whether it's workforce development, whether it's incident response, or vulnerability patching. There's a whole range of things. So we're focused on looking over the long term. How do we get ahead of this threat? Not just today's regulatory environment, but how do we do this better?"
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 6560.31,
+   "end": 6575.397,
+   "text": "Thank you. And Dr. Fu, if the FDA loses a significant number of employees with cybersecurity and technological expertise, what would be the impact on FDA's ability to respond to post-market discoveries of vulnerabilities or reports of safety issues?"
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 6576.568,
+   "end": 6588.222,
+   "text": "If you lose one, you're probably going to have a much harder time responding to simultaneous threats, which seem to be a natural course of the future. If you lose two, we might just not have a response."
+  },
+  {
+   "speaker": "REP. TONKO",
+   "cluster": "SPEAKER_20",
+   "confidence": "medium",
+   "start": 6589.151,
+   "end": 6616.427,
+   "text": "Well, without sufficient staff and resources at FDA, it will take longer for good products to become available for patient use as well as for unsafe products to be taken off the market and patients will be forced to suffer these avoidable consequences. Every problem that we should be trying to solve becomes infinitely worse and more dangerous as long as our Republican colleagues continue to enable this needless chaos that President Trump and Elon Musk have unleashed. And with that, Mr. Chair, I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 6617.157,
+   "end": 6622.1,
+   "text": "The gentleman yields, the chair now recognizes the gentleman from Texas, Mr. Weber, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6622.12,
+   "end": 6642.173,
+   "text": "I thank the gentleman. I've got an interesting question for all of the panelists to start with. Should medical device manufacturers have any liability? Is there a legal cause here that lawyers could take up and take the medical device manufacturers to task? Doctor, we'll start with you."
+  },
+  {
+   "speaker": "DR. DAMEFF",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6643.896,
+   "end": 6722.082,
+   "text": "The liability of a failure of a medical device for a cyber security vulnerability is one that would be tricky to only pin on the device manufacturers. Because of this, what we discussed previously is this kind of life cycle of a device. Vulnerabilities can be discovered and were previously unknown. So a flaw in hardware or software may one day, no one knows anything about it. Next day, a hacker, an adversary to this country, a state actor with good cybersecurity talent may find a vulnerability. That device manufacturer would have no idea that vulnerability existed, and if they followed the standard practices and made it through FDA guidance, probably should not be held liable for something like that. Now, let's say it's not the device manufacturer. Say the device manufacturer had a security control in place when it was sold, but a healthcare delivery organization turned it off when they installed it, and then there was a subsequent breach. That would shift the liability to the healthcare delivery organization, for instance. What I'm trying to do is highlight that there is a, it's not just a single point of failure. Any part across of this spectrum device manufacturing engineering it, hospitals deploying it, monitoring it, patching it, to the effective end of it where they have to decommission it at any of those failure points, the liability could shift to who's a responsible party at that time."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6722.522,
+   "end": 6727.806,
+   "text": "Have you experienced that and you were with San Diego, you're still with San Diego Center?"
+  },
+  {
+   "speaker": "DR. DAMEFF",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6729.147,
+   "end": 6748.561,
+   "text": "Yes. Yes, I do. I don't represent them currently during this hearing, but I have seen medical devices be infected with malware. I have seen those devices not function appropriately. The scale and scope of that problem is unknown. We do not know or have the capability to understand how extensive that problem is in hospitals across this country."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6748.781,
+   "end": 6758.408,
+   "text": "But you did say that some there was some heart failures. I think it was you and some of your other testimony, but that never resulted in a legal proceeding?"
+  },
+  {
+   "speaker": "DR. DAMEFF",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 6759.088,
+   "end": 6780.667,
+   "text": "Not to my knowledge, but there has been some case law regarding ransomware attacks on patient outcomes. There was an affordable case in Alabama where a pregnant mother was undergoing labor at a hospital under a ransomware attack. It is alleged, again, I don't know the individual details that were in court testimony, but it is alleged that the ransomware attack contributed to the death of a child."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6781.608,
+   "end": 6792.362,
+   "text": "Okay. I'm gonna go to you, Mrs. Jump. and ask you specifically, should medical device manufacturers have any liability?"
+  },
+  {
+   "speaker": "MS. JUMP",
+   "cluster": "SPEAKER_23",
+   "confidence": "high",
+   "start": 6794.443,
+   "end": 6845.143,
+   "text": "Well, I'm not a lawyer. I'm a regulatory person. And I have spent the last 15 years of my career interacting with the regulatory field. And I would just echo from my oral statement today that the regulatory bar held for medical device manufacturers today is second to none in the world. The new statutory authority that they've been given by Congress, they've been applying consistently, transparently, and rigorously. And I feel that because, as Dr. Demuff had mentioned, the shared responsibility where a medical device manufacturer creates a product, it's put out into what is often a hostile environment in a hospital because those environments from just the way they're built, they're difficult to defend. It's difficult to say that someone has had any legal liability when there's that shared responsibility. I think they should be held to the regulatory bar, which I think is high."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6846.039,
+   "end": 6847.26,
+   "text": "Mr. Decker, you agree with that?"
+  },
+  {
+   "speaker": "MR. DECKER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 6849.341,
+   "end": 6868.412,
+   "text": "I also will concur. I'm not a lawyer. Cyber geek over here. But it's complex. And I play a lawyer. When we do contract negotiations, we do have liability clauses that are built into these contracts. But it's a case-by-case basis as far as what is actually occurring."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6869.532,
+   "end": 6870.193,
+   "text": "Mr. Garcia?"
+  },
+  {
+   "speaker": "MR. GARCIA",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 6871.428,
+   "end": 6928.143,
+   "text": "Well, as Ms. Jump said, it is a shared responsibility. So you can see liability going both ways. If a health provider knows of a vulnerability that needs to be patched and it isn't patched, who's to blame? We in the sector council have produced a model contract. So a lot of liability concerns are sometimes based on lack of clarity about who's responsible and accountable. So we developed a model contract. It was essentially negotiated. by large medical device manufacturers and large health delivery organizations about what each side should be accountable for and that can make commitments to in both the sale and the service of medical devices. And we're now nearing conclusion of version two, which is based on how it has been implemented and lessons learned. And in this way, we're going to get better clarity between the device manufacturers and the hospital systems about who's responsible and who's accountable."
+  },
+  {
+   "speaker": "REP. WEBER",
+   "cluster": "SPEAKER_17",
+   "confidence": "medium",
+   "start": 6928.877,
+   "end": 6930.679,
+   "text": "Okay, I appreciate that, Mr. Chairman. I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 6932.522,
+   "end": 6937.107,
+   "text": "The gentleman yields. The chair now recognizes the gentleman from California, Mr. Mullen, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 6938.148,
+   "end": 7069.607,
+   "text": "Thank you, Mr. Chair, and thank you all for your testimony today. The FDA's approval process for drugs and medical devices is often referred to as a worldwide gold standard. Around the world, governments and regulators look to us for rigorous evaluation of safety and efficacy, which is the result of decades of investment and continuous improvement in our approval and monitoring processes. The world of medical devices is becoming ever more complex. Devices are becoming smaller, smarter, and more capable of improving patient outcomes and treating or monitoring new conditions. But as devices become more sophisticated, we need to ensure that the FDA has a workforce and review processes that can not only keep up with the innovation, but continue to encourage it and drive it forward. This requires the retention and recruiting of real experts in cybersecurity, biology, chemistry, and numerous other fields involved in the approval and monitoring of devices. It requires reliable investment in biomedical and engineering research, like through the research grants provided by the NIH. The Trump administration's actions are taking us in the opposite direction. Instead of leaning into our strengths, the administration is crippling the FDA, an institution that is a role model for the world. This will cause delays in approval for medical device companies and potentially increase both cybersecurity and patient safety risks. This matters not only to my district, which is a hub of medical innovation home to dozens of medical device manufacturers, but also to the broader world, which relies on the lifesaving work these companies do. But their work will never see the light of day if the FDA is hamstrung. So Mr. Decker, in your testimony, sir, you describe the need for expanded partnerships between the government and industry to continue to develop best practices and ensure adequate cybersecurity. So how important is it to the device industry that the FDA maintains cybersecurity and other expertise on staff to thoroughly and efficiently and effectively evaluate devices, especially those that contain new and innovative technologies."
+  },
+  {
+   "speaker": "MR. DECKER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 7070.207,
+   "end": 7083.833,
+   "text": "The FDA is a critical part of the Critical Infrastructure Policy Advisory Committee, that construct that allows for the sector coordinating councils and the government coordinating councils to come together and partner on these issues. So it's an incredibly important factor."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 7085.402,
+   "end": 7098.987,
+   "text": "And to Dr. Fu, same question. How important is the in-house expertise at the FDA to both the medical device industry and the safety of the American people in examining innovative technologies?"
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 7099.428,
+   "end": 7102.669,
+   "text": "Just simply stated, it's extremely important and happy to expand."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 7104.43,
+   "end": 7148.342,
+   "text": "So I am concerned that if we do not maintain the level of expertise and excellence at the FDA, innovation will slow as review times increase or if corners are cut to speed up the review process, patient safety issues also increase. I also worry that if we do not continue to invest in research both within and outside the federal government, we will totally lose our competitive edge and patients will lose out on the benefit of medical devices that can save or improve their lives. So I have time for one more question. Dr. Fu, if you will, how important is maintaining America's biomedical research enterprise through the NIH and other federal funding sources to developing safe and effective medical devices."
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 7149.582,
+   "end": 7158.085,
+   "text": "It's extremely important for that foundational engineering and science and medicine pre-product that was described earlier, pre-business. It's extremely important."
+  },
+  {
+   "speaker": "REP. MULLIN",
+   "cluster": "SPEAKER_08",
+   "confidence": "medium",
+   "start": 7159.526,
+   "end": 7166.828,
+   "text": "And I think with that, I will wrap. Thank you all again for your testimony, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 7167.316,
+   "end": 7172.498,
+   "text": "The gentleman yields. The chair now recognizes the gentleman from Florida, Mr. Dunn, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 7173.099,
+   "end": 7246.052,
+   "text": "Thank you very much, Mr. Chair, and I thank the witnesses for being here today. As a medical doctor, I've seen the landscape of medical devices change dramatically throughout my time practicing. Devices are constantly becoming more sophisticated, which is better, of course, for patients and providers. I'm concerned with the increased sophistication comes from increased risk, especially cyber risk and catastrophic single point failures. This is demonstrated by that context CMS 8000 patient monitor that contained a backdoor connected to China. As a member of the China Select Committee also, I'm gravely concerned with the ways in which these backdoors can be exploited by adversarial nations and adversarial hackers. This vulnerability could be used to directly harm patients. It hinders the ability of the doctors to provide correct care. And of course, if the risks are not understood, then these failures of patient care can sow panic and confusion. Dr. Demef, when a cyber threat for a device is identified, what tools are available to inform the public and providers who may be using equipment, and do you think these tools are adequate?"
+  },
+  {
+   "speaker": "DR. DAMEFF",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7247.894,
+   "end": 7348.273,
+   "text": "That is a fantastic question. The parallel I'm going to draw is that when there is an adverse drug event that is discovered or a flaw in a medical device in its clinical functionality, there's a pretty well-established process to let providers know that there is an unintended side effect or a consequence of this particular drug. In regards to providers, doctors, nurses, other folks that might be using these types of medical devices in clinical practice, to my knowledge, the dissemination of information of these vulnerabilities to them is quite limited. Typically what happens is that a medical device will have a vulnerability found. That will be communicated by the device manufacturer to the relevant parties, and then the hospital systems, through their processes, will go to seek and patch those devices. To my knowledge, and I could be mistaken, I as a clinician, as a doctor, have never received a notification personally. that there was a cybersecurity vulnerability in a device I may have used. The reason is that it is incredibly difficult to know where these devices actually are. In my statement, in my written and in my oral testimony, I mentioned that we do not have, as a nation, the capability to discover where these devices are, to know what their security state is. To find a vulnerability in a device and then go to our country and find out how big a deal this is, That capability does not currently exist. I support the efforts of things like sector mapping and potentially developing these capabilities so that we can answer that question of when we find a vulnerability, where is it? How do we fix it? How do we know it's fixed? We currently don't have those capabilities."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 7349.133,
+   "end": 7385.954,
+   "text": "Well, I thank you for that. So, you know, and by the way, it mirrors my own experience, which is not cyber hacking or anything, but just point of failure on a device. And then the only people who knows that it failed, why it failed, are the people who were involved in the ICU at the moment. And it became sort of local lore. Second question also to Dr. Demef. You noted in your testimony that cutting edge devices of today are the legacy devices of tomorrow. I think that's a normal cycle. I don't know how you break that cycle, frankly. But a legacy device that's been out there longer, more chance to hack it, come up with new things"
+  },
+  {
+   "speaker": "DR. DAMEFF",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 7386.885,
+   "end": 7446.247,
+   "text": "uh... but also surely the new the new devices that have built-in back doors may pose more risk what's your opinion on it i do appreciate the committee's focus on legacy medical devices because that is likely the easiest uh... for adversaries to target but there really is not much of a distinction between legacy medical devices and current uh... medical devices when you consider the capabilities that our adversaries have every time you've had to get them both i don't care they can get them both So if you have a talented team, a state-sponsored actor, for instance, and you dedicated resources towards a modern medical device by any definition, you could certainly find vulnerabilities and exploit those. And they wouldn't have to be back doors. I think back doors are a concerning thing because they imply intent. They imply being sneaky and hiding. But our adversaries don't need back doors to come in through the front door of these devices because at their heart, with enough resources and power and talent, these, again, are just computers. They have flaws and weaknesses that can be exploited."
+  },
+  {
+   "speaker": "REP. DUNN",
+   "cluster": "SPEAKER_03",
+   "confidence": "medium",
+   "start": 7447.515,
+   "end": 7464.38,
+   "text": "Well, that's sort of a frightening world you paint there. I wonder how many nights I've spent wandering around the ICU trusting all those machines. But thank you very much for your insights and I think I'll stop there. Mr. Chairman, I do agree that this is a topic that deserves our attention. Thank you so much. Take care."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 7465.031,
+   "end": 7470.916,
+   "text": "The gentleman yields. The Chair now recognizes the gentlelady from York, Ms. Ocasio-Cortez, for five minutes for her questions."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 7470.936,
+   "end": 7509.12,
+   "text": "Thank you, Mr. Chair, and I share in the Committee's concern regarding cybersecurity and legacy medical devices. I'm also worried that in the search for solutions, we are also ignoring one of the biggest threats to people's privacy in public health in decades, which is the gutting of our federal agencies that are responsible for implementing these policies. Dr. Fu, I understand you were the first acting director of the Food and Drug Administration Center for Devices and Radiological Health, otherwise known as the CDRH. Can you tell us about the agency and its role in ensuring the safety of medical devices?"
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 7510.52,
+   "end": 7577.439,
+   "text": "I can give you an overview of pre-market and post-market and maybe give you an example of an incident management. So pre-market, it works with the FDA reviewers and the manufacturers to ensure that security is built in by design rather than figured out as an afterthought. And so there's regulatory guidance that's now been published after several years of effort. And so this is part of the consistency and help giving manufacturers certainty on what are the rules of the game, basically the syllabus of the course. On the post-market side, the team will field reports of vulnerabilities from security researchers like Dr. Dammeth. They'll handle reports from hospitals who are discovering ransomware. They'll handle influx from law enforcement. Sometimes FDA will find it on their own and then communicate with the parties. And then there are many examples of incidents that have been managed using this interdisciplinary team approach. One, again, is the radiation therapy device that was down for about six weeks globally because ransomware broke into the manufacturer's private cloud."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 7578.76,
+   "end": 7600.715,
+   "text": "Thank you. And, you know, digging into examples like that, if someone or an entity wanted to interfere, with an implanted pacemaker or a hijack, a medical laser, is it correct to say that CDRH would be the primary agency responsible for monitoring the cyber security of these medical devices?"
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 7602.977,
+   "end": 7613.825,
+   "text": "CDRH, as well as ASPR, would be the two, I would say, organizations that would be the gateways if you discover a security incident in a pacemaker or a defibrillator."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 7614.27,
+   "end": 7633.341,
+   "text": "Thank you. And I see here that in 2024 alone, the FDA cleared or approved 33 medical devices and regulated more than 6,000 types of medical devices already on the market. And Dr. Fu, to the best of your knowledge, were public health advocates calling for a reduction in the CDRH's workforce prior to February 2025?"
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 7634.481,
+   "end": 7636.482,
+   "text": "I'm not aware of any call for reduction."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 7636.943,
+   "end": 7783.717,
+   "text": "And were medical device makers, the industry advocating for shrinking the CDRH? my understanding from the industry members of my centers that they would advocate for the increase that's what that's what we're seeing as well and mister decker i understand that you are an executive of the health care system were you aware of any calls from physicians are providers to shrink the cdr h prior to february twenty twenty five i was not aware of any Thank you. And in fact, to your point, medical device and medtech companies were actually calling for more employees with greater specialization to the CDRH. I'd like to enter that statement to the record today. But in February, Elon Musk's team fired an estimated 700 employees from the FDA, including more than 200 employees at the CDRH. And then days later, they scrambled to unfire some of these employees because they realized what we already know, that a strong and fully staffed FDA is better for everyone. But there is one interesting thing in terms of some of the few people that Elon Musk sought to reinstate. They reinstated scientists that were reviewing his Neuralink device. Neuralink is a brain-computer interface, a chip surgically implanted to the brain that Elon Musk has in front of the FDA. This kind of technology deserves secure safeguards and testing done by employees that aren't being held hostage right now. In fact, employees at the CDRH are reviewing the Neuralink right now. And when we're looking at this pattern of Elon Musk with other agencies, we saw that Federal Aviation Administration workers were threatened with firings if they impeded Musk's company at SpaceX. The National Labor Relations Board had 24 investigations into shady labor practices at three of Musk's companies, SpaceX, Tesla, and X. And now we saw three of the top executives at the NLRB are gone. What could be some of the risks of the politicization of some of the oversight of devices that could be reviewed at the CDRH?"
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 7784.237,
+   "end": 7787.938,
+   "text": "General Lage's time has expired, but the gentleman may answer the question."
+  },
+  {
+   "speaker": "REP. OCASIO-CORTEZ",
+   "cluster": "SPEAKER_19",
+   "confidence": "medium",
+   "start": 7788.058,
+   "end": 7788.418,
+   "text": "Thank you."
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 7791.398,
+   "end": 7800.86,
+   "text": "I would say the main risk, in my view, from my technical background, is the inconsistency in reviewing. And then that would have impact on patients."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 7803.26,
+   "end": 7807.745,
+   "text": "Chair now recognize gentleman from Georgia, Mr. Allen for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 7807.805,
+   "end": 7869.695,
+   "text": "Thank you. Thank you, Mr. Chairman. And I'd like to for the record correct. Elon Musk has no authority to hire and fire anybody in the federal government. In a meeting with him two weeks ago, we talked about that We talked about how he was going about it. But he is simply an advisor. He is running algorithms in every department. He has no responsibility for firing and hiring anybody. And I think the record needs to reflect that. The other thing is, obviously, you all are experts in the threat here. How many, I mean, do you know how many government agencies are involved in cybersecurity? Do you have any idea how many people are involved in cybersecurity in the federal government? And then, like Mr. Decker, your hospital also has experts involved in cybersecurity. Is that correct?"
+  },
+  {
+   "speaker": "MR. DECKER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 7870.575,
+   "end": 7870.795,
+   "text": "Yes."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 7872.416,
+   "end": 7882.462,
+   "text": "And the manufacturers have people involved in cybersecurity, correct? Yes, they do. How many people is it going to take? How much money we got to spend?"
+  },
+  {
+   "speaker": "MR. DECKER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 7884.963,
+   "end": 7913.542,
+   "text": "Is that a question? Yes, sir. So this is a people in process problem. And what I'll say is this. Inside health care, we have been under-resourced as a national system. to manage the problem. So you haven't had any cooperation with CISA? We've had cooperation with CISA, with HHS, with FDA. There's many agencies that are involved in this."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 7913.662,
+   "end": 7925.326,
+   "text": "You've got NSA, right? We have not had any specific dialogue. You've got the Cyber Center of Excellence Command. It's the military, so no connection there?"
+  },
+  {
+   "speaker": "MR. DECKER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 7925.446,
+   "end": 7961.222,
+   "text": "So one of the things I mentioned in my written testimony is the connection to the national security apparatus to critical infrastructure has been a bit disconnected. Our connectivity is through our second risk management agencies, so Health and Human Services and CISA. Those have been the two main entry points into the dialogue. OK, so might this be a means and methods problem? Yes. I think that we need to do a better job of sharing information and sharing intelligence back and forth between... That's just what I was told in a meeting a week ago."
+  },
+  {
+   "speaker": "REP. ALLEN",
+   "cluster": "SPEAKER_07",
+   "confidence": "medium",
+   "start": 7961.822,
+   "end": 8040.919,
+   "text": "The other thing I was told is we're playing defense. Yes. Just defense. We're not going on the offense trying to stop these people from doing what they're doing. We're just sitting back playing defense and everybody, it's a threat to everyone, every business, financial institutions, you name it. And obviously in healthcare, lives are at risk. I mean, don't you think we need to figure this out and quit blaming each other for whatever we're doing? I mean, the definition of insanity is doing the same thing over and over again and expecting a different result. It's insane to me that we sit here and say, we can't figure this out. Should we have one group that does this and does it very well and is respected around the world? Right now, we just look totally exposed. Would any of the panel disagree with me on that? So why don't we look for solutions rather than blaming Elon Musk or President Trump or whoever, and say, let's get together and fix this problem, I'm ready to do it. And we need your help, okay? And we need to fix this thing, and with that, Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 8043.48,
+   "end": 8049.464,
+   "text": "The gentleman yields. The Chair now recognizes the gentlelady from Colorado, Ms. DeGette, for five minutes for her question."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 8049.834,
+   "end": 8213.757,
+   "text": "Thank you so much, Mr. Chairman. And they say everything's been said, but it hasn't been said by everybody. And I apologize for coming in late. I'm the ranking Democrat on the House subcommittee. I'm sure you've all heard we're having a hearing downstairs right now. And the hearing downstairs right now is supposedly on the reauthorization of user fee legislation to smooth the path of over-the-counter monograph drugs to market. So we have this hearing up here in O&I today around patient safety with medical devices and cybersecurity. And then we have the one downstairs. And we really do feel like we're fiddling while Rome is burning today in the US House of Representatives Energy and Commerce Committee because last week, Elon Musk and his youthful Doge employees announced they were going to slash and burn uh... h h s uh... agencies including the f d a and then today thirty five people showed up to work and they couldn't get in and so that's that's what we've all been talking about in the recent we're talking about it is because as someone who's been on this committee and worked on these agencies for almost thirty years now i know congress article one of the constitution friends congress has the legal authority to authorize and to oversee these agencies all of us are for efficiency all of us want to eliminate waste fraud and abuse but when you just willy-nilly cut thirty five hundred employees it is going to not only fundamentally affect your ability to regulate industries like medical devices it's also going to fundamentally undermine patient health and safety and so uh... you know that they said that uh... that the layoffs that they were having of the twenty percent of employees at FDA uh... would would just would not be regulators but in fact it's going to be a people who are helping this agency perform its duties and so i just want to uh... ask all of you I just want to ask all of you going down the line uh... this simple question Will a reduction of the efforts of the experts at the FDA harm patient safety and innovation in device security, yes or no? I'll start with you, Dr. Damoff."
+  },
+  {
+   "speaker": "MR. DECKER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 8214.978,
+   "end": 8215.498,
+   "text": "It is likely."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 8215.978,
+   "end": 8216.659,
+   "text": "Mr. Decker."
+  },
+  {
+   "speaker": "MR. DECKER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 8216.679,
+   "end": 8218.84,
+   "text": "We would have to study it."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 8220.629,
+   "end": 8243.879,
+   "text": "you do you think that reducing the experts that regulate medical devices and and cyber technology could actually hurt could actually help it has the potential ok i'd like you to supplement when she investigated please supplement your answer to show me how it could help miss john mister percy and Dr. Fu."
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 8244.54,
+   "end": 8245.542,
+   "text": "Yes."
+  },
+  {
+   "speaker": "REP. DEGETTE",
+   "cluster": "SPEAKER_22",
+   "confidence": "high",
+   "start": 8245.823,
+   "end": 8296.82,
+   "text": "So all of you except for Mr. Decker, who's going to do a study, think that reducing the experts could potentially harm safety and innovation. Now, I would like to I also say that when the chairman of the full committee, Mr. Guthrie, was downstairs in the other hearing, Congressman Pallone and I asked him if he would please utilize this committee's broad jurisdiction and have an oversight hearing. And given the fact that four of the five Witnesses today at this hearing have just told me that patient safety and innovation in device security could be undermined by these actions. I think this is urgent and I would renew our request to have this hearing and I would request to have this hearing before the April recess and with that I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 8300.823,
+   "end": 8312.272,
+   "text": "Just for clarification on the question she asked, does the entire U.S. healthcare system and all of its medical advice manufacturers depend entirely on the expertise of HHS to protect us from cyber attacks?"
+  },
+  {
+   "speaker": "DR. DAMEFF",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 8314.414,
+   "end": 8317.677,
+   "text": "Mr. Danoff? No."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 8320.98,
+   "end": 8329.821,
+   "text": "That's all. I just wanted a clarification. The chair now recognizes the gentleman from Ohio, Mr. Ruley, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_10",
+   "confidence": "medium",
+   "start": 8331.242,
+   "end": 8426.777,
+   "text": "Well, thank you, Chairman. Once again, the answer is never just throw more money at it. We see what happened in England with the health care system. The answer on the opposition side is throw more money at it. I'm more concerned about the blue-collar, rural county hospitals. I've lost two in my district. The rest of them are not doing well at all. And so I just think that I need to address that. So we have so many different aspects of it. So I'm gonna move to Mr. Garcia. Mr. Garcia, what are the biggest challenges to rural hospitals right now? in implementing FDA and federal cybersecurity guidelines. It seems like with the $36 trillion deficit that America is functioning in, these rural hospitals cannot look to the federal government for any assistance at all. And I know, like, whether it's in a lot of things that happen in the state of Ohio, we do shared costs, where perhaps somewhere like East Liverpool Hospital with Marietta Hospital with the one that's in St. Clairsville A lot of times they share different services as far as expertise, but as far as the cybersecurity aspect of it, we have hospitals that are actually helping the most needy people in my district in particular, which is rural America. These guys are not watching CNN and Fox News all day. All they're doing is making honest day work, honest day pay, and they want a hospital they don't have to drive to Pittsburgh or Columbus to get to. So how can we move forward where the rubber meets the road, where we actually talk about tangible things that are going to help our constituents? Instead of talking about fairy dust, what can be done to make a better cybersecurity with these medical devices that are inside my district?"
+  },
+  {
+   "speaker": "MR. GARCIA",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 8426.857,
+   "end": 8495.532,
+   "text": "Thank you for that question. Congressman, the restraints on rural critical access, FQHC health systems, it's all for resources, expertise, and workforce. Those are severely lacking in those health providers that are operating at zero to negative margins. Next week, I expect we will be releasing a white paper with findings and recommendations of a series of interviews we did with executives of underserved resource-constrained health systems across the country, 30 states, 40 executives, asking, what are your needs? What are your stress points in cybersecurity? Who's in charge? And if you are to be held to a higher standard of cybersecurity, what's going to be meaningful support for you? Is it going to be grants, subsidies, more funding? Is it going to be training? What's going to help your constituents, your underserved providers, meet their cybersecurity requirements so that they protect patient safety? So that's coming out next week. So thank you for the question."
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_10",
+   "confidence": "medium",
+   "start": 8495.75,
+   "end": 8516.656,
+   "text": "Well, you're spot on. I actually have talked to three of the hospitals in my district about this very thing. And they were wondering if there's ever going to be like a blueprint or a guideline, if they are under cybersecurity tack, you have to realize a lot of the IT guys are very limited that are in the brick and mortar at the moment. What is the action plan? You know, how do they move forward? What's the best way to approach it? And it sounds like you're sort of getting there."
+  },
+  {
+   "speaker": "MR. GARCIA",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 8516.836,
+   "end": 8561.71,
+   "text": "Absolutely. And one of our biggest challenges with the sector coordinating council is that we have produced now almost 30 best practices on how to do cybersecurity better. Mr. Decker was the co-chair of an initiative that created the Health Industry Cybersecurity Practices, or HICUP. Volume 1 is specifically for small, rural, critical accesses. This is what you need to do. It's the top 10 cybersecurity controls. Our challenge is to get those resources out to those stakeholders who need them. We need to not only lead that horse to water, but get it to drink. And the water is the cybersecurity practices, and the horse is the entire healthcare ecosystem. That's a refreshing answer I've heard today. Thank you so much, sir."
+  },
+  {
+   "speaker": "REP. RULLI",
+   "cluster": "SPEAKER_10",
+   "confidence": "medium",
+   "start": 8561.79,
+   "end": 8563.271,
+   "text": "With that, I yield my time back to the chair."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 8563.291,
+   "end": 8569.458,
+   "text": "The gentleman yields. The chair now recognizes the gentlelady from Texas, Ms. Fletcher, for five minutes for her questions."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_12",
+   "confidence": "medium",
+   "start": 8570.121,
+   "end": 8754.105,
+   "text": "Well thank you so much Mr. Chairman and thank you to all of our witnesses. I'm glad to be here to hear from you this morning. I apologize for missing some of the earlier testimony. I was in another hearing where we were also talking about some challenges in our in our health sector and at FDA in particular. And I know, though, that many of my colleagues have already mentioned during the hearing this morning their concerns about not only efforts to protect cybersecurity, but also to protect the American public writ large and the proposed cuts and changes that we're seeing at the Department of Health and Human Services. Just this morning, as we have been sitting in hearings today, I'm sure you all have heard as we have, we've gotten multiple reports that people are lined up outside of HHS. around the block at the building that's just down the street, swiping their badges to see if they are still employed. Those folks are apparently going in and if your badge swipes green, you're fine and you can go on in and if it's red, you've been fired. That's what we're seeing happening and I am alarmed that what we're seeing from Secretary Kennedy, from President Trump is really undermining the government's essential function of keeping us safe not only through these devastating staffing cuts, but by canceling important meetings of experts who regularly advise the FDA and other agencies, whether it is on all kinds of topics and issues and programs or whether it is on cyber security. I know that just, I guess, February, so not last month anymore, but President Trump signed an executive order ending the advisory committee on long COVID and health equity. It hasn't stopped there. It's been reported they're considering ending an additional nine advisory committees at the CDC. including those that focus on the prevention and treatment of HIV, viral hepatitis, and sexually transmitted infections. And as I understand it, FDA's medical device reviewers need to have the opportunity to consult with an array of advisors to handle the workload, and that a single reviewer or team can't be experts in every single specialty required to properly assess every application without without outside expertise. And so my questions are really to be directed at you, Dr. Fu, because I want with the time that we have left, about two and a half minutes, if you could just talk to us about situations that you might have seen at the FDA where outside experts were brought in. to advise the agency on a specific issue or device application and how that enhanced decision-making. And then kind of the corollary to that, just because we're down to about two minutes, is if the FDA lays off the workforce that consults with reviewers on medical device cybersecurity and safety, What will be the effect on the review process? Could you cover those topics with the time we have left?"
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 8754.545,
+   "end": 8759.189,
+   "text": "When you say bring in outside experts, do you mean hire? Or could you clarify?"
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_12",
+   "confidence": "medium",
+   "start": 8759.469,
+   "end": 8775.043,
+   "text": "Just consultation with outside experts. And you can tell me better. You are the expert, not me. That's my understanding, that you have the opportunity to consult with others who might have particular expertise on either the devices or the conditions that are sought to be addressed."
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 8775.56,
+   "end": 8851.293,
+   "text": "Well, FDA had been trying to convince me for 10 years to join, so they got me for a short time period. One of the things I appreciate about the agency is that they would hold stakeholder meetings, public forums, to get all input, whether it be input from patients on how they feel about medical device security and how it impacts how they feel about their treatments and diagnoses to holding, I believe Michelle mentioned, just hundreds of people in a room, primarily medical device manufacturers, coming together to not just listen, but actually give input on what they would like to see in these processes and what are the problems they're seeing. to manufacture these devices to reach the public and sell usually to hospitals. So I think bringing in experts, there's a small number that become employees at FDA. It's a very small team on cybersecurity and FDA. And what you will find, though, is that they try to use these public events to bring in and with HSCC and other organizations of that nature. The International Medical Device Regulators Forum is another force multiplier. to help globally bring more harmony to the regulation so that companies don't have to think cyber in 10 different dialects."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_12",
+   "confidence": "medium",
+   "start": 8852.235,
+   "end": 8859.384,
+   "text": "And just with the time I have left, what will happen at the FDA if the workforce that facilitates those discussions is laid off?"
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 8861.077,
+   "end": 8887.127,
+   "text": "I don't know what will happen. I think it takes many years for an individual in that kind of position to build up their expertise in Rolodex to really understand how to bring things together. And that's not the kind of thing you're going to learn from a textbook. So you can't simply post on LinkedIn, we need someone with 20 years experience doing this. It might not be possible to replace."
+  },
+  {
+   "speaker": "REP. FLETCHER",
+   "cluster": "SPEAKER_12",
+   "confidence": "medium",
+   "start": 8888.505,
+   "end": 8893.609,
+   "text": "Thank you very much. I've gone over my time, so Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 8894.029,
+   "end": 8897.592,
+   "text": "The Chair now recognizes the gentleman from Idaho, Mr. Fulcher, for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 8897.852,
+   "end": 8915.632,
+   "text": "Thank you, Mr. Chairman. Mr. Garcia, during your verbal testimony, you made a statement that surprised me a little bit, and it was that the medical device security in the industry, medical industry, if I understood you correctly, was the most targeted for cyber attacks. Did I get that right?"
+  },
+  {
+   "speaker": "MR. GARCIA",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 8916.172,
+   "end": 8919.052,
+   "text": "The entire healthcare ecosystem, not just medical devices."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 8919.132,
+   "end": 8931.315,
+   "text": "Okay, so why healthcare? I mean, we hear about the banking, right? Power grids. What is it about the healthcare industry that creates that target?"
+  },
+  {
+   "speaker": "MR. GARCIA",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 8931.539,
+   "end": 8981.7,
+   "text": "Yeah, I came from financial services before this, and at that time, 15 years ago, banking was the biggest target, because that's where the money is. But then they started out spending the criminals. The problem with health care is, first off, it is a widely distributed, multifaceted ecosystem that has a lot of touch points, a lot of vulnerabilities. There is less money to spend against cyber threats. And thirdly, it's easy money. When you have a ransomware attack, if you are a hacker and you ransom a hospital, you are forcing the decision on the hospital, should I pay the ransom and continue to treat patients, or should I not and run the risk of not treating patients and or going out of business? That's why."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 8982.482,
+   "end": 9014.106,
+   "text": "Okay, that makes sense. You know, it's a sad state of affairs, but it makes sense. Mr. Decker, question for you, actually a couple questions for you. You, as you noted during your testimony, some recommendations. One is recommending that hospitals join a cybersecurity working group. How would they go about doing that? And if my hospitals in Idaho wanted to do that, how would that happen?"
+  },
+  {
+   "speaker": "MR. DECKER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 9014.246,
+   "end": 9043.142,
+   "text": "Well, luckily, our executive director is at the table here, Greg Garcia. So the Health Sector Coordinating Council Cybersecurity Working Group is the place where owners and operators of health care industries, hospitals, clinics, medical device manufacturers, and so forth, can freely join this organization and participate in the collaboration. We have about 470-some organizations that are members of that. But that's only a scratch of the surface of what represents the actual totality of privately owned critical infrastructure of health care."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 9043.182,
+   "end": 9074.333,
+   "text": "You also mentioned the previous law signed by President Trump, the Cybersecurity Act of 2015. This brings up a question that I want to ask you having to do with regulations. It's always a fine line for Congress to walk when you put regulations in place. You want them to serve a good purpose, but you don't want to be obstacles. Would you talk about that for a minute? How do we walk that fine line, improve the regulations, but not make them obstacles to progress?"
+  },
+  {
+   "speaker": "MR. DECKER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 9074.634,
+   "end": 9141.702,
+   "text": "Yeah, we actually have an answer, an answer that we've been working on for the last eight years. The law that was signed in, Public Law 116-321, it took the Health Industry Cybersecurity Practices publication, HICUP. Greg referenced it earlier. I put it into my written testimony. It embedded it as a recognized cybersecurity practice. What it did was it incentivized the health care industry to adopt that. And if you adopt it, then the regulators have to consider that during any enforcement action. So it's a carrot into the process. It wasn't a stimulus. It wasn't a financial stimulus into the hospitals. But it was a way to say, this is the path forward. How we built that, the Health Industry Cybersecurity Practices document, was a part of the consortium of the Critical Infrastructure Policy Advisory Committee. That is the HSCC, the Health Sector Coordinating Council, and the Government Coordinating Council coming together, working together to say these are the most important and impactful practices that are necessary. Everybody agrees. And when everybody agrees, it's very easy to say that should actually be the thing that we should then all do."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 9142.612,
+   "end": 9145.735,
+   "text": "Thank you for that. Mr. Garcia, same question. Any further comment on that?"
+  },
+  {
+   "speaker": "MR. GARCIA",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 9146.035,
+   "end": 9164.311,
+   "text": "Well, I would just like to do a public service announcement to the Health Sector Coordinating Council. Healthsectorcouncil.org is where your constituents can go to join the organization. We do not charge dues and we welcome any and all health care regulated organizations to assist in our collective mission."
+  },
+  {
+   "speaker": "REP. FULCHER",
+   "cluster": "SPEAKER_14",
+   "confidence": "high",
+   "start": 9164.627,
+   "end": 9174.235,
+   "text": "Thank you for that. Mr. Decker, we've only got 30 seconds left, but any comments you'd like to make regarding the clarity of federal cybersecurity standards?"
+  },
+  {
+   "speaker": "MR. DECKER",
+   "cluster": "SPEAKER_16",
+   "confidence": "high",
+   "start": 9175.316,
+   "end": 9209.631,
+   "text": "Yeah, so we actually built, with HICCP, just last year we put together the cybersecurity performance goals, which was, again, a jointly provided effort which defined what needs to be done to protect against this resiliency attack, these ransomware attacks, the ways that we know the adversaries are breaking in, and how that connects to HICCP and the whole how-to guide frame. We need to be specific and clear when it comes to these standards, and we've, again, like I said, we've built them. All we need to do is just capitalize on them. Thank you, Mr. Decker. Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 9210.632,
+   "end": 9216.435,
+   "text": "The gentleman who yields the chair now recognizes the gentlelady from Michigan, Ms. Dingell, for five minutes for her questions."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 9217.446,
+   "end": 9348.267,
+   "text": "Thank you, Mr. Chairman. And thanks for holding this hearing today. As you've all heard from everybody talking, what's considered a medical device can be broad and include items ranging from a scalpel to a novel mechanical heart pump first used in my district at the University of Michigan. Innovation in medical devices is essential for our healthcare system's ability and to continue treating patients. Recently, I held a roundtable of researchers at the University of Michigan who receive NIH funding, who are very concerned about what disruptions in funding will mean for research and breakthroughs. They told me that one hiccup or brief pause in funding can push progress back for 40 years. Lifesaving clinical trials are on hold, brain cancer research funding's been cut by 30%, and these are just examples. Without funding, the medical community is unable to prepare the next generation of health professionals. They can't hire or promote staff, and they're looking at more layoffs. As we discuss the importance of medical device research and innovation, we've got to support the great minds and teams who are protecting our devices from the next generation of cyber attacks and vulnerabilities. In addition to next generation of attacks, we all are dismayed at the next generation of fire rings at the FDA. Trump administration is creating tremendous uncertainty by firing, then rehiring the FDA workforce. As you know, on February 24th, Doge fired 700 employees and then had to rehire many of them back after realizing that they were important safety experts. And then last week, Secretary Kennedy announced a plan to cut 3,500 employees from the FDA. Firing key drug safety officials in the name of efficiency is short-sighted, and it's not the way our healthcare system should be run, and it risks American safety. Dr. Damoff, how is firing FDA safety employees an effective way to spur innovation and protect against cybercrime?"
+  },
+  {
+   "speaker": "DR. DAMEFF",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 9351.749,
+   "end": 9379.712,
+   "text": "I am uncertain as to the scope of effects that those firings would have, other than to mention what I previously stated. is that it would likely impact the ability for the FDA to quickly and effectively measure and keep medical devices accountability at the point of submission. It's been previously mentioned on the rest of the panel as well that their function in post-market guidance when a device is found to be vulnerable is also not to be overstated. It could potentially impact that as well."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 9382.573,
+   "end": 9451.833,
+   "text": "Thank you. We're all worried. Now I want to turn my attention to electronic medical records. Different companies contract with health systems to create a complex web of providers that can transmit health records, hospital records. However, there are concerns that sometimes the systems are blocking the necessary spread of information. This information blocking negatively impacts patient health and the quality of care that patients receive. The efficient exchange of electronic health information is critically important to ensure that patients and providers alike have access to the most up-to-date information when making important health care decisions. Unfortunately, according to data reported by the Office of National Coordinator for Health Information Technology, there have been thousands of claims of information blocking that have been submitted since April 2021. My home state of Michigan, there were 14,302 patients infected in 13 health systems. Dr. Fu, what is being done to address information blocking, and what can Congress do to ensure all organizations play fairly?"
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 9452.822,
+   "end": 9507.156,
+   "text": "So I think electronic health records are a really important topic, and it's one that I've studied in the past, although different from medical devices and different regulatory authorities. What you're referring to, HIEs, or Health Information Exchanges, were a major part of some of the ONC efforts from about 10 years ago. And it has improved health information exchange to some extent, but I too even as a patient have encountered this where it's been impossible to get records across certain administrative boundaries. I'm not sure what to do about it in that particular space. It's not an area where I'm actively working at the moment. I know that in the past it was more incentive system based. And then as the meaningful use evolved into more penalties, it was when my knowledge dropped off in that space. So I'm not sure to the full answer that question."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 9508.016,
+   "end": 9514.177,
+   "text": "Well, I'm out of time. I had one more question. But you would agree that we got a problem there and we need to be addressing it?"
+  },
+  {
+   "speaker": "DR. FU",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 9514.978,
+   "end": 9516.318,
+   "text": "It's certainly a personal problem to me."
+  },
+  {
+   "speaker": "REP. DINGELL",
+   "cluster": "SPEAKER_18",
+   "confidence": "high",
+   "start": 9517.888,
+   "end": 9520.851,
+   "text": "I think it goes much broader. Thank you, Mr. Chairman, and I yield back."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 9521.271,
+   "end": 9529.378,
+   "text": "The gentlelady yields. The chair now recognizes the gentleman from Pennsylvania, the vice chairman of the full committee, Mr. Joyce for five minutes for his questions."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 9530.126,
+   "end": 9624.778,
+   "text": "Thank you Chairman Palmer and Ranking Member Clark for holding this important hearing and for our panel for testifying with us here today. As with many other sectors as technology has advanced, our healthcare system has become increasingly dependent on a variety of interconnected devices. The ability of medical devices to connect to and communicate across networks yields tremendous benefits in terms of the availability of real-time, accurate health data. This data is critical in improving patient outcomes and efficiency of care, while ultimately with the goal to hopefully lower costs. With widespread interconnectivity in such a critical and sensitive system as healthcare, we must be especially cognizant of the potential cyber security risks. I recall when I started my training as an intern at Johns Hopkins in internal medicine, we made home visits. We were given a map of East Baltimore. Today, these same young interns go out and do these home visits. But they have connectivity. They have ability to take their devices with them. And they don't have to be looking at a map to find out where the patient is they're going to visit. But they bring sensitive data with them on their devices. I would like to focus on some of the risks that exist as the health professional and patient level when dealing with potential vulnerable legacy medical devices. Dr. Damath, as a physician and as an educator, do you feel that medical students and residents are receiving the adequate education and training regarding the potential cybersecurity risk of the devices that they utilize each and every day?"
+  },
+  {
+   "speaker": "DR. DAMEFF",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 9627.46,
+   "end": 9682.289,
+   "text": "To my knowledge, there is not a standardized curriculum at any medical school across this country regarding the risks of digital healthcare up to including cybersecurity. Should there be? That is an interesting question. I personally believe so, that we should be equipping our next generation of clinicians with that knowledge. It would be argued that medical school is dense with enough information, anatomy, physiology, pharmacology. Those types of topics are often cited as being should be optional electives. My personal belief is that we can't practice modern medicine without these technologies. We better equip our clinicians with the knowledge of what happens when they fail so they can still effectively care for their patients. The modern generation of clinicians, in my opinion, are not capable of safely caring for patients without things like the electronic health record, connected medical devices, and the old guard of doctors that were capable of caring for patients before the digital age are on their way out."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 9683.165,
+   "end": 9703.367,
+   "text": "How can we better prepare that next generation of physicians to be aware of that legacy medical device to malfunction or to be targeted? You talked about medical students and your knowledge of an inadequate preparation of that. What about residencies? What about fellowships? Shouldn't that continue? Shouldn't that be the basis and then build on that basis?"
+  },
+  {
+   "speaker": "DR. DAMEFF",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 9704.323,
+   "end": 9721.075,
+   "text": "That's a great question. I think it needs to continue throughout the entire medical education cycle, if you will. The only education I'm familiar of with residents and fellows, for instance, has to do with utilizing the electronic health record and protecting data, letting them know that if they violate HIPAA, for instance, that they could be fired."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 9721.215,
+   "end": 9777.41,
+   "text": "Too late, then. It's too late. If we're making individuals aware after the defect has already occurred, we need to be proactive. And I think we can both agree on that. I agree. Mr. Garcia, you referenced in your testimony how continuing decreases in Medicare physician reimbursement impact the ability of doctors to upgrade or to replace vulnerable medical technology. Especially for physicians in rural areas that I represented and practiced, declining reimbursement can ultimately make it unsuccessful to keep the doors open, to keep that access for the patients who need them the most. and the potential costs of more secure medical devices or the consequences of cyber attack occur in rural areas as well. With this in mind, Mr. Garcia, would you agree that for the healthcare cybersecurity to be improved, it is important for physicians to be adequately compensated?"
+  },
+  {
+   "speaker": "MR. GARCIA",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 9777.86,
+   "end": 9805.398,
+   "text": "Absolutely, Congressman. We have advocated that we need positive incentives for better cyber security across all healthcare systems. What better than reimbursement? Follow the money. If you have a positive incentive, it says if you do better in cybersecurity, if you can replace your aging medical devices, we will improve your reimbursement. It's that simple."
+  },
+  {
+   "speaker": "REP. JOYCE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 9805.878,
+   "end": 9834.624,
+   "text": "I think you really nailed it when you talk about how important cybersecurity is. It's important across all sectors. but it's incredibly important when it comes to patients' lives and when those lives are at stake. Moving forward, I am confident that this committee will be a leader in allowing doctors to be better informed and properly reimbursed so that they can be partners in improving cybersecurity for their patients and within their profession. Thank you, Mr. Chairman, and I yield."
+  },
+  {
+   "speaker": "CHAIRMAN PALMER",
+   "cluster": "SPEAKER_21",
+   "confidence": "high",
+   "start": 9835.726,
+   "end": 9867.143,
+   "text": "The gentleman yields. Seeing there are no further members wishing to ask questions, I would like to thank our witnesses again for being here today. I ask unanimous consent to insert in the record the documents included on the staff hearing documents list without objection so ordered. Pursuant to committee rules, I remind members that they have 10 business days to submit additional questions for the record and ask that the witnesses submit their responses within 10 days upon receipt of the questions. Without objection, the subcommittee is adjourned."
+  },
+  {
+   "speaker": "MR. GARCIA",
+   "cluster": "SPEAKER_15",
+   "confidence": "high",
+   "start": 9889.094,
+   "end": 9892.977,
+   "text": "I wanted to pitch our cybersecurity for the clinician video series that he's the star of."
+  },
+  {
+   "speaker": "UNKNOWN",
+   "cluster": "UNASSIGNED",
+   "confidence": "low",
+   "start": 9922.483,
+   "end": 9927.312,
+   "text": "Thank you so much. Alan, I appreciate the chairman's question."
+  }
+ ]
+}

@@ -1,0 +1,1123 @@
+{
+ "key": "house_agriculture_20260722",
+ "title": "Agriculture, 2026-07-22, testimony from Chief Tom Schultz (USFS)",
+ "chamber": "house",
+ "committee": "agriculture",
+ "model": "claude-opus-5",
+ "diarization": "pyannote/speaker-diarization-3.1",
+ "n_clusters": 11,
+ "n_turns": 118,
+ "n_speakers": 11,
+ "unknown_word_share": 0.0,
+ "roster": {
+  "people": [
+   {
+    "name": "Dan Newhouse",
+    "label": "REP. NEWHOUSE",
+    "role": "chair",
+    "title": "Chairman, Subcommittee on Forestry and Horticulture",
+    "affiliation": "Washington",
+    "evidence": "Thank you Chairman Newhouse for convening us today and thank you to Chief Schultz for joining our subcommittee."
+   },
+   {
+    "name": "Andrea Salinas",
+    "label": "REP. SALINAS",
+    "role": "ranking_member",
+    "title": "Ranking Member, Subcommittee on Forestry and Horticulture",
+    "affiliation": "Oregon",
+    "evidence": "I'd now like to welcome the distinguished ranking member, the lady from Oregon, Ms. Salinas, for any opening remarks"
+   },
+   {
+    "name": "Glenn 'G.T.' Thompson",
+    "label": "REP. THOMPSON",
+    "role": "chair",
+    "title": "Chairman, House Committee on Agriculture",
+    "affiliation": "Pennsylvania",
+    "evidence": "Now I'd like to recognize Chairman of the full committee, Chairman G.T. Thompson of Pennsylvania"
+   },
+   {
+    "name": "Angie Craig",
+    "label": "REP. CRAIG",
+    "role": "ranking_member",
+    "title": "Ranking Member, House Committee on Agriculture",
+    "affiliation": "Minnesota",
+    "evidence": "I'd like to recognize the ranking member of the full committee, Ms. Angie Craig from the great state of Minnesota"
+   },
+   {
+    "name": "Tom Schultz",
+    "label": "CHIEF SCHULTZ",
+    "role": "witness",
+    "title": "Chief, U.S. Forest Service",
+    "affiliation": "USDA Forest Service",
+    "evidence": "our witness today is Mr. Tom Schultz, chief of the United States Forest Service"
+   },
+   {
+    "name": "David Valadao",
+    "label": "REP. VALADAO",
+    "role": "member",
+    "title": "",
+    "affiliation": "California",
+    "evidence": "Now I'll turn to gentleman from California, Mr. Valadeo, for his three minutes of, excuse me, five minutes of questions."
+   },
+   {
+    "name": "Gabe Vasquez",
+    "label": "REP. VASQUEZ",
+    "role": "member",
+    "title": "",
+    "affiliation": "New Mexico",
+    "evidence": "Turn now to the gentleman from New Mexico, Mr. Vasquez, for his five minutes of questions."
+   },
+   {
+    "name": "Jim Costa",
+    "label": "REP. COSTA",
+    "role": "member",
+    "title": "",
+    "affiliation": "California",
+    "evidence": "Now we turn to the gentleman from California, Mr. Costa, for his five minutes of questions."
+   },
+   {
+    "name": "Jill Tokuda",
+    "label": "REP. TOKUDA",
+    "role": "member",
+    "title": "",
+    "affiliation": "Hawaii",
+    "evidence": "Now I'll turn to the lady from Hawaii, Mr. Kuda, for five minutes."
+   },
+   {
+    "name": "Jim Baird",
+    "label": "REP. BAIRD",
+    "role": "member",
+    "title": "",
+    "affiliation": "Indiana",
+    "evidence": "The gentleman from Indiana, Mr. Baird, recognized for five minutes of questions."
+   },
+   {
+    "name": "Salud Carbajal",
+    "label": "REP. CARBAJAL",
+    "role": "member",
+    "title": "",
+    "affiliation": "California",
+    "evidence": "Now I'll turn to the gentleman from California, Mr. Carbajal, for five minutes."
+   }
+  ],
+  "presiding": "REP. NEWHOUSE",
+  "notes": "The single 'Without objection' line responding to Rep. Salinas's unanimous consent request was clustered with Rep. Carbajal's voice but was almost certainly spoken by Chairman Newhouse; Carbajal is otherwise identified when recognized for questions later. Rep. Tokuda's name is rendered 'Mr. Kuda' by the transcription ('the lady from Hawaii')."
+ },
+ "cluster_mapping": {
+  "mapping": [
+   {
+    "cluster": "SPEAKER_09",
+    "speaker": "REP. NEWHOUSE",
+    "confidence": "high",
+    "evidence": "Gavels in ('Committee will come to order'), recognizes himself and other members, runs second round of questions; addressed as Chairman Newhouse by others."
+   },
+   {
+    "cluster": "SPEAKER_03",
+    "speaker": "REP. SALINAS",
+    "confidence": "high",
+    "evidence": "Opening remarks 'Thank you Chairman Newhouse for convening us today' \u2014 matches roster evidence quote verbatim; ranking-member-style closing statement."
+   },
+   {
+    "cluster": "SPEAKER_00",
+    "speaker": "REP. CARBAJAL",
+    "confidence": "high",
+    "evidence": "'I have the privilege of representing California's Central Coast' and repeated references to Los Padres National Forest \u2014 Carbajal's district."
+   },
+   {
+    "cluster": "SPEAKER_10",
+    "speaker": "REP. THOMPSON",
+    "confidence": "high",
+    "evidence": "'18 years in Congress', Allegheny National Forest (Pennsylvania), speaks as full committee chairman about farm bill forestry title."
+   },
+   {
+    "cluster": "SPEAKER_01",
+    "speaker": "REP. CRAIG",
+    "confidence": "high",
+    "evidence": "Minnesota firefighters, Boundary Waters Canoe Area closure, 'near and dear to the hearts of all Minnesotans' \u2014 full committee ranking member from Minnesota."
+   },
+   {
+    "cluster": "SPEAKER_07",
+    "speaker": "CHIEF SCHULTZ",
+    "confidence": "high",
+    "evidence": "Opening testimony 'Chairman Newhouse, Ranking Member Salinas... thank you for inviting me here today to testify'; answers all member questions at length."
+   },
+   {
+    "cluster": "SPEAKER_05",
+    "speaker": "REP. VALADAO",
+    "confidence": "medium",
+    "evidence": "Five short questions on wildfire suppression, salvage logging, smoke effects on 'downwind farming communities' and California air districts \u2014 Central Valley California member; yields back to 'the very senior chairman'."
+   },
+   {
+    "cluster": "SPEAKER_08",
+    "speaker": "REP. VASQUEZ",
+    "confidence": "high",
+    "evidence": "'In New Mexico, we pride ourselves...', references the Gila and loss of 372 NM Forest Service staff."
+   },
+   {
+    "cluster": "SPEAKER_02",
+    "speaker": "REP. COSTA",
+    "confidence": "high",
+    "evidence": "California-focused: lists closures in Anderson, Fresno, Chico, Fort Bragg, Mount Shasta; long-serving member pressing for committee commitments."
+   },
+   {
+    "cluster": "SPEAKER_04",
+    "speaker": "REP. TOKUDA",
+    "confidence": "high",
+    "evidence": "Institute of Pacific Island Forestry, Hawaii and U.S. Pacific Territories research facility closure."
+   },
+   {
+    "cluster": "SPEAKER_06",
+    "speaker": "REP. BAIRD",
+    "confidence": "medium",
+    "evidence": "Farm-bill biochar demonstration plot ('in the farm bill GT we put in'), Midwest soil/private landowner framing, mill closures \u2014 Indiana member on Ag Committee."
+   }
+  ],
+  "notes": "SPEAKER_00's first turn ('Without objection.') sounds like the chair rather than Carbajal; likely a brief misattribution, but the rest of the cluster is clearly Carbajal (Los Padres/Central Coast). SPEAKER_09 also contains a stray fragment ('Chair, I'm out of time, I yield back.') that belongs to the preceding questioner. SPEAKER_05's identification rests on district-topic inference rather than an explicit self-identification."
+ },
+ "turns": [
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 367.322,
+   "end": 864.788,
+   "text": "Committee will come to order. Good morning. Thank you for joining today's hearing entitled, For the Purpose of Receiving Testimony from Chief Tom Schultz, U.S. Forest Service. After brief opening remarks, members will receive testimony from our witness today, and then the hearing will be open to questions. in consultation with the ranking member in pursuant to rule 11E, I want to make members of the subcommittee aware that other members of the full committee may join us this morning. So, good morning. I want to say good morning to all the members of the subcommittee on forestry and horticulture, and especially good morning to our fire chief, Tom Schultz. Mr. Schultz, or our forestry chief, excuse me. Today we will hear the expert testimony of the chief of the Forest Service, the head of a government agency tasked with the immense responsibility of carefully stewarding nearly 200 million acres of public lands located within the National Forest System. Long ago, the Organic Administration Act of 1897 established that no national forest shall be established except to improve and protect the forest within the boundaries or for the purpose of securing favorable conditions of water flows and to furnish a continuous supply of timber for the use and necessities of citizens of the United States. It is important that we comprehend just how prophetic. These words were some 130 years ago. The Forest Service was not established simply to fulfill a single purpose, whether that purpose be environmental or economic. It was founded with both things in mind. And since the agency has always been multifaceted, or in other words, our national forests have always been intended for multiple use purposes. Benefits to watersheds and forests stands in one part of the country can easily impact the quality and availability of critical commodities far from the forest, which makes me even more grateful for the foresight that our nation had when the agency was founded so many years ago. However, while it is important to note that although the Forest Service has served its purpose well for over 100 years, The system continues to face significant challenges for a variety of reasons. These include overgrowth, invasive species outbreaks, underutilization of active forest management tools, frivolous litigation, growing maintenance backlogs, and decisions to take vast swaths of public lands out of both management and active production, all of which have contributed to the generational decline in the overall health of the national forest system. As a result, many regions, particularly in the West, where national forests are more prevalent, continue to face the true wildfire and forest health crises. necessitating urgent actions in response. While we've seen some of the most destructive fire years on record over the past decade or so, this trend is continuing as 2026 is on track to be one of the most severe in recent years. So far this year we've seen more than 3.9 million acres burn and more than 40,000 fires nationwide. Currently, firefighters are working to contain some 72 large fires in the states, including my home state of Washington. We are seeing a new fire start nearly every day to the dry weather, to the lightning, and poorly managed forests. As we speak, firefighters are still working to contain a fire that started in the northern part of my district and at the end of last week, which has grown to nearly 80,000 acres. Given the increased number of fires and acres burned each year, it's clear that more needs to be done to improve forest health, reduce the threat of catastrophic wildfire on high-risk acres, and protect our most vulnerable communities. On top of that, we've seen a dramatic decline in timber harvest in the National Forest System, which negatively impacts both forest and rural economic health, as well as important support for local counties and public schools. It is for these many reasons that I am thankful for the initiative shown by the administration and the Forest Service over the last year and a half to increase the scope and scale of hazardous fuels reductions across the national forest system and efforts to expand timber harvest levels to help meet our conservation goals while supporting rural economies. While there are questions on the pending agency reorganization, I am hopeful that such structural changes will in the long run result in more locally led decision making and more efficient on the ground management and more management at the landscape level. Chief Schultz, you've been an indispensable component of this administration's efforts to re-prioritize the founding mission of the United States Forest Service and for that I thank you. It's also critical that we thank those around you, especially those who are currently fighting fires across the country and at great self-risk to protect the lives and property of their fellow Americans. With that in mind, I would like to take just a moment to recognize Emily Barker, Nick Hutcherson, and Sydney Watson. three firefighters who tragically lost their lives in the Knowles Fire in Colorado just a few weeks ago on June 29th. We also recognize those who were injured in that fire and Nicholas Dale, a pilot who lost his life on July 12th in the Gold Mountain Fire in Colorado. We're forever grateful for their service and for those who made the ultimate sacrifice protecting our communities. So at this time, please join me for a moment of silence in acknowledgement of these brave firefighters. Thank you. Our thoughts and prayers are also with the families and friends of these individuals at this difficult time. I also want to take a moment to acknowledge the fires currently raging in my own district, which have destroyed hundreds of homes in the landscape of Washington State, which is so precious to many. Chief, we look forward to hearing your thoughtful insight on the important work your agency is completing and the ways that Congress can more effectively support that work, as well as any updates that you may have on the ongoing fire season. So we much appreciate your time and thank you for being with us today. With that, I'd now like to welcome the distinguished ranking member, the lady from Oregon, Ms. Salinas, for any opening remarks that she would like to make."
+  },
+  {
+   "speaker": "REP. SALINAS",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 865.345,
+   "end": 1075.671,
+   "text": "Thank you Chairman Newhouse for convening us today and thank you to Chief Schultz for joining our subcommittee. I'm eager to hear how and better understand the work and the capacity of the Forest Service and what it really needs to successfully deliver for the American people. But before we begin, I want to acknowledge the two Forest Service employees who were recently taken hostage while serving the public in California's Shasta Trinity National Forest. We are grateful for their safe return and our thoughts remain with them, their families, and all public servants who face risks in the line of duty. Scientists predicted that 2026 would be a very difficult fire year, and as we all know, they were right. More than 3.9 million acres have already burned nationwide, and that is 900,000 more acres than the 10-year average. With these blazes, we saw the tragic loss of three firefighters on the Cottonwood Fire along the Colorado-Utah border and a Canadian helicopter pilot on the Gold Mountain Fire. Our hearts go out to their families and their crew members, including the two additional firefighters who were injured. These statistics, though, all highlight how severe the wildfire danger has become and the need to ensure our public land management agencies are working at full capacity. Unfortunately, the Trump administration has been focused on topics other than wildfire preparedness from its disruptive and likely illegal reorganization plan and the consolidation of wildfire response under the Department of Interior. to a myopic focus on commercial timber harvest at the expense of hazardous fuels treatments, all of which are making our communities less safe. I frequently hear from Oregonians and stakeholders that this administration is causing chaos on our public lands. Current employees of the Forest Service are demoralized and confused about what their future holds. The agency has lost 16% of its staff since 2024, and I've heard that some employees I do not know who to report to any longer. The agency also sent 6,500 of the remaining employees a vague letter in March that their jobs would be affected by the reorganization. But four months later, there are still no details, only anxiety and uncertainty for these workers and their families. It's difficult to see the chaos as anything. other than intentional at this point. Despite overwhelming negative feedback from the public employees and former senior forest service officials, the administration has carried on with its plan. And we know now, despite past statements by the administration, that they did have a goal to push out our forest service employees. They prepared their plan behind closed doors with a goal to push out 15% of the forest service staff. And to no one's surprise, they hit that target. The public and Congress are now saddled with the consequences. It continues to feel like the administration is hiding critical information about the reorganization at every turn. 500 employees originally received notices that they may have to relocate, specifically employees in Washington DC, Milwaukee, Atlanta, and Portland. However, agency whistle blowers highlighted in a letter to the committee that this number is not consistent with the number of employees working in buildings identified for closure under the reorganization plan. Mr. Chairman, I ask unanimous consent to enter that letter into the record."
+  },
+  {
+   "speaker": "REP. CARBAJAL",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 1076.631,
+   "end": 1077.432,
+   "text": "Without objection."
+  },
+  {
+   "speaker": "REP. SALINAS",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 1077.932,
+   "end": 1195.333,
+   "text": "Thank you. This sweeping reorganization creates more questions than answers, and the fact that it's being implemented right as wildfire season is upon us alarms me. Doing so threatens the Forest Service overall. The loss of staff and the institutional knowledge they have should not be casualties in the Trump administration's reorganization of the Forest Service. Each is too valuable to be lost. This brings me to another action by this administration that's causing some serious concern. The attempt to consolidate wildfire management into the Wildland Fire Service under the Department of Interior. This consolidation of wildfire response would strip staff from the Forest Service to work for the new agency. But these employees not only fight wildfires at the Forest Service, they also engage in important forest management that mitigates future wildfire risk. This proposal would fracture the critical communication links between land management and fire management, and it is yet another threat to the Forest Service's efficacy. Given how much disruption the Forest Service has endured, it's no surprise that many of its key performance metrics have suffered. From 2024 to 2025, the Forest Service treated roughly 25% fewer acres for hazardous fuels, and it's on track to hit that same weak target again this year. It also published less research, issued fewer recreation permits, and completed fewer miles of trail maintenance. This is not efficiency. At some point, the fewer people on the ground to do the work means less work gets done. Chief Schultz, you have a lot of experience in forestry, and my guess is that you have probably stopped worse things from happening under this administration. At the end of the day, though, we simply can't be satisfied with avoiding the worst outcomes. We must do better. I look forward to our conversation. Thank you, Mr. Chairman, and I yield back."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1196.534,
+   "end": 1197.855,
+   "text": "Thank you, Ms. Salinas."
+  },
+  {
+   "speaker": "REP. THOMPSON",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1200.936,
+   "end": 1202.638,
+   "text": "Now I'd like to recognize"
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1204.018,
+   "end": 1211.101,
+   "text": "Chairman of the full committee, Chairman G.T. Thompson of Pennsylvania for any opening comments that he would like to make. Mr. Chairman."
+  },
+  {
+   "speaker": "REP. THOMPSON",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 1211.561,
+   "end": 1393.5,
+   "text": "Well thank you very much Chairman Newhouse, Ranking Member Salinas. Chief, glad to see you, great to have you here. Thank you all for holding this morning's hearing. I'd also like to begin by recognizing the courageous firefighters who recently lost their lives serving in Colorado. This tragedy is another reminder of the very real dangers our firefighters face each and every day when protecting communities and the great appreciation that we have for their service. I'd like to echo that these firefighters, their families and friends are all in our thoughts and prayers and we're forever grateful for their services, their service and their sacrifices. Welcome again Chief Schultz, thank you for being here and your continued dedication. to the Forest Service. The number of wildfires starts and the overall acres burned demonstrate the severity of this fire year and the urgent work that remains before the agency and other forest managers. Confronting wildfire is a crisis and addressing it is about restoring forest health, decreasing risk, and helping keep our communities and our firefighters safe. In addition to wildfire, we also have significant forest health needs across the national forest system, including in eastern forests that must be addressed. When it comes to wildfire, forest health, and the rural economy, all of these topics are connected and can be addressed simultaneously, increasing management activities, expanding partnerships, and encouraging a strong forest products industry will provide innumerable benefits to both the forest and the local economy alike. Chief, I appreciate the work that you, the Forest Service, and this administration have been doing over the past year and a half to improve how the agency functions and encourage urgently needed management. Over multiple farm bills, the committee has continually supported the Forest Service in these endeavors, and we're again trying to build on these prior successes by getting the new farm bill across the finish line this year. While there's no shortage of relevant topics before us today, I'm particularly interested in hearing more about the ongoing reorganization plan. plans to increase restoration and fuels reduction activities, and efforts to increase timber outputs where we know that we can do more. I'd also welcome comment on the agency's plans for continuing important forest research activities, including for invasive species management. All of these issues are critically important to the health and sustainability of national forests, across the country, including in Pennsylvania's Allegheny National Forest, which I have the privilege and the honor to represent. Chief, we look forward to your testimony and a fulsome discussion this morning. With that, thank you for being here and all of your efforts since the beginning of last year. Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1394.14,
+   "end": 1405.29,
+   "text": "Thank you, Mr. Thompson. Now I'd like to recognize the ranking member of the full committee, Ms. Angie Craig from the great state of Minnesota for any opening comments you'd like to make, Ms. Craig."
+  },
+  {
+   "speaker": "REP. CRAIG",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 1405.738,
+   "end": 1717.586,
+   "text": "Thank you so much, Mr. Chairman. I would like to add my condolences to those recent lives lost as well. Our hearts and our prayers go out to the entire service as well as their friends and family. I want to begin by thanking our courageous wildland firefighters, especially those battling the fires in Minnesota and the Boundary Waters Canoe Area Wilderness. I also want to recognize the search and rescue personnel from Minnesota, the Forest Service, and Canada who recently evacuated the young YMCA campers from the Boundary Waters and helped get them home to their families. I'm ashamed to say that the President responded to these acts of bravery by our neighbors to the north, by blaming them for the wildfires and lashing out and increasing tariffs on them. Today, I'll say what he should have said to our Canadian neighbors. Thank you. Chief Schultz, thank you for being here today. Before I go any further, I want to start by inviting you to join me in Minnesota to see firsthand the damage caused by these wildfires and meet with the communities and small businesses affected by the decisions being made here in Washington. Mr. Schultz, you are the first political appointee to serve as chief in the agency's history. This unprecedented decision coincides with some of the most radical shifts in Forest Service history. This includes doge cuts that forced out about 16 percent of the staff and a politically motivated reorganization. And the issues go deeper than staffing. The Forest Service diverted forest management funds that Congress provided through the bipartisan infrastructure law and the Inflation Reduction Act to pay for the deferred resignation program. That has been par for the course under this administration, using limited taxpayer dollars not to pay for critical, valuable work, but to handicap federal agencies for years to come. And it has had obvious consequences. The Forest Service treated 23% fewer hazardous fuel acres last year compared with 2024. Rural communities in Minnesota and across the country are understandably worried about what happens when the agency continues losing experienced employees and accomplishing less work. Earlier this year, you said that the agency does not intend to push anyone out the door, quote unquote. But internal documents show just the opposite. These reductions weren't accidental, they were the objective. Now, despite the challenges you face, USDA is seeking to completely reorganize the agency. History shows that requiring employees to uproot their families and relocate across the country leads to substantial attrition. At a time when the Forest Service is already struggling to retain experienced personnel, that is a risk this agency cannot afford. Despite all the proof to the contrary, we've also been told that the reorganization will not harm the research arm of the Forest Service. Research, mind you, that is intended to prevent and more quickly stop forest fires. But the Department's budget proposal for the next fiscal year eliminates funding for Forest Service research altogether. What type of message does that send to rural communities and wildland firefighters on the front lines? It's not enough that your department is putting our public lands at risk, but you've also opened the door to proposals like state and local primacy, which would be a step towards selling them off altogether, an idea so unpopular that it was removed from the Republicans' reconciliation bill last year. Chief, when so many of your decisions undermine the Forest Service's mission, people are right to ask whether that's the intended outcome. Let me close with this. There is bipartisan support for a strong and effective forest service. We all want healthier forests, more hazardous fuels treated, more trails restored, more sustainable timber harvested, and safer communities. For the rural communities many of us represent, the Forest Service isn't a political weapon to be wielded when the administration changes. It's an essential partner that supports local economies like those near the Boundary Waters in Minnesota. It protects public lands and helps to keep families safe from catastrophic wildfire. That's why this agency needs to succeed. That's why we need this agency to do better. Thank you, Mr. Chairman, and I yield back."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 1720.292,
+   "end": 1765.322,
+   "text": "The chair would request that other members submit their opening statements for the record so the witness may begin his testimony and to ensure that there is ample time for questions. So as you've heard, our witness today is Mr. Tom Schultz, chief of the United States Forest Service. Thank you for joining us again today, Mr. Schultz. And I do apologize for my Freudian slip of trying to introduce you as our fire chief. just a reflection of what's happening back home. But we will now proceed to your testimony. You will have five minutes. The timer in front of you will count down to zero, at which point your time will have expired. So Chief Schultz, you may begin whenever you are ready."
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 1767.359,
+   "end": 2110.562,
+   "text": "Chairman Newhouse, Ranking Member Salinas, and members of the subcommittee, thank you for inviting me here today to testify. I want to begin by recognizing that our wildland fire community has experienced profound loss that occurred in western Colorado. An interagency heli-tech crew of firefighters, employees of the Forest Service, the US Wildland Fire Service, were involved in a burn over incident while working on the Knowles and Gore fires. As was previously mentioned, three of them tragically died, Ms. Barker, Mr. Hutcherson, and Ms. Watson. These three dedicated public servants made the ultimate sacrifice, selflessly protecting the people and communities that we serve every day. And last week, as was mentioned, we lost a contract helicopter pilot named Nicholas Dale from Canada, who was supporting welfare operations in Colorado. These tragedies are heartbreaking reminders that behind every engine, aircraft, and incident management team, there are people who willingly face extraordinary risks in service to others. Today our hearts are heavy and our thoughts are with their families and all who knew and loved them, and we won't forget their sacrifice. Despite the challenges of this fire year and the tragic losses our community has endured, wildfire preparedness and response remain at the heart of the Forest Service mission. And above all, the safety of agency employees and the public remains our top priority. We are experiencing higher than average national fire activity after a dry winter. Extensive drought and excessive heat are worsening hazardous field conditions across large parts of the West and other areas as well. The agency stands ready to meet those challenges head on and continues to focus on our priority work. We are prioritizing initial response so we can keep fire small. And we're invested in staffing, coordination, contracting, and infrastructure to meet the reality that fire season is now many times 12 months ahead of the year. Our baseline goal is to have 11,300 operational firefighters in place by mid-July to prepare for the peak of the fire season. This year we reached that goal in record time, earlier than any year since 2022. Partly thanks to HR reforms that shaved months off our onboarding process. And more than that, we exceeded our goal by more than 500 firefighters for a total of more than 11,800 firefighters this year. As a result, we're entering the heart of the season with more operational firefighters than we've had before. In addition to our operational firefighters, we have approximately 10,000 non-fire red-carded personnel. Some have asked whether recent workforce changes have reduced our firefighting capacity, and the answer is no. Our operational firefighting workforce was exempt from the hiring freeze and deferred resignation programs. When you combine our operational firefighters and our red-carded staff and our administratively determined emergency hires, the Forest Service can mobilize more than 28,000 responders in support of the wildfire incidents. And we continue to strengthen the interagency partnerships that make our nation's wildland fire response system the strongest in the world. We're also working with Department of Interior and Congress as directed on the administration's broader effort to consolidate the nation's wildland fire management systems. These efforts are moving forward without compromising operational readiness. This fiscal year we have treated nearly 2.5 million acres of hazardous fuels to date and anticipate meeting our target of 3.6 million acres. We have more than 1.7 million acres treated by prescribed fire and nearly 550,000 acres more than last year at this time. These achievements reflect not only strategic investments and partnerships, but dedication and bravery of our firefighters. Wildfires do not respect man-made borders. They don't care about jurisdictional boundaries or property lines. That is why our partnerships are critical to the work that we do on the landscapes. The Forest Service is working alongside state, tribal, and local governments to manage the nation's forests more effectively. In the past two years, we have entered shared stewardship agreements with seven states, four tribal nations. And by the end of 2026, we have 571 active good neighbor agreements across 39 states. Through collaborative work, we can responsibly manage natural resources for forest health and provide economic opportunities for prosperity to protect communities and infrastructure. Court of the shared success is prioritizing active management. In 2025, we exceeded our timber targets, selling 2.95 billion board feet of timber. This supports domestic mills, strengthens rural economies, and improves forest health. We're implementing our natural active forest management strategy. In 26, we have sold almost 2.2 billion board feet to date, and are on our way to meeting our target of 3.2 billion board feet by the end of this fiscal year. We're also modernizing our grazing processes and expanding access to ensure grazing continues to promote healthy landscapes and resilient rural communities. Last year we completed the highest level of reforestation in more than 25 years, reforesting almost 287,000 acres, the highest level since 1998, while improving stands on another 165,000 acres. National Forests receive more than 160 million visitors annually. That is a remarkable public benefit and brings economic benefits to gateway communities. We're working to expand recreational access and improve visitor experience for the millions of Americans who enjoy their national forests. Lastly, I know that USDA reorganization remains on top of mind for many members. We are moving leadership and decision-making closer to communities and landscapes that we serve. To this end, we will be moving our headquarters to Salt Lake City this fall, transitioning from a regional structure to a state-based organizational model, establishing operational service centers and consolidating research leadership. So science is better connected to operational needs. As part of our reorganization, we're also taking a hard look at our facility footprint. The Forest Service can no longer afford our leasing cost that is roughly about a $3 billion deferred maintenance backlog for buildings. These decisions are about improving mission delivery, investing in safe and functional workspaces, and being responsible stewards of taxpayer dollars. In closing, Chairman Thompson, Ranking Member Craig, and members of the committee, thank you for having me here today. I welcome your questions."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2112.16,
+   "end": 2190.2,
+   "text": "Thank you Chief Schultz for your testimony. At this time, members will be recognized for questions in order of seniority, alternating between majority and minority members, and in order of arrival for those who joined us after the hearing convened. You'll be recognized for five minutes each in order to allow us to get to as many questions as possible. With that, I recognize myself for five minutes. Chief Schultz, Forest Service has described the pending reorganization as an effort to replace the agency's regional structure with a state office model, which you just summarized. My understanding is that instead of nine regional offices, we will now have 15 state offices, with some serving multiple states. So my question is, could you explain the agency's position on how this restructuring will increase administrative efficiency and improve forest management? And also could you address that some have suggested that this reorganization specifically shifting away from the regional structure is a new idea. Has the Forest Service considered in the past any of the structural changes that the reorganization is proposing?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 2192.268,
+   "end": 2387.558,
+   "text": "Mr. Chairman, thank you for the question. The short answer is yes, we have considered reorganization multiple times in the past. Most recently in 2007, there's actually a study that's on the Forest Service website that kind of outlines some of the review that was done in 2007 about reorganization. Many of the things that we're looking at today are not new. The Forest Service actually started the reorganization effort thinking about things even in 2024. There's been a lot of discussion here today about what we're doing or what we're trying to do with this effort. I want to just remind everybody that when we came into this office, we had about a $750 million shortfall in funding. There was additional funding provided from IIJA and IRA. Back in 2021 and 22, the intent all along was never to retain all of those employees. It was one-time funding. So the Forest Service staffed up all of these employees to the tune of about 6,000 to 7,000 employees between 21 and 24. The intent was to have those folks up at that level and then over eight more years to let them go. So if you look at our staffing levels today, where we sit at about 30,000 employees, we're similar to where we were back in 2019. We actually have a little more employees today than in 2019. With the staffing, we keep talking about all of these employees that were let go or what the intent was. The intent was to make sure we manage within the budgets that we have. But to your point, sir, reorganization proceeded. us coming into office. It was started by the Forest Service back in 2024, but there have been prior studies looking at this as well on the website that are available to the public. Again, a full blown study in 2007. In terms of the state model, we looked at a lot of different options. So within USDA, we have state conservationists. We have within Department of Interior, the BLM has state directors. We looked at that model, we look at a lot of the agencies we collaborate with, and we felt that that was going to be a model that was more attentive to the needs of cooperators around the country. So you're right, we went from nine regions, we're proposing 15 state director offices. I'll just give an example on the West Coast, for instance, we have some members. We have a single regional forester right now that is over California, Oregon, Washington, and Alaska. Under this model, we have a state director in Alaska, in Washington, in Oregon, and in California. We think that model provides greater opportunity for communication and coordination, not only with the state. but also with counties, with tribes, with cooperators at that state-based level. We have multiple regions right now where they cross multiple states. So we have, for instance, in Montana, within Wyoming, within Idaho, we have multiple regions. So for instance, in Wyoming, we have Two regions there, and sometimes you have different direction that comes from different regions. And the states have been frustrated by the current model that we have. So we think it's a better way to deliver services. We think it provides greater communication with the states and other cooperators at that level. So that's what's driving that. And that office is going to be much smaller. So we're looking at probably somewhere between 8 to 10 employees at most at a state director office compared to having several hundred employees at a regional office."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2389.399,
+   "end": 2390.58,
+   "text": "Well, thank you for that."
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 2390.64,
+   "end": 2390.9,
+   "text": "Yes, sir."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2392.585,
+   "end": 2400.612,
+   "text": "I will ask further questions perhaps in the second round, but now I'll turn to my ranking member, Ms. Salinas, for her five minutes of questioning."
+  },
+  {
+   "speaker": "REP. SALINAS",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 2402.188,
+   "end": 2444.155,
+   "text": "Thank you Chairman Newhouse and thank you Chief Schultz for your testimony. This year's wildfire season is already demonstrating the dangerous and increasingly year-round nature of wildfire risk, threatening communities, public health, and natural resources across our country. The Department of Ag and Forest Service play a crucial role in preventing and combating wildfires. So in carrying out a sweeping reorganization of USDA and the Forest Service, it's important to look at the data and seek public input for guidance. As part of that review process, USDA sought public comment about this reorganization with the purpose of hearing from the public and your own employees about your plans. Do you know how many responses the agency received?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 2445.397,
+   "end": 2446.458,
+   "text": "I do not know, no ma'am."
+  },
+  {
+   "speaker": "REP. SALINAS",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 2446.871,
+   "end": 2618.705,
+   "text": "Okay, well, USDA received over 14,000 public comments about the reorganization. 27% of general comments were specifically about the Forest Service. Do you know what percentage of comments provided positive feedback and what percentage provided negative feedback? No, ma'am, I don't know. Well, 82% expressed negative sentiment. The reorganization proposal received less than 20% positive feedback. Tribal representatives, conservation groups, and even former Forest Service staff opposed the move. And the key themes in the feedback related to safeguarding the Forest Service mission, loss of local oversight and expertise. Reductions in personnel and resources and transparency in the reorganization process. Stakeholders overwhelmingly rejected this plan and it was folks with some expertise. Another important factor for reorganization is how it will affect staffing levels. Chief Schultz, you testified at the Senate Agriculture Committee that you did not think that staff subject to relocation would likely leave. You said, and I'm quoting from your testimony, we do not anticipate overall that it is going to be a significant number of people. But your testimony directly contradicted by what the department said in its internal previously confidential reorganization plan that recently became public. The reorganization plan said, and I quote, a significant number of employees will decline geographic reassignments. These are previously undisclosed documents directly from USDA officials. Recent history and surveys back up what the USDA's own report said about this reorganization. In 2019, the relocation of the Economic Research Service and National Institutes of Food and Agriculture from Washington DC to Kansas City, Missouri, resulted in about 85% of employees either quitting or retiring instead of actually relocating. The relocation of BLM headquarters in 2019 caused 87% of the affected employees to leave. And just this year, 76% of USDA employees DA employees surveyed by the American Federation of Government Employees said they would not relocate if asked. Given all this evidence, it seems clear that requiring staff to relocate results in staff leaving and the loss of critical expertise and institutional knowledge. So Chief, you are on the record, and I want to give you an opportunity to revise your prior testimony. Do you now admit that based on recent history, survey data, and internal documentation, the reorganization plan will likely result in a significant number of employees declining geographic reassignment?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 2619.925,
+   "end": 2725.836,
+   "text": "Ms. Salinas, I do not change my statement previously. What I would tell you is that right now we're looking at less than 500 employees that we would anticipate having to relocate across the agency. Most of those would be in the Washington office. For instance, in Oregon right now, we talked about relocating folks from the office downtown. And we have basically told them within their current commuting area, the Oregon staff Portland would have an opportunity to locate without having to relocate their homes, but they could drive to the locations in the future, other force. So no, we expect less than 500 people across 30,000 employees to actually have to physically relocate. Of that 500, I don't have a good sense whether that's gonna be 50% or 80%, as you alluded to some prior statistics. But overall, we have worked with employees extensively. We're currently surveying our employees about where the ones that would have to relocate, where they would like to go. In terms of the job, they're having input into that process. It's been an extremely thoughtful process. It's not necessarily evident externally. We have town hall meetings every two weeks to work with our employees, to communicate with them. We are sitting down with those employees to identify options for them in jobs. So I do not change my prior statement. I think overall we are not going to have significant losses of employees through this process. In most cases, people are going to be able to continue to work from locations where they're at. We talked about those three offices in Atlanta, we talked about Minneapolis, and we talked about Portland. And in Portland, like I just said, we think we're going to have opportunities for most if not all of those employees to be able to stay where they live and commute within that commuting area. So I don't change my statement."
+  },
+  {
+   "speaker": "REP. SALINAS",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 2726.597,
+   "end": 2733.062,
+   "text": "Well, I look forward to that reorganization working out for the workers and my time has expired, so I yield back."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 2733.993,
+   "end": 2740.578,
+   "text": "Thank you, Ms. Salinas. Now I turn to our committee's chairman, Mr. Thompson, for his five minutes."
+  },
+  {
+   "speaker": "REP. THOMPSON",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 2741.519,
+   "end": 2867.948,
+   "text": "Well, thank you, Chairman, Ranking Member. Chief Schultz, again, great to see you. Great to be with you. Thank you for being here. Quite frankly, thank you for the reorganization effort. I have been working closely with US Forest Service for 18 years in my time serving here in Congress. Staking the game with the Allegheny National Forest, but my work as a member of Congress has really been looking across the country, visiting damaged areas, devastated by wildfire. And I think this reorganization, I appreciate the fact you noted this started under the Biden administration in 2024 with the Forest Service, but you really have implemented. And I think you've been very sensitive to employees' needs, and that is important. But what is most important is the effectiveness of the U.S. Forest Service. And I think this reorganization is good news for forest health, for the economy, particularly the rural economy, and for rural communities. Congratulations on what you've shared, that in terms of firefighting staffing, you've exceeded that goal already. The treatment of now 2.5 million, looking at 3.6 million acres. Partnerships that you are emphasizing with states and tribes and private lands, expecting 3.2 million board feet of harvest by the end of the year. That's all great news for this country, and quite frankly, things I've advocated for for 18 years. It does take change, and change isn't easy. A lot of us don't deal well with change, even when it's the most righteous and the most needed. I much appreciate the President's executive order on timber and wood products. as well as the calls for increasing harvest levels across the National Forest System. Can you update us on what actions the Forest Service is taking to increasing harvesting in the National Forest System?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 2869.622,
+   "end": 3022.848,
+   "text": "Mr. Chairman, Mr. Thompson. Yes sir, so what I will tell you is that we've done multiple things. We've adopted an active management strategy, which we've trained our employees on, which we've provided clear guidance and direction. So Congress passed in reconciliation bill direction that encourages us every year to increase over the next ten years the volume that we're selling by 250 million feet a year, and we're on target to do that. I know sometimes that seems alarming to people to put this in context what this means. Every national forest has a forest plan. If we just implement every forest plan across the country, which is what most people advocate for, implement your forest plan. If we just implement forest plans, That would be somewhere between six and a half and seven billion board feet a year. So what that tells you is today, we're doing about half of the work in the forest plans across the country. So if we follow the direction from Congress, by the end of ten years, we will be at full implementation of forest plans, which includes not just timber targets, but forest management is a tool to get all of this work done. So we're on target to do that, so we're doing it. We're not just focusing strictly on just timber, fuels work, we're doing recreation work, we're doing all of these things at Forest Plans Direct, other things that we're doing. We're using tools that we haven't looked at for years. So you go back to 1944, there was a sustained yield unit law passed. We haven't done anything with that in years. We adopted a sustained yield unit in Montana that goes across six national forests. which is going to keep those wood products produced locally. We're doing 20-year agreements. We've done those basically in Nevada. We've looked at those in Oregon, where we're doing 20-year agreements not just with NGOs and part of mills that are doing work, we're also doing them with state agencies to increase the outputs that we can look at and treat more ground. You know, what's so interesting to me, we talk a lot about the work that needs to be done. We're doing a fraction of what needs to be done. And I'll bring up real quick, we talk about wildfire. You look at the Cottonwood fire, and we forecasted this was going to happen. So we burned 100,000 acres down on southern Utah. Not only did it burn homes and burn the landscape catastrophically, now we have major floods impacting those communities. We had a family that was just. basically totally killed by that flood event. There are so many things happening on the landscape that happened post fire. So the more we can do to get that work done in advance is critical for communities to protect those communities. So we're doing a lot of work, sir, and we're on target this year to meet those targets. The fuels work that we're talking about doing, the timber work that we're talking about doing, the recreation work, all of that, the grazing work, all ties into managing for healthy forests."
+  },
+  {
+   "speaker": "REP. THOMPSON",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 3024.374,
+   "end": 3050.392,
+   "text": "Thank you for those efforts and I know that those will continue as you work years for future years here of increasing that harvest and also preemptively trying to prevent those wildfires and the impact on soils where it destabilizes the soil and then a rain comes and a lot of that winds up in great streams. So thank you so much, Chief. Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3050.692,
+   "end": 3055.537,
+   "text": "Thank you, Mr. Chairman. Now we'll turn to the ranking member of the full committee, Ms. Craig, for her question."
+  },
+  {
+   "speaker": "REP. CRAIG",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3056.282,
+   "end": 3086.93,
+   "text": "Thank you, Mr. Chairman. Mr. Schultz, I'd like to begin with something near and dear to the hearts of all Minnesotans. Last week, the Forest Service announced it was closing the entire 1.1 million acre Boundary Waters Canoe Area Wilderness due to wildfires burning and dry conditions on the ground. Does the fact that Minnesota lost over 104 service staff since the start of this administration have anything to do with the wilderness area's closure?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3088.852,
+   "end": 3090.294,
+   "text": "Mr. Chairman, Ms. Craig, no it does not."
+  },
+  {
+   "speaker": "REP. CRAIG",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3091.712,
+   "end": 3191.57,
+   "text": "No, I mean, that's strange because the last time this happened in 2021, the closure followed an extremely dry summer, D4 drought levels, and a month of the highest wildfire activity designation, preparedness level five. Firefighters were tired and resources were stretched as thin as they get. When the boundary waters closed this time, we were at preparedness level four. And as far as I can tell, the difference is that the Forest Service has lost more than 6,000 staff since 2024, including more than 100 employees in Minnesota. And the incident commander for the wildfires was recently quoted as saying, quote, we only have so many resources to go around, end quote. That would certainly suggest that the lack of staffing was at least related to the closure. Turning now to the Forest Service reorganization, I'd like to read from the spending bill for this year that funds the Forest Service. This was a law passed by Republican majorities in both chambers and signed by President Trump, quote. None of the funds made available in this act in this and prior fiscal years may be reprogrammed without the advance notification and approval of the House and Senate committees on appropriations in accordance with the reprogramming procedures contained in the explanatory statement. Put simply, you need congressional approval to implement this reorganization. Chief, do you agree that you need congressional approval to implement this reorganization?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3192.631,
+   "end": 3204.222,
+   "text": "Mr. Chairman, Ms. Craig, no, we do not believe that. We've gotten direction from OGC at USDA that we can move forward without congressional approval. We do believe we have to notify Congress which we have done that through this process."
+  },
+  {
+   "speaker": "REP. CRAIG",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3205.359,
+   "end": 3282.301,
+   "text": "Well, I appreciate that you have on the advice of your lawyers, and I understand there's ongoing litigation on the topic, but the letter of the law seems clear enough to me. And I'm going to be watching the outcome, obviously, of that litigation very closely, because I don't take the flaunting of congressional intent Let me read from the explanatory statement of the funding law governing the US Forest Service for you. A reprogramming shall also consist of any significant departure from the program described in the agency's budget justifications. This includes all proposed reorganizations or other workforce actions, detailed below, which affect a total of 10 staff members or 10% of the staffing of an affected program or office, whichever is less, even without a change in funding. So again, you've sent reorganization notices to employees, including around 500 people who've been told to pack up and move to a different city out west. Before you started this reorganization, did you receive the approval of the appropriations committees to do so as required by law?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3283.742,
+   "end": 3287.848,
+   "text": "Mr. Chairman, Ms. Craig, we did not receive approval because we did not think it was required by law."
+  },
+  {
+   "speaker": "REP. CRAIG",
+   "cluster": "SPEAKER_01",
+   "confidence": "high",
+   "start": 3288.289,
+   "end": 3339.293,
+   "text": "Well, I look forward to the courts opining on that. I look forward to the results of your reorganization. And I have serious concerns that this administration knows what the hell it's doing in running this agency. The brain drain and the lack of focus on research in our country is extraordinarily dangerous, and it is literally costing lives. So Mr. Schultz, I appreciate you being here today, but I also believe that this administration, USDA, and your agency are screwing this up in a very big way, and the consequences for our communities are disastrous. Thank you, Mr. Chair, and I yield back."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3340.033,
+   "end": 3348.757,
+   "text": "Thank you, Mr. Craig. Now I'll turn to gentleman from California, Mr. Valadeo, for his three minutes of, excuse me, five minutes of questions."
+  },
+  {
+   "speaker": "REP. VALADAO",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 3351.205,
+   "end": 3373.618,
+   "text": "I appreciate the extra two minutes, Mr. Chairman. Chief Scholl, thank you for being here today in front of the subcommittee. Appreciate your time. Is the Forest Service prioritizing aggressive initial attacks when a fire, even small, could threaten nearby communities, watersheds, or downwind agriculture areas? Further, how does the agency decide when to fully suppress a fire and when to passively contain it?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3375.231,
+   "end": 3412.445,
+   "text": "Mr. Chair and Mr. Valdeo, so the first question is, do we initiate aggressive initial attack? Yes, we do. We know that keeping fire small protects, firefighters protects communities and also saves funding. In terms of, just so you know, every fire has a full suppression strategy, every fire that we look at. Some of those use direct attack. methods and some use indirect attack methods. It's based on weather conditions, it's based on topography, we look at the safety of the firefighters, we look at the communities impacted. So all of those go into those tactical decisions that are being made, but I will assure you that every fire has a full suppression strategy."
+  },
+  {
+   "speaker": "REP. VALADAO",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 3413.779,
+   "end": 3428.612,
+   "text": "When it comes to wildfire management, what new technologies are you most excited about and how are they helping the Forest Service detect fires sooner, manage forests more effectively, and protect firefighters? And how will you ensure these tools are widely available in California and other high-risk areas?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3429.703,
+   "end": 3484.195,
+   "text": "Mr. Chairman, Mr. Valdeo. What's really exciting is a lot of the new technologies you mentioned, but the camera technologies that exist. A lot of that technology actually came out of California. University of California, Santa Barbara designed some of this, which has also been commercialized. But we have many cameras now across California that are not just on four service sites, but on private sites, state owned sites. That information goes in the public domain, so when a smoke is detected, That information goes immediately to dispatch, which enables us, the Forest Service, or other firefighting agencies to dispatch crews to those sites. So that is a very unique technology. There's also satellite technologies available to identify where smoke is coming from. So whether it's satellites, whether it's LIDAR information that's being used, or whether it's cameras, there's a lot of information that's enable us to detect fires sooner and then dispatch crews quicker to protect communities and put fires out."
+  },
+  {
+   "speaker": "REP. VALADAO",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 3484.654,
+   "end": 3499.812,
+   "text": "Thank you. Given the effects of wildfire smoke on downwind farming communities and outdoor workers, how can the Forest Service best coordinate with growers, counties, and local air districts when setting forest management and wildfire response priorities?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3501.594,
+   "end": 3542.48,
+   "text": "Mr. Chairman, Mr. Valadeo, I think the biggest thing, as you talked about, is the coordination that's required. In many cases, we have smoke coordination centers in different states that work not only with state agencies, but also with counties and local officials. So I think the biggest thing is whether it's prescribed fire, letting folks know what we're planning to do and when that is, they might be aware of that. The other issue is we developed, we have a system called PODS, which looks at areas that we can basically, that we can put on the maps that we can see where we need to protect communities. And we share that information with cooperators, including farmers and ranchers, so they can see those areas well in terms of where we want to stop, fire, and protect those communities, including those private lands that you're mentioning."
+  },
+  {
+   "speaker": "REP. VALADAO",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 3542.943,
+   "end": 3563.607,
+   "text": "All right, thank you. And when a wildfire is finally contained, the work is far from over, obviously, and there is often a limited window to begin the recovery. What does the Forest Service do to speed up appropriate salvage, logging, tree removal, and reforestation after the wildfire? And what changes can help from Congress would allow this work to begin sooner?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3565.721,
+   "end": 3646.653,
+   "text": "Mr. Chairman, Mr. Valadeo, there's a lot of stuff worked into that question. So post-fire recovery is one of the biggest things we have to focus on. So we have different funding sources. So immediately after a fire, we have bare funding. And that's funding, that's suppression to actually put things back into place, whether it's seeding, whether it's fixing roads, bridges, immediately at our direct effect of the fire. Then we have other funding we can pursue to protect broader infrastructure issues that could be fencing and other things. When it comes to post-fire recovery, the salvage. It depends on where it's at, what infrastructure is there, but we have in some cases, last year I have an example in the Colville Forest, we had a fire in September. We had the environmental assessment completed within two weeks. The salvage operation was completed within three months of the fire. So there's opportunities to move forward, categorical exclusions and other things that we can do to expedite this. The other piece is also looking at, we also have to get trees planted in many parts of the landscape. In California, for instance. You can look at many of those big fires. We talk about a big fire being 100,000 acres. That's a small fire in California, unfortunately. We've had two million acre fires in California in the last six years. Cal door fire was 235,000 acres. When you look at what needs to be done for removing the dead trees, dealing with the vegetation and brush that's come up, planting new trees. There is significant work on the landscape, reforestation needs to happen as well. So all of that is the work that we need to do to recover the forest post fire."
+  },
+  {
+   "speaker": "REP. VALADAO",
+   "cluster": "SPEAKER_05",
+   "confidence": "medium",
+   "start": 3648.223,
+   "end": 3652.668,
+   "text": "Thank you. My time's expired, so I yield back to the very senior chairman of the committee."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3654.651,
+   "end": 3661.86,
+   "text": "Thank you, Mr. Valadeo. Turn now to the gentleman from New Mexico, Mr. Vasquez, for his five minutes of questions."
+  },
+  {
+   "speaker": "REP. VASQUEZ",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3662.466,
+   "end": 3718.891,
+   "text": "Thank you, Mr. Chairman. Chief Schultz, thank you for being here with us today. It's great to meet you. Mr. Schultz, as you know, the creation of the Forest Service dates back to the 1900s as our nation was experiencing an industrial boom fueled by intense resource extraction and timber harvesting across the West. Republican President Teddy Roosevelt understood that there needed to be a check on the influence of wealthy timber companies and railroad tycoons who saw the forest only as a commodity, not as an ecosystem, prioritizing short-term financial gain over the long-term health of our forests. The agency was founded then to balance conservation, recreation, timber production, resource extraction, grazing, watershed management, wildlife habitat, and sustainable timber stocks so that these lands would endure and be productive for future generations. Chief Schultz, do you believe that you follow these guiding principles of folks like Teddy Roosevelt and Gifford Pinchot?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3719.851,
+   "end": 3722.713,
+   "text": "Mr. and Mr. Vasquez, yes, I do believe we follow those principles."
+  },
+  {
+   "speaker": "REP. VASQUEZ",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3723.267,
+   "end": 3843.031,
+   "text": "Well, that's great, because today I feel like we're traveling back in time. And we're facing some of the exact same issues and the exact dilemma that these great leaders once faced. In New Mexico, we pride ourselves on finding a balance between extraction and conservation. Because we know with good conservation and management, we can do both. Our public lands define us as a people in New Mexico and as a state. But unfortunately, we're being hampered. In that mission, we've lost now 372 US Forest Service employees in New Mexico that have been either fired or forced into retirement. Wildfire season here is now year round, and we've seen the most devastating fires over the last several years add great damage to our homes, ranches, watersheds, and rural communities. Last year alone, more than 180,000 acres burned across New Mexico, including in the trout and buck fires, and I was there visiting just last week. Families lost homes, ranchers lost grazing land, and fencing were thousands and thousands of dollars. Communities were displaced and left facing years of recovery. In New Mexico, catastrophic wildfires are our major disasters. Yet as we desperately need the resources to prepare for fire and mitigate its impacts, the Forest Service is carrying out the largest reorganization in its history while cutting staff across the nation. Now, I've personally met with laid off fire trail crews in my district in the Gila National Forest. We're the folks who clear the way for fire lines in our wilderness areas. In the most remote areas of the Gila, we're given pink slips right before fire season. Chief, the Forest Service does not need a chaotic doge style overhaul, and we've seen how that's worked in other agencies. I think what we need is for you to stand up for its mission, to support the public servants who work across our country, and to allocate the resources where they're desperately needed. So Chief Schultz, let me ask you, how do you justify cutting over 500 USDA jobs, 300 plus Forest Service jobs in New Mexico during one of the most drought-stricken summers after some of our largest wildfires?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3844.077,
+   "end": 3900.743,
+   "text": "Mr. and Mr. Vasquez, what I will tell you is that when you look at the firefighting resources we have today, as I mentioned in my statement, we actually have more firefighters today than we've had in the recent past. So we have 11,800 firefighters, which we've exceeded our target for this year. When it comes to other employees, I try to go through this again. We came into this cycle, and at the end of 24, early 25, there was a $750 million budget shortfall. The Forest Service does not have the funding to maintain the staffing levels. that it had in 2024. The agency brought on close to 7,000 new employees over about a four-year period. The intent was never to keep those employees long-term. The intent was always to let those folks go. So what we're trying to do is address the shortfall in funding. And you're right, there have been instances where it's not been equal in terms of how we've done this. But the intent is through this reorganization to push more resources from desks to the forest and the districts to get that work done."
+  },
+  {
+   "speaker": "REP. VASQUEZ",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3900.763,
+   "end": 3934.696,
+   "text": "Thank you, Chief. Well, I couldn't agree more. And those were folks that were in the forest. And in our case, as we talk about allocating resources, if they're limited, certainly you should ask Congress for more money to make sure that those trail crews can get into those wilderness areas to cut those vital pathways to cut fire lines in our wilderness areas, which are very remote and hard to get to, especially in places like the Gila. Now you're planning to relocate your entire DC headquarters to Salt Lake City. And Chief, I want you to be honest with me and with this committee. How would you describe the morale of your employees at headquarters right now?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 3937.268,
+   "end": 3966.592,
+   "text": "Mr. Chairman, Mr. Vasquez, I think the morale at headquarters varies. So we have approximately 750 people assigned to the Washington office. Half of those folks already work in the field. So half of those 750 already work across the West and elsewhere. Of the folks in DC, the roughly 350, we're anticipating right now probably less than 100 of them are going to have to relocate. So those folks have to relocate. They're going to have more stress than those that aren't going to have to relocate."
+  },
+  {
+   "speaker": "REP. VASQUEZ",
+   "cluster": "SPEAKER_08",
+   "confidence": "high",
+   "start": 3966.911,
+   "end": 3983.197,
+   "text": "Thank you, Chief. Well, my time is expiring and I just want to, again, encourage you to look at your greatest resource, your employees, as the greatest resource and truly believe in the mission in the Forest Service and follow after the footsteps of Gifford Pinchot and Teddy Roosevelt. Thank you, Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 3983.757,
+   "end": 3990.419,
+   "text": "Thanks, the gentleman from New Mexico. Now we turn to the gentleman from California, Mr. Costa, for his five minutes of questions."
+  },
+  {
+   "speaker": "REP. COSTA",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 3990.685,
+   "end": 4070.667,
+   "text": "Thank you very much Mr. Chairman for holding I think this important subcommittee hearing continuing oversight that I think is so critical for us around the country and our ranking members and for your approach and input because I think we share a lot of similar concerns and it's always good to see the Chairman. I've made no secret of my frustration with this reorganization plan going back to last year. I mean, I still am trying to find the campaign efforts by the President when he was running that, boy, his first priority was going to be to reorganize the Department of Agriculture. And the presentation, the justification, the public input, the regional efforts, I think have all been lacking. Let me get to the heart of today's discussion. President's budget eliminates funding for forest and rangeland research and collaborative forest landscape restoration program, while more than quadrupling the funding for the forest products. Would you concur, Chief Schultz, with the statement that we no longer have a fire season, but it's a fire year throughout so much of our country, certainly including western states?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4071.556,
+   "end": 4079.239,
+   "text": "Mr. Chairman, Mr. Costa, I would agree with that, that the fire season extends beyond just what we think of a traditional season. And it's across the country, it's not just in the west."
+  },
+  {
+   "speaker": "REP. COSTA",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4079.259,
+   "end": 4095.584,
+   "text": "No, I know, I know, I said western states and throughout the country. So therefore, aren't we robbing Peter Depey Paul approach, cutting research and prevention policy, only to pay for more wildfire suppression down the road?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4097.823,
+   "end": 4103.565,
+   "text": "So, Mr. Chairman, Mr. Costa, you talked about the President's budget, which is true, that research is zeroed out in the budget."
+  },
+  {
+   "speaker": "REP. COSTA",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4103.786,
+   "end": 4106.827,
+   "text": "Well, how will these cuts affect future suppression costs?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4108.908,
+   "end": 4113.43,
+   "text": "What we would anticipate is research would not be done necessarily by the federal entities, but by others."
+  },
+  {
+   "speaker": "REP. COSTA",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4113.49,
+   "end": 4116.771,
+   "text": "Would you provide an analysis to the subcommittee here and the full committee?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4119.212,
+   "end": 4121.013,
+   "text": "Mr. and Mr. Costa, I'm not trying to understood that question."
+  },
+  {
+   "speaker": "REP. COSTA",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4121.672,
+   "end": 4122.753,
+   "text": "You're going to skip the question?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4123.073,
+   "end": 4124.333,
+   "text": "No, I didn't understand the question."
+  },
+  {
+   "speaker": "REP. COSTA",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4124.393,
+   "end": 4131.537,
+   "text": "Would you commit to coordinating that analysis of these impacts of these cuts and provide the results to the committee?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4133.678,
+   "end": 4143.443,
+   "text": "Mr. Chairman, Mr. Costa, right now, we're looking at the house mark that has been provided by House Interior Appropriations, and we don't see those cuts reflected in the house mark right now."
+  },
+  {
+   "speaker": "REP. COSTA",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4143.963,
+   "end": 4151.047,
+   "text": "Well, I mean, you either will look at the impacts or you won't. I mean, I think it's a pretty clear question."
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4151.878,
+   "end": 4154.7,
+   "text": "So we have not done an analysis, so I have nothing to share with you right now, sir."
+  },
+  {
+   "speaker": "REP. COSTA",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4154.76,
+   "end": 4159.764,
+   "text": "Okay, will you commit to the subcommittee that you will look for such an analysis?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4160.325,
+   "end": 4165.269,
+   "text": "Mr. Chairman, Mr. Costa, should there be those reductions take place, we will look at that impact."
+  },
+  {
+   "speaker": "REP. COSTA",
+   "cluster": "SPEAKER_02",
+   "confidence": "high",
+   "start": 4165.349,
+   "end": 4322.096,
+   "text": "Those reductions are going to take place. Chief, the agency's expanded timber in certain areas, regions, I think makes sense, I support that. Funding cuts that are involved in your reorganization plan, 20 out of 57 offices being closed. Let me give you a take on California, because I guess we're your favorite target, and not in a good way. Six offices being closed. Anderson, Fresno, Chico, Fort Bragg, Mount Shasta, Hat Creek. Research that I think is cutting into the muscle all the way to the bone in terms of the necessary research that's taking place. Let me go further to implement the impacts to California that I find very troubling. Not only to the closure of those offices, but let me tell you, in California the net changes. Forest Service, 515 reduction, 9%. National Park Service, 183 employees, 9% cutback. Geological Survey, 220, 24% cutback. Bureau of Land Management, 139 cut, 17% cut. US Fish and Wildlife, 130, 17% cut. It goes on, Bureau of Reclamation, Indian Affairs, Bureau of Safety and Environmental Enforcement. Let me tell you the impacts to our national forest, our parks, our wildlife, and our refuge's rain lands. They are a source of drinking water for millions, habitat for fish and wildlife, grazing lands for ranchers, economic lifeblood of rural communities. You know that, I don't have to tell you. Furthermore, 18% fewer hydrologists, 22% fewer soil scientists, 33% fewer ecologists, 57% fewer entomologists, 60% fewer plant pathologists. All in California, monitoring water and snow and avalanche for drought, we've had a 19% cut. 19% sensitive weather and snow pack measurements that are key to managing our water supply, further cutbacks. It makes no sense. Let's be doubtful on this. reorganization plan because I don't think you're taking into the accounts the important role and the job that is being done by these people who have dedicated their lives in many instances. My time's expired, but Mr. Chairman, I want to continue this conversation because out west and in California, we're not happy campers."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4322.456,
+   "end": 4328.398,
+   "text": "Thank you, Mr. Costa. Now I'll turn to the lady from Hawaii, Mr. Kuda, for five minutes."
+  },
+  {
+   "speaker": "REP. TOKUDA",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4329.265,
+   "end": 4427.226,
+   "text": "Thank you, Mr. Chair. Good morning, Mr. Schultz. The Institute of Pacific Island Forestry, or IPIF, is the Forest Service's premier research center for tropical forests, invasive species, wildlife resilience, and ecosystem health across Hawaii and the U.S. Pacific Territories. IPIF is also one of the 57 of 77 research facilities that your department is proposing to close. Now, USDA claims that these planned closures are intended to move federal resources closer to the communities you serve. So I'm very confused why you would propose closing this facility in Hilo that studies the trees that are literally in their backyard, like across the parking lot from their labs. I know this because I visited the facility in May just recently and saw firsthand the unique instruments and tools that IPIF uses to conduct invasive species and wildlife resilience research that are critical to our state and the Pacific territories. We've been told the proposal to close IPIF is strictly a business decision. If this is a truly business decision, the math just does not add up. The Forest Service holds a $1 lease on this facility through 2067, making it one of the least expensive research stations in your portfolio, especially in a high value real estate market like Hawaii. Mr. Schultz, is IPIF still being considered for closure? And if so, what other factors other than cost are you considering in your assessments?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4428.787,
+   "end": 4445.95,
+   "text": "Mr. Chairman, Mr. Kuda. So we are still evaluating the sites. So we talked about 20 sites to be retained. There were 57 sites that we're still evaluating. This site is still being evaluated. The information I have doesn't suggest a $1 lease. It's much more than that. We're looking at probably closer to $167,000."
+  },
+  {
+   "speaker": "REP. TOKUDA",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4445.99,
+   "end": 4457.415,
+   "text": "That is your utility cost. I know this. And there is a $2 million deferred maintenance as a result of USDA not keeping up with the maintenance. But the replacement cost for the facility is $17 million."
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4458.883,
+   "end": 4497.517,
+   "text": "Right, so the point being is this discussion has created a dialogue with other folks that use the facility. We have about 15 Forest Service employees in that entire facility of about 80 people. So we're looking at whether it's other partners helping facilitate rents, whether it's the Fish and Wildlife Service. There are other state agencies, there's other federal agencies that are there. But this whole dialogue has created a way to look at how we can fund that site differently. So we've not made any determination to close that yet. It's on the list for evaluation, and part of that evaluation process across the country is to talk with partners about how we can meet the costs that are there, whether it's deferred maintenance and other things."
+  },
+  {
+   "speaker": "REP. TOKUDA",
+   "cluster": "SPEAKER_04",
+   "confidence": "high",
+   "start": 4497.557,
+   "end": 4633.315,
+   "text": "Okay, Mr. Schultz, I have a limited amount of time, so I just want to be clear, it is still being evaluated, because I will see that when you rolled out this plan, These facilities weren't labeled as being evaluated. They were labeled as being closed. This is highly disruptive to both the morale and the functioning of being able to get research dollars and research going in an extremely important facility. This facility takes care of critical research for things like wildfire resilience, invasive species management, two million plus acres. And I know that doesn't seem like a lot, but we live on islands in the middle of an ocean. 2 million plus acres in Hawaii, in American Samoa, in Guam, in CNMI. This is the region that we take care of here. And by the way, even to move facilities like was suggested in the initial report, We live on islands you can't drive. To even consider the cost of operating research facilities outside of IFIF would require you to get on a plane even from another island where potentially, but we're limited in lab space too, potentially you might be residing. Try and do this, Mr. Schultz. What I would ask you as you're evaluating these metrics, I'd like first of all some certainty of time, because we have valuable research being taken place in this facility, and every day of uncertainty means we potentially lose valuable researchers at this institution. But secondly, come fly to Hawaii. Do what I do every single week. From here, fly to Hawaii, get on a plane, and see how long it actually takes. By the way, you probably can't fly direct to Hilo. You have to fly to Oahu and then to Hilo. Fly and see how far it actually takes to get to Hawaii. And then fly between the islands, and then jump on another plane and get to Guam and CNMI and American Samoa. And then you'll see, when you're talking about bringing resources closer to the community, you'll see you're sitting on one of the most inexpensive, most valuable, prized, highly intensive for research institute that we have in the Pacific that you are now currently evaluating for closure. So I welcome you to Hawaii and I look forward to you getting on the plane like I do every single week, getting to Hawaii and seeing the important work that's being done right in the middle of the Pacific. Thank you, Mr. Chair. I yield back."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4633.943,
+   "end": 4643.85,
+   "text": "Thank you, Mr. Cuda. I hope that invitation extends to all of us. The gentleman from Indiana, Mr. Baird, recognized for five minutes of questions."
+  },
+  {
+   "speaker": "REP. BAIRD",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 4644.911,
+   "end": 4681.932,
+   "text": "Thank you, Mr. Chairman and ranking member, and appreciate the witness being here today and the opportunity to talk about the forests and forest management. But, you know, much like agriculture, forestry depends on having reliable domestic markets. And when local mills close, forest management becomes more difficult. because there's nowhere to go with the lower value of material and the material that we are producing. So beyond simplicity, increasing timber sales, what is the Forest Service doing to strengthen domestic markets for forest products so that we can have an active forest management program that becomes economically sustainable?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4683.838,
+   "end": 4805.672,
+   "text": "Mr. Chairman, Mr. Baird, I think it's a great question. Thank you. So just to put this in perspective, the Forest Service provides less than about 6% of all of the logs that are used in this country on an annual basis. So most of the lumber that is produced in this country comes from private lands. Let's be straight about that. So the work that the Forest Service does in many cases supports local land owners. We have different grants that we offer. We have wood innovation grants. We issued this past year close to $100 million in grants to private organizations that enable them to either expand or invest in infrastructure to create that. When it comes to markets, there was recently a meeting in the last two months in Madison, Wisconsin called Markets Matter hosted by the U.S. Endowment. The Forest Service worked alongside the endowment to host this meeting. It was about a three-day meeting. The intent was to create a roadmap for how to go forward to increase markets across the country. As we talk about this, this issue is not unique to any one part of the country. It's in the south, it's in the west, it's in the midwest, it's in the northeast. There is a lack of markets. When I talk about the biggest threat to forests in the profession of forestry, it's a lack of markets. If land owners don't have markets for their products, they will convert their lands to some other use. So we're working closely with a variety of entities to look at how we can expand markets. And there's a road map that's coming forward from the US endowment that will probably likely be discussed. probably before a committee like this at some point, about what can be done from a policy perspective, what can be done from an investment and infrastructure perspective, and then from a research perspective. So those are all areas, there was a three day summit on this, Forest Service participated in that, but we do have programs where we offer grant money to and make those types of investments. You're right, there's a role for the forest to produce and create certainty for investment off the national forest, but again, most of the production in this country comes from private lands."
+  },
+  {
+   "speaker": "REP. BAIRD",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 4808.505,
+   "end": 4859.273,
+   "text": "I understand that I see more than we're harvesting so we were had a net positive gain of board footage of timber but my next question deals with something I'm kind of interested in the farm bill GT we put in We put in a demonstration plot for biochar, and I'm really interested in biochar. When you think about the progress in Illinois, for example, and how much we had the black soil, which everybody recognizes is very productive, and a lot of that had to do with because it was in forest land for long periods of time. So my question is, how is the Forest Service evaluating opportunities to turn hazardous fuels and low waste woody material and biomass into marketable products like biochar? Just give your impression of that."
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4859.517,
+   "end": 4904.515,
+   "text": "You bet. Mr. Chairman, Mr. Baird, so there are opportunities, there are certain producers already producing biochar across the country. It's a soil amendment, as you talked about, that can be used in farmlands, mostly that can be used a little bit on forest land. You can use crop residues, you can use forestry residues to produce that product. It's something that we're definitely interested in doing that and helping facilitate that. We have numerous areas across the country on both state, private, and federal lands where we don't have outlets for pulpwood and low-value material. We see that as an opportunity to convert that material to biochar as an opportunity. So I think the encouragement that you were providing through those opportunities in the Farm Bill, I think will play out. But there are current commercial producers of biochar today, and we think that's a relevant product."
+  },
+  {
+   "speaker": "REP. BAIRD",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 4906.973,
+   "end": 4920.78,
+   "text": "It's just expensive, but it's a good way to add carbon to the soil and improve all the soil health and so on. I really appreciate us having that. I appreciate your comments. And Mr. Chairman, I yield back."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 4922.081,
+   "end": 4929.025,
+   "text": "Thank you, Mr. Baird. Now I'll turn to the gentleman from California, Mr. Carbajal, for five minutes."
+  },
+  {
+   "speaker": "REP. CARBAJAL",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 4929.663,
+   "end": 4987.162,
+   "text": "Thank you, Mr. Chair. Chief Schultz, welcome. I have the privilege of representing California's Central Coast, one of the most beautiful places in our country, truly paradise on Earth. I hope you've had an opportunity to visit. And the Los Padres National Forest is one of the crown jewels of our region. The Los Padres National Forest supports recreation, tourism, and our local communities. Yet my constituents continue to raise concerns about deteriorating roads, trails, recreation facilities, and employee housing. The administration's fiscal year 2027 budget proposes significant reductions to the very accounts that maintain this infrastructure. How does the Forest Service expect to reduce its deferred maintenance backlog while requesting less funding for the facilities and recreation accounts that address it?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 4987.222,
+   "end": 5048.974,
+   "text": "Mr. Chairman, Ms. Carbajal. First of all, I think your points are well taken. What we are looking at is the American Grand Outdoors Act is providing funding for roads and trails and others. That is in the President's budget to supporting that project. So that funding would provide approximately $300 million a year for five years to the Forest Service. So we see that money being supplemental to other work that we're doing to address some of the infrastructure needs that you're talking about. The other piece I want to just mention real quickly too, some of the deterioration. over the last year was due to lack of hiring seasonal employees. So in fiscal year 25, we did not hire seasonal employees. That decision actually predated this administration coming in, again, because of the budget shortfalls. This year we did hire seasonal employees. We advertised for 2,000 seasonals, and I think we currently have about 1,600. So those seasonal employees do a lot of that field work that you're talking about. So we see American Great Outdoors Act being an opportunity to provide additional funding for that infrastructure work. And then the seasonal employees we think can help facilitate getting that work done as well."
+  },
+  {
+   "speaker": "REP. CARBAJAL",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 5050.355,
+   "end": 5075.81,
+   "text": "Thank you. Mr. Schultz, I recently met with employees at the Los Padres National Forest who have told me that more than half of the forest service housing units in this area are uninhabitable. While employees have remained on housing waiting lists for years. How widespread is the employee housing problem across the Forest Service, and what is the agency doing to address it? And of course, especially in my district."
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5076.351,
+   "end": 5132.635,
+   "text": "Yes, sir. Mr. Carvajal, I would say the employee housing is not unique to your district. It's an issue across the country. In many areas where national forests are, those are high cost of living areas. So employee housing is challenged. We don't always have employee housing available. We do have cost of living adjustments that are varied basically by region of the country. We also have some other allowances that we can provide to employees where it's hard to hire folks at. So those are some of the things there. Some of the other opportunities we look at in the Farm Bill in 2018, there are provisions for the Forest Service to look at administrative sites. And those sites can be developed for employee housing as well as housing for the public for affordable housing. So there's proposals that we're going to be seeking here in the next six months to look at some of the existing administrative sites and forest service lands to develop affordable housing both for employees and members of the public in some of these high cost of living resort areas."
+  },
+  {
+   "speaker": "REP. CARBAJAL",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 5133.876,
+   "end": 5159.25,
+   "text": "Thank you. As I mentioned, I recently heard from employees at the Los Padres National Forest. And they have also reported that some forest service facilities lack backup generators during public safety power shutoffs, resulting in communication outages. Has the Forest Service assessed whether critical facilities in high fire risk areas have adequate backup power, and what resources are available to address those needs?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5161.385,
+   "end": 5182.875,
+   "text": "Mr. Chairman, Mr. Carter-Bajal, so we did reach out to Louis Podras. So we've got some specific information. The communications center, the dispatch center actually does have backup power and supports continuous operations during any potential outages. We don't have generators at all of our facilities, but in that specific area of the dispatch area, we do have backup power should there be an outage."
+  },
+  {
+   "speaker": "REP. CARBAJAL",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 5184.29,
+   "end": 5228.412,
+   "text": "Thank you. I'll go back and chat with them and see where maybe the disconnect is on the rest of the facilities. Chief Schultz, communities across California's central coast face increasingly wildfire risk and depend on programs like the Community Wildfire Defense Grant Program to reduce hazards before disasters occur. Congress provided $1 billion for this program through the bipartisan infrastructure law, but there has not been a new grant. announcement this fiscal year. Can you update us as to the status of these funds, appropriated funds, explain the reason for the delay, and confirm that they will be awarded to communities before the statutory deadline expires?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5228.432,
+   "end": 5233.776,
+   "text": "I'm going to share Mr. Carter-Bajal. I don't have an update on that, so we'll have to get back to you with that information, sir."
+  },
+  {
+   "speaker": "REP. CARBAJAL",
+   "cluster": "SPEAKER_00",
+   "confidence": "high",
+   "start": 5234.256,
+   "end": 5235.416,
+   "text": "Thank you. Mr."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5235.437,
+   "end": 5299.855,
+   "text": "Chair, I'm out of time, I yield back. Thank you, Mr. Carvajal. Now we'll begin a second round of questions for those members that would like to further engage in conversation with the chief. I'll start. Mr. Schultz, the House passed, I'm sure you're aware, in the Farm Bill, there's language contained in that to fully provide for a full fix of the cottonwood issue. The Forest Service under both Republican and Democrat administrations have said they support a fix because additional consultation is not necessary. Without a permanent fix the agency would have to rewrite I believe more than a hundred different forest plans which would take years and funding and staff hours to accomplish with no actual benefits. So Chief Schultz could I ask you what your views are on this Cottonwood issue and do you support a permanent legislative fix to address the challenges created by the court ruling?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5300.717,
+   "end": 5388.89,
+   "text": "Mr. Chairman, the short answer is yes, we definitely support the fix. This issue goes back to 2016, there was litigation out of Montana. The Cottonwood Center sued over force plans where there were some changes in information. we have never viewed forest plans as decision plans that the work that is done subject to a forest plan those projects have decisions so that there's actually split district court decisions on those types of issues so we have been supportive in addition to the farm bill there's also provisions and fix our forest act to address the cottonwood decisions well which has passed out of the house so we do think that is something that is needed just to put the litigation issue in perspective Um, we currently have about 300 million board feet right now currently enjoined about 90% of that's in region one. Overall, we have about 1.3 billion board feet that is subject to some form of litigation. What's really interesting is when you look at that, those issues, you would think maybe that region five or California would be highly litigious. What we have seen, the impact of wildfire has been so devastating to California that there is actually very little litigation in California over the projects that we do. The community actually is encouraging us to do more work on the ground to protect them, to clean up the forest, provide for forest health and protect communities. A lot of the litigation right now, preponderance of it is region one, which tends to be Montana, North Idaho."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5389.95,
+   "end": 5431.935,
+   "text": "Interesting. Well, very good. Appreciate that response. Um, you also mentioned this, something very important throughout the West. You mentioned in your testimony that grazing is a central component of the age agencies, multi-use mission, and that you are working to ensure that it continues to support the both the landscape and the communities nearby. Could you elaborate on how, The Forest Service is utilizing grazing as a wildfire risk reduction tool on our forest system lands. And do you believe that there are further opportunities for more grazing to help reduce the risk of wildfire throughout the national forest system?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5432.927,
+   "end": 5511.92,
+   "text": "Yes sir, Mr. Chairman, currently grazing is the most permitted use across the national forest. About 40% of the national forest and grasslands are permitted for grazing, more than any other use that we have. What grazing does is it provides an opportunity to have management of that landscape, but what it does is it reduces fine fuels. If we don't graze land, whether it's through wildlife or cattle, you're going to have issues with increased fuel production just through the growing of grass. So we see that being an opportunity. So targeted grazing is something that can be used in some instances, certain times of year. when you bring cattle on to specifically target reduction of those fine fuels. Overall, what we're looking at doing, and the Secretary's been very bold on these issues. There's a plan that she's got, a beef plan that's out there, but one of the things we're looking at is looking at vacant allotments. So allotments that historically have gone unused and the Forest Service has not made those available. So we're looking at what allotments can be made available to permittees to graze those allotments. We're also looking at AUM numbers across the landscape where they've been reduced, where in many cases we have permitted use that is above where the actual use is occurring. So we're trying to look at those differences, what caused those changes, and then where we can increase in a sustainable way appropriate use of the landscape for grazing. We're looking to do that."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5512.8,
+   "end": 5519.182,
+   "text": "Good. Thank you very much. Appreciate that. I'll turn to Ms. Salinas for her second round of questions."
+  },
+  {
+   "speaker": "REP. SALINAS",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 5519.706,
+   "end": 5547.82,
+   "text": "Thank you for this follow-up opportunity, Mr. Chairman. Chief Schultz, this reorganization will cost taxpayers money. Under the first Trump administration, taxpayers paid an estimated $28 million to cover the cost of the 2019 reorganization of the Bureau of Land Management. And after that move failed, the Biden administration was forced to bring many positions back to D.C. How much is the Trump administration requesting from the taxpayers for the overall reorganization of USDA?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5548.695,
+   "end": 5554.846,
+   "text": "Mr. Chairman, Ms. Salinas, we have no specific line item that we're asking for to facilitate the reorganization."
+  },
+  {
+   "speaker": "REP. SALINAS",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 5554.866,
+   "end": 5585.7,
+   "text": "Okay, as I understand it, your budget calls for 55 million for reorganization. while at the same time you are slashing Forest Service research down to zero. I think what I'm getting at though really is you told us you were in a budget deficit and you were trying to do more with less. Why don't you try to do more with more? Why is the administration not asking for the amount that it actually needs to help us with the land management that I think we're all asking for and prevent these wildfires in the first place?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5586.44,
+   "end": 5748.459,
+   "text": "All right, Mr. Mesolinas, I think what we're looking at overall is how do we run government in a way that provides the services to the public, the American public that they want, in a way that we can sustainably manage that long term with the appropriate amount of funding. I think there's always going to be debates about how much funding is necessary. One of the things we're trying to look at, it's not just the dollars and cents, it's also looking at the processes that we have. So a big part of what we're looking at is the deregulatory environment the Forest Service has created. 3,600 directives. That's above the statutes. That's above regulations that have been either promulgated by Congress or adopted by the agency. So we think that by reducing a lot of the red tape that we have created internally, we'll actually make things cheaper and easier to get done long term. So it's not always a fact that we need more money. In many cases, it's the regulatory processes that we've put in place for whatever purpose that we've done that, that we think we can reduce that and reduce the funding that's needed. So that's part of what's driving what we're doing as well. But in terms of necessary funding to run the agency, we are proceeding with the reorganization. We think it's going to save money long term. And I'll just give a real quick example. The Yates Building, which is the building that we occupy here in DC, that lease on an annual basis, we spend close to $9.5 million a year for that building. And part of that is the security for that building. The Forest Service occupies probably about 30 to 40% of that building at most. We anticipate moving into one floor, so the Forest Service cost in that building will be reduced by about 75%. down to less than $2 million a year. So when we look at that overall cost structure, just the Yates building alone will save us $6 million a year. So over 10 years, that's $60 million. And then we look at those, the other leases that we've got, whether it's the lease in Portland or Milwaukee or Atlanta, those are high expensive buildings. We know we've never had enough money for all the facilities. This is not a new issue, whether it's the lease facilities or the own facilities. So what we're trying to do is take a very, thoughtful approach about where can we consolidate facilities and buildings. We want to retain the work that we're doing. We've had a lot of discussion about closures. We're not talking about closing programs, we're talking about facilities that we can co-locate, that we can utilize whether it's other agencies. We're going to have, like in Oregon for instance, the new state office is going to co-locate with the Oregon Department of Forestry. We're going to be co-located with the state agency. We think that's a good fit for the state. I think it's a good fit for the Forest Service, and it's going to be a cheaper overall structure than maintaining the buildings that we have. So we're trying to take a broad-based approach to reduce our costs but maintain the programs that we deliver to the public."
+  },
+  {
+   "speaker": "REP. SALINAS",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 5748.479,
+   "end": 5816.866,
+   "text": "But there will be programs that are going to be closing. We already know that you're putting the Forest Service research down to zero. So there will be programs within the Forest Service that are needed, that expertise is needed, and we will not be seeing that work get done. Overwhelming negative feedback on the reorganization plan from the public. You'll lose hundreds of valuable staff. This reorganization is going to cost taxpayers millions of dollars. We've already seen about, what, $338 million in the deferred resignation program. So all of these little pieces. have, we've already spent, the taxpayers have already spent $338 million to get rid of good people, hardworking people with the expertise that we need. So I am feeling very frustrated because I've heard, you know, Mr. Costa, I think Mr. Carbajal, we've all asked for analyses and it sounds like you have that analyses, but you're not sharing it with, with us as you're moving along. So I, I'd like to continue this conversation after this hearing and, and maybe, and just get some additional feedback on a more regular basis. But thank you so much for your testimony. Thank you for being here. I yield back."
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5817.347,
+   "end": 5832.273,
+   "text": "Yes, ma'am. If I could just make one statement. I know there's been a lot of discussion about whether there's support or no support for what we're doing. We did recently receive a letter from the Western Governors Association, which is a bipartisan organization, a letter of support for the reorganization. So I just want that to be on the record."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 5834.054,
+   "end": 5841.157,
+   "text": "Thank you, Mr. Schultz and Ms. Salinas. Turn to Chairman Thompson if he has any more questions for the second round."
+  },
+  {
+   "speaker": "REP. THOMPSON",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5842.503,
+   "end": 5875.987,
+   "text": "Sure, it's often said in my district that if soil mills don't have a market for the residuals, they can't turn a profit. And when they can't turn a profit, my constituents lose their jobs, both at the mill and in the actual production and harvesting of the timber itself. Because of this, markets for low value wood and residuals are especially important to me and my district. Chief, how is the Forest Service working to expand existing markets? for American forest products, and how are you working to create new markets as well?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 5876.868,
+   "end": 5974.737,
+   "text": "Mr. Chairman, Mr. Thompson, what we're looking at is primarily we have some grant projects. Like I said, we have about $100 million in funding that we've allocated for what innovation grants, community innovation grants to facilitate investment in the private sector to look at those types of markets. The other thing I mentioned briefly was that we had this Markets Matter meeting that included folks from all over the country, industry, academics, just different entities came together to talk about a road map to go forward. One of the things that we do see is there's been a reduction in pulp and paper infrastructure in the country which in many cases what you're talking about the lack of outlets for residuals or pulp wood if you're a landowner, that has been a huge impact Like I said, whether it's the Pacific Northwest, whether it's the Southeast, the Northeast, the Southwest, we see those issues. So what there are, there are emerging industries, whether it's, we talked about biochar previously, there's cogeneration, there's sustainable aviation fuel. There are other products that people are looking to use, wood chips and wood residuals for to create other alternate markets. So what I see what the Forest Service can continue to do is create supply, And that's one of the things we can do. So when somebody comes in and says, we will look at building a facility, but we need certainty of supply. So we've issued some of these 20 year agreements, which we think will provide some of that certainty. But also where the government can also provide some funding to facilitate that. And then also we can be a partner at the table as other avenues looked at. Some of the funding's going to come from the private sector. It's not just from the government. But those are all opportunities we think we can work with industry, with landowners to hopefully increase markets for the products that we need."
+  },
+  {
+   "speaker": "REP. THOMPSON",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 5975.627,
+   "end": 6016.955,
+   "text": "Well, and, um, I can tell you this committee wants to be a, is, is a partner, uh, with you on that with, uh, through the farm bill and specifically the forestry title, uh, innovation grants and, and any other opportunities that we can find. Um, because, um, you know, obviously markets are a part of a healthy forest management. We need to have those. I want to revisit, um, the, around the 57 research sites currently being evaluated by the Forest Service. How are these facilities identified and where's the agency in the evaluation process and can you explain why the Forest Service is considering a restructure or consolidation of these R&D sites?"
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6018.535,
+   "end": 6130.197,
+   "text": "Mr. Chairman, the main reason we're looking at this is that we have insufficient funding to manage the facilities that we have. It's not unique to R&D, it's across the spectrum. I mentioned we have a $37 million reduction in our facilities budget year over year. We have a $3 billion backlog. Those are the fundamental issues that are out there. We don't have the funding to manage the facilities that we have. point blank. So what do we have to do? We have to look at our footprint and identify priorities. So we look at where's the work, where are the employees. The R&D facilities that you talked about, we initially said we were going to retain 20. We were looking to close 57. So we're still evaluating those 57. I would anticipate in the next six to eight weeks we'll have some clarity on those 57 in terms of what ones we think should be closed versus which ones we think should be retained. This is not unique. I mean, I was in the Air Force. You look at a Base Realignment and Closure Commission. It's super controversial when you close facilities because it has local impacts. But we've got to take a step forward and be thoughtful about what we're looking at. In terms of research and development, just to put this in perspective, we have five research stations around the country. All five of those report independently to me as the chief. We have a research director that didn't even provide supervision over those folks, right? So each of those research station directors had a fair degree of autonomy on the work that they did. We're trying to bring that together under a single research director, provide alignment to the priorities of the organization. And then we think it will streamline research. We aren't looking to fundamentally change that other than the structure. The footprint is not to eliminate research. The footprint is to consolidate facilities within the budgeting that we have. And it's not limited to research. We're looking at facilities across the board so that we can manage within the budgets that we have."
+  },
+  {
+   "speaker": "REP. THOMPSON",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 6130.537,
+   "end": 6184.548,
+   "text": "Very good. One, well, just one comment for me, something I'm looking at, obviously, I'll get your input offline on this. It's just the attrition of sawmills. you know, the loss of sawmills, China building these huge, subsidizing these huge sawmill operations in China, you know, to where it's, uh, you know, they can, uh, it's, you know, they, you know, they purchase our whole logs, they take them to China, they subsidize, uh, the milling of them into furniture and then they sell them back to us, you know, and they do that, uh, cheaper because of the heavy government subsidies. of the Chinese Communist government than what we can do nationally. And to me, that's a threat to national security. And it's certainly something that we're going to be looking at. But supporting our infrastructure, you've mentioned infrastructure previously, and I appreciate that."
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6184.964,
+   "end": 6277.548,
+   "text": "Yeah, Mr. Chairman, when you look at the sawmill infrastructure, you're right, it's been on decline for years. But what we've also seen is, as the technology has improved, so a sawmill that historically maybe would have produced 100 million feet, now could maybe produce 300 million feet. So in terms of the number of facilities, we definitely have less. When you look at the capacity of the country in terms of what we could produce, in the south, for instance, we're still at probably less than 70% capacity. So with the existing infrastructure that we have, we could actually produce more lumber in this country without even building new mills. The problem we have is where we have some areas where we know we need to treat the ground, particularly national forest, where that infrastructure does not exist. So what we want to do is we want to retain the facilities and the infrastructure we have, and then we want to look for areas. where the Forest Service can at least step up and say we can provide certainty of supply and then encourage investment in those areas. But there is not an overall shortage of capacity in the country to produce lumber. There is a lack of markets for those end products, which actually hurts the ability. So if you're a sawmill and 30 to 40% of every log that goes through makes chips, and that chip product now used to have revenue source out of that, now it costs you to have that go away, to be taken somewhere, to have a tipping fee, that's the problem. If we had better markets for those products, then I think you're going to see additional investment in the infrastructure we have, and then look at encouraging other investment outside of that."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6277.948,
+   "end": 6285.792,
+   "text": "Very good. Thank you, Chairman. Thank you. Appreciate that. I now turn to Mr. Baird, recognize Mr. Baird for his five minutes of questions."
+  },
+  {
+   "speaker": "REP. BAIRD",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 6286.97,
+   "end": 6344.228,
+   "text": "Thank you, Mr. Chairman and Ranking Member. You know, my question deals with the fact that, and you mentioned earlier, that a lot of the forest land around the country is owned by private landowners, like 90-95%. But anyway, they use the same kind of tools that we use because they probably got other farmland as well. But they've also been hit in recent years by natural disasters, insect infestations, disease outbreaks, and the meal closures that have been referred to two or three times, and the market uncertainty. So how can Congress and the Forest Service work together to better serve the forest products industry? in the wake of disasters that can disseminate the forest or decimate the forest at no fault of the producer. So just giving you the opportunity, I think, to make some final thoughts about how we might work together better."
+  },
+  {
+   "speaker": "CHIEF SCHULTZ",
+   "cluster": "SPEAKER_07",
+   "confidence": "high",
+   "start": 6346.056,
+   "end": 6494.963,
+   "text": "Mr. Chairman, Mr. Baird, I think that's a broad question. So when you think about disasters, so we've got wildfire disasters, we've got hurricane disasters. I look at Hurricane Helene. So October of 24, Hurricane Helene came up the southeast, right? It came up through Georgia, South Carolina, North Carolina, Virginia. And you look at the impact to landowners. particularly forested landowners, it was significant. So there were some programs available from the government for funding. I think it was probably not as much as those landowners would have liked, but there was some funding provided to them to help them, enable them to salvage some of that dead material, and then hopefully replant some of that. So I think there's certain programs like that in the event of an actual disaster. I think there's supplemental funding that sometimes, whether there's a flood, Whether there's a wildfire that Congress looks at on a periodic basis to see if there's supplemental disaster funding that can be provided. I think the bigger issue though, when you think long term with markets, I would encourage a subcommittee hearing on those types of things. Bring in the industry, bring in landowners, and ask them for their thoughts and opinions. And that's what we did at this markets matter discussion. But I think there's a role, it's not just federal land. The federal land component is there where we can provide certainty of supply to those mills in those areas. We need to do that. But outside of that, a lot of the land in the south, for instance, which is the wood basket of the country, about 45% of the lumber that we produce in this country comes from the southeast, just so we're tracking. You look at the hardwood industry. Mr. Chairman's backyard, the hardwood industry has been hit super hard. We have exported so many hardwood jobs overseas in the manufacturing of furniture. And so much of that, those industries have been hit. I think those industries have their own thoughts on what could be done, whether it's trade policy or other things that need to be looked at. So I think there's trade policy issues, even how we import pulp wood. Pulp, we import about a third of this country, the pulp we use in this country, is imported. We could easily produce that pulp in this country, right? So there's, so whether it's trade policies, whether it's investments, whether how we do partnerships, um, all of those things need to be considered, but I would encourage you to continue to work with landowners. The Forest Service can be a part of that discussion, work with industry, and work with NGOs. There's a lot of NGOs. One of the largest groups that does work with the Forest Service, as Mr. Chairman knows, is the Wild Turkey Federation. They do a lot of work to encourage and improve habitat across the country on national forest system lands, the Wild Turkey Federation. So it's all over the place and there's people doing this work, but there's a lot of ideas out there."
+  },
+  {
+   "speaker": "REP. BAIRD",
+   "cluster": "SPEAKER_06",
+   "confidence": "medium",
+   "start": 6496.335,
+   "end": 6523.02,
+   "text": "Thank you for that answer. You know, I think we, on the Ag Committee and the Chairman and the members, when we had these listing sessions around the country, we found a lot of the information that you were suggesting, and we got forest information, so I respect your opinion about making sure we have meetings and let people have the opportunity to have input. I yield back, Mr. Chairman. Yes, sir."
+  },
+  {
+   "speaker": "REP. THOMPSON",
+   "cluster": "SPEAKER_10",
+   "confidence": "high",
+   "start": 6523.281,
+   "end": 6574.424,
+   "text": "Okay. I just want to note, um, you know, one of the things we, I mean, there's just some common sense we can look at as well. And I'll just point to the department of war, I mean, who were supposed to do a buy America. Uh, and you can imagine with all of the, Everything that we have with Department of War, and we're an Army family, very proud of that. But the fact is that they have sought and achieved a waiver when it comes to buying wood forest products. They buy them overseas. And I think they're buying them from folks who, quite frankly, I don't think are real friendly to us. And so there are some internal things from a market perspective that we need to look at as well. Having waivers like that are just totally unacceptable. when it comes to forced products. And I yield back to Jim and Jim yields back, I assume."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6575.504,
+   "end": 6602.573,
+   "text": "Thank you, Mr. Chairman. I think we have licensed to bend the rules just a little bit with you. Appreciate that response and that conversation. And thanks for a seed of a topic for a future hearing. I think that's a very valid one. Well, as we bring this hearing to a close, I want to turn to my ranking member before adjournment and see if she has any closing comments. Ms. Salinas."
+  },
+  {
+   "speaker": "REP. SALINAS",
+   "cluster": "SPEAKER_03",
+   "confidence": "high",
+   "start": 6602.853,
+   "end": 6687.922,
+   "text": "Mr. Chairman, I again want to thank you for convening us and thank you again, Chief Schultz, for being here for this conversation and this hearing as we face another devastating and dangerous wildfire season. The American people deserve the confidence that the Forest Service is focused on its core mission of protecting lives, communities, and the forest system that millions rely on. Today's hearing underscored that major organizational changes are taking away from that mission. Reorganization with the explicit goal of reducing the Department of Ag's workforce by 23% and the Forest Service's workforce by 15%, Makes our communities less safe. With fewer employees, we risk diverting attention and resources at a time when the agency and our communities at risk of wildfires can least afford that disruption. Not only does the RE-ORG make us less safe, it's wildly unpopular, and it is a wasteful use of taxpayer dollars. And it goes against the core mission of the Forest Service. I know the subcommittee will continue exercising its oversight responsibilities to ensure that any changes made by the Trump administration are lawful, transparent, and in the best interest of our nation's firefighters and public lands and the communities they serve. So I look forward to remaining engaged on these important issues and I expect to continue this conversation with the administration and with you as you move forward with any proposed changes. Thank you and I yield back."
+  },
+  {
+   "speaker": "REP. NEWHOUSE",
+   "cluster": "SPEAKER_09",
+   "confidence": "high",
+   "start": 6688.727,
+   "end": 6801.938,
+   "text": "Thank you, Ms. Salinas. Well, let me just make a few comments. First of all, Chief Schultz, any time we can invite the National Wild Turkey Federation to a hearing, I'm all in. So thanks for that suggestion. But we just want to thank you for being here today, answer our questions. As you tell, they're across the spectrum. A lot of interest in what it is you do every single day. And thanks for the updates on all of the varied issues that are before the Forest Service. It's clear to me that you are trying to do much to improve how the agency operates, so thank you for that. And you're doing a lot of thinking about the many challenges that face our national forest system. And all of us appreciate that work. A focus on improving forest health, ramping up wildfire risk reduction, and supporting local forest products, all related and all important. And as Ms. Salinas suggested, as the process continues and more details emerge, all of us are eager to learn more about the ongoing agency reorganization. It's my hope that we will see benefits by moving towards a state-based structure that prioritizes active management while continuing to support the support for important activities, including that much needed research. So thank you again for all of your efforts. Seeing no further members here wanting to ask questions under the rules of the committee, the record of today's hearing will remain open for 10 calendar days to receive additional material and supplementary written responses from the witnesses to any questions that were posed by a member. So with that, the hearing of the subcommittee on forestry and horticulture is adjourned."
+  }
+ ]
+}
